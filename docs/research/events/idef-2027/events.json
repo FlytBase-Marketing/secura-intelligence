@@ -1,0 +1,42 @@
+{
+ "events": [
+  {
+   "key": "idef-2027",
+   "item": "29372a4c-590e-4bfa-b5a1-6a44dd322f35",
+   "name": "IDEF",
+   "year": 2027,
+   "start": "2027-05-03",
+   "end": "2027-05-09",
+   "city": "İstanbul",
+   "country": "TR"
+  },
+  {
+   "key": "idef-2025",
+   "item": "4175699b-d4e5-43b8-a9d1-4ba8beb5d04c",
+   "name": "IDEF",
+   "year": 2025,
+   "city": "İstanbul",
+   "country": "TR"
+  }
+ ],
+ "people": [],
+ "appearances": [],
+ "presences": [
+  {
+   "event": "idef-2025",
+   "account": "Termal Drone Savunma San. A.Ş.",
+   "country": "TR",
+   "role": "exhibitor",
+   "item": "4175699b-d4e5-43b8-a9d1-4ba8beb5d04c",
+   "words": "TERMAL DRONE SAVUNMA SAN. A.Ş."
+  },
+  {
+   "event": "idef-2027",
+   "account": "Termal Drone Savunma San. A.Ş.",
+   "country": "TR",
+   "role": "exhibitor",
+   "item": "20a5a671-0ada-4e8d-a98d-27646f03215e",
+   "words": "Termal Drone is going to IDEF 2027"
+  }
+ ]
+}
