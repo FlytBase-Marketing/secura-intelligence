@@ -87,3 +87,9 @@ export function sectionFor(pathname: string): { label: string; href: string } | 
 export function isActive(pathname: string, item: V7NavItem): boolean {
   return [item.href, ...(item.match ?? [])].some((p) => pathname === p || pathname.startsWith(`${p}/`));
 }
+
+/** An event's own page and its tabs (`/events/<id>`, `/accounts`, `/exhibitors`, `/notes`…), not the series or communities pages. */
+export function isEventPage(pathname: string): boolean {
+  const m = /^\/events\/([^/]+)/.exec(pathname);
+  return !!m && m[1] !== "series" && m[1] !== "communities";
+}
