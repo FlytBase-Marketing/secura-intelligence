@@ -215,6 +215,7 @@ export function Modal({
   children,
   triggerDisabled,
   triggerTitle,
+  triggerClassName,
 }: {
   trigger: ReactNode;
   triggerVariant?: "secondary" | "primary" | "text";
@@ -223,6 +224,8 @@ export function Modal({
   children: (close: () => void) => ReactNode;
   triggerDisabled?: boolean;
   triggerTitle?: string;
+  /** Extra class on the trigger button (an icon-only trigger sizes itself square). */
+  triggerClassName?: string;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -239,7 +242,7 @@ export function Modal({
     <>
       <button
         type="button"
-        className={cls}
+        className={triggerClassName ? `${cls} ${triggerClassName}` : cls}
         disabled={triggerDisabled}
         title={triggerTitle}
         onClick={() => setOpen(true)}

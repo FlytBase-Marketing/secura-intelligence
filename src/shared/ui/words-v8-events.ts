@@ -303,8 +303,17 @@ export const EVENTS_V9_WORDS = {
       field: { website: "Website", organiser: "Organiser", venue: "Venue", cfs_url: "Call for speakers page", cfs_deadline: "Call for speakers closes" },
     },
     originalName: "Name as the organiser writes it",
-    back: "Events",
-    seriesLink: (name: string, n: number) => `${name} series, ${n} ${n === 1 ? "edition" : "editions"} in the app`,
+    back: "Industry Events",
+    /** Owner, 10 Dec 2026: breadcrumb Industry Events / <series> series / <edition>, and "View event series" under the title. */
+    crumbSeries: (name: string) => `${name} series`,
+    crumbLabel: "Breadcrumb",
+    seriesLink: "View event series",
+    /** The details card (owner, 10 Dec 2026, canvas option B): when and where on the left, the facts on the right. */
+    venue: "Venue",
+    days: (n: number) => (n === 1 ? "1 day" : `${n} days`),
+    opensNewTab: "Opens in a new tab",
+    openThePage: "Open the page",
+    priorityKey: "Priority partner",
     openWebsite: "Open website",
     details: { date: "Date", website: "Website", organiser: "Organiser", slots: "Speaker slots", partners: "Partners attending", cadence: "Cadence" },
     // S-local-108: cadence with its proof; the default value is shown as not proven.

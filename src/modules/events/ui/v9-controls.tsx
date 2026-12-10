@@ -31,7 +31,7 @@ function useAttendance(editionId: string, initial: AttendanceValue) {
 /** Attendance select (All events rows, event page header): Not set, Going, Not going, L1, L2, L3. */
 export function AttendanceSelect({ editionId, value: initial, label, large }: { editionId: string; value: AttendanceValue; label: string; large?: boolean }) {
   const { value, pending, save } = useAttendance(editionId, initial);
-  return (
+  const select = (
     <select
       className={`${st.attSelect}${large ? ` ${st.large}` : ""}`}
       aria-label={label}
@@ -46,6 +46,16 @@ export function AttendanceSelect({ editionId, value: initial, label, large }: { 
         </option>
       ))}
     </select>
+  );
+  if (!large) return select;
+  // The event page (owner, 10 Dec 2026): as wide as its words, with a drawn chevron that stays inside the box.
+  return (
+    <span className={st.attWrap}>
+      {select}
+      <svg className={st.attChev} width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
+        <path d="M2.5 4.5 6 8l3.5-3.5" />
+      </svg>
+    </span>
   );
 }
 
