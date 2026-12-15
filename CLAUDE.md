@@ -19,7 +19,7 @@ Rules:
 
 ## Owner decisions that override the PRD (29 Oct 2026)
 
-These are binding. Where the PRD says otherwise, these win. **Decision 33 (15 Dec 2026) is the newest; where it clashes with an older decision, the newer one wins.**
+These are binding. Where the PRD says otherwise, these win. **Decision 34 (15 Dec 2026) is the newest; where it clashes with an older decision, the newer one wins.**
 
 1. **(Partly replaced by decision 18: Outreach screens and data are in; sending stays off.)** **Outbound is marketing intelligence that aims to create inbound, not a sales motion.** Our job is to find and qualify the right agencies and champions, then get them to reach out to Secura. Sales takes it from there. Secura Marketing Intelligence does **not** book meetings or run deals.
    - **In scope now:** everything up to and including a **Qualified lead** (rule 9.12 + the owner qualifies or disqualifies).
@@ -170,6 +170,11 @@ These are binding. Where the PRD says otherwise, these win. **Decision 33 (15 De
    - Ticking Creative made on an idea with no date asks for the post date, time and channels (LinkedIn, X, Instagram, Facebook, YouTube, TikTok). **A post shows on the calendar only once its creative is made** and it has a date (owner, 15 Dec 2026); several a day sort by time.
    - Creative (images, video ≤ 100 MB) is uploaded to the private bucket `social_media` and shown on the card.
    - **Plan only: nothing is posted from the app.** Posting through Buffer waits for its own owner decision (Buffer's API terms and media rules to be checked first); the time zone of post times is decided with it. No AI, no facts, no search index.
+34. **Social Calendar → Buffer drafts, LinkedIn only (15 Dec 2026).** Owner: "we are currently only using linkedin … on linkedin we will use Secura by Flytbase account"; "lets keep it till draft only it will never fully post by default … use supabase only for the post storage and allow deleting of creatives from the app"; "give post via Buffer and I'll post it myself button to track posted posts". Replaces decision 33's "plan only" for Buffer drafts. S-local-126.
+   - **Send to Buffer** creates a **draft** on the Secura by FlytBase LinkedIn page (Buffer GraphQL API, `saveToDraft: true`); the app never schedules or publishes. A person posts or schedules it in Buffer, or posts on LinkedIn and clicks **I posted it myself** (optional LinkedIn link). Buffer's status is read back (Check Buffer, `/api/jobs/buffer-sync`); sent → Posted via Buffer.
+   - **Only LinkedIn** can be chosen; the other channels stay listed as "Not in use yet". The other channels connected in Buffer (Life at FlytBase, Instagram, X) belong to other accounts and are never used; the server refuses any channel but Secura by FlytBase.
+   - Post text (≤ 3,000) and first comment (≤ 1,250) per post; alt text per image (Buffer requires it); images ≤ 10 MB for Buffer.
+   - **Creatives live in our private bucket only**; they are uploaded to Buffer when the draft is made. **Delete** removes the file from storage (the row keeps the record). Key: `BUFFER_ACCESS_TOKEN` (server only).
 
 ## Read first
 
@@ -312,7 +317,7 @@ src/
     markets/      country, country_fact, framework, v_country_market, messaging matrix, market reports (V7, S-local-31/32)
     partners/     partner, v_event_partners: Partners list and partner event presence (/partners, S-local-58)
     outreach/     the outreach tracker (decision 32, S-local-121): outreach_account, outreach_touch, outreach_next_step, outreach_route, outreach_contact, gmail_connection, gmail_thread, compliance_signoff. No lemlist
-    social/       social_pillar, social_post, social_post_media: the Social Calendar (decision 33, S-local-124). Plan only, nothing is sent
+    social/       social_pillar, social_post, social_post_media: the Social Calendar (decisions 33, 34; S-local-124, 126). Buffer drafts only (LinkedIn, Secura by FlytBase); never posts
     <module>/  CLAUDE.md · spec.md · index.ts (client-safe entry) · server.ts (server entry) · rules/ · server/ · ui/
   shared/         Supabase clients, env, auth, permissions, audit helpers, identity helpers, UI kit
 supabase/migrations/   SQL: tables, CHECKs, RLS, RPCs, triggers, cron jobs

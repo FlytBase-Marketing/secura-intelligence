@@ -41,6 +41,10 @@ const serverSchema = z.object({
   GOOGLE_GMAIL_CLIENT_ID: optional(z.string().min(1)),
   GOOGLE_GMAIL_CLIENT_SECRET: optional(z.string().min(1)),
   GMAIL_TOKEN_KEY: optional(z.string().min(32)),
+  // Buffer (Social Calendar drafts, decision 34): the account's API key. Unset = Send to Buffer is off.
+  BUFFER_ACCESS_TOKEN: optional(z.string().min(10)),
+  // The Buffer channel of the Secura by FlytBase LinkedIn page. Unset = found by that name.
+  BUFFER_LINKEDIN_CHANNEL_ID: optional(z.string().min(6)),
   // Search index embeddings (owner decision 22, S-local-50): an OpenAI-compatible /v1/embeddings endpoint, local by
   // default (Ollama). Unset = the index is full-text only and the indexer leaves embeddings for later.
   EMBED_BASE_URL: optional(z.url()),
@@ -84,6 +88,8 @@ export const serverEnv = serverSchema.parse({
   GOOGLE_GMAIL_CLIENT_ID: process.env.GOOGLE_GMAIL_CLIENT_ID,
   GOOGLE_GMAIL_CLIENT_SECRET: process.env.GOOGLE_GMAIL_CLIENT_SECRET,
   GMAIL_TOKEN_KEY: process.env.GMAIL_TOKEN_KEY,
+  BUFFER_ACCESS_TOKEN: process.env.BUFFER_ACCESS_TOKEN,
+  BUFFER_LINKEDIN_CHANNEL_ID: process.env.BUFFER_LINKEDIN_CHANNEL_ID,
   JOB_SECRET: process.env.JOB_SECRET,
   SLACK_ALERT_WEBHOOK_URL: process.env.SLACK_ALERT_WEBHOOK_URL,
   AUTO_ACCEPT_PASSWORD: process.env.AUTO_ACCEPT_PASSWORD,

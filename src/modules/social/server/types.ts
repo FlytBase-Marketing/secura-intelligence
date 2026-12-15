@@ -2,7 +2,7 @@ import type { PillarColor, SocialChannel, SocialStage } from "../rules/vocab";
 
 export type SocialPillarView = { id: string; name: string; color: PillarColor; sortOrder: number; archivedAt: string | null };
 
-export type SocialMediaView = { id: string; fileName: string; fileType: string; isVideo: boolean; url: string | null };
+export type SocialMediaView = { id: string; fileName: string; fileType: string; isVideo: boolean; url: string | null; sizeBytes: number; altText: string | null };
 
 export type SocialPostView = {
   id: string;
@@ -18,6 +18,14 @@ export type SocialPostView = {
   creativeMadeAt: string | null;
   postedAt: string | null;
   createdAt: string;
+  /** The LinkedIn post text and first comment (S-local-126). */
+  postText: string | null;
+  firstComment: string | null;
+  /** Sent to Buffer as a draft (S-local-126). */
+  buffer: { postId: string; status: "draft" | "scheduled" | "sent" | "error" | "removed"; error: string | null; syncedAt: string | null } | null;
+  linkedinUrl: string | null;
+  /** How it was posted: through Buffer, or by a person on LinkedIn. */
+  postedVia: "buffer" | "self" | null;
   stage: SocialStage;
   media: SocialMediaView[];
 };
@@ -31,6 +39,8 @@ export type SocialBoardData = {
   today: string;
   year: number;
   month: number;
+  /** BUFFER_ACCESS_TOKEN is set. */
+  bufferReady: boolean;
 };
 
 export type SocialActionResult = { ok: boolean; message: string; id?: string };

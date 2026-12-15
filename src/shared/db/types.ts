@@ -12412,54 +12412,91 @@ export type Database = {
       social_post: {
         Row: {
           archived_at: string | null
+          buffer_error: string | null
+          buffer_post_id: string | null
+          buffer_sent_at: string | null
+          buffer_sent_by: string | null
+          buffer_status: string | null
+          buffer_synced_at: string | null
           channels: string[]
           created_at: string
           created_by: string | null
           creative_made_at: string | null
+          first_comment: string | null
           id: string
+          linkedin_url: string | null
           notes: string | null
           owner_id: string | null
           pillar_id: string
           post_date: string | null
+          post_text: string | null
           post_time: string | null
           posted_at: string | null
+          posted_via: string | null
           title: string
           updated_at: string
         }
         ComputedFields: never
         Insert: {
           archived_at?: string | null
+          buffer_error?: string | null
+          buffer_post_id?: string | null
+          buffer_sent_at?: string | null
+          buffer_sent_by?: string | null
+          buffer_status?: string | null
+          buffer_synced_at?: string | null
           channels?: string[]
           created_at?: string
           created_by?: string | null
           creative_made_at?: string | null
+          first_comment?: string | null
           id?: string
+          linkedin_url?: string | null
           notes?: string | null
           owner_id?: string | null
           pillar_id: string
           post_date?: string | null
+          post_text?: string | null
           post_time?: string | null
           posted_at?: string | null
+          posted_via?: string | null
           title: string
           updated_at?: string
         }
         Update: {
           archived_at?: string | null
+          buffer_error?: string | null
+          buffer_post_id?: string | null
+          buffer_sent_at?: string | null
+          buffer_sent_by?: string | null
+          buffer_status?: string | null
+          buffer_synced_at?: string | null
           channels?: string[]
           created_at?: string
           created_by?: string | null
           creative_made_at?: string | null
+          first_comment?: string | null
           id?: string
+          linkedin_url?: string | null
           notes?: string | null
           owner_id?: string | null
           pillar_id?: string
           post_date?: string | null
+          post_text?: string | null
           post_time?: string | null
           posted_at?: string | null
+          posted_via?: string | null
           title?: string
           updated_at?: string
         }
         Relationships: [
+          {
+            foreignKeyName: "social_post_buffer_sent_by_fkey"
+            columns: ["buffer_sent_by"]
+            isOneToOne: false
+            referencedRelation: "app_user"
+            referencedColumns: ["id"]
+          },
           {
             foreignKeyName: "social_post_created_by_fkey"
             columns: ["created_by"]
@@ -12485,6 +12522,8 @@ export type Database = {
       }
       social_post_media: {
         Row: {
+          alt_text: string | null
+          deleted_at: string | null
           file_name: string
           file_path: string
           file_type: string
@@ -12497,6 +12536,8 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          alt_text?: string | null
+          deleted_at?: string | null
           file_name: string
           file_path: string
           file_type: string
@@ -12508,6 +12549,8 @@ export type Database = {
           uploaded_by?: string | null
         }
         Update: {
+          alt_text?: string | null
+          deleted_at?: string | null
           file_name?: string
           file_path?: string
           file_type?: string
@@ -17710,6 +17753,7 @@ export type Database = {
         }
         Returns: string
       }
+      delete_social_media: { Args: { p_id: string }; Returns: string }
       delete_view: { Args: { p_id: string }; Returns: undefined }
       detect_account_changes: {
         Args: { p_priority?: Json; p_run_id: string }
@@ -17973,6 +18017,10 @@ export type Database = {
       mark_notifications_read: { Args: { p_ids?: string[] }; Returns: number }
       mark_prompt_reviewed: {
         Args: { p_id: string; p_note?: string }
+        Returns: undefined
+      }
+      mark_social_post_posted: {
+        Args: { p_id: string; p_linkedin_url?: string; p_posted_on?: string }
         Returns: undefined
       }
       match_crm_links: {
@@ -18278,6 +18326,19 @@ export type Database = {
           p_source_item_id: string
         }
         Returns: string
+      }
+      record_social_buffer_draft: {
+        Args: { p_buffer_post_id: string; p_id: string }
+        Returns: undefined
+      }
+      record_social_buffer_status: {
+        Args: {
+          p_error?: string
+          p_id: string
+          p_linkedin_url?: string
+          p_status: string
+        }
+        Returns: undefined
       }
       refresh_account_profile: {
         Args: Record<PropertyKey, never>
@@ -18851,6 +18912,14 @@ export type Database = {
       }
       set_series_segments: {
         Args: { p_segments: string[]; p_series_id: string }
+        Returns: undefined
+      }
+      set_social_media_alt: {
+        Args: { p_alt_text: string; p_id: string }
+        Returns: undefined
+      }
+      set_social_post_copy: {
+        Args: { p_first_comment: string; p_id: string; p_post_text: string }
         Returns: undefined
       }
       set_social_post_stage: {

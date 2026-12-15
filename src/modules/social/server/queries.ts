@@ -8,9 +8,10 @@ import { parseMonth } from "../rules/calendar";
 import { isVideoType } from "../rules/media";
 import { stageOf } from "../rules/stage";
 import { PILLAR_COLORS, SOCIAL_CHANNELS } from "../rules/vocab";
+import { bufferConfigured } from "./buffer";
 import type { SocialBoardData, SocialMediaView, SocialPillarView, SocialPostView } from "./types";
 
-// Reads for the Social Calendar (S-local-124). Plan only: nothing here talks to Buffer or any channel.
+// Reads for the Social Calendar (S-local-124, S-local-126). Buffer is called only from server/buffer.ts.
 
 export const SOCIAL_BUCKET = "social_media";
 const LINK_SECONDS = 60 * 60;
@@ -28,8 +29,16 @@ const postRow = z.object({
   creative_made_at: z.string().nullable(),
   posted_at: z.string().nullable(),
   created_at: z.string(),
+  post_text: z.string().nullable(),
+  first_comment: z.string().nullable(),
+  buffer_post_id: z.string().nullable(),
+  buffer_status: z.enum(["draft", "scheduled", "sent", "error", "removed"]).nullable(),
+  buffer_error: z.string().nullable(),
+  buffer_synced_at: z.string().nullable(),
+  linkedin_url: z.string().nullable(),
+  posted_via: z.enum(["buffer", "self"]).nullable(),
 });
-const mediaRow = z.object({ id: z.uuid(), post_id: z.uuid(), file_path: z.string(), file_name: z.string(), file_type: z.string() });
+const mediaRow = z.object({ id: z.uuid(), post_id: z.uuid(), file_path: z.string(), file_name: z.string(), file_type: z.string(), size_bytes: z.number(), alt_text: z.string().nullable() });
 
 export async function getSocialBoard(input: { month?: string | null }): Promise<SocialBoardData> {
   const me = await requireUser();
@@ -42,7 +51,7 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
       (from, to) =>
         supabase
           .from("social_post")
-          .select("id, pillar_id, title, notes, owner_id, channels, post_date, post_time, creative_made_at, posted_at, created_at")
+          .select("id, pillar_id, title, notes, owner_id, channels, post_date, post_time, creative_made_at, posted_at, created_at, post_text, first_comment, buffer_post_id, buffer_status, buffer_error, buffer_synced_at, linkedin_url, posted_via")
           .is("archived_at", null)
           .order("id")
           .range(from, to),
@@ -58,7 +67,7 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
   if (ids.length) {
     const media = await selectIn(
       ids,
-      (chunk, from, to) => supabase.from("social_post_media").select("id, post_id, file_path, file_name, file_type").in("post_id", chunk).is("removed_at", null).order("id").range(from, to),
+      (chunk, from, to) => supabase.from("social_post_media").select("id, post_id, file_path, file_name, file_type, size_bytes, alt_text").in("post_id", chunk).is("removed_at", null).order("id").range(from, to),
       { what: "creative files" },
     );
     const rows = z.array(mediaRow).parse(media);
@@ -74,7 +83,7 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
     const urlByPath = new Map(signed.map((s) => [s.path, s.signedUrl]));
     for (const r of rows) {
       const list = mediaByPost.get(r.post_id) ?? [];
-      list.push({ id: r.id, fileName: r.file_name, fileType: r.file_type, isVideo: isVideoType(r.file_type), url: urlByPath.get(r.file_path) ?? null });
+      list.push({ id: r.id, fileName: r.file_name, fileType: r.file_type, isVideo: isVideoType(r.file_type), url: urlByPath.get(r.file_path) ?? null, sizeBytes: r.size_bytes, altText: r.alt_text });
       mediaByPost.set(r.post_id, list);
     }
   }
@@ -98,6 +107,11 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
       postTime: p.post_time ? p.post_time.slice(0, 5) : null,
       ...base,
       createdAt: p.created_at,
+      postText: p.post_text,
+      firstComment: p.first_comment,
+      buffer: p.buffer_post_id ? { postId: p.buffer_post_id, status: p.buffer_status ?? "draft", error: p.buffer_error, syncedAt: p.buffer_synced_at } : null,
+      linkedinUrl: p.linkedin_url,
+      postedVia: p.posted_via,
       stage: stageOf(base),
       media: mediaByPost.get(p.id) ?? [],
     };
@@ -111,5 +125,6 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
     today,
     year,
     month,
+    bufferReady: bufferConfigured(),
   };
 }
