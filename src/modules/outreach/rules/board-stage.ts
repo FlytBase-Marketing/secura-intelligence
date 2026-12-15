@@ -1,5 +1,5 @@
 /**
- * The Outreach board's columns (S-local-123, the 25 Nov 2026 plan). One definition for the board, the move dialog and
+ * The Outreach board's columns (S-local-125, the 25 Nov 2026 plan). One definition for the board, the move dialog and
  * the tests; SQL twin `outreach_set_stage` / `outreach_close_account` / `outreach_mark_sent`.
  * Order is the board order; Dead (= closed) sits off to the side. A person makes every move, except the first
  * outbound activity (Target list → Outreach sent), Close (→ Dead) and Reopen (Dead → Outreach sent or Target list).

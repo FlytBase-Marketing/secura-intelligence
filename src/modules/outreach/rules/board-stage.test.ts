@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { BOARD_STAGES, moveKind, moveNeedsMeetingDate, moveNeedsReason } from "./board-stage";
 
-describe("Outreach board moves (S-local-123)", () => {
+describe("Outreach board moves (S-local-125)", () => {
   it.each([
     ["target", "sent", "direct"],
     ["sent", "replied", "direct"],

@@ -2,13 +2,13 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { cleanupRun, expectData, newAccount, runDbTests, signInAs, token, type Db } from "./helpers";
 
 /**
- * S-local-123: the Outreach board column on each tracked account.
+ * S-local-125: the Outreach board column on each tracked account.
  * New → Target list; the first outbound activity → Outreach sent (also for "also counts for"); forward moves are free;
  * back or out of Dead needs a reason; Meeting set needs a date; Close → Dead; Reopen → Outreach sent; every move audited.
  */
 const ZERO = null as unknown as string;
 
-describe.skipIf(!runDbTests)("S-local-123 Outreach board stage", { timeout: 120_000 }, () => {
+describe.skipIf(!runDbTests)("S-local-125 Outreach board stage", { timeout: 120_000 }, () => {
   let member: Db;
   let A = "";
   let B = "";

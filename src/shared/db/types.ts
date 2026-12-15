@@ -18845,10 +18845,6 @@ export type Database = {
         }
         Returns: undefined
       }
-      set_edition_booth_rates: {
-        Args: { p_booth_rates: string; p_edition_id: string }
-        Returns: undefined
-      }
       set_series_removed: {
         Args: { p_removed: boolean; p_series_id: string }
         Returns: undefined

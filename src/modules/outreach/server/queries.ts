@@ -58,7 +58,7 @@ export type TrackedAccount = OAccount & {
   notes: string | null;
   closeNote: string | null;
   closedAt: string | null;
-  /** The Outreach board column (S-local-123). */
+  /** The Outreach board column (S-local-125). */
   stage: BoardStage;
   stageReason: string | null;
   meetingOn: string | null;

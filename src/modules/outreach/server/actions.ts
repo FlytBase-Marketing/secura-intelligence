@@ -266,7 +266,7 @@ const stageSchema = z.object({
     .pipe(day.nullable()),
 });
 
-/** Move a card on the Outreach board (S-local-123). Dead goes through Close. */
+/** Move a card on the Outreach board (S-local-125). Dead goes through Close. */
 export async function setBoardStageAction(fd: FormData): Promise<ActionResult> {
   const p = stageSchema.safeParse({ accountId: str(fd, "accountId"), stage: str(fd, "stage"), reason: str(fd, "reason"), meetingOn: str(fd, "meetingOn") });
   if (!p.success) return { ok: false, error: "Could not read the move. Reload the page and try again." };

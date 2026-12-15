@@ -12,7 +12,7 @@ import { closeOutreachAccountAction, setBoardStageAction } from "../server/actio
 import s from "./board.module.css";
 
 /**
- * The Outreach board (S-local-123, the 25 Nov 2026 plan): six columns, one card per account. Drag a card to another
+ * The Outreach board (S-local-125, the 25 Nov 2026 plan): six columns, one card per account. Drag a card to another
  * column, or use Move on the card (keyboard). A move back or out of Dead asks for a reason, Meeting set for the date,
  * Dead for a close reason; the server action checks the permission and writes the audit log.
  */

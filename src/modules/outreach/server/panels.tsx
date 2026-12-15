@@ -432,7 +432,7 @@ export async function OutreachAccountsPanel({ searchParams }: { searchParams: SP
 
 // --- Board -------------------------------------------------------------------------------------------------------
 
-/** `/outreach` (Outreach board, S-local-123): one card per account in its column; filters in the URL. */
+/** `/outreach` (Outreach board, S-local-125): one card per account in its column; filters in the URL. */
 export async function OutreachBoardPanel({ searchParams }: { searchParams: SP }) {
   const b = await getOutreachBoard();
   const lp = listParams("/outreach", searchParams);

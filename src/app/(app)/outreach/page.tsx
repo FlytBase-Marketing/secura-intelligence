@@ -11,7 +11,7 @@ async function Body({ searchParams }: { searchParams: SP }) {
   return <OutreachBoardPanel searchParams={await searchParams} />;
 }
 
-/** Outreach › Board (S-local-123): one card per account in outreach, by column. */
+/** Outreach › Board (S-local-125): one card per account in outreach, by column. */
 export default function OutreachBoardPage({ searchParams }: { searchParams: SP }) {
   return (
     <SectionErrorBoundary label="the outreach board">

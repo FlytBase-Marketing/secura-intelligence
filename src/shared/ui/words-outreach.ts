@@ -55,7 +55,7 @@ export const OUTREACH_WORDS = {
     progressKeys: { meeting_booked: "Meeting booked", connected: "Connected", attempted: "Attempted to contact", new: "New" },
     hint: "The number is how many accounts are in the country. Click a country to show only its accounts.",
   },
-  /** The Outreach board (S-local-123): the owner's column words from the 25 Nov 2026 plan. */
+  /** The Outreach board (S-local-125): the owner's column words from the 25 Nov 2026 plan. */
   board: {
     title: "Outreach board",
     description: "Every account in outreach by where it stands. Drag a card to move it.",

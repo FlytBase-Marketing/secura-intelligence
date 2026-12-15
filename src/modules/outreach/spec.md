@@ -14,7 +14,7 @@ Owner decision 32 (27 Nov 2026). Full plan in `~/.claude/plans/okay-i-want-you-z
 
 ## Screens (words in `src/shared/ui/words-outreach.ts`)
 
-- Outreach › Board (`/outreach`, S-local-123): six columns (Target list, Outreach sent, Replied, Meeting set, Converted, Dead), one card per account; drag or Move on the card; `ui/board.tsx`, rule `rules/board-stage.ts`. Tasks moved to `/outreach/tasks`.
+- Outreach › Board (`/outreach`, S-local-125): six columns (Target list, Outreach sent, Replied, Meeting set, Converted, Dead), one card per account; drag or Move on the card; `ui/board.tsx`, rule `rules/board-stage.ts`. Tasks moved to `/outreach/tasks`.
 
 - `server/queries.ts` › `getOutreachBoard()` loads every tracked account with activities, steps, routes and contacts and runs `rules/status.ts`; `getAccountOutreach(id)` does the same for one account.
 - `server/panels.tsx`: `OutreachTasksPanel`, `OutreachAccountsPanel`, `AccountOutreachTab`, `AccountOutreachHeaderAction`; next-step sentences from the rule's codes (`nextStepText`).
