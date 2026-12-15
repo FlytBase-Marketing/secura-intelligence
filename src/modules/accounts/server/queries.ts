@@ -393,6 +393,8 @@ function toListRow(
     countryCode: r.country_code,
     countryName: countryName(r.country_code),
     region: r.region,
+    domain: r.domain,
+    parentAccountId: r.parent_account_id,
     stage: r.stage,
     dockStage: r.dock_stage,
     stageStale: r.stage_stale ?? false,
