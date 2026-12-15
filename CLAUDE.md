@@ -156,6 +156,13 @@ These are binding. Where the PRD says otherwise, these win. **Decision 31 (23 No
    - **Every other table** (23 Nov 2026) is on the kit DataTable with a frozen first column: Review queue (Added automatically = one row per account, "N facts ▾" opens its grouped facts), Markets (Verified DJI / Maker not named / Competitor counts; "Why" left the table), Partners (Country column), Outreach (campaign counts; Dock on contacts), Settings (Research sources levels → sources as child rows, Data sources, Blocked, Imports batch, Champions, AI and Jobs tables), and the former div-row pages (Saved pages, Waivers, Bids, Briefs, Research feeds, Inbox / To do). Events keeps its hand-built tables (band rows, attendance selects) restyled to the same look in `events-v9.module.css`. Account record: event rows pending review are one line too.
 31. **SSP research entered as it is, SSP view with status (23 Nov 2026).** Owner: "just add this data and these fields for every account under SSP and don't make it go through the app pipeline, just enter it as it is". The SSP dossier's research (`docs/research/private-security/dossier-2026-11-23/`: website, LinkedIn page, drone and dock evidence, partners, parent and branches, revenue, each with its page and quote, in English) is stored per account in `account_research` (S-local-112), **not as facts**: it never sets confidence, stage, tier, score or a lead, and screens label it as research. Each account has a **Status** (Qualified / Parked / Disqualified, the owner's words; reason, notes) in `account_review_status`, set by any member, audited. Accounts › SSP shows a table with each group's child accounts underneath and opens an account in a side panel (Dock Radar pattern), with Open full record. Loader `scripts/research/load-ssp-research.mts`.
 
+33. **Social Calendar (15 Dec 2026).** Owner: "i need a social media tracker also in this app … a calendar view to see which post goes out on which day and below that a list of 5 buckets"; design canvas artifact LWoYvsmZtxMBnktwbhYGBz ("Social, pillars as columns"), then "lets build it in the app". Schema S-local-124 (approved and applied to dev 15 Dec 2026). Numbered 33 because the outreach branch uses 32.
+   - Sidebar **Social** (Enablement, after Outreach) at `/social`, page heading **Social Calendar**: a month calendar, then **Ideas by content pillar** (one column per pillar: Data privacy, Product features, Hardware, Events, Case studies; anyone adds a pillar, renames, recolours or archives it).
+   - Stages Idea → Creative made → Posted (the owner's words), two ticks on each card; Posted folds to the bottom of its column. Anyone adds an idea or picks one up (owner = who picked it up).
+   - Ticking Creative made on an idea with no date asks for the post date, time and channels (LinkedIn, X, Instagram, Facebook, YouTube, TikTok). **A post shows on the calendar only once its creative is made** and it has a date (owner, 15 Dec 2026); several a day sort by time.
+   - Creative (images, video ≤ 100 MB) is uploaded to the private bucket `social_media` and shown on the card.
+   - **Plan only: nothing is posted from the app.** Posting through Buffer waits for its own owner decision (Buffer's API terms and media rules to be checked first); the time zone of post times is decided with it. No AI, no facts, no search index.
+
 ## Read first
 
 | Doc | Use |
@@ -298,6 +305,7 @@ src/
     markets/      country, country_fact, framework, v_country_market, messaging matrix, market reports (V7, S-local-31/32)
     partners/     partner, v_event_partners: Partners list and partner event presence (/partners, S-local-58)
     outreach/     V7 screens and data only: outreach_playbook, resource, campaign, campaign_contact, compliance_signoff (S-local-39). No lemlist
+    social/       social_pillar, social_post, social_post_media: the Social Calendar (decision 33, S-local-124). Plan only, nothing is sent
     <module>/  CLAUDE.md · spec.md · index.ts (client-safe entry) · server.ts (server entry) · rules/ · server/ · ui/
   shared/         Supabase clients, env, auth, permissions, audit helpers, identity helpers, UI kit
 supabase/migrations/   SQL: tables, CHECKs, RLS, RPCs, triggers, cron jobs

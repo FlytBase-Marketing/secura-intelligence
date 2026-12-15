@@ -390,6 +390,9 @@
 .navLink [data-icon="outreach"] {
   color: var(--c-outreach);
 }
+.navLink [data-icon="social"] {
+  color: var(--c-social);
+}
 .navLink [data-icon="review"] {
   color: var(--c-review);
 }

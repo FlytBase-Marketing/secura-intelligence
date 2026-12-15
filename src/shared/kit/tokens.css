@@ -162,6 +162,8 @@
   --c-markets-soft: color-mix(in srgb, var(--pin-drones) 12%, var(--paper-raised));
   --c-outreach: color-mix(in srgb, var(--pin-robots) 98%, var(--ink));
   --c-outreach-soft: color-mix(in srgb, var(--pin-robots) 12%, var(--paper-raised));
+  --c-social: var(--pillar-pink); /* Social Calendar (S-local-124) */
+  --c-social-soft: var(--pillar-pink-soft);
   --c-review: color-mix(in srgb, var(--pin-cctv) 52%, var(--ink));
   --c-review-soft: color-mix(in srgb, var(--pin-cctv) 12%, var(--paper-raised));
   --c-settings: var(--pin-vms);
@@ -185,4 +187,37 @@
   /* TileMap tints by priority (V7_Markets): High = --seq-1, Medium, Low */
   --tint-medium: var(--olive-700);
   --tint-low: var(--lime-200);
+
+  /*
+   * Social Calendar (S-local-124): one colour per content pillar (palette key in social_pillar.color), ink + soft
+   * tint, each ink at least 4.5:1 on its tint. Channel marks use each platform's own brand colour.
+   */
+  --pillar-indigo: #4338ca;
+  --pillar-indigo-soft: #eef0ff;
+  --pillar-blue: #1d4ed8;
+  --pillar-blue-soft: #e8f0fe;
+  --pillar-teal: #0f766e;
+  --pillar-teal-soft: #e3f4f1;
+  --pillar-orange: #c2410c;
+  --pillar-orange-soft: #fdeee4;
+  --pillar-purple: #7e22ce;
+  --pillar-purple-soft: #f4eafd;
+  --pillar-red: #b91c1c;
+  --pillar-red-soft: #fdecec;
+  --pillar-amber: #a16207;
+  --pillar-amber-soft: #fbf3dc;
+  --pillar-green: #15803d;
+  --pillar-green-soft: #e6f4ea;
+  --pillar-cyan: #0e7490;
+  --pillar-cyan-soft: #e2f4f8;
+  --pillar-pink: #be185d;
+  --pillar-pink-soft: #fce8f1;
+  --pillar-slate: #475569;
+  --pillar-slate-soft: #eef1f5;
+  --channel-linkedin: #0a66c2;
+  --channel-x: #000000;
+  --channel-instagram: #e4405f;
+  --channel-facebook: #0866ff;
+  --channel-youtube: #ff0000;
+  --channel-tiktok: #000000;
 }

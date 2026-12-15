@@ -11703,6 +11703,168 @@ export type Database = {
           },
         ]
       }
+      social_pillar: {
+        Row: {
+          archived_at: string | null
+          color: string
+          created_at: string
+          created_by: string | null
+          id: string
+          name: string
+          sort_order: number
+        }
+        Insert: {
+          archived_at?: string | null
+          color: string
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          name: string
+          sort_order?: number
+        }
+        Update: {
+          archived_at?: string | null
+          color?: string
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          name?: string
+          sort_order?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "social_pillar_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "app_user"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      social_post: {
+        Row: {
+          archived_at: string | null
+          channels: string[]
+          created_at: string
+          created_by: string | null
+          creative_made_at: string | null
+          id: string
+          notes: string | null
+          owner_id: string | null
+          pillar_id: string
+          post_date: string | null
+          post_time: string | null
+          posted_at: string | null
+          title: string
+          updated_at: string
+        }
+        Insert: {
+          archived_at?: string | null
+          channels?: string[]
+          created_at?: string
+          created_by?: string | null
+          creative_made_at?: string | null
+          id?: string
+          notes?: string | null
+          owner_id?: string | null
+          pillar_id: string
+          post_date?: string | null
+          post_time?: string | null
+          posted_at?: string | null
+          title: string
+          updated_at?: string
+        }
+        Update: {
+          archived_at?: string | null
+          channels?: string[]
+          created_at?: string
+          created_by?: string | null
+          creative_made_at?: string | null
+          id?: string
+          notes?: string | null
+          owner_id?: string | null
+          pillar_id?: string
+          post_date?: string | null
+          post_time?: string | null
+          posted_at?: string | null
+          title?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "social_post_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "app_user"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "social_post_owner_id_fkey"
+            columns: ["owner_id"]
+            isOneToOne: false
+            referencedRelation: "app_user"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "social_post_pillar_id_fkey"
+            columns: ["pillar_id"]
+            isOneToOne: false
+            referencedRelation: "social_pillar"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      social_post_media: {
+        Row: {
+          file_name: string
+          file_path: string
+          file_type: string
+          id: string
+          post_id: string
+          removed_at: string | null
+          size_bytes: number
+          uploaded_at: string
+          uploaded_by: string | null
+        }
+        Insert: {
+          file_name: string
+          file_path: string
+          file_type: string
+          id?: string
+          post_id: string
+          removed_at?: string | null
+          size_bytes: number
+          uploaded_at?: string
+          uploaded_by?: string | null
+        }
+        Update: {
+          file_name?: string
+          file_path?: string
+          file_type?: string
+          id?: string
+          post_id?: string
+          removed_at?: string | null
+          size_bytes?: number
+          uploaded_at?: string
+          uploaded_by?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "social_post_media_post_id_fkey"
+            columns: ["post_id"]
+            isOneToOne: false
+            referencedRelation: "social_post"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "social_post_media_uploaded_by_fkey"
+            columns: ["uploaded_by"]
+            isOneToOne: false
+            referencedRelation: "app_user"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       source: {
         Row: {
           cadence: string | null
@@ -16613,12 +16775,26 @@ export type Database = {
         Returns: undefined
       }
       approve_rank_ladder: { Args: { p_ladder_id: string }; Returns: undefined }
+      archive_social_post: {
+        Args: { p_archived?: boolean; p_id: string }
+        Returns: undefined
+      }
       attach_bid_document: {
         Args: {
           p_bid_id: string
           p_file_name: string
           p_file_path: string
           p_file_type: string
+          p_size_bytes: number
+        }
+        Returns: string
+      }
+      attach_social_media: {
+        Args: {
+          p_file_name: string
+          p_file_path: string
+          p_file_type: string
+          p_post_id: string
           p_size_bytes: number
         }
         Returns: string
@@ -16994,6 +17170,14 @@ export type Database = {
         Args: { p_campaigns_get?: string; p_kind: string; p_name: string }
         Returns: string
       }
+      create_social_pillar: {
+        Args: { p_color: string; p_name: string }
+        Returns: string
+      }
+      create_social_post: {
+        Args: { p_pillar_id: string; p_title: string }
+        Returns: string
+      }
       crm_match_params: { Args: never; Returns: Json }
       crm_name_key: {
         Args: { p_name: string; p_params: Json }
@@ -17341,6 +17525,7 @@ export type Database = {
         Returns: string
       }
       outreach_steps_ok: { Args: { p_steps: Json }; Returns: boolean }
+      pick_up_social_post: { Args: { p_id: string }; Returns: undefined }
       promote_champion: {
         Args: { p_champion_id: string; p_reason: string }
         Returns: undefined
@@ -17503,6 +17688,7 @@ export type Database = {
         Args: { p_evidence_id: string; p_reason: string }
         Returns: undefined
       }
+      remove_social_media: { Args: { p_id: string }; Returns: undefined }
       rename_event_series: {
         Args: {
           p_name: string
@@ -18112,6 +18298,10 @@ export type Database = {
         Args: { p_segments: string[]; p_series_id: string }
         Returns: undefined
       }
+      set_social_post_stage: {
+        Args: { p_id: string; p_stage: string }
+        Returns: undefined
+      }
       set_stage_scope: {
         Args: {
           p_by_hand: boolean
@@ -18347,6 +18537,28 @@ export type Database = {
           p_partner_type?: string
           p_reason?: string
           p_region?: string
+        }
+        Returns: undefined
+      }
+      update_social_pillar: {
+        Args: {
+          p_archived?: boolean
+          p_color?: string
+          p_id: string
+          p_name?: string
+        }
+        Returns: undefined
+      }
+      update_social_post: {
+        Args: {
+          p_channels: string[]
+          p_id: string
+          p_notes: string
+          p_owner_id: string
+          p_pillar_id: string
+          p_post_date: string
+          p_post_time: string
+          p_title: string
         }
         Returns: undefined
       }
