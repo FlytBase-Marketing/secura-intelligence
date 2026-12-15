@@ -4,3 +4,4 @@ import "server-only";
 export { getSocialBoard } from "./server/queries";
 export { SocialCalendarPanel } from "./server/panels";
 export type { SocialBoardData, SocialPillarView, SocialPostView } from "./server/types";
+export { runBufferSync, BUFFER_SYNC_JOB } from "./server/buffer-sync";

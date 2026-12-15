@@ -8,10 +8,13 @@ import { createClient } from "@/shared/supabase/server";
 import { MEDIA_EXTS, detectMedia } from "../rules/media";
 import { PILLAR_COLORS, SOCIAL_CHANNELS, SOCIAL_MEDIA_MAX_BYTES, SOCIAL_STAGES } from "../rules/vocab";
 import { SOCIAL_BUCKET } from "./queries";
+import { createAdminClient } from "@/shared/supabase/admin";
+import { bufferBlockers, type BufferBlocker } from "../rules/buffer";
+import { bufferConfigured, bufferPostStatus, saveBufferDraft } from "./buffer";
 import type { SocialActionResult } from "./types";
 
 // Server Actions for the Social Calendar (S-local-124). Every change goes through an audited RPC.
-// Plan only: nothing is sent to Buffer or any channel.
+// Buffer: drafts only (S-local-126); nothing is scheduled or published from the app.
 
 type DbError = { code?: string | null; message?: string | null; hint?: string | null };
 function plain(e: DbError, fallback: string): string {
@@ -283,5 +286,172 @@ export async function removeSocialMediaAction(input: z.input<typeof idSchema>): 
     return done("Removed.");
   } catch (err) {
     return failed(err, "remove the file");
+  }
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// S-local-126: post text, alt text, deleting creatives, Buffer drafts, "I posted it myself".
+// Buffer gets drafts only; a person posts from Buffer or LinkedIn.
+// ---------------------------------------------------------------------------------------------------------------
+
+const copySchema = z.object({ id: z.uuid(), postText: z.string().max(5000), firstComment: z.string().max(3000) });
+export async function setSocialPostCopyAction(input: z.input<typeof copySchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = copySchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Check the post text." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("set_social_post_copy", { p_id: p.data.id, p_post_text: p.data.postText, p_first_comment: p.data.firstComment });
+    if (error) {
+      if (error.hint === "post_text") return { ok: false, message: "The post text is longer than LinkedIn's 3,000 characters." };
+      if (error.hint === "first_comment") return { ok: false, message: "The first comment is longer than 1,250 characters." };
+      return { ok: false, message: plain(error, "Could not save the post text.") };
+    }
+    return done("Post text saved.");
+  } catch (err) {
+    return failed(err, "save the post text");
+  }
+}
+
+const altSchema = z.object({ id: z.uuid(), altText: z.string().max(1000) });
+export async function setSocialMediaAltAction(input: z.input<typeof altSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = altSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Alt text can be up to 1,000 characters." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("set_social_media_alt", { p_id: p.data.id, p_alt_text: p.data.altText });
+    if (error) return { ok: false, message: plain(error, "Could not save the alt text.") };
+    return done("Alt text saved.");
+  } catch (err) {
+    return failed(err, "save the alt text");
+  }
+}
+
+/** Delete a creative: recorded on the row, and the file is removed from storage so the space is freed. */
+export async function deleteSocialMediaAction(input: z.input<typeof idSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = idSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Unknown file." };
+    const supabase = await createClient();
+    const { data: path, error } = await supabase.rpc("delete_social_media", { p_id: p.data.id });
+    if (error) return { ok: false, message: plain(error, "Could not delete the file.") };
+    const { error: se } = await createAdminClient().storage.from(SOCIAL_BUCKET).remove([path as string]);
+    if (se) return { ok: false, message: `Marked as deleted, but the file could not be removed from storage: ${se.message}` };
+    return done("Creative deleted.");
+  } catch (err) {
+    return failed(err, "delete the file");
+  }
+}
+
+/** Send to Buffer as a draft (or update the draft while it is still one). Never schedules or publishes. */
+export async function sendToBufferAction(input: z.input<typeof idSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = idSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Unknown idea." };
+    if (!bufferConfigured()) return { ok: false, message: "Buffer is not set up (BUFFER_ACCESS_TOKEN)." };
+    const supabase = await createClient();
+    const { data: post, error } = await supabase
+      .from("social_post")
+      .select("id, channels, post_text, first_comment, post_date, post_time, buffer_post_id, archived_at")
+      .eq("id", p.data.id)
+      .maybeSingle();
+    if (error || !post || post.archived_at) return { ok: false, message: "The idea was not found. Reload the page." };
+    const { data: media, error: me } = await supabase
+      .from("social_post_media")
+      .select("id, file_path, file_name, file_type, size_bytes, alt_text")
+      .eq("post_id", post.id)
+      .is("removed_at", null)
+      .order("uploaded_at")
+      .limit(20);
+    if (me) return { ok: false, message: "Could not read the creatives." };
+    const blockers = bufferBlockers({
+      channels: post.channels,
+      postText: post.post_text,
+      firstComment: post.first_comment,
+      media: (media ?? []).map((m) => ({ id: m.id, fileName: m.file_name, fileType: m.file_type, sizeBytes: m.size_bytes, altText: m.alt_text })),
+    });
+    if (blockers.length) return { ok: false, message: blockerText(blockers[0] as BufferBlocker) };
+    const id = await saveBufferDraft({
+      bufferPostId: post.buffer_post_id,
+      postText: (post.post_text ?? "").trim(),
+      firstComment: post.first_comment?.trim() || null,
+      postDate: post.post_date,
+      postTime: post.post_time ? post.post_time.slice(0, 5) : null,
+      media: (media ?? []).map((m) => ({ path: m.file_path, fileName: m.file_name, fileType: m.file_type, altText: m.alt_text })),
+    });
+    if (!post.buffer_post_id) {
+      const { error: re } = await supabase.rpc("record_social_buffer_draft", { p_id: post.id, p_buffer_post_id: id });
+      if (re) return { ok: false, message: `The draft was made in Buffer, but not recorded here: ${re.message}` };
+      return done("Sent to Buffer as a draft on Secura by FlytBase. Post it from Buffer when it's ready.");
+    }
+    const { error: se } = await supabase.rpc("record_social_buffer_status", { p_id: post.id, p_status: "draft" });
+    if (se) return { ok: false, message: plain(se, "The Buffer draft was updated, but not recorded here.") };
+    return done("Buffer draft updated.");
+  } catch (err) {
+    unstable_rethrow(err);
+    console.error("social: send to Buffer failed", err);
+    return { ok: false, message: err instanceof Error ? err.message : "Could not send to Buffer. Try again." };
+  }
+}
+
+/** Read what Buffer says about the post now (Sync now). */
+export async function syncBufferPostAction(input: z.input<typeof idSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = idSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Unknown idea." };
+    const supabase = await createClient();
+    const { data: post } = await supabase.from("social_post").select("buffer_post_id").eq("id", p.data.id).maybeSingle().throwOnError();
+    if (!post?.buffer_post_id) return { ok: false, message: "This idea was not sent to Buffer." };
+    const s = await bufferPostStatus(post.buffer_post_id);
+    const { error } = await supabase.rpc("record_social_buffer_status", { p_id: p.data.id, p_status: s.status, p_error: s.error ?? undefined, p_linkedin_url: s.link ?? undefined });
+    if (error) return { ok: false, message: plain(error, "Could not record the Buffer status.") };
+    return done(s.status === "sent" ? "Buffer says it's posted. Marked as Posted." : `Buffer status: ${s.status}.`);
+  } catch (err) {
+    unstable_rethrow(err);
+    console.error("social: Buffer sync failed", err);
+    return { ok: false, message: err instanceof Error ? err.message : "Could not read Buffer. Try again." };
+  }
+}
+
+const postedSchema = z.object({ id: z.uuid(), linkedinUrl: z.string().max(500).optional(), postedOn: dateSchema.optional() });
+/** "I posted it myself": Posted, with the LinkedIn link when given. */
+export async function markPostedSelfAction(input: z.input<typeof postedSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = postedSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Check the link and date." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("mark_social_post_posted", { p_id: p.data.id, p_linkedin_url: p.data.linkedinUrl?.trim() || undefined, p_posted_on: p.data.postedOn });
+    if (error) {
+      if (error.hint === "linkedin_url") return { ok: false, message: "That is not a LinkedIn link." };
+      if (error.hint === "posted_on") return { ok: false, message: "The posted date must be today or earlier." };
+      return { ok: false, message: plain(error, "Could not mark it as posted.") };
+    }
+    return done("Marked as posted.");
+  } catch (err) {
+    return failed(err, "mark it as posted");
+  }
+}
+
+function blockerText(b: BufferBlocker): string {
+  switch (b.code) {
+    case "linkedin_not_selected":
+      return "Pick LinkedIn as the channel first.";
+    case "no_post_text":
+      return "Write the post text first (Edit idea).";
+    case "post_text_too_long":
+      return `The post text is ${b.length} characters; LinkedIn allows 3,000.`;
+    case "first_comment_too_long":
+      return `The first comment is ${b.length} characters; LinkedIn allows 1,250.`;
+    case "image_needs_alt_text":
+      return `Add alt text to ${b.fileName} first.`;
+    case "image_too_large":
+      return `${b.fileName} is over Buffer's 10 MB image limit.`;
+    case "file_too_large":
+      return `${b.fileName} is over 100 MB.`;
   }
 }
