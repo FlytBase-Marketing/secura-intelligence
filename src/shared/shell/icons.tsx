@@ -14,6 +14,7 @@ export type NavIcon =
   | "events"
   | "markets"
   | "outreach"
+  | "social"
   | "review"
   | "settings";
 
@@ -68,6 +69,12 @@ const PATHS: Record<NavIcon, ReactNode> = {
     <>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="M3.5 6.5L12 13l8.5-6.5" />
+    </>
+  ),
+  social: (
+    <>
+      <rect x="3.5" y="5" width="17" height="15" rx="2" />
+      <path d="M3.5 10h17M8 3v4M16 3v4M8 14h3M8 17h6" />
     </>
   ),
   review: (

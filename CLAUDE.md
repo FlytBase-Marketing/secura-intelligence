@@ -19,7 +19,7 @@ Rules:
 
 ## Owner decisions that override the PRD (29 Oct 2026)
 
-These are binding. Where the PRD says otherwise, these win. **Decision 32 (27 Nov 2026) is the newest; where it clashes with an older decision, the newer one wins.**
+These are binding. Where the PRD says otherwise, these win. **Decision 33 (15 Dec 2026) is the newest; where it clashes with an older decision, the newer one wins.**
 
 1. **(Partly replaced by decision 18: Outreach screens and data are in; sending stays off.)** **Outbound is marketing intelligence that aims to create inbound, not a sales motion.** Our job is to find and qualify the right agencies and champions, then get them to reach out to Secura. Sales takes it from there. Secura Marketing Intelligence does **not** book meetings or run deals.
    - **In scope now:** everything up to and including a **Qualified lead** (rule 9.12 + the owner qualifies or disqualifies).
@@ -164,6 +164,12 @@ These are binding. Where the PRD says otherwise, these win. **Decision 32 (27 No
    - **Gmail: read and send.** Linked threads and auto-pickup sync every 10 minutes (radar lane `gmail`, `/api/jobs/gmail-sync`). A person may send a hand-typed email from the app; nothing is sent automatically. **PRD 16.1's "Verified signal + Ready brief" does not apply to hand-typed Gmail.** Still refused: EU/EEA accounts before a recorded GDPR sign-off, and suppressed accounts or emails. Thread bodies are read live, never stored (a 280-character snippet on the touch); email content never reaches an AI prompt, the search index or the Researcher.
    - **Agent:** the MCP server gets outreach read tools and narrow `outreach_*` write tools; writes run as the key owner through the same RPCs, audited as `ai_agent`. The Researcher chat gets no write tools.
    - **Old tracker data** is imported once (`scripts/outreach/import-tracker.mts`, dry run first); then the old project is retired.
+33. **Social Calendar (15 Dec 2026).** Owner: "i need a social media tracker also in this app … a calendar view to see which post goes out on which day and below that a list of 5 buckets"; design canvas artifact LWoYvsmZtxMBnktwbhYGBz ("Social, pillars as columns"), then "lets build it in the app". Schema S-local-124 (approved and applied to dev 15 Dec 2026). Numbered 33 because the outreach branch uses 32.
+   - Sidebar **Social** (Enablement, after Outreach) at `/social`, page heading **Social Calendar**: a month calendar, then **Ideas by content pillar** (one column per pillar: Data privacy, Product features, Hardware, Events, Case studies; anyone adds a pillar, renames, recolours or archives it).
+   - Stages Idea → Creative made → Posted (the owner's words), two ticks on each card; Posted folds to the bottom of its column. Anyone adds an idea or picks one up (owner = who picked it up).
+   - Ticking Creative made on an idea with no date asks for the post date, time and channels (LinkedIn, X, Instagram, Facebook, YouTube, TikTok). **A post shows on the calendar only once its creative is made** and it has a date (owner, 15 Dec 2026); several a day sort by time.
+   - Creative (images, video ≤ 100 MB) is uploaded to the private bucket `social_media` and shown on the card.
+   - **Plan only: nothing is posted from the app.** Posting through Buffer waits for its own owner decision (Buffer's API terms and media rules to be checked first); the time zone of post times is decided with it. No AI, no facts, no search index.
 
 ## Read first
 
@@ -306,6 +312,7 @@ src/
     markets/      country, country_fact, framework, v_country_market, messaging matrix, market reports (V7, S-local-31/32)
     partners/     partner, v_event_partners: Partners list and partner event presence (/partners, S-local-58)
     outreach/     the outreach tracker (decision 32, S-local-121): outreach_account, outreach_touch, outreach_next_step, outreach_route, outreach_contact, gmail_connection, gmail_thread, compliance_signoff. No lemlist
+    social/       social_pillar, social_post, social_post_media: the Social Calendar (decision 33, S-local-124). Plan only, nothing is sent
     <module>/  CLAUDE.md · spec.md · index.ts (client-safe entry) · server.ts (server entry) · rules/ · server/ · ui/
   shared/         Supabase clients, env, auth, permissions, audit helpers, identity helpers, UI kit
 supabase/migrations/   SQL: tables, CHECKs, RLS, RPCs, triggers, cron jobs

@@ -42,6 +42,7 @@ async function main() {
   // S-local-58 Partners: one partner record.
   const partner = (await svc.from("partner").select("id").order("created_at").limit(1).maybeSingle()).data?.id;
   if (partner) paths.push(`/partners/${partner}`);
+  paths.push("/social", "/social?month=2027-01"); // Social Calendar (S-local-124)
   // SMOKE_ONLY=/settings,/accounts?x=1 limits the run to those paths (debugging one page).
   const only = (process.env.SMOKE_ONLY ?? "").split(",").map((s) => s.trim()).filter(Boolean);
   // The Researcher with its panel open, and a stored conversation rendered (audit 1 Nov 2026).

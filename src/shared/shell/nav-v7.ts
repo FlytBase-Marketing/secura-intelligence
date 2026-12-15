@@ -43,6 +43,8 @@ export const V7_NAV: V7NavGroup[] = [
           { href: "/outreach/accounts", label: "Accounts" },
         ],
       },
+      // Social Calendar (S-local-124, owner 15 Dec 2026: sidebar word "Social").
+      { href: "/social", label: "Social", icon: "social" },
     ],
   },
 ];
