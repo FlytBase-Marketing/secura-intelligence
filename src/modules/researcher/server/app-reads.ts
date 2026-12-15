@@ -1,4 +1,5 @@
 import "server-only";
+import { outreachReport } from "@/modules/outreach/server";
 import { z } from "zod";
 import { AGENCY_TYPES } from "@/modules/accounts";
 import { getAccountHistory, listAccounts, listAccountsWithPendingBatches, parseAccountListParams } from "@/modules/accounts/server";
@@ -297,14 +298,18 @@ export async function contactsList(input: ContactsInput): Promise<AppRead> {
 /* ---------------- get_outreach ---------------- */
 
 /**
- * Owner decision 32 (27 Nov 2026): campaigns, playbooks and resources were removed. The outreach
- * tracker report replaces this read in O1 step 6; until then it says so.
+ * The outreach tracker report (owner decision 32): every account in outreach with its board column, status, next step
+ * and due date, plus Next step coverage and On-time rate. Nothing is ever sent automatically from the app.
  */
 export async function outreachSummary(): Promise<AppRead> {
+  const r = await outreachReport();
+  const cols = Object.entries(r.byBoardColumn).map(([k, n]) => `${n} ${k}`).join(", ");
   return {
-    summary: "Outreach is being rebuilt: campaigns, playbooks and resources were removed on 27 Nov 2026. The outreach tracker (tracked accounts, touches, next steps) is not in the app yet.",
-    data: { count: 0, note: "Nothing is sent automatically from the app." },
-    links: [],
+    summary: r.total
+      ? `${r.total} accounts in outreach (${cols}). Next step coverage ${r.nextStepCoveragePct}%, on-time rate ${r.onTimeRatePct === null ? "not measured yet" : `${r.onTimeRatePct}%`} over ${r.onTimePeriodDays} days.`
+      : "No accounts in outreach yet.",
+    data: { ...r, count: r.total, note: "Nothing is sent automatically from the app; people log activity and send hand-typed email." },
+    links: [{ label: "Open the Outreach board", href: "/outreach" }],
   };
 }
 

@@ -418,3 +418,28 @@ export async function listRouteCandidates(): Promise<Array<{ value: string; labe
   if (error) throw new Error(`Could not load partners and vendors: ${error.message}`);
   return (data ?? []).map((r) => ({ value: r.id, label: r.canonical_name }));
 }
+
+export type GmailStatus = { configured: boolean; connected: { email: string; autoPickup: boolean; lastSyncAt: string | null; lastError: string | null; connectedAt: string } | null };
+
+/** The signed-in person's own Gmail connection (never the token: column grant). */
+export async function getGmailStatus(configured: boolean): Promise<GmailStatus> {
+  const user = await requireUser();
+  const db = await createClient();
+  const { data, error } = await db.from("gmail_connection").select("email, auto_pickup, last_sync_at, last_error, connected_at, disconnected_at").eq("user_id", user.id).maybeSingle();
+  if (error) throw new Error(`Could not read your Gmail connection: ${error.message}`);
+  return {
+    configured,
+    connected: data && !data.disconnected_at ? { email: data.email, autoPickup: data.auto_pickup, lastSyncAt: data.last_sync_at, lastError: data.last_error, connectedAt: data.connected_at } : null,
+  };
+}
+
+export type ThreadRow = { id: string; userId: string; mine: boolean; mailbox: string; subject: string | null; auto: boolean; lastSyncedAt: string | null; personId: string | null };
+
+/** Linked Gmail threads of an account (any person's mailbox; only the owner of a mailbox can open its thread). */
+export async function getAccountThreads(accountId: string, names: Map<string, string>): Promise<ThreadRow[]> {
+  const user = await requireUser();
+  const db = await createClient();
+  const { data, error } = await db.from("gmail_thread").select("id, user_id, subject, auto, last_synced_at, person_id").eq("account_id", accountId).eq("status", "linked").order("created_at", { ascending: false }).limit(200);
+  if (error) throw new Error(`Could not load email threads: ${error.message}`);
+  return (data ?? []).map((t) => ({ id: t.id, userId: t.user_id, mine: t.user_id === user.id, mailbox: names.get(t.user_id) ?? "A colleague", subject: t.subject, auto: t.auto, lastSyncedAt: t.last_synced_at, personId: t.person_id }));
+}

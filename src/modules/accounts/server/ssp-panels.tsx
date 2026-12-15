@@ -1,6 +1,7 @@
 import "server-only";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
+import { AccountOutreachHeaderAction } from "@/modules/outreach/server";
 import {
   CellSub,
   ClearFiltersButton,
@@ -303,9 +304,14 @@ async function SspAccountPopup({ id, order, lp }: { id: string; order: string[];
       homeHref={r.website}
       status={<SspStatusSmall accountId={r.id} name={r.name} status={r.status ?? ""} reason={r.reason ?? ""} notes={r.notes ?? ""} setLine={statusLine(r, d.setByName)} />}
       actions={
-        <Link href={`/accounts/${r.id}`} className={css.pill}>
-          {W.drawer.openRecord}
-        </Link>
+        <>
+          <Suspense fallback={null}>
+            <AccountOutreachHeaderAction accountId={r.id} />
+          </Suspense>
+          <Link href={`/accounts/${r.id}`} className={css.pill}>
+            {W.drawer.openRecord}
+          </Link>
+        </>
       }
       meta={
         <>

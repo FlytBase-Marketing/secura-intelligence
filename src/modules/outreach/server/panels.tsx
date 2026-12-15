@@ -43,6 +43,10 @@ import {
   VoidActivityButton,
 } from "../ui/outreach-actions";
 import { OutreachBoard as BoardView, type BoardCard } from "../ui/board";
+import { OutreachMap, type MapAccount } from "../ui/map";
+import { AddPersonButton, NewAccountButton } from "../ui/add-records";
+import { AccountThreadsCard } from "./gmail-panels";
+import { ACCOUNT_KINDS, AGENCY_TYPE_LABELS, AGENCY_TYPES, KIND_LABELS, PRIVATE_SECURITY_TYPES } from "@/modules/accounts";
 import { getAccountOutreach, getOutreachBoard, isInOutreach, listRouteCandidates, todayIn, type OutreachBoard, type TouchView, type TrackedAccount } from "./queries";
 
 type SP = Record<string, string | string[] | undefined>;
@@ -158,6 +162,33 @@ function attention(b: OutreachBoard) {
     const dq = b.steps[q.id]?.due ?? "9999";
     return dp < dq ? -1 : dp > dq ? 1 : p.name.localeCompare(q.name);
   };
+}
+
+/** Every ISO country (Intl names), for the New account form. */
+function allCountries(): Option[] {
+  const names = new Intl.DisplayNames(["en-GB"], { type: "region" });
+  const out: Option[] = [];
+  for (let a = 65; a <= 90; a++)
+    for (let b = 65; b <= 90; b++) {
+      const code = String.fromCharCode(a, b);
+      const label = names.of(code);
+      if (label && label !== code && !/^[A-Z]{2}$/.test(label)) out.push({ value: code, label });
+    }
+  return out.sort((p, q) => p.label.localeCompare(q.label));
+}
+
+function NewAccount({ b }: { b: OutreachBoard }) {
+  const security = new Set<string>(PRIVATE_SECURITY_TYPES);
+  return (
+    <NewAccountButton
+      today={b.today}
+      owners={b.owners}
+      countries={allCountries()}
+      kinds={ACCOUNT_KINDS.map((k) => ({ value: k, label: k === "enterprise" ? "Private security company" : KIND_LABELS[k] }))}
+      types={AGENCY_TYPES.filter((t) => !security.has(t)).map((t) => ({ value: t, label: AGENCY_TYPE_LABELS[t] }))}
+      companyTypes={PRIVATE_SECURITY_TYPES.map((t) => ({ value: t, label: AGENCY_TYPE_LABELS[t] }))}
+    />
+  );
 }
 
 // --- Tasks -----------------------------------------------------------------------------------------------------
@@ -372,7 +403,7 @@ export async function OutreachAccountsPanel({ searchParams }: { searchParams: SP
   ];
   return (
     <Stack gap={4}>
-      <PageHeader title={W.accounts.title} description={W.accounts.description} />
+      <PageHeader title={W.accounts.title} description={W.accounts.description} actions={<NewAccount b={b} />} />
       <FilterBar
         selects={[
           { name: "status", label: W.filters.status, options: STATUS_FILTER.map((s) => ({ value: s, label: W.status[s] })) },
@@ -408,7 +439,7 @@ export async function OutreachBoardPanel({ searchParams }: { searchParams: SP })
   const q = lp.get("q").trim().toLowerCase();
   const owner = lp.get("owner");
   const type = lp.get("type");
-  const header = <PageHeader title={W.board.title} description={W.board.description} />;
+  const header = <PageHeader title={W.board.title} description={W.board.description} actions={<NewAccount b={b} />} />;
   if (!b.accounts.length)
     return (
       <Stack gap={4}>
@@ -540,6 +571,7 @@ export async function AccountOutreachTab({ accountId }: { accountId: string }) {
       <DataTable
         title={W.tab.people}
         caption={W.tab.people}
+        action={<AddPersonButton accountId={a.id} />}
         rows={people}
         rowKey={(c) => c.id}
         empty={<EmptyState title={W.tab.peopleEmpty} action={<LinkButton href={`/accounts/${a.id}/contacts`}>Contacts</LinkButton>} />}
@@ -575,6 +607,8 @@ export async function AccountOutreachTab({ accountId }: { accountId: string }) {
           { key: "end", header: "", cell: (r) => <EndRouteButton routeId={r.id} accountId={a.id} /> },
         ]}
       />
+
+      <AccountThreadsCard b={b} accountId={a.id} />
 
       <DataTable
         title={W.tab.activity}
@@ -614,6 +648,36 @@ export async function AccountOutreachTab({ accountId }: { accountId: string }) {
         ]}
       />
       {s.status === "not_contacted" && !s.firstTouchOverdue ? <Small>{`First touch due by ${formatDay(addDays(a.qualifiedOn, b.params.slaDays))}.`}</Small> : null}
+    </Stack>
+  );
+}
+
+// --- Map ---------------------------------------------------------------------------------------------------------
+
+/** `/outreach/map`: open accounts by country (the tracker's Map). */
+export async function OutreachMapPanel() {
+  const b = await getOutreachBoard();
+  const accounts: MapAccount[] = b.accounts
+    .filter((a) => !a.closedReason)
+    .map((a) => {
+      const st = b.states[a.id] as AccountState;
+      const ns = b.steps[a.id] ?? null;
+      return {
+        id: a.id,
+        name: a.name,
+        countryCode: a.countryCode,
+        type: a.type,
+        flag: st.flag === "closed" ? "none" : st.flag,
+        stage: st.stage === "closed" ? "new" : st.stage,
+        statusWord: st.firstTouchOverdue ? `${W.status.not_contacted}, past target` : W.status[st.status],
+        nextStep: nextStepText(b, ns),
+        due: ns?.due ?? null,
+      };
+    });
+  return (
+    <Stack gap={4}>
+      <PageHeader title={W.map.title} description={W.map.description} />
+      {accounts.length ? <OutreachMap accounts={accounts} /> : <EmptyState title={W.board.none}>{W.board.noneBody}</EmptyState>}
     </Stack>
   );
 }

@@ -1,0 +1,91 @@
+/* Outreach map (the tracker's Map): kit tokens only. */
+.wrap {
+  position: relative;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  overflow: hidden;
+}
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1000 / 520;
+  background: var(--fill);
+}
+.cty {
+  fill: var(--surface);
+  stroke: var(--hairline);
+  stroke-width: 0.4;
+  vector-effect: non-scaling-stroke;
+}
+.has {
+  cursor: pointer;
+  stroke: var(--muted);
+}
+.has:hover,
+.has:focus {
+  stroke: var(--ink);
+  stroke-width: 1.4;
+  outline: none;
+}
+.sel {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.f-reply { fill: var(--ev-likely); }
+.f-overdue { fill: var(--ev-disagree); }
+.f-on_track { fill: var(--ev-verified); }
+.f-none { fill: var(--ev-weak); }
+.f-meeting_booked { fill: var(--seq-1); }
+.f-connected { fill: var(--seq-2); }
+.f-attempted { fill: var(--seq-3); }
+.f-new { fill: var(--seq-5); }
+.bub circle {
+  fill: var(--ink);
+  stroke: var(--surface);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.bub text {
+  fill: var(--surface);
+  font-size: 9px;
+  font-weight: 600;
+  text-anchor: middle;
+  pointer-events: none;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  align-items: center;
+  justify-content: space-between;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+  font-size: 13px;
+  color: var(--muted);
+}
+.sw {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  margin-right: var(--s1);
+  vertical-align: -1px;
+  border: 1px solid var(--hairline);
+}
+.swNone {
+  background: var(--surface);
+}
+.zoom {
+  position: absolute;
+  right: var(--s2);
+  bottom: var(--s2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}

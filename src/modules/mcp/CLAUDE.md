@@ -1,6 +1,6 @@
 # Module: mcp
 
-**Purpose:** the MCP server (S-local-111, owner 23 Nov 2026): colleagues connect their own agents (Claude Code, Cursor, Claude Desktop, Codex, scripts) to the app's data at `/api/mcp` with a personal API key made in **Settings › API keys**. Read only; every account the key's owner can see; only active flytbase.com members.
+**Purpose:** the MCP server (S-local-111, owner 23 Nov 2026): colleagues connect their own agents (Claude Code, Cursor, Claude Desktop, Codex, scripts) to the app's data at `/api/mcp` with a personal API key made in **Settings › API keys**. Read only, except the outreach tools (owner decision 32, `MCP_OUTREACH_WRITE_TOOLS`, `server/outreach-tools.ts`): they log outreach a person already did, set next steps and move board cards through the outreach RPCs as the key's owner, audited as `ai_agent`; nothing is sent or deleted. Every account the key's owner can see; only active flytbase.com members.
 
 **Tables owned (S-local-111, `20261123030000_s_local_111_mcp_api_keys.sql`):** `mcp_api_key`, `mcp_request`; RPCs `create_mcp_api_key`, `revoke_mcp_api_key` (people, audited), `resolve_mcp_api_key`, `log_mcp_request` (service role only); `job_switch` row `mcp`.
 

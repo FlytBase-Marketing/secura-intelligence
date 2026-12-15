@@ -46,7 +46,7 @@ export {
 } from "./rules/disagreements";
 export type * from "./server/types";
 export { ACCOUNT_KINDS, ACCOUNT_SORTS } from "./server/types";
-export { AGENCY_TYPE_LABELS } from "./ui/labels";
+export { AGENCY_TYPE_LABELS, KIND_LABELS } from "./ui/labels";
 export {
   ANSWER_ORIGINS,
   REJECT_REASONS,

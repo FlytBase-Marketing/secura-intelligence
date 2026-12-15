@@ -36,6 +36,11 @@ const serverSchema = z.object({
   FIRECRAWL_API_KEY: optional(z.string().min(1)),
   FIRECRAWL_BASE_URL: optional(z.url()),
   FIRECRAWL_PRICE_PER_CREDIT: optional(z.coerce.number().min(0)),
+  // Gmail for Outreach (owner decision 32): each person connects their own Gmail. Unset = Gmail is off and the
+  // screens say so. GMAIL_TOKEN_KEY encrypts refresh tokens (AES-256-GCM) and signs the connect link.
+  GOOGLE_GMAIL_CLIENT_ID: optional(z.string().min(1)),
+  GOOGLE_GMAIL_CLIENT_SECRET: optional(z.string().min(1)),
+  GMAIL_TOKEN_KEY: optional(z.string().min(32)),
   // Search index embeddings (owner decision 22, S-local-50): an OpenAI-compatible /v1/embeddings endpoint, local by
   // default (Ollama). Unset = the index is full-text only and the indexer leaves embeddings for later.
   EMBED_BASE_URL: optional(z.url()),
@@ -76,6 +81,9 @@ export const serverEnv = serverSchema.parse({
   FIRECRAWL_API_KEY: process.env.FIRECRAWL_API_KEY,
   FIRECRAWL_BASE_URL: process.env.FIRECRAWL_BASE_URL,
   FIRECRAWL_PRICE_PER_CREDIT: process.env.FIRECRAWL_PRICE_PER_CREDIT,
+  GOOGLE_GMAIL_CLIENT_ID: process.env.GOOGLE_GMAIL_CLIENT_ID,
+  GOOGLE_GMAIL_CLIENT_SECRET: process.env.GOOGLE_GMAIL_CLIENT_SECRET,
+  GMAIL_TOKEN_KEY: process.env.GMAIL_TOKEN_KEY,
   JOB_SECRET: process.env.JOB_SECRET,
   SLACK_ALERT_WEBHOOK_URL: process.env.SLACK_ALERT_WEBHOOK_URL,
   AUTO_ACCEPT_PASSWORD: process.env.AUTO_ACCEPT_PASSWORD,
