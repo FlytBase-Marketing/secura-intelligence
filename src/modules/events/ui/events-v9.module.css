@@ -477,3 +477,13 @@
   .edWhen, .edFacts { padding: var(--s5); gap: var(--s5); }
   .edGrid { grid-template-columns: minmax(0, 1fr); gap: var(--s5); }
 }
+
+/* S-local-123: booth rates, edited in place (owner, 15 Dec 2026). */
+.boothValue { align-self: flex-start; max-width: 100%; display: inline-flex; align-items: center; gap: var(--s2); margin: calc(-1 * var(--s1)) calc(-1 * var(--s2)); padding: var(--s1) var(--s2); border: 1px dashed transparent; background: none; font: inherit; color: var(--ink); text-align: left; cursor: text; overflow-wrap: anywhere; }
+.boothValue > svg { flex: none; color: var(--faint); }
+.boothValue[data-empty="yes"] { color: var(--faint); }
+.boothValue:hover, .boothValue:focus-visible { border-color: var(--line-control); }
+.boothValue:focus-visible { outline: 2px solid var(--lime-deep); outline-offset: 2px; }
+.boothEdit { display: flex; flex-direction: column; gap: var(--s2); }
+.boothInput { height: 40px; box-sizing: border-box; width: 100%; border: 1px solid var(--ink); background: var(--surface); padding: 0 var(--s3); font: inherit; color: var(--ink); }
+.boothActions { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; }

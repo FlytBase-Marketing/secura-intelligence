@@ -10,7 +10,7 @@ import { cfsState, dateRange } from "../rules/v8";
 import { dateTile } from "../rules/date-tile";
 import { isDroneSession } from "../rules/vocab";
 import { EditDetailsButton } from "../ui/v8-controls";
-import { AttendanceSelect, NotesEditor, NotesView, ReopenCompaniesButton } from "../ui/v9-controls";
+import { AttendanceSelect, BoothRatesEdit, NotesEditor, NotesView, ReopenCompaniesButton } from "../ui/v9-controls";
 import st from "../ui/events-v9.module.css";
 import { EditionPendingCard } from "./review-panels";
 import { segmentsSetBy, type EditionHeader } from "./v7-queries";
@@ -86,9 +86,26 @@ function Found({ d }: { d: EditionDetail | null }) {
 /** The tabs this page draws itself (owner, 10 Dec 2026): Overview, Accounts (accounts attending) and Notes. */
 export type EditionPageView = "overview" | "accounts" | "notes";
 
+/** S-local-123: the edition's booth rates and who last set them (shown as "Added by X · day"). */
+async function getBoothRates(editionId: string): Promise<{ text: string; meta: string | null }> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("event_edition").select("booth_rates, booth_rates_by, booth_rates_at").eq("id", editionId).maybeSingle();
+  // Before migration S-local-123 is applied the column is missing (42703): show the field empty, not a broken page.
+  if (error?.code === "42703") return { text: "", meta: null };
+  if (error) throw new Error(`booth rates: ${error.message}`);
+  if (!data?.booth_rates) return { text: "", meta: null };
+  let who: string | null = null;
+  if (data.booth_rates_by) {
+    const u = await supabase.from("app_user").select("display_name, email").eq("id", data.booth_rates_by).maybeSingle();
+    if (u.error) throw new Error(`booth rates author: ${u.error.message}`);
+    who = u.data?.display_name || u.data?.email || null;
+  }
+  return { text: data.booth_rates, meta: data.booth_rates_at ? W.page.booth.by(who, formatDay(data.booth_rates_at.slice(0, 10))) : null };
+}
+
 export async function EditionPageV9({ header, tabs, view = "overview" }: { header: EditionHeader; tabs: ReactNode; view?: EditionPageView }) {
   const { edition: e, series } = header;
-  const [v, synopses, user, d, research, sessions, segSetBy, programme, cadenceProof] = await Promise.all([
+  const [v, synopses, user, d, research, sessions, segSetBy, programme, cadenceProof, booth] = await Promise.all([
     getEditionV9(e.id, series.id, series.segments),
     getEventSynopses([e.id]),
     requireUser(),
@@ -100,6 +117,7 @@ export async function EditionPageV9({ header, tabs, view = "overview" }: { heade
     // S-local-108: the programme check and the cadence's proof.
     getEditionAgendaCheck(e.id),
     getSeriesCadenceProof(series.id),
+    getBoothRates(e.id),
   ]);
   // S-local-110: drone sessions in their own card; the other agenda topics (remote monitoring, AI video analytics,
   // perimeter / critical infrastructure) in a second card.
@@ -374,6 +392,11 @@ export async function EditionPageV9({ header, tabs, view = "overview" }: { heade
               <span className={st.small}>{W.page.details.slots}</span>
               <span className={cfs === "not_found" ? st.faint : undefined}>{slots}</span>
               <Found d={cfsDeadlineFound ?? cfsUrlFound} />
+            </div>
+            {/* S-local-123 (owner, 15 Dec 2026): booth rates, typed by the team, edited in place. */}
+            <div className={st.kf}>
+              <span className={st.small}>{W.page.booth.label}</span>
+              <BoothRatesEdit editionId={e.id} initial={booth.text} meta={booth.meta} canEdit={header.canEdit} />
             </div>
           </div>
           <div className={st.edPartners}>

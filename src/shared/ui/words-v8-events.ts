@@ -314,6 +314,20 @@ export const EVENTS_V9_WORDS = {
     opensNewTab: "Opens in a new tab",
     openThePage: "Open the page",
     priorityKey: "Priority partner",
+    /** S-local-123 (owner, 15 Dec 2026): booth rates, typed by the team and edited in place. */
+    booth: {
+      label: "Booth rates",
+      add: "Add booth rates",
+      edit: "Edit booth rates",
+      placeholder: "e.g. €450 per m² (space only), €520 with shell",
+      hint: "Enter to save · Esc to cancel",
+      save: "Save",
+      cancel: "Cancel",
+      saved: "Booth rates saved.",
+      cleared: "Booth rates cleared.",
+      by: (who: string | null, day: string) => (who ? `Added by ${who} · ${day}` : `Added ${day}`),
+      tooLong: "Keep booth rates under 500 characters.",
+    },
     openWebsite: "Open website",
     details: { date: "Date", website: "Website", organiser: "Organiser", slots: "Speaker slots", partners: "Partners attending", cadence: "Cadence" },
     // S-local-108: cadence with its proof; the default value is shown as not proven.

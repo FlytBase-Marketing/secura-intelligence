@@ -6174,6 +6174,9 @@ export type Database = {
       }
       event_edition: {
         Row: {
+          booth_rates: string | null
+          booth_rates_at: string | null
+          booth_rates_by: string | null
           cfs_deadline: string | null
           cfs_url: string | null
           city: string | null
@@ -6194,6 +6197,9 @@ export type Database = {
           year: number | null
         }
         Insert: {
+          booth_rates?: string | null
+          booth_rates_at?: string | null
+          booth_rates_by?: string | null
           cfs_deadline?: string | null
           cfs_url?: string | null
           city?: string | null
@@ -6214,6 +6220,9 @@ export type Database = {
           year?: number | null
         }
         Update: {
+          booth_rates?: string | null
+          booth_rates_at?: string | null
+          booth_rates_by?: string | null
           cfs_deadline?: string | null
           cfs_url?: string | null
           city?: string | null
@@ -18102,6 +18111,10 @@ export type Database = {
           p_source_item_id?: string
           p_words?: string
         }
+        Returns: undefined
+      }
+      set_edition_booth_rates: {
+        Args: { p_booth_rates: string; p_edition_id: string }
         Returns: undefined
       }
       set_series_removed: {
