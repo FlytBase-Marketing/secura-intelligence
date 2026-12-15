@@ -12,6 +12,7 @@ import { SEGMENTS } from "@/shared/segment";
 import { runAsSessionClient, type ServerClient } from "@/shared/supabase/server";
 import { absoluteLinks, MCP_INSTRUCTIONS, MCP_RESEARCHER_TOOLS } from "../rules/tools";
 import { authenticateMcpRequest, logMcpCall, type McpCaller } from "./auth";
+import { registerOutreachTools } from "./outreach-tools";
 import { sessionClientFor } from "./session";
 
 /**
@@ -129,6 +130,8 @@ export function buildMcpServer(ctx: Ctx): McpServer {
         return { out, rows: res.total };
       }),
   );
+
+  registerOutreachTools(server, (tool, input, fn) => runTool(ctx, tool, input, fn));
 
   return server;
 }

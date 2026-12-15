@@ -6,7 +6,7 @@ import { livePrompt } from "../prompts";
 import { aiProviderConfig, chatJson, modelFor, type AiProviderConfig } from "../provider";
 import { beginRun, finishRun, type DroppedRow } from "../runs";
 import { loadAiBudget, loadAiUsage } from "../worker";
-import { accountBriefInput, contactInput, countryInput, editionInput, eventSynopsisInput, personalInput, signalInput, type TextInput } from "./inputs";
+import { accountBriefInput, contactInput, countryInput, editionInput, eventSynopsisInput, signalInput, type TextInput } from "./inputs";
 
 /**
  * One AI text field, written (V7-10, S-local-43): a single strict-JSON model
@@ -38,8 +38,6 @@ export async function buildInput(db: Db, step: AiTextStep, key: string): Promise
       return editionInput(db, key);
     case "event_synopsis":
       return eventSynopsisInput(db, key);
-    case "personal_fields":
-      return personalInput(db, key);
   }
 }
 
@@ -61,8 +59,6 @@ export async function storedHash(db: Db, step: AiTextStep, key: string): Promise
       if (error) throw new Error(`event synopsis: ${error.message}`);
       return data?.input_hash ?? null;
     }
-    case "personal_fields":
-      return (await db.from("campaign_contact").select("personal_input_hash").eq("id", key).maybeSingle()).data?.personal_input_hash ?? null;
   }
 }
 
@@ -85,14 +81,13 @@ function payload(input: TextInput, v: ValidatedText | null): { fields: Record<st
   const text = (name: string) => f[name]?.text ?? null;
   switch (input.step) {
     case "account_brief": {
-      const playbook = (input.extra.playbook as { id: string; name: string } | null) ?? null;
       return {
         fields: {
           summary: text("summary"),
           why_now: text("why_now"),
           what_to_say: text("what_to_say"),
-          // The playbook is picked by code (messaging matrix); shown only with a What to say.
-          playbook: playbook && text("what_to_say") ? playbook : null,
+          // The messaging matrix that picked a playbook was removed (decision 32).
+          playbook: null,
           open_questions: f.open_questions?.sentences ?? [],
         },
         cited,
@@ -100,8 +95,6 @@ function payload(input: TextInput, v: ValidatedText | null): { fields: Record<st
     }
     case "country_summary":
       return { fields: { summary: text("summary"), procurement: text("procurement") }, cited };
-    case "personal_fields":
-      return { fields: { opening_line: text("opening_line"), why_now: text("why_now") }, cited };
     default:
       return { fields: { text: text("text") }, cited };
   }
@@ -109,20 +102,6 @@ function payload(input: TextInput, v: ValidatedText | null): { fields: Record<st
 
 async function save(db: Db, input: TextInput, v: ValidatedText | null, runId: string | null, promptId: string | null): Promise<void> {
   const { fields, cited } = payload(input, v);
-  if (input.step === "personal_fields") {
-    // Nothing to propose: leave the contact as it is (a person may still write the lines).
-    if (!v || (!fields.opening_line && !fields.why_now)) return;
-    const { error } = await db.rpc("save_personal_fields", {
-      p_campaign_contact_id: input.key,
-      p_opening_line: (fields.opening_line as string | null) ?? "",
-      p_why_now: (fields.why_now as string | null) ?? "",
-      p_cited: cited,
-      p_input_hash: input.hash,
-      p_ai_run_id: runId ?? (null as unknown as string),
-    });
-    if (error) throw new Error(`save_personal_fields: ${error.message}`);
-    return;
-  }
   const { error } = await db.rpc("save_ai_text", {
     p_kind: input.step,
     p_key: input.key,

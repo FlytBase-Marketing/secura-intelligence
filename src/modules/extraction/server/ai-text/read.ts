@@ -123,8 +123,3 @@ export async function getEventSynopses(editionIds: string[]): Promise<Map<string
   for (const r of data ?? []) if (r.text) out.set(r.edition_id, { text: r.text, builtAt: r.built_at });
   return out;
 }
-
-/** Whether the personal-fields step may run (the wizard hides its button when off). */
-export async function personalFieldsOn(): Promise<boolean> {
-  return stepOn("personal_fields");
-}

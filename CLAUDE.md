@@ -19,7 +19,7 @@ Rules:
 
 ## Owner decisions that override the PRD (29 Oct 2026)
 
-These are binding. Where the PRD says otherwise, these win. **Decision 31 (23 Nov 2026) is the newest; where it clashes with an older decision, the newer one wins.**
+These are binding. Where the PRD says otherwise, these win. **Decision 33 (15 Dec 2026) is the newest; where it clashes with an older decision, the newer one wins.**
 
 1. **(Partly replaced by decision 18: Outreach screens and data are in; sending stays off.)** **Outbound is marketing intelligence that aims to create inbound, not a sales motion.** Our job is to find and qualify the right agencies and champions, then get them to reach out to Secura. Sales takes it from there. Secura Marketing Intelligence does **not** book meetings or run deals.
    - **In scope now:** everything up to and including a **Qualified lead** (rule 9.12 + the owner qualifies or disqualifies).
@@ -156,6 +156,21 @@ These are binding. Where the PRD says otherwise, these win. **Decision 31 (23 No
    - **Every other table** (23 Nov 2026) is on the kit DataTable with a frozen first column: Review queue (Added automatically = one row per account, "N facts ▾" opens its grouped facts), Markets (Verified DJI / Maker not named / Competitor counts; "Why" left the table), Partners (Country column), Outreach (campaign counts; Dock on contacts), Settings (Research sources levels → sources as child rows, Data sources, Blocked, Imports batch, Champions, AI and Jobs tables), and the former div-row pages (Saved pages, Waivers, Bids, Briefs, Research feeds, Inbox / To do). Events keeps its hand-built tables (band rows, attendance selects) restyled to the same look in `events-v9.module.css`. Account record: event rows pending review are one line too.
 31. **SSP research entered as it is, SSP view with status (23 Nov 2026).** Owner: "just add this data and these fields for every account under SSP and don't make it go through the app pipeline, just enter it as it is". The SSP dossier's research (`docs/research/private-security/dossier-2026-11-23/`: website, LinkedIn page, drone and dock evidence, partners, parent and branches, revenue, each with its page and quote, in English) is stored per account in `account_research` (S-local-112), **not as facts**: it never sets confidence, stage, tier, score or a lead, and screens label it as research. Each account has a **Status** (Qualified / Parked / Disqualified, the owner's words; reason, notes) in `account_review_status`, set by any member, audited. Accounts › SSP shows a table with each group's child accounts underneath and opens an account in a side panel (Dock Radar pattern), with Open full record. Loader `scripts/research/load-ssp-research.mts`.
 
+32. **Outreach is the outreach tracker, built into the app (27 Nov 2026).** Owner: "scrape the entire outreach code … I will give you another web app that I am using for outreach tracking. I want that to be integrated into our app". Plan: `~/.claude/plans/okay-i-want-you-zany-taco-of-ed26c2b7-5fcf-4cf4-9120-1387f5fe9ade.md`; schema S-local-120 (remove) and S-local-121 (tracker), written once and tried on a throw-away database before dev. Replaces the outreach parts of decisions 1, 13 and 18, and S-local-116…119.
+   - **Removed:** Campaigns, Playbooks, Resources (S-local-39), the Markets messaging matrix and the AI `personal_fields` step. Kept: the GDPR sign-off (`compliance_signoff`, `is_eu_eea`) and the `outreach.write` permission.
+   - **The tracker** (from `~/.openclaw/workspace/outreach-tracker`): tracked accounts, touches (logged activity on any channel, direct, through a partner, or by an account team member), next steps, partner and vendor routes, Gmail threads. Status, follow-up cadence and next step are pure TS rules (`outreach/rules/status.ts`, ported from the tracker's `status.js`); timings in `rule_version 'outreach'`.
+   - **Every outreach account is an app account** and every contact an app contact (`person`). Accounts are added from the app (record header, Accounts list bulk bar, SSP popup, Outreach › Accounts), or by hand through a full New account form that creates the app account from a team note or page (mentions before records). Research follows later.
+   - **Whole team:** every member sees and logs outreach; the account owner (`account.owner_user_id`) is the outreach owner; each person connects their own Gmail.
+   - **Gmail: read and send.** Linked threads and auto-pickup sync every 10 minutes (radar lane `gmail`, `/api/jobs/gmail-sync`). A person may send a hand-typed email from the app; nothing is sent automatically. **PRD 16.1's "Verified signal + Ready brief" does not apply to hand-typed Gmail.** Still refused: EU/EEA accounts before a recorded GDPR sign-off, and suppressed accounts or emails. Thread bodies are read live, never stored (a 280-character snippet on the touch); email content never reaches an AI prompt, the search index or the Researcher.
+   - **Agent:** the MCP server gets outreach read tools and narrow `outreach_*` write tools; writes run as the key owner through the same RPCs, audited as `ai_agent`. The Researcher chat gets no write tools.
+   - **Old tracker data** is imported once (`scripts/outreach/import-tracker.mts`, dry run first); then the old project is retired.
+33. **Social Calendar (15 Dec 2026).** Owner: "i need a social media tracker also in this app … a calendar view to see which post goes out on which day and below that a list of 5 buckets"; design canvas artifact LWoYvsmZtxMBnktwbhYGBz ("Social, pillars as columns"), then "lets build it in the app". Schema S-local-124 (approved and applied to dev 15 Dec 2026). Numbered 33 because the outreach branch uses 32.
+   - Sidebar **Social** (Enablement, after Outreach) at `/social`, page heading **Social Calendar**: a month calendar, then **Ideas by content pillar** (one column per pillar: Data privacy, Product features, Hardware, Events, Case studies; anyone adds a pillar, renames, recolours or archives it).
+   - Stages Idea → Creative made → Posted (the owner's words), two ticks on each card; Posted folds to the bottom of its column. Anyone adds an idea or picks one up (owner = who picked it up).
+   - Ticking Creative made on an idea with no date asks for the post date, time and channels (LinkedIn, X, Instagram, Facebook, YouTube, TikTok). **A post shows on the calendar only once its creative is made** and it has a date (owner, 15 Dec 2026); several a day sort by time.
+   - Creative (images, video ≤ 100 MB) is uploaded to the private bucket `social_media` and shown on the card.
+   - **Plan only: nothing is posted from the app.** Posting through Buffer waits for its own owner decision (Buffer's API terms and media rules to be checked first); the time zone of post times is decided with it. No AI, no facts, no search index.
+
 ## Read first
 
 | Doc | Use |
@@ -178,9 +193,9 @@ These are binding. Where the PRD says otherwise, these win. **Decision 31 (23 No
 
 ## Hard constraints (PRD 16.1, never break)
 
-- No outreach without a Verified signal and a Ready brief. (V7: outreach screens and data exist, but nothing is sent; see decision 18.)
+- No outreach without a Verified signal and a Ready brief. (Decision 32: does not apply to a hand-typed Gmail email sent from Outreach; the EU/EEA and suppression blocks still do.)
 - No AI proposal counts as true, creates a record or changes a status until it is accepted, by a person or by the Auto-accept job under decision 23, and everything accepted automatically stays visible on its account with Undo until a person keeps or undoes it. AI never creates an account or a person.
-- Emails are hand-crafted. There is no automated sending.
+- Emails are hand-crafted. There is no automated sending (decision 32: a person may send one hand-typed Gmail email at a time).
 - Only public, professional information about people: role, organisation, public statements, public appearances. No home addresses, private social accounts, personal life details or personal (non-work) emails (NFR-4).
 - No EU outreach before GDPR legal sign-off (NFR-5). Opt-outs go to `suppression` immediately.
 - **robots.txt does not block collection (owner, 5 Nov 2026):** "we dont care about robots.txt we just have to get the info". Record what robots.txt says in the source map, then fetch anyway at about 1 request/s. Still no logins, no paywalled article bodies (Wayback copy only), no solving or forging bot checks. Collect only listed sources and saved searches. No LinkedIn collection (NFR-6). **Owner exception (4 Nov 2026):** the owner may have Claude in Chrome read, in the owner's own logged-in browser and at a slow human pace, the public posts and comments of people on a research shortlist (`docs/research/logs/<cc>-linkedin-links.md`) — professional content only, results go to a research log, then into the app as pasted text with the post address. No bulk crawling, no connection requests, no messages, no other profiles.
@@ -283,7 +298,6 @@ src/
     champions/    champion, v_champion_profile (the Champion profile)
     events/       event_series, event_edition, event_appearance, community, community_membership
     briefs/       brief, readiness rule
-    outreach/     campaign, outreach, activity, activity_quarantine, Lemlist webhook
     imports/      import_batch, import_row
     collectors/   Firecrawl + ScraperAPI clients, saved searches, budgets, yield
     extraction/   LLM provider, versioned prompts, quote check, proposal writer, Review queue
@@ -297,7 +311,8 @@ src/
     search/       search_chunk, search_index_state: the Researcher's RAG index (indexer, local embeddings, hybrid search) (owner decision 22, S-local-50)
     markets/      country, country_fact, framework, v_country_market, messaging matrix, market reports (V7, S-local-31/32)
     partners/     partner, v_event_partners: Partners list and partner event presence (/partners, S-local-58)
-    outreach/     V7 screens and data only: outreach_playbook, resource, campaign, campaign_contact, compliance_signoff (S-local-39). No lemlist
+    outreach/     the outreach tracker (decision 32, S-local-121): outreach_account, outreach_touch, outreach_next_step, outreach_route, outreach_contact, gmail_connection, gmail_thread, compliance_signoff. No lemlist
+    social/       social_pillar, social_post, social_post_media: the Social Calendar (decision 33, S-local-124). Plan only, nothing is sent
     <module>/  CLAUDE.md · spec.md · index.ts (client-safe entry) · server.ts (server entry) · rules/ · server/ · ui/
   shared/         Supabase clients, env, auth, permissions, audit helpers, identity helpers, UI kit
 supabase/migrations/   SQL: tables, CHECKs, RLS, RPCs, triggers, cron jobs

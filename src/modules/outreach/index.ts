@@ -1,20 +1,11 @@
-// Public entry of the outreach module (S-local-39, V7-8): client-safe rules and the
-// Server Actions (a "use server" file is safe to import from client code).
-// Server reads and panels live in `@/modules/outreach/server`.
-export * from "./rules/before-launch";
+// Public entry of the outreach module (owner decision 32, S-local-121): client-safe rules only.
+// Server reads, actions and panels live in `@/modules/outreach/server`.
 export * from "./rules/eu-eea";
-export * from "./rules/playbook";
-export * from "./rules/schedule";
-export * from "./rules/sending-state";
+export * from "./rules/status";
+export * from "./rules/account-type";
+export * from "./rules/send-guard";
 export * from "./rules/vocab";
-export {
-  saveAudienceAction,
-  savePlaybookChoiceAction,
-  saveScheduleAction,
-  saveDraftAction,
-  savePlaybookVersionAction,
-  uploadResourceAction,
-  resourceLinkAction,
-  recordGdprSignoffAction,
-} from "./server/actions";
-export type * from "./server/types";
+export { recordGdprSignoffAction } from "./server/compliance-actions";
+export type { ComplianceActionResult } from "./server/compliance-actions";
+export { AddToOutreachButton } from "./ui/outreach-actions";
+export * from "./rules/board-stage";

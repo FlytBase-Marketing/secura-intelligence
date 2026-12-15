@@ -3,7 +3,6 @@
 import { revalidatePath } from "next/cache";
 import { unstable_rethrow } from "next/navigation";
 import { z } from "zod";
-import { saveViewAction } from "@/modules/admin";
 import { researchAccountAction } from "@/modules/collectors/server";
 import { addMention, saveTextSource } from "@/modules/evidence/server";
 import { requireUser } from "@/shared/auth/session";
@@ -101,27 +100,5 @@ export async function generateKundliAction(accountId: string): Promise<Result> {
     return r.ok ? { ok: true, message: r.message } : { ok: false, error: r.message };
   } catch (err) {
     return failed(err, "generate the Kundli");
-  }
-}
-
-/**
- * Bulk bar › Add to campaign: one account goes to step 1 with `?account=`;
- * several become a private saved view of exactly those accounts (S-local-37),
- * used as the campaign audience.
- */
-export async function addToCampaignAction(ids: string[]): Promise<{ ok: true; href: string } | { ok: false; error: string }> {
-  try {
-    await requireUser();
-    const parsed = z.array(z.uuid()).min(1).max(200).safeParse(ids);
-    if (!parsed.success) return { ok: false, error: "Select at least one account." };
-    if (parsed.data.length === 1) return { ok: true, href: `/outreach/campaigns/new/1?account=${parsed.data[0]}` };
-    const day = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "UTC" }).format(new Date());
-    const saved = await saveViewAction({ page: "accounts", name: `${parsed.data.length} selected accounts, ${day}`, filters: { ids: parsed.data.join(",") }, shared: false, basePath: "/accounts" });
-    if (!saved.ok || !saved.id) return { ok: false, error: saved.ok ? "Could not save the selection." : saved.error };
-    return { ok: true, href: `/outreach/campaigns/new/1?view=${saved.id}` };
-  } catch (err) {
-    unstable_rethrow(err);
-    console.error("accounts: add to campaign failed", err);
-    return { ok: false, error: "Could not start the campaign. Try again." };
   }
 }

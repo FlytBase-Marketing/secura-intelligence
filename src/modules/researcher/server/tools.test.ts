@@ -74,7 +74,6 @@ vi.mock("@/modules/search/server", () => ({ getChunk: search.getChunk, searchDat
 vi.mock("@/modules/admin/server", () => ({ getJobsBoard: vi.fn() }));
 vi.mock("@/modules/champions/server", () => ({ listContacts: vi.fn(async () => ({ rows: [], total: 0 })) }));
 vi.mock("@/modules/markets/server", () => ({ getCountryMarket: vi.fn(async () => []), getDockAccounts: vi.fn(async () => []) }));
-vi.mock("@/modules/outreach/server", () => ({ listCampaigns: vi.fn(), listPlaybooks: vi.fn(), listResources: vi.fn() }));
 
 const { researcherTools } = await import("./tools");
 

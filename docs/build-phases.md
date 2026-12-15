@@ -55,7 +55,7 @@ PRD **Phase 0** (manual dry run on 2–3 agencies, plus collecting ≈50 test-se
 | V7-5 | V7: Markets and Countries (S-local-31, 32, messaging_cell, market_report) | built (74 country facts loaded as proposals; messaging matrix cells built 11 Nov 2026, `messaging_cell` applied) | — |
 | V7-6 | V7: Events (S-local-38) | built | — |
 | V7-7 | V7: Review queue, Add page, Settings (S-local-40) | built (11 Nov 2026: `/review` 5 tabs + Match drawer + Retry, `/accounts/[id]/review` in the kit, `/add-page`, `/settings/ai`, `/settings/sources` + `/new`, `/settings/members` with invites; S-local-40 applied `20261111150000`) | — |
-| V7-8 | V7: Outreach screens and data, no sending (S-local-39) | built (and S-local-37 saved views) | — |
+| V7-8 | V7: Outreach screens and data, no sending (S-local-39) | removed 27 Nov 2026 (decision 32; S-local-37 saved views stay) | — |
 | V7-9 | V7: Dashboard | built (10 Nov 2026), dogfooding | — |
 | V7-10 | V7: AI text fields (10a–10d) | built (11 Nov 2026; S-local-43 applied `20261111170000` + `20261111171000`): account_brief, signal_summary, contact_summary, country_summary, event_why_go, personal_fields with the citation validator, cache tables, job `ai_text` (`/api/jobs/ai-text`), Write now, AI-off "Not written yet"; gold sets + `npm run eval -- --step <step> --gate` pass for all six. Reader v4 (contact_status) is a **draft**: it does not pass the reader gate against the live v1 score (see extraction CLAUDE.md) | — |
 | V7-11 | V7: hidden pages restyled, Blade removed, hardening | built (Blade removed 11 Nov 2026; gate: typecheck, lint, 2,419 unit tests, build pass; DB tests 475/480 with timeouts on the shared dev DB) | — |
@@ -67,7 +67,9 @@ PRD **Phase 0** (manual dry run on 2–3 agencies, plus collecting ≈50 test-se
 | V8-4 | Radar upgrades from Dock Radar 2.0 (owner decision 24): always-on radar + daily summary, pre-read check, new sources (trade press, tender portals, permit lists, DJI Case Planet), reading rules (dock counts, scrambled text, not-an-agency, name fold, trial follow-up), image and video reading | in progress (18 Nov 2026): code built and unit-tested (3,038 tests); S-local-52 / S-local-53 approved and applied to dev; radar started under launchd; reader prompt v5 (images) is a draft until it passes the gate | — |
 | V8-5 | Contextual review: the same fact grouped across pages per account, a test set from Claude's decisions, a clearer per-account review and saved-page view, auto-accept on whole facts, name matching with context (plan `~/.claude/plans/contextual-reader-and-auto-accept.md`, owner approved 18 Nov 2026; the reader stays page-only) | in progress (18 Nov 2026): Part A built (rule `accounts/rules/fact-clusters.ts`, read `getAccountFactGroups`, actions accept / add as proof; Belgium 12 accounts: 388 page groups → 219 facts); Part B built (8,520 cases from Claude's decisions; auto-accept fails the 5% gate: current 29.2%, Part C 27.3%; owner sample of 50 waiting); Part G screens with the V8 session | — |
 | S-local-48 | Performance: Dashboard and Signals timeouts | built (12 Nov 2026): app batching (one `nav_counts` and claims check per request, Priority widget batched); S-local-48 read model applied (`20261112130000`, `…140000`, `…141000`): `v_signal` / `v_account_timeline` / `nav_counts()` precomputed in `private`, pg_cron `read-model`; `npm run perf:queries` 11/12 under 1 s (was 5/12) | — |
+| SC-1 | Social Calendar: month calendar + ideas by content pillar, schedule, creative uploads (decision 33, S-local-124; plan only, no Buffer) | **dogfooding** (built 15 Dec 2026 on branch `feat/social-calendar`; migration `20261215100000` applied to dev) | — |
 
+| O1 | Outreach tracker in the app (owner decision 32): remove Campaigns / Playbooks / Resources and the messaging matrix (S-local-120); tracker schema (S-local-121), rules, screens, Gmail, MCP tools, import | in progress: steps 1–2 (27 Nov 2026); step 3 schema + rules applied to dev 15 Dec 2026; steps 4–6 built 15 Dec 2026 (screens, board S-local-125, Gmail code untested until the Google OAuth client exists, MCP tools); step 7 import script dry-run, write waits for the owner | — |
 Status values: `not started` · `in progress` · `dogfooding` · `done`.
 
 ## Exit gate (every phase)
@@ -738,3 +740,16 @@ Every V7 phase ends with the standard exit gate (`npm run check`, `npm run smoke
 | V7-9 | Dashboard KPIs + widgets | — | Only reviewed data counts |
 | V7-10 | 10a account_brief + citation validator; 10b signal / contact summaries; 10c country / event; 10d personal fields + reader v4 | cache tables | Eval gate per step |
 | V7-11 | 11a restyle hidden pages; 11b remove Blade; 11c smoke 1440/390, click-through, checklist | — | No Blade imports left |
+
+## O1: the outreach tracker in the app (owner decision 32, 27 Nov 2026)
+
+Plan: `~/.claude/plans/okay-i-want-you-zany-taco-of-ed26c2b7-5fcf-4cf4-9120-1387f5fe9ade.md`. Each step ends with `npm run check` and `npm run smoke:render`; the owner signs off before the next.
+
+1. Docs: decision 32, S-local-120 / 121, this section.
+2. Removal: Campaigns, Playbooks, Resources, the messaging matrix, the AI `personal_fields` step; S-local-120 written (not applied).
+3. Schema and rules: S-local-121, `outreach/rules` ports with tests; both migrations tried on a throw-away database, then `db:push` to dev and `db:types`.
+4. Screens: Outreach › Tasks, Accounts, Activity, Map; the account's Outreach tab; Add to outreach (record, list bulk bar, SSP popup); New account and Add person forms; Leads "In outreach".
+5. Gmail: OAuth, sync lane + job route, link / unlink, reader, send with the EU/EEA and suppression guards.
+6. MCP outreach tools; `tracker.mjs` on MCP.
+7. Import the old tracker (dry run, decisions, write); dogfood; retire the old project.
+

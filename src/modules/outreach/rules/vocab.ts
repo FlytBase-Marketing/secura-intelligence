@@ -1,32 +1,14 @@
-/** Outreach vocabularies (S-local-39). Screen words from the V7 boards. */
+/**
+ * Closed lists of the outreach tracker (S-local-121). The SQL CHECK lists are the same; screen words come from
+ * src/shared/ui/words.ts (owner rule: no invented labels).
+ */
+export const TOUCH_CHANNELS = ["email", "linkedin", "call", "meeting", "event", "other"] as const;
+export const TOUCH_DIRECTIONS = ["out", "in"] as const;
+export const TOUCH_OUTCOMES = ["no_reply", "replied", "meeting_booked", "bounced", "not_interested"] as const;
+export const CLOSE_REASONS = ["not_interested", "no_response", "not_a_fit", "other"] as const;
+export const ROUTE_TYPES = ["reseller", "works_with", "integrator", "partner"] as const;
+export const OUTREACH_SOURCES = ["ui", "ai_agent"] as const;
 
-export const CAMPAIGN_STATUSES = ["draft", "ready", "running", "paused", "stopped"] as const;
-export type CampaignStatus = (typeof CAMPAIGN_STATUSES)[number];
-export const CAMPAIGN_STATUS_WORD: Record<CampaignStatus, string> = {
-  draft: "Draft",
-  ready: "Ready",
-  running: "Running",
-  paused: "Paused",
-  stopped: "Stopped",
-};
-
-export const PLAYBOOK_STATUSES = ["draft", "ready"] as const;
-export type PlaybookStatus = (typeof PLAYBOOK_STATUSES)[number];
-export const PLAYBOOK_STATUS_WORD: Record<PlaybookStatus, string> = { draft: "draft", ready: "ready" };
-
-export const RESOURCE_KINDS = ["report", "battlecard", "case_study"] as const;
-export type ResourceKind = (typeof RESOURCE_KINDS)[number];
-export const RESOURCE_KIND_WORD: Record<ResourceKind, string> = { report: "Report", battlecard: "Battlecard", case_study: "Case study" };
-
-export const CAMPAIGNS_GET = ["latest", "not_sent"] as const;
-export type CampaignsGet = (typeof CAMPAIGNS_GET)[number];
-export const CAMPAIGNS_GET_WORD: Record<CampaignsGet, string> = { latest: "Always the latest", not_sent: "Not sent to contacts" };
-
-export const RESOURCE_MAX_BYTES = 15 * 1024 * 1024;
-/** Short file kind for the Kind column: "Report (PDF)". */
-export function fileKind(fileName: string | null | undefined): string | null {
-  const ext = fileName?.split(".").pop()?.toUpperCase();
-  return ext && ext.length <= 5 && fileName?.includes(".") ? ext : null;
-}
-
-export const WIZARD_STEPS = ["Audience", "Playbook", "Schedule", "Review and launch"] as const;
+export type CloseReason = (typeof CLOSE_REASONS)[number];
+export type RouteType = (typeof ROUTE_TYPES)[number];
+export type OutreachSource = (typeof OUTREACH_SOURCES)[number];

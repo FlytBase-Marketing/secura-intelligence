@@ -3,7 +3,7 @@
  *
  *   npm run radar                                   all lanes, all countries, until Ctrl-C
  *   npm run radar -- --country BE                    one country
- *   npm run radar -- --lanes news,reading            some lanes (news · web · registers · reading · accepting · indexing · scoring · crm · crmcalls · checks · changes · aitext · aiquality · aidrift)
+ *   npm run radar -- --lanes news,reading            some lanes (news · web · registers · reading · accepting · indexing · scoring · crm · crmcalls · checks · changes · aitext · aiquality · aidrift · gmail)
  *   npm run radar -- --once --lanes news --limit 5   run the first 5 due feeds of each lane once, then stop
  *   npm run radar -- --no-upkeep                     skip creating / refreshing watches at start
  *   npm run radar -- --upkeep-now                    run upkeep at start even if it ran in the last 24 h
@@ -58,10 +58,11 @@ import { sleep } from "@/modules/collectors/server/db";
 import { activeRunIds, finishActiveRuns, jobsSwitchedOff, lastSucceededAt, withJob } from "@/shared/jobs";
 import { scheduledJobDue } from "@/modules/collectors/rules/radar";
 import { DETECT_CHANGES_JOB, runDetectChangesJob } from "@/modules/recommendations/server";
+import { GMAIL_SYNC_JOB, runGmailSync } from "@/modules/outreach/server";
 import { AI_DRIFT_JOB, AI_QUALITY_JOB, AI_TEXT_JOB, TEXT_TRANSLATE_JOB, runAiQualityJob, runAiTextJob, runDriftJob, runTextTranslateJob } from "@/modules/extraction/server";
 
-type Lane = RadarLane | "reading" | "accepting" | "indexing" | "scoring" | "crm" | "crmcalls" | "checks" | "changes" | "aitext" | "aiquality" | "aidrift" | "translating" | "events";
-const ALL_LANES: Lane[] = ["news", "web", "registers", "reading", "accepting", "indexing", "scoring", "crm", "crmcalls", "checks", "changes", "aitext", "aiquality", "aidrift", "events"];
+type Lane = RadarLane | "reading" | "accepting" | "indexing" | "scoring" | "crm" | "crmcalls" | "checks" | "changes" | "aitext" | "aiquality" | "aidrift" | "translating" | "events" | "gmail";
+const ALL_LANES: Lane[] = ["news", "web", "registers", "reading", "accepting", "indexing", "scoring", "crm", "crmcalls", "checks", "changes", "aitext", "aiquality", "aidrift", "events", "gmail"];
 
 function flag(name: string): string | null {
   const i = process.argv.indexOf(`--${name}`);
@@ -416,6 +417,38 @@ const scoringLane = () =>
  * customers and open deals stay suppressed (suppression rows expire after 90 days without a
  * sync). runCrmSync takes the CRM's own switch, lock and job_run; a failure alerts on Slack.
  */
+/**
+ * Owner decision 32: every connected Gmail syncs every 10 minutes (linked threads, then auto-pickup). Its own job
+ * (`gmail_sync`: switch, lock, job_run); Gmail not set up = the lane sleeps. Same function as /api/jobs/gmail-sync.
+ */
+async function gmailLane(): Promise<void> {
+  while (!stopping) {
+    if (await lanePaused("gmail")) {
+      if (once) break;
+      continue;
+    }
+    try {
+      if ((await switchesOff()).has(GMAIL_SYNC_JOB)) sayPaused("gmail", `job ${GMAIL_SYNC_JOB} is switched off`);
+      else {
+        sayPaused("gmail", null);
+        const r = await runGmailSync();
+        if (r.outcome !== "disabled") log("gmail", `${r.outcome}: ${r.message}`);
+        if (r.outcome === "succeeded" || r.outcome === "failed") {
+          stats.gmail.runs += 1;
+          stats.gmail.saved += "value" in r && r.value ? r.value.added + r.value.picked : 0;
+          stats.gmail.failed += r.outcome === "failed" ? 1 : 0;
+        }
+        if (r.outcome === "failed") await alert(GMAIL_SYNC_JOB, `Gmail sync failed: ${r.message.slice(0, 500)}`);
+      }
+    } catch (err) {
+      stats.gmail.failed += 1;
+      log("gmail", err instanceof Error ? err.message : String(err));
+    }
+    if (once) break;
+    await nap(10 * 60_000);
+  }
+}
+
 async function crmLane(): Promise<void> {
   while (!stopping) {
     if (await lanePaused("crm")) {
@@ -740,7 +773,7 @@ if (!(await switchesOff()).has("radar")) await radarHeartbeat({ runs: 0, saved: 
 else log("radar", "the radar job is switched off: every lane waits until it is switched back on");
 if (upkeepOn) await (upkeepNow ? upkeep() : upkeepIfDue()).catch((e) => log("upkeep", e instanceof Error ? e.message : String(e)));
 const work: Promise<void>[] = lanes.map((l) =>
-  l === "reading" ? readingLane() : l === "accepting" ? acceptingLane() : l === "indexing" ? indexingLane() : l === "scoring" ? scoringLane() : l === "crm" ? crmLane() : l === "crmcalls" ? crmCallsLane() : l === "checks" ? checksLane() : l === "changes" ? changesLane() : l === "aitext" ? aiTextLane() : l === "aiquality" ? aiQualityLane() : l === "aidrift" ? aiDriftLane() : l === "translating" ? translatingLane() : l === "events" ? eventsLane() : feedLane(l),
+  l === "reading" ? readingLane() : l === "accepting" ? acceptingLane() : l === "indexing" ? indexingLane() : l === "scoring" ? scoringLane() : l === "crm" ? crmLane() : l === "crmcalls" ? crmCallsLane() : l === "checks" ? checksLane() : l === "changes" ? changesLane() : l === "aitext" ? aiTextLane() : l === "aiquality" ? aiQualityLane() : l === "aidrift" ? aiDriftLane() : l === "translating" ? translatingLane() : l === "events" ? eventsLane() : l === "gmail" ? gmailLane() : feedLane(l),
 );
 if (!once) {
   work.push(heartbeatLoop());

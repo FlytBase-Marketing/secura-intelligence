@@ -1,322 +1,286 @@
 "use server";
 
-import { randomUUID } from "node:crypto";
 import { revalidatePath } from "next/cache";
-import { redirect, unstable_rethrow } from "next/navigation";
+import { unstable_rethrow } from "next/navigation";
 import { z } from "zod";
+import type { ActionResult } from "@/shared/kit";
 import { requireUser } from "@/shared/auth/session";
+import { plainRpcError } from "@/shared/db-errors";
 import { createClient } from "@/shared/supabase/server";
-import { stepsSchema, variablesUsed } from "../rules/playbook";
-import { DAYS, scheduleSchema } from "../rules/schedule";
-import { CAMPAIGNS_GET, PLAYBOOK_STATUSES, RESOURCE_KINDS, RESOURCE_MAX_BYTES } from "../rules/vocab";
-import { audienceContacts, audienceRef } from "./queries";
-import type { OutreachActionResult } from "./types";
+import { OUTREACH_WORDS as W } from "@/shared/ui/words-outreach";
+import { CLOSE_REASONS, ROUTE_TYPES, TOUCH_CHANNELS, TOUCH_OUTCOMES } from "../rules/vocab";
 
-// Server Actions for Outreach (S-local-39). Every write goes through an audited RPC.
-// Nothing here sends: Launch is blocked (lemlist not connected, owner decision 1).
+/**
+ * Outreach writes (S-local-121): session → Zod → one RPC (outreach.write, audited, source 'ui'). Every action returns
+ * an ActionResult; nothing throws a raw database error at the screen.
+ */
+type Db = Awaited<ReturnType<typeof createClient>>;
 
-const BUCKET = "resources";
+const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+const optText = (max: number) =>
+  z
+    .string()
+    .max(max)
+    .optional()
+    .transform((v) => (v && v.trim() ? v.trim() : null));
+const optUuid = z
+  .string()
+  .optional()
+  .transform((v) => (v && v.trim() ? v.trim() : null))
+  .pipe(z.uuid().nullable());
 
-type DbError = { code?: string | null; message?: string | null; hint?: string | null };
-function plain(e: DbError, fallback: string): string {
-  if (e.code === "42501") return "You don't have permission to do this.";
-  if (e.hint === "launch_blocked") return "Launch is blocked: lemlist is not connected.";
-  if (e.hint === "not_editable") return "This campaign can no longer be changed.";
-  if (e.hint === "steps") return "Each step must be an email or a wait of at least 1 day.";
-  if (e.code === "P0002") return "It was not found. Reload the page.";
-  if (e.code === "23514") return "Check the fields.";
-  return fallback;
+function str(fd: FormData, key: string): string | undefined {
+  const v = fd.get(key);
+  return typeof v === "string" ? v : undefined;
 }
 
-const wizard = (step: number, campaignId: string | null, extra: Record<string, string> = {}) => {
-  const qs = new URLSearchParams({ ...(campaignId ? { campaign: campaignId } : {}), ...extra }).toString();
-  return `/outreach/campaigns/new/${step}${qs ? `?${qs}` : ""}`;
-};
-const str = (fd: FormData, k: string) => {
-  const v = fd.get(k);
-  return typeof v === "string" ? v.trim() : "";
-};
-const uuidOrNull = (v: string) => (z.uuid().safeParse(v).success ? v : null);
+function revalidate(accountIds: string[]) {
+  revalidatePath("/outreach", "layout");
+  revalidatePath("/leads", "layout");
+  for (const id of accountIds) revalidatePath(`/accounts/${id}`, "layout");
+}
 
-/* ---------------- wizard step 1: audience ---------------- */
-
-export async function saveAudienceAction(fd: FormData): Promise<void> {
-  await requireUser();
-  const campaignId = uuidOrNull(str(fd, "campaign"));
-  // Radio value "view:<id>" or "account:<id>".
-  const [kind, picked] = str(fd, "audience").split(":");
-  const viewId = kind === "view" ? uuidOrNull(picked ?? "") : null;
-  const accountId = kind === "account" ? uuidOrNull(picked ?? "") : null;
-  const back = (error: string) =>
-    redirect(wizard(1, campaignId, { ...(viewId ? { view: viewId } : {}), ...(accountId ? { account: accountId } : {}), error }));
-  if (!viewId && !accountId) back("Pick an audience.");
-  const audience = await audienceRef(viewId, accountId);
-  if (!audience) back("That audience was not found.");
-  const name = str(fd, "name") || audience?.name || "Campaign";
-  const supabase = await createClient();
-  let id = campaignId;
-  if (!id) {
-    const { data, error } = await supabase.rpc("create_campaign", { p_name: name, p_audience_view_id: viewId as string, p_audience_account_id: accountId as string });
-    if (error || !data) return back(plain(error ?? {}, "Could not create the campaign."));
-    id = data;
-  } else {
-    const { error } = await supabase.rpc("set_campaign_audience", { p_campaign_id: id, p_name: name, p_audience_view_id: viewId as string, p_audience_account_id: accountId as string });
-    if (error) return back(plain(error, "Could not save the audience."));
+async function run(
+  what: string,
+  accountIds: string[],
+  call: (db: Db) => PromiseLike<{ error: { message: string; code?: string } | null }>,
+  message: string,
+): Promise<ActionResult> {
+  try {
+    await requireUser();
+    const db = await createClient();
+    const { error } = await call(db);
+    if (error) return { ok: false, error: plainRpcError(error, `Could not ${what}. Try again.`) };
+    revalidate(accountIds);
+    return { ok: true, message };
+  } catch (err) {
+    unstable_rethrow(err);
+    console.error(`outreach: ${what} failed`, err);
+    return { ok: false, error: `Could not ${what}. Try again.` };
   }
-  const contacts = await audienceContacts(audience);
-  const { error } = await supabase.rpc("set_campaign_contacts", {
-    p_campaign_id: id,
-    p_contacts: contacts.contacts.map((c) => ({ person_id: c.personId, account_id: c.accountId })),
+}
+
+const bad = (what: string): ActionResult => ({ ok: false, error: `Could not read the ${what}. Reload the page and try again.` });
+
+// --- Accounts -------------------------------------------------------------------------------------------------
+
+const addSchema = z.object({ accountIds: z.array(z.uuid()).min(1).max(200), qualifiedOn: day.optional() });
+
+/** Add to outreach: one account (record header) or many (Accounts bulk bar). */
+export async function addToOutreachAction(fd: FormData): Promise<ActionResult> {
+  const ids = fd.getAll("accountId").flatMap((v) => (typeof v === "string" ? v.split(",") : [])).map((v) => v.trim()).filter(Boolean);
+  const parsed = addSchema.safeParse({ accountIds: ids, qualifiedOn: str(fd, "qualifiedOn") || undefined });
+  if (!parsed.success) return bad("accounts");
+  return run(
+    "add the accounts to outreach",
+    parsed.data.accountIds,
+    (db) => db.rpc("outreach_add_accounts", { p_account_ids: parsed.data.accountIds, p_qualified_on: parsed.data.qualifiedOn, p_source: "ui" }),
+    W.dialogs.add.done,
+  );
+}
+
+const closeSchema = z.object({ accountId: z.uuid(), reason: z.enum(CLOSE_REASONS), note: optText(500) });
+
+export async function closeOutreachAccountAction(fd: FormData): Promise<ActionResult> {
+  const p = closeSchema.safeParse({ accountId: str(fd, "accountId"), reason: str(fd, "reason"), note: str(fd, "note") });
+  if (!p.success) return bad("close reason");
+  if (p.data.reason === "other" && !p.data.note) return { ok: false, error: "Add a note when the reason is Other." };
+  return run(
+    "close the account",
+    [p.data.accountId],
+    (db) => db.rpc("outreach_close_account", { p_account_id: p.data.accountId, p_reason: p.data.reason, p_note: p.data.note ?? undefined, p_source: "ui" }),
+    W.dialogs.close.done,
+  );
+}
+
+export async function reopenOutreachAccountAction(fd: FormData): Promise<ActionResult> {
+  const p = z.uuid().safeParse(str(fd, "accountId"));
+  if (!p.success) return bad("account");
+  return run("reopen the account", [p.data], (db) => db.rpc("outreach_reopen_account", { p_account_id: p.data, p_source: "ui" }), "Reopened");
+}
+
+const removeSchema = z.object({ accountId: z.uuid(), reason: z.string().trim().min(1).max(500) });
+
+export async function removeFromOutreachAction(fd: FormData): Promise<ActionResult> {
+  const p = removeSchema.safeParse({ accountId: str(fd, "accountId"), reason: str(fd, "reason") });
+  if (!p.success) return { ok: false, error: "Give a reason." };
+  return run(
+    "remove the account from outreach",
+    [p.data.accountId],
+    (db) => db.rpc("outreach_remove_account", { p_account_id: p.data.accountId, p_reason: p.data.reason, p_source: "ui" }),
+    W.dialogs.remove.done,
+  );
+}
+
+// --- Activities -----------------------------------------------------------------------------------------------
+
+const logSchema = z.object({
+  accountId: z.uuid(),
+  touchedOn: day,
+  channel: z.enum(TOUCH_CHANNELS),
+  direction: z.enum(["out", "in"]),
+  outcome: z.enum(TOUCH_OUTCOMES),
+  personId: optUuid,
+  eventName: optText(200),
+  nextFollowup: z
+    .string()
+    .optional()
+    .transform((v) => (v && v.trim() ? v.trim() : null))
+    .pipe(day.nullable()),
+  notes: optText(2000),
+  doneByName: optText(80),
+  viaAccountId: optUuid,
+  aboutAccountIds: z.array(z.uuid()).max(50),
+});
+
+/** Log activity (the tracker's Log touch). */
+export async function logActivityAction(fd: FormData): Promise<ActionResult> {
+  const p = logSchema.safeParse({
+    accountId: str(fd, "accountId"),
+    touchedOn: str(fd, "touchedOn"),
+    channel: str(fd, "channel"),
+    direction: str(fd, "direction") ?? "out",
+    outcome: str(fd, "outcome") ?? "no_reply",
+    personId: str(fd, "personId"),
+    eventName: str(fd, "eventName"),
+    nextFollowup: str(fd, "nextFollowup"),
+    notes: str(fd, "notes"),
+    doneByName: str(fd, "doneByName"),
+    viaAccountId: str(fd, "viaAccountId"),
+    aboutAccountIds: fd.getAll("aboutAccountId").filter((v): v is string => typeof v === "string" && v.length > 0),
   });
-  if (error) {
-    console.error("outreach: set_campaign_contacts failed", error);
-    return back(plain(error, "Could not save the contacts."));
-  }
-  revalidatePath("/outreach", "layout");
-  redirect(wizard(2, id));
+  if (!p.success) return { ok: false, error: "Check the date, channel and outcome, then try again." };
+  const d = p.data;
+  const fields = {
+    account_id: d.accountId,
+    person_id: d.personId,
+    touched_on: d.touchedOn,
+    channel: d.channel,
+    direction: d.direction,
+    outcome: d.outcome,
+    event_name: d.channel === "event" ? d.eventName : null,
+    next_followup: d.direction === "out" ? d.nextFollowup : null,
+    notes: d.notes,
+    done_by_name: d.doneByName,
+    via_account_id: d.viaAccountId,
+    about_account_ids: d.aboutAccountIds,
+  };
+  return run(
+    "log the activity",
+    [d.accountId, ...d.aboutAccountIds],
+    (db) => db.rpc("outreach_save_touch", { p_id: null as unknown as string, p_fields: fields, p_source: "ui" }),
+    W.dialogs.log.done,
+  );
 }
 
-/* ---------------- wizard step 2: playbook ---------------- */
+const voidSchema = z.object({ touchId: z.uuid(), accountId: z.uuid(), reason: z.string().trim().min(1).max(500) });
 
-export async function savePlaybookChoiceAction(fd: FormData): Promise<void> {
-  await requireUser();
-  const campaignId = uuidOrNull(str(fd, "campaign"));
-  if (!campaignId) redirect(wizard(1, null));
-  const playbookId = uuidOrNull(str(fd, "playbook"));
-  if (!playbookId) redirect(wizard(2, campaignId, { error: "Pick a playbook." }));
-  const supabase = await createClient();
-  const { error } = await supabase.rpc("set_campaign_playbook", { p_campaign_id: campaignId as string, p_playbook_id: playbookId as string, p_mode: "latest" });
-  if (error) redirect(wizard(2, campaignId, { error: plain(error, "Could not save the playbook.") }));
-  revalidatePath("/outreach", "layout");
-  redirect(wizard(3, campaignId));
+export async function voidActivityAction(fd: FormData): Promise<ActionResult> {
+  const p = voidSchema.safeParse({ touchId: str(fd, "touchId"), accountId: str(fd, "accountId"), reason: str(fd, "reason") });
+  if (!p.success) return { ok: false, error: "Give a reason." };
+  return run("void the activity", [p.data.accountId], (db) => db.rpc("outreach_void_touch", { p_id: p.data.touchId, p_reason: p.data.reason, p_source: "ui" }), W.dialogs.void.done);
 }
 
-/* ---------------- wizard step 3: schedule ---------------- */
-
-export async function saveScheduleAction(fd: FormData): Promise<void> {
-  await requireUser();
-  const campaignId = uuidOrNull(str(fd, "campaign"));
-  if (!campaignId) redirect(wizard(1, null));
-  const days = DAYS.map((d) => d.key).filter((k) => fd.getAll("days").includes(k));
-  const parsed = scheduleSchema.safeParse({
-    days,
-    start_hour: Number(str(fd, "start_hour")),
-    end_hour: Number(str(fd, "end_hour")),
-    timezone: "contact",
-    start_date: str(fd, "start_date") || null,
-  });
-  if (!parsed.success) {
-    const msg = days.length === 0 ? "Pick at least one sending day." : (parsed.error.issues[0]?.message ?? "Check the schedule.");
-    redirect(wizard(3, campaignId, { error: msg }));
-  }
-  const supabase = await createClient();
-  const { error } = await supabase.rpc("set_campaign_schedule", { p_campaign_id: campaignId as string, p_schedule: parsed.data, p_sender: str(fd, "sender") });
-  if (error) redirect(wizard(3, campaignId, { error: plain(error, "Could not save the schedule.") }));
-  revalidatePath("/outreach", "layout");
-  redirect(wizard(4, campaignId));
+/** Mark as done: every waiting reply of the account is handled. */
+export async function markRepliesDoneAction(fd: FormData): Promise<ActionResult> {
+  const p = z.uuid().safeParse(str(fd, "accountId"));
+  if (!p.success) return bad("account");
+  return run("mark the reply as done", [p.data], (db) => db.rpc("outreach_mark_handled", { p_account_id: p.data, p_source: "ui" }), "Marked as done");
 }
 
-/* ---------------- wizard step 4: save as draft ---------------- */
+// --- Next steps -----------------------------------------------------------------------------------------------
 
-export async function saveDraftAction(fd: FormData): Promise<void> {
-  await requireUser();
-  const campaignId = uuidOrNull(str(fd, "campaign"));
-  if (!campaignId) redirect("/outreach/campaigns");
-  const supabase = await createClient();
-  const { error } = await supabase.rpc("set_campaign_status", { p_campaign_id: campaignId as string, p_status: "draft" });
-  if (error) redirect(wizard(4, campaignId, { error: plain(error, "Could not save the draft.") }));
-  revalidatePath("/outreach", "layout");
-  redirect("/outreach/campaigns");
+const stepSchema = z.object({ accountId: z.uuid(), action: z.string().trim().min(1).max(300), dueOn: day, ownerUserId: optUuid });
+
+export async function saveNextStepAction(fd: FormData): Promise<ActionResult> {
+  const p = stepSchema.safeParse({ accountId: str(fd, "accountId"), action: str(fd, "action"), dueOn: str(fd, "dueOn"), ownerUserId: str(fd, "ownerUserId") });
+  if (!p.success) return { ok: false, error: "The step needs an action (at most 300 characters) and a due date." };
+  return run(
+    "save the next step",
+    [p.data.accountId],
+    (db) =>
+      db.rpc("outreach_save_next_step", {
+        p_account_id: p.data.accountId,
+        p_action: p.data.action,
+        p_due_on: p.data.dueOn,
+        p_owner_user_id: p.data.ownerUserId ?? undefined,
+        p_source: "ui",
+      }),
+    W.dialogs.step.done,
+  );
 }
 
-/* ---------------- playbooks ---------------- */
+const finishSchema = z.object({ accountId: z.uuid(), mode: z.enum(["done", "clear"]) });
 
-const playbookInput = z.object({
-  playbookId: z.uuid().nullable(),
-  name: z.string().trim().min(1, "Give the playbook a name.").max(200),
-  fits: z.string().trim().max(300).default(""),
-  fitsViewId: z.uuid().nullable(),
-  status: z.enum(PLAYBOOK_STATUSES),
-  steps: stepsSchema,
-  talkingPoints: z.string().max(20_000).default(""),
+export async function finishNextStepAction(fd: FormData): Promise<ActionResult> {
+  const p = finishSchema.safeParse({ accountId: str(fd, "accountId"), mode: str(fd, "mode") });
+  if (!p.success) return bad("next step");
+  return run(
+    p.data.mode === "done" ? "mark the step as done" : "clear the step",
+    [p.data.accountId],
+    (db) => db.rpc("outreach_finish_next_step", { p_account_id: p.data.accountId, p_mode: p.data.mode, p_source: "ui" }),
+    p.data.mode === "done" ? "Step done" : "Step cleared",
+  );
+}
+
+// --- Routes ---------------------------------------------------------------------------------------------------
+
+const routeSchema = z.object({ toAccountId: z.uuid(), fromAccountId: z.uuid(), routeType: z.enum(ROUTE_TYPES), note: optText(500) });
+
+export async function saveRouteAction(fd: FormData): Promise<ActionResult> {
+  const p = routeSchema.safeParse({ toAccountId: str(fd, "toAccountId"), fromAccountId: str(fd, "fromAccountId"), routeType: str(fd, "routeType"), note: str(fd, "note") });
+  if (!p.success) return { ok: false, error: "Choose a partner or vendor and a type." };
+  return run(
+    "add the partner",
+    [p.data.toAccountId, p.data.fromAccountId],
+    (db) =>
+      db.rpc("outreach_save_route", {
+        p_from_account_id: p.data.fromAccountId,
+        p_to_account_id: p.data.toAccountId,
+        p_route_type: p.data.routeType,
+        p_note: p.data.note ?? undefined,
+        p_source: "ui",
+      }),
+    W.dialogs.route.done,
+  );
+}
+
+const endRouteSchema = z.object({ routeId: z.uuid(), accountId: z.uuid(), reason: z.string().trim().min(1).max(500) });
+
+export async function endRouteAction(fd: FormData): Promise<ActionResult> {
+  const p = endRouteSchema.safeParse({ routeId: str(fd, "routeId"), accountId: str(fd, "accountId"), reason: str(fd, "reason") });
+  if (!p.success) return { ok: false, error: "Give a reason." };
+  return run("end the route", [p.data.accountId], (db) => db.rpc("outreach_end_route", { p_id: p.data.routeId, p_reason: p.data.reason, p_source: "ui" }), "Route ended");
+}
+
+// --- Board ----------------------------------------------------------------------------------------------------
+
+const stageSchema = z.object({
+  accountId: z.uuid(),
+  stage: z.enum(["target", "sent", "replied", "meeting", "converted"]),
+  reason: optText(500),
+  meetingOn: z
+    .string()
+    .optional()
+    .transform((v) => (v && v.trim() ? v.trim() : null))
+    .pipe(day.nullable()),
 });
 
-/** Every save is a new version. Returns the playbook id and version. */
-export async function savePlaybookVersionAction(
-  input: z.input<typeof playbookInput>,
-): Promise<OutreachActionResult & { playbookId?: string; version?: number }> {
-  try {
-    await requireUser();
-    const parsed = playbookInput.safeParse(input);
-    if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? "Check the playbook." };
-    const p = parsed.data;
-    const supabase = await createClient();
-    const { data, error } = await supabase.rpc("save_playbook_version", {
-      p_playbook_id: p.playbookId as string,
-      p_name: p.name,
-      p_fits: p.fits,
-      p_fits_view_id: p.fitsViewId as string,
-      p_status: p.status,
-      p_steps: p.steps,
-      p_variables: variablesUsed(p.steps),
-      p_talking_points: p.talkingPoints,
-    });
-    if (error) {
-      console.error("outreach: save_playbook_version failed", error);
-      return { ok: false, error: plain(error, "Could not save the playbook.") };
-    }
-    const r = z.object({ playbook_id: z.uuid(), version: z.number().int() }).parse(data);
-    revalidatePath("/outreach", "layout");
-    return { ok: true, message: `Saved as v${r.version}.`, playbookId: r.playbook_id, version: r.version };
-  } catch (err) {
-    unstable_rethrow(err);
-    console.error("outreach: save playbook failed", err);
-    return { ok: false, error: "Could not save the playbook. Try again." };
-  }
-}
-
-/* ---------------- resources ---------------- */
-
-const resourceInput = z.object({
-  resourceId: z.uuid().nullable(),
-  name: z.string().trim().max(200),
-  kind: z.enum(RESOURCE_KINDS),
-  campaignsGet: z.enum(CAMPAIGNS_GET),
-});
-
-/** Upload a new resource, or a new version of one (`resource` set). */
-export async function uploadResourceAction(fd: FormData): Promise<OutreachActionResult> {
-  try {
-    await requireUser();
-    const parsed = resourceInput.safeParse({
-      resourceId: uuidOrNull(str(fd, "resource")),
-      name: str(fd, "name"),
-      kind: str(fd, "kind") || "report",
-      campaignsGet: str(fd, "campaigns_get") || "latest",
-    });
-    if (!parsed.success) return { ok: false, error: "Check the fields." };
-    const file = fd.get("file");
-    if (!(file instanceof File) || file.size === 0) return { ok: false, error: "Choose a file." };
-    if (file.size > RESOURCE_MAX_BYTES) return { ok: false, error: "The file is larger than 15 MB." };
-    const supabase = await createClient();
-    let resourceId = parsed.data.resourceId;
-    if (!resourceId) {
-      if (!parsed.data.name) return { ok: false, error: "Give the resource a name." };
-      const { data, error } = await supabase.rpc("create_resource", { p_name: parsed.data.name, p_kind: parsed.data.kind, p_campaigns_get: parsed.data.campaignsGet });
-      if (error || !data) return { ok: false, error: plain(error ?? {}, "Could not add the resource.") };
-      resourceId = data;
-    }
-    const safeName = file.name.replace(/[^\w.\-]+/g, "_").slice(-120) || "file";
-    const path = `${resourceId}/${randomUUID()}-${safeName}`;
-    const type = file.type || "application/octet-stream";
-    const up = await supabase.storage.from(BUCKET).upload(path, file, { contentType: type, upsert: false });
-    if (up.error) return { ok: false, error: `The file could not be stored: ${up.error.message}` };
-    const { data: version, error } = await supabase.rpc("add_resource_version", {
-      p_resource_id: resourceId,
-      p_file_path: path,
-      p_file_name: file.name.slice(0, 200) || safeName,
-      p_file_type: type,
-      p_size_bytes: file.size,
-    });
-    if (error) return { ok: false, error: plain(error, "Could not record the version.") };
-    revalidatePath("/outreach", "layout");
-    return { ok: true, message: `Uploaded as v${version}.` };
-  } catch (err) {
-    unstable_rethrow(err);
-    console.error("outreach: upload resource failed", err);
-    return { ok: false, error: "Could not upload the file. Try again." };
-  }
-}
-
-/** A short-lived download link for one resource version. */
-export async function resourceLinkAction(input: { versionId: string }): Promise<OutreachActionResult & { url?: string }> {
-  try {
-    await requireUser();
-    const id = z.uuid().safeParse(input.versionId);
-    if (!id.success) return { ok: false, error: "Unknown file." };
-    const supabase = await createClient();
-    const { data, error } = await supabase.from("resource_version").select("file_path, file_name").eq("id", id.data).maybeSingle();
-    if (error || !data) return { ok: false, error: "File not found." };
-    const signed = await supabase.storage.from(BUCKET).createSignedUrl(data.file_path, 120, { download: data.file_name });
-    if (signed.error) return { ok: false, error: "Could not make a download link." };
-    return { ok: true, url: signed.data.signedUrl };
-  } catch (err) {
-    unstable_rethrow(err);
-    return { ok: false, error: "Could not open the file." };
-  }
-}
-
-/* ---------------- GDPR sign-off (admin) ---------------- */
-
-const signoffInput = z.object({
-  signedBy: z.string().trim().min(2, "Who signed it?").max(200),
-  signedOn: z.iso.date("Pick the date it was signed."),
-  document: z.string().trim().min(3, "Add the document link or reference.").max(1000),
-});
-
-export async function recordGdprSignoffAction(fd: FormData): Promise<OutreachActionResult> {
-  try {
-    await requireUser();
-    const parsed = signoffInput.safeParse({ signedBy: str(fd, "signed_by"), signedOn: str(fd, "signed_on"), document: str(fd, "document") });
-    if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? "Check the fields." };
-    const supabase = await createClient();
-    const { error } = await supabase.rpc("record_compliance_signoff", {
-      p_region: "eu_eea",
-      p_signed_by: parsed.data.signedBy,
-      p_signed_on: parsed.data.signedOn,
-      p_document: parsed.data.document,
-    });
-    if (error) return { ok: false, error: error.code === "42501" ? "Only an admin can record the GDPR sign-off." : plain(error, "Could not record the sign-off.") };
-    revalidatePath("/outreach", "layout");
-    revalidatePath("/settings", "layout");
-    return { ok: true, message: "GDPR sign-off recorded." };
-  } catch (err) {
-    unstable_rethrow(err);
-    console.error("outreach: record sign-off failed", err);
-    return { ok: false, error: "Could not record the sign-off. Try again." };
-  }
-}
-
-/* ---------------- personal fields (V7-10, S-local-43) ---------------- */
-
-const personalSchema = z.object({
-  id: z.uuid(),
-  opening_line: z.string().trim().max(400),
-  why_now: z.string().trim().max(400),
-});
-
-/** A person approves (and may edit) a campaign contact's Opening line and Why now; only then can the contact be Ready. */
-export async function approvePersonalFieldsAction(fd: FormData): Promise<{ ok: true; message?: string } | { ok: false; error: string }> {
-  try {
-    await requireUser();
-    const parsed = personalSchema.safeParse({ id: str(fd, "id"), opening_line: str(fd, "opening_line"), why_now: str(fd, "why_now") });
-    if (!parsed.success) return { ok: false, error: "Each line is 400 characters or fewer." };
-    const supabase = await createClient();
-    const { error } = await supabase.rpc("approve_personal_fields", { p_campaign_contact_id: parsed.data.id, p_opening_line: parsed.data.opening_line, p_why_now: parsed.data.why_now });
-    if (error) return { ok: false, error: plain(error, "Could not approve. Try again.") };
-    revalidatePath("/outreach", "layout");
-    return { ok: true, message: "Approved." };
-  } catch (err) {
-    unstable_rethrow(err);
-    console.error("outreach: approve personal fields failed", err);
-    return { ok: false, error: "Could not approve. Try again." };
-  }
-}
-
-/** Clears an AI draft (or an approved pair) so it can be written again by hand or by AI. */
-export async function rejectPersonalFieldsAction(fd: FormData): Promise<{ ok: true; message?: string } | { ok: false; error: string }> {
-  try {
-    await requireUser();
-    const id = z.uuid().safeParse(str(fd, "id"));
-    if (!id.success) return { ok: false, error: "Unknown contact." };
-    const supabase = await createClient();
-    const { error } = await supabase.rpc("reject_personal_fields", { p_campaign_contact_id: id.data });
-    if (error) return { ok: false, error: plain(error, "Could not reject. Try again.") };
-    revalidatePath("/outreach", "layout");
-    return { ok: true, message: "Rejected." };
-  } catch (err) {
-    unstable_rethrow(err);
-    console.error("outreach: reject personal fields failed", err);
-    return { ok: false, error: "Could not reject. Try again." };
-  }
+/** Move a card on the Outreach board (S-local-125). Dead goes through Close. */
+export async function setBoardStageAction(fd: FormData): Promise<ActionResult> {
+  const p = stageSchema.safeParse({ accountId: str(fd, "accountId"), stage: str(fd, "stage"), reason: str(fd, "reason"), meetingOn: str(fd, "meetingOn") });
+  if (!p.success) return { ok: false, error: "Could not read the move. Reload the page and try again." };
+  return run(
+    "move the card",
+    [p.data.accountId],
+    (db) =>
+      db.rpc("outreach_set_stage", {
+        p_account_id: p.data.accountId,
+        p_stage: p.data.stage,
+        p_reason: p.data.reason ?? undefined,
+        p_meeting_on: p.data.meetingOn ?? undefined,
+        p_source: "ui",
+      }),
+    W.board.moved(W.board.stage[p.data.stage]),
+  );
 }

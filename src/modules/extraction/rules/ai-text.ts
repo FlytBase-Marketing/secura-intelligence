@@ -15,7 +15,7 @@ import { z } from "zod";
  * sentence in half). What is kept is a cache, never a fact.
  */
 
-export const AI_TEXT_STEPS = ["account_brief", "signal_summary", "contact_summary", "country_summary", "event_why_go", "event_synopsis", "personal_fields"] as const;
+export const AI_TEXT_STEPS = ["account_brief", "signal_summary", "contact_summary", "country_summary", "event_why_go", "event_synopsis"] as const;
 export type AiTextStep = (typeof AI_TEXT_STEPS)[number];
 
 /** One citable input item. `id` is the stored id (claim, country_fact, presence…); `ref` the short label the model sees. */
@@ -191,10 +191,6 @@ export const TEXT_FIELD_RULES = {
   event_why_go: { text: { maxSentences: 2, maxWords: 50 } },
   // S-local-91: the event page Synopsis (what the event is, editions known, partners and accounts attending, drone talks).
   event_synopsis: { text: { maxSentences: 3, maxWords: 75 } },
-  personal_fields: {
-    opening_line: { maxSentences: 1, maxWords: 30 },
-    why_now: { maxSentences: 1, maxWords: 35, recentMonths: 12 },
-  },
 } as const satisfies Record<AiTextStep, Record<string, FieldRules>>;
 
 export type TextFieldsOf<S extends AiTextStep> = keyof (typeof TEXT_FIELD_RULES)[S] & string;

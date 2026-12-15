@@ -394,6 +394,21 @@ export async function cleanupRun(runId: string = RUN_ID): Promise<void> {
   await deleteIn("mention", "id", mentions);
   await deleteIn("event_edition", "id", editions);
   await deleteIn("event_series", "id", series);
+  // S-local-121 outreach tracker rows of this run's accounts and people (children before the rows they point at).
+  for (const col of ["account_id", "via_account_id"]) await deleteIn("gmail_thread", col, accounts);
+  await deleteIn("gmail_thread", "person_id", persons);
+  const touches = uniq(
+    await selectIds("outreach_touch", "account_id", accounts),
+    await selectIds("outreach_touch", "via_account_id", accounts),
+    await selectIds("outreach_touch", "person_id", persons),
+  );
+  await deleteIn("outreach_next_step", "account_id", accounts);
+  await deleteIn("outreach_next_step", "done_touch_id", touches);
+  await deleteIn("outreach_touch", "id", touches);
+  await deleteIn("outreach_route", "from_account_id", accounts);
+  await deleteIn("outreach_route", "to_account_id", accounts);
+  await deleteIn("outreach_account", "account_id", accounts);
+  await deleteIn("outreach_contact", "person_id", persons);
   await deleteIn("account_alias", "account_id", accounts);
   await deleteIn("account_research", "account_id", accounts); // S-local-112
   await deleteIn("account_review_status", "account_id", accounts); // S-local-112

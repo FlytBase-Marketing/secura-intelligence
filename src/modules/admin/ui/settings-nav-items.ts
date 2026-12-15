@@ -33,6 +33,7 @@ export const SETTINGS_NAV = [
     items: [
       { href: "/settings/integrations", icon: "integrations" as SettingsIconName, label: S.integrations.title },
       { href: "/settings/api-keys", icon: "integrations" as SettingsIconName, label: S.apiKeys.title }, // S-local-111: MCP server keys
+      { href: "/settings/email", icon: "integrations" as SettingsIconName, label: "Email" }, // decision 32: each person's Gmail
     ],
   },
   {

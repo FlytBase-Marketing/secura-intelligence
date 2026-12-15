@@ -56,7 +56,7 @@ Asked "How many accounts in Belgium have a verified DJI dock?", the Researcher o
 - `get_markets` (`country`?): `getCountryMarket` (countries with a dock in full + totals; the rest as one line).
 - `get_signals` (`view` all | priority | money | bids | new_dock | competitor | waiver | check_needed, `type`, `country`, `accountId`, `review`, `sinceDays`): `getSignalsPage` (quick-view counts, ≤ 20 rows; `sinceDays` filters the window by date).
 - `get_contacts` (`country`, `status` incl. none, `accountId`, `hasEmail`): `listContacts`, paged in 1,000s.
-- `get_outreach` (`what`): `listCampaigns`, `listPlaybooks`, `listResources`. Never sends.
+- `get_outreach`: the outreach tracker report (`outreachReport` from `@/modules/outreach/server`, owner decision 32): every account in outreach with board column, status, next step, due date, plus Next step coverage and On-time rate. Never sends; email text is never included.
 - `get_jobs`: `getJobsBoard` (now exported from `@/modules/admin/server`) + `listAccountsWithPendingBatches`.
 - `get_history` (`accountId`): `getAccountHistory` (now exported from `@/modules/accounts/server`; approvers and admins) + `listAccountChanges`.
 - `search_accounts` passes `view: "all"`: without it `parseAccountListParams` opened on "With a dock" and a name search missed every account without a dock fact.

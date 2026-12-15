@@ -1,7 +1,7 @@
 "use client";
 
 import { ActionForm, Button, Checkbox, ChoiceList, Field, Input, Modal, Row, Select, Stack, TextArea } from "@/shared/kit";
-import { addFrameworkAction, buildReportAction, confirmMessagingCellAction, decideCountryFactAction, proposeCountryFactAction, setCountryPriorityAction, setMessagingCellAction } from "../server/actions";
+import { addFrameworkAction, buildReportAction, decideCountryFactAction, proposeCountryFactAction, setCountryPriorityAction } from "../server/actions";
 import { COUNTRY_PRIORITY_WORDS as PW } from "@/shared/ui/words";
 import { COUNTRY_FACT_SECTIONS, FACT_REJECT_REASONS, FACT_REJECT_WORDS, RULE_LEVELS, RULE_LEVEL_WORDS, SECTION_WORDS, type CountryFactSection } from "../rules/vocab";
 
@@ -230,67 +230,5 @@ export function BuildReportButton() {
         </ActionForm>
       )}
     </Modal>
-  );
-}
-
-/** Messaging matrix › Edit cells: choose the playbook for one cell (or none) and a note. */
-export function EditCellButton({
-  country,
-  segment,
-  title,
-  playbooks,
-  current,
-  note,
-}: {
-  country: string;
-  segment: string;
-  title: string;
-  playbooks: Array<{ value: string; label: string }>;
-  current: string | null;
-  note: string | null;
-}) {
-  return (
-    <Modal trigger="Edit" triggerVariant="text" title={title} description="Choose the playbook to lead with. Your choice is saved as set by hand.">
-      {(close) => (
-        <ActionForm action={setMessagingCellAction} onDone={close}>
-          {(pending) => (
-            <Stack gap={4}>
-              <input type="hidden" name="country" value={country} />
-              <input type="hidden" name="segment" value={segment} />
-              <Field label="Playbook">
-                <Select name="playbook" options={playbooks} placeholder="Not set yet" defaultValue={current ?? ""} />
-              </Field>
-              <Field label="Note">
-                <TextArea name="note" rows={3} defaultValue={note ?? ""} maxLength={1000} />
-              </Field>
-              <Row justify="end">
-                <Button onClick={close}>Cancel</Button>
-                <Button type="submit" variant="primary" disabled={pending}>
-                  Save
-                </Button>
-              </Row>
-            </Stack>
-          )}
-        </ActionForm>
-      )}
-    </Modal>
-  );
-}
-
-/** Messaging matrix: confirm the code's suggestion for one cell. */
-export function ConfirmCellButton({ country, segment, playbook }: { country: string; segment: string; playbook: string }) {
-  return (
-    <ActionForm action={confirmMessagingCellAction}>
-      {(pending) => (
-        <>
-          <input type="hidden" name="country" value={country} />
-          <input type="hidden" name="segment" value={segment} />
-          <input type="hidden" name="playbook" value={playbook} />
-          <Button type="submit" variant="text" disabled={pending}>
-            Confirm
-          </Button>
-        </>
-      )}
-    </ActionForm>
   );
 }

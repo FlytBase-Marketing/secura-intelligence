@@ -8,8 +8,8 @@
 | Market reports | S-local-40 (market_report part) | `market_report`, bucket `market-reports`, `record_market_report`, Reports tab |
 | Open dock tenders | V7-5 | `register_record` tender, lifecycle early/open, deadline not passed, dock words, not superseded |
 | Sources tab | V7-5 (S-local-40 source tree is V7-7) | `v_feed_health` filtered by country + pages behind the facts |
-| Messaging matrix | S-local-39 (`messaging_cell`, built in V7-5c) | built: code suggestion per cell (`rules/messaging-suggest.ts`, never AI), Edit cells + Confirm, audited RPCs; the outreach wizard marks the confirmed cell's playbook "Recommended for this audience" |
+| Messaging matrix | S-local-39 (`messaging_cell`) | **removed** 27 Nov 2026 (S-local-120, owner decision 32) |
 
-Screens: `V7_Markets`, `V7_MarketsReports`, `V7_Messaging`, `V7_CountryNO*`, `V7_CountryBE*`.
+Screens: `V7_Markets`, `V7_MarketsReports`, `V7_CountryNO*`, `V7_CountryBE*`.
 
 Known gaps: the AI Summary (`country_summary`, another phase) shows "Not written yet"; "Accounts that can call off" and "Missing data" on the Procurement board need framework → account links not yet modelled; "Research this country" opens `/researcher?ask=…` (the Researcher does not read `ask` yet).

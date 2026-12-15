@@ -33,16 +33,20 @@ export const V7_NAV: V7NavGroup[] = [
     label: "Enablement",
     items: [
       {
-        href: "/outreach/campaigns",
+        href: "/outreach",
         label: "Outreach",
         match: ["/outreach"],
         icon: "outreach",
         children: [
-          { href: "/outreach/campaigns", label: "Campaigns" },
-          { href: "/outreach/playbooks", label: "Playbooks" },
-          { href: "/outreach/resources", label: "Resources" },
+          { href: "/outreach", label: "Board" },
+          { href: "/outreach/tasks", label: "Tasks" },
+          { href: "/outreach/accounts", label: "Accounts" },
+          { href: "/outreach/activity", label: "Activity" },
+          { href: "/outreach/map", label: "Map" },
         ],
       },
+      // Social Calendar (S-local-124, owner 15 Dec 2026: sidebar word "Social").
+      { href: "/social", label: "Social", icon: "social" },
     ],
   },
 ];

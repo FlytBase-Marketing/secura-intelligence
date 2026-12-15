@@ -28,6 +28,8 @@ import { CompanyProfileCard } from "./company-profile-card";
 import { SspAccountsPanel } from "./ssp-panels";
 import { AccountPendingEventsCard } from "@/modules/events/server";
 import { AccountLeadQualificationCard } from "@/modules/leads/server";
+import { AccountOutreachHeaderAction, AccountOutreachTab } from "@/modules/outreach/server";
+import { OUTREACH_WORDS } from "@/shared/ui/words-outreach";
 import { Icon } from "@/shared/shell/icons";
 import {
   AiMark,
@@ -618,7 +620,7 @@ export async function accountsCsv(searchParams: SP): Promise<string> {
  * ==================================================================== */
 
 export type AccountTab =
-  "overview" | "contacts" | "activity" | "procurement" | "sources" | "history";
+  "overview" | "contacts" | "activity" | "outreach" | "procurement" | "sources" | "history";
 
 function dockShort(kind: string): string {
   switch (kind) {
@@ -886,12 +888,11 @@ export async function AccountRecordPanel({
               <WatchButton accountId={a.id} />
             </Suspense>
             <LinkButton href={`${base}/contacts`}>{W.findChampion}</LinkButton>
-            <LinkButton
-              href={`/outreach/campaigns/new/1?account=${a.id}`}
-              variant="primary"
-            >
-              {W.addToOutreach}
-            </LinkButton>
+            <SectionErrorBoundary label="outreach">
+              <Suspense fallback={null}>
+                <AccountOutreachHeaderAction accountId={a.id} />
+              </Suspense>
+            </SectionErrorBoundary>
           </>
         }
       />
@@ -1057,6 +1058,7 @@ export async function AccountRecordPanel({
         { label: W.tabs.overview, href: base },
         { label: W.tabs.contacts, href: `${base}/contacts` },
         { label: W.tabs.activity, href: `${base}/activity` },
+        { label: OUTREACH_WORDS.tab.label, href: `${base}/outreach` },
         { label: W.tabs.procurement, href: `${base}/procurement` },
         { label: W.tabs.sources, href: `${base}/sources` },
         { label: W.tabs.history, href: `${base}/history` },
@@ -1082,6 +1084,7 @@ export async function AccountRecordPanel({
     });
   else if (tab === "activity")
     body = await ActivityTab({ a, claims, searchParams });
+  else if (tab === "outreach") body = <AccountOutreachTab accountId={a.id} />;
   else if (tab === "procurement") body = await ProcurementTab({ a, claims });
   else if (tab === "sources") body = await SourcesTab({ a, pages: sources, lp: srcLp });
   else body = await HistoryTab({ a });
@@ -1430,17 +1433,7 @@ async function OverviewTab({ a, claims, contacts, vendors }: TabProps) {
                 <AiText text={brief.whyNow} />
               ) },
               { label: W.sections.whatToSay, value: (
-                <Stack gap={1}>
                 <AiText text={brief.whatToSay} />
-                {brief.playbook ? (
-                  <Small>
-                    {`${W.playbookLabel}: `}
-                    <Link href={`/outreach/playbooks/${brief.playbook.id}`}>
-                      {brief.playbook.name}
-                    </Link>
-                  </Small>
-                ) : null}
-              </Stack>
               ) },
               { label: W.sections.whereToMeet, value: (
                 top?.nextEvent ? (

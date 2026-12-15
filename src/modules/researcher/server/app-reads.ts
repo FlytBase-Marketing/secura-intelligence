@@ -1,4 +1,5 @@
 import "server-only";
+import { outreachReport } from "@/modules/outreach/server";
 import { z } from "zod";
 import { AGENCY_TYPES } from "@/modules/accounts";
 import { getAccountHistory, listAccounts, listAccountsWithPendingBatches, parseAccountListParams } from "@/modules/accounts/server";
@@ -9,7 +10,6 @@ import { DFR_STAGES } from "@/modules/claims";
 import { listLeads } from "@/modules/leads/server";
 import { RULE_LEVEL_WORDS } from "@/modules/markets";
 import { getCountryMarket, getDockAccounts, type CountryMarketRow } from "@/modules/markets/server";
-import { listCampaigns, listPlaybooks, listResources } from "@/modules/outreach/server";
 import { getSignalsPage, listAccountChanges, type SignalListItem } from "@/modules/recommendations/server";
 import { V8_JOBS_WORDS } from "@/shared/ui/words-v8-jobs";
 import { isCrmKey, isCrmName } from "../rules/no-crm";
@@ -297,28 +297,20 @@ export async function contactsList(input: ContactsInput): Promise<AppRead> {
 
 /* ---------------- get_outreach ---------------- */
 
-export async function outreachSummary(what: "all" | "campaigns" | "playbooks" | "resources"): Promise<AppRead> {
-  const [campaigns, playbooks, resources] = await Promise.all([
-    what === "all" || what === "campaigns" ? listCampaigns(0, 50) : null,
-    what === "all" || what === "playbooks" ? listPlaybooks() : null,
-    what === "all" || what === "resources" ? listResources() : null,
-  ]);
-  const data: Record<string, unknown> = { note: "Nothing is sent from the app: campaigns, playbooks and resources are screens and data only." };
-  const parts: string[] = [];
-  if (campaigns) {
-    parts.push(`${campaigns.total} campaigns (${campaigns.people} people in them)`);
-    data.campaigns = campaigns.rows.map((c) => ({ name: c.name, status: c.status, audienceAccounts: c.audienceAccounts, contacts: c.contacts, playbook: c.playbook?.name, href: `/outreach/campaigns/${c.id}` }));
-  }
-  if (playbooks) {
-    parts.push(`${playbooks.length} playbooks`);
-    data.playbooks = playbooks.map((p) => ({ name: p.name, status: p.status, fits: p.fits, fitsView: p.fitsViewName, version: p.version, steps: p.steps.length, campaigns: p.campaigns, href: `/outreach/playbooks/${p.id}` }));
-  }
-  if (resources) {
-    parts.push(`${resources.length} resources`);
-    data.resources = resources.map((r) => ({ name: r.name, kind: r.kind, campaignsGet: r.campaignsGet, latestFile: r.latest?.fileName, usedByPlaybooks: r.usedBy, href: "/outreach/resources" }));
-  }
-  data.count = (campaigns?.total ?? 0) + (playbooks?.length ?? 0) + (resources?.length ?? 0);
-  return { summary: `${parts.join(", ")}.`, data, links: [{ label: "Open Outreach", href: "/outreach" }] };
+/**
+ * The outreach tracker report (owner decision 32): every account in outreach with its board column, status, next step
+ * and due date, plus Next step coverage and On-time rate. Nothing is ever sent automatically from the app.
+ */
+export async function outreachSummary(): Promise<AppRead> {
+  const r = await outreachReport();
+  const cols = Object.entries(r.byBoardColumn).map(([k, n]) => `${n} ${k}`).join(", ");
+  return {
+    summary: r.total
+      ? `${r.total} accounts in outreach (${cols}). Next step coverage ${r.nextStepCoveragePct}%, on-time rate ${r.onTimeRatePct === null ? "not measured yet" : `${r.onTimeRatePct}%`} over ${r.onTimePeriodDays} days.`
+      : "No accounts in outreach yet.",
+    data: { ...r, count: r.total, note: "Nothing is sent automatically from the app; people log activity and send hand-typed email." },
+    links: [{ label: "Open the Outreach board", href: "/outreach" }],
+  };
 }
 
 /* ---------------- get_jobs ---------------- */

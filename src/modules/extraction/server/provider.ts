@@ -69,7 +69,7 @@ export function aiProviderConfig(): { config: AiProviderConfig } | { config: nul
     models.kundli = serverEnv.AI_MODEL_AGENT;
     models.relevance = serverEnv.AI_MODEL_AGENT;
     // V7-10 text fields (S-local-43): one pinned model for every text step.
-    for (const step of ["account_brief", "signal_summary", "contact_summary", "country_summary", "event_why_go", "event_synopsis", "personal_fields"] as const) models[step] = serverEnv.AI_MODEL_AGENT;
+    for (const step of ["account_brief", "signal_summary", "contact_summary", "country_summary", "event_why_go", "event_synopsis"] as const) models[step] = serverEnv.AI_MODEL_AGENT;
     models.chat = serverEnv.AI_MODEL_AGENT;
   }
   return {

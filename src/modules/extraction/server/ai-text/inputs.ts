@@ -1,6 +1,5 @@
 import "server-only";
 import { z } from "zod";
-import { segmentOfAgencyType } from "@/modules/markets";
 import { accountGaps, inputHash, inputLines, withRefs, type AiTextStep, type TextFact } from "../../rules/ai-text";
 import type { Db } from "../db";
 import { getEnglish } from "../text-translations";
@@ -82,25 +81,9 @@ export async function accountBriefInput(db: Db, accountId: string): Promise<Text
     topContactWithoutEmail: null,
   });
 
-  // Messaging matrix (S-local-39): a playbook confirmed for this country × segment.
-  const segment = segmentOfAgencyType(p.agency_type);
-  let playbook: { id: string; name: string } | null = null;
-  if (p.country_code) {
-    const cell = await db
-      .from("messaging_cell")
-      .select("playbook_id, confirmed_at, outreach_playbook:playbook_id(id, name)")
-      .eq("country", p.country_code.toUpperCase())
-      .eq("segment", segment)
-      .not("confirmed_at", "is", null)
-      .maybeSingle();
-    const pb = z.object({ outreach_playbook: z.object({ id: z.uuid(), name: z.string() }).nullable() }).nullable().catch(null).parse(cell.data);
-    playbook = pb?.outreach_playbook ?? null;
-  }
-
   const inputs = withRefs([
     ...factItems(facts),
     ...gaps.map((g, i) => ({ id: `gap:${i}:${g}`, text: g, knownDate: null, kind: "gap" as const })),
-    ...(playbook ? [{ id: playbook.id, text: `Playbook "${playbook.name}" (confirmed in the messaging matrix for ${country(p.country_code)}, ${segment}).`, knownDate: null, kind: "playbook" as const }] : []),
   ]);
   const context = [
     `Account: ${p.canonical_name ?? "Unnamed"} (${country(p.country_code)})`,
@@ -115,8 +98,9 @@ export async function accountBriefInput(db: Db, accountId: string): Promise<Text
     accountId,
     inputs,
     user: message(context, inputs),
-    hash: inputHash({ v: 1, facts: facts.map((f) => f.stamp), gaps, playbook: playbook?.id ?? null, stage: p.stage, dockStage: p.dock_stage, name: p.canonical_name }),
-    extra: { playbook },
+    // `playbook: null` keeps the hashes of briefs written before the messaging matrix was removed (decision 32).
+    hash: inputHash({ v: 1, facts: facts.map((f) => f.stamp), gaps, playbook: null, stage: p.stage, dockStage: p.dock_stage, name: p.canonical_name }),
+    extra: {},
   };
 }
 
@@ -460,55 +444,6 @@ export async function eventSynopsisInput(db: Db, editionId: string): Promise<Tex
       appearance: (appearance.data ?? []).map((a) => `${a.id}:${a.updated_at}`),
       accounts: ourAccounts.length,
     }),
-    extra: {},
-  };
-}
-
-/* ---------------- personal_fields ---------------- */
-
-export async function personalInput(db: Db, campaignContactId: string): Promise<TextInput | null> {
-  const { data: cc, error } = await db
-    .from("campaign_contact")
-    .select("id, person_id, account_id, campaign_id, removed_at, campaign:campaign_id(name, playbook_id)")
-    .eq("id", campaignContactId)
-    .maybeSingle();
-  if (error) throw new Error(`campaign contact: ${error.message}`);
-  if (!cc || cc.removed_at) return null;
-  const camp = z.object({ campaign: z.object({ name: z.string(), playbook_id: z.uuid().nullable() }).nullable() }).catch({ campaign: null }).parse(cc).campaign;
-  return personalInputFor(db, { key: campaignContactId, personId: cc.person_id, accountId: cc.account_id, campaignName: camp?.name ?? null, playbookId: camp?.playbook_id ?? null });
-}
-
-/** The personal-fields input for one person at one account (also used to build the eval gold set without a campaign). */
-export async function personalInputFor(
-  db: Db,
-  cc: { key: string; personId: string; accountId: string; campaignName: string | null; playbookId: string | null },
-): Promise<TextInput> {
-  const camp = { name: cc.campaignName, playbook_id: cc.playbookId };
-  const [person, own, acct, account] = await Promise.all([
-    db.from("person").select("full_name").eq("id", cc.personId).maybeSingle(),
-    personFacts(db, cc.personId, 8),
-    accountFacts(db, cc.accountId, 10),
-    db.from("account").select("canonical_name, country_code").eq("id", cc.accountId).maybeSingle(),
-  ]);
-  let talking: string | null = null;
-  if (camp.playbook_id) {
-    const pb = await db.from("outreach_playbook_version").select("talking_points").eq("playbook_id", camp.playbook_id).order("version", { ascending: false }).limit(1).maybeSingle();
-    talking = pb.data?.talking_points ?? null;
-  }
-  const facts = [...own, ...acct.filter((f) => !own.some((o) => o.id === f.id))].slice(0, 14);
-  const inputs = withRefs(factItems(facts));
-  const context = [
-    `Contact: ${person.data?.full_name ?? "—"} at ${account.data?.canonical_name ?? "—"} (${country(account.data?.country_code)})`,
-    `Campaign: ${camp.name ?? "—"}`,
-    talking ? `Playbook talking points (context only, not citable): ${talking.slice(0, 600)}` : "No playbook talking points.",
-  ];
-  return {
-    step: "personal_fields",
-    key: cc.key,
-    accountId: cc.accountId,
-    inputs,
-    user: message(context, inputs),
-    hash: inputHash({ v: 1, facts: facts.map((f) => f.stamp), talking }),
     extra: {},
   };
 }

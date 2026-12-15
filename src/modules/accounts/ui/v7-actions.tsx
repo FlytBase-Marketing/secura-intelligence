@@ -4,22 +4,22 @@ import { useRouter } from "next/navigation";
 import { useState, useTransition, type ReactNode } from "react";
 import { ActionForm, Button, Field, Input, Modal, Select, Selection, kitStyles as s, useToast } from "@/shared/kit";
 import { V7_ACCOUNT_WORDS as W } from "@/shared/ui/words";
-import { addAccountAction, addToCampaignAction, assignOwnerAction, generateKundliAction } from "../server/v7-actions";
+import { AddToOutreachButton } from "@/modules/outreach";
+import { addAccountAction, assignOwnerAction, generateKundliAction } from "../server/v7-actions";
 
 type Option = { value: string; label: string };
 
-/** Accounts table + bulk bar (board V7_Accounts): Assign owner, Add to campaign, Export CSV. */
+/** Accounts table + bulk bar (board V7_Accounts): Add to outreach (decision 32), Assign owner, Export CSV. */
 export function AccountsSelection({ children, owners }: { children: ReactNode; owners: Option[] }) {
   return <Selection bulk={(ids, clear) => <BulkActions ids={ids} clear={clear} owners={owners} />}>{children}</Selection>;
 }
 
 function BulkActions({ ids, clear, owners }: { ids: string[]; clear: () => void; owners: Option[] }) {
-  const router = useRouter();
-  const toast = useToast();
-  const [pending, start] = useTransition();
   const [owner, setOwner] = useState("");
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
   return (
     <>
+      <AddToOutreachButton accountIds={ids} today={today} />
       <Modal trigger={W.bulk.assignOwner} title={W.assignModal.title}>
         {(close) => (
           <ActionForm
@@ -48,18 +48,6 @@ function BulkActions({ ids, clear, owners }: { ids: string[]; clear: () => void;
           </ActionForm>
         )}
       </Modal>
-      <Button
-        disabled={pending}
-        onClick={() =>
-          start(async () => {
-            const r = await addToCampaignAction(ids);
-            if (r.ok) router.push(r.href);
-            else toast(r.error, "error");
-          })
-        }
-      >
-        {W.bulk.addToCampaign}
-      </Button>
       <a className={s.btn} href={`/accounts/export?ids=${ids.join(",")}`} download>
         {W.bulk.exportCsv}
       </a>

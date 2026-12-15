@@ -9,4 +9,8 @@ export const TEST_DATA_MARKERS = {
   countryCode: "ZZ",
   /** SQL LIKE pattern on account.canonical_name. */
   accountNameLike: "E2E %",
+  /** SQL LIKE patterns on feed.name: register feeds made by tests/db/p9c-tenders-bids.test.ts (`Test register <token>`,
+   *  `EU tenders (TED): test <token>`). Its cleanup is skipped when a run is interrupted, so they were left behind
+   *  (27 Nov 2026). Read by scripts/dev/remove-test-data.ts only. */
+  feedNameLikes: ["Test register %", "EU tenders (TED): test %"] as string[],
 } as const;
