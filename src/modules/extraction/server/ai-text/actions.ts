@@ -11,9 +11,7 @@ import { writeAiText, type WriteTextResult } from "./generate";
 
 /**
  * "Write now" for one AI text field (V7-10). Account, signal, contact,
- * country and event texts: approver or admin (`ai.write`). Personal fields
- * of campaign contacts: anyone who may build campaigns (`outreach.write`);
- * they stay "proposed" until a person approves them. Runs as the signed-in
+ * country and event texts: approver or admin (`ai.write`). Runs as the signed-in
  * person through the same RPCs as the job.
  */
 const input = z.object({ step: z.enum(AI_TEXT_STEPS), key: z.string().trim().min(2).max(200) });
@@ -37,7 +35,7 @@ export async function writeAiTextNowAction(raw: z.input<typeof input>): Promise<
     const parsed = input.safeParse(raw);
     if (!parsed.success) return { ok: false, error: "Unknown item." };
     const { step, key } = parsed.data;
-    if (step !== "personal_fields" && user.tokenRole !== "approver" && user.tokenRole !== "admin") {
+    if (user.tokenRole !== "approver" && user.tokenRole !== "admin") {
       return { ok: false, error: "Only an approver or admin can do this." };
     }
     if (step !== "country_summary" && step !== "signal_summary" && !z.uuid().safeParse(key).success) return { ok: false, error: "Unknown item." };

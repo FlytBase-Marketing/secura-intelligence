@@ -101,7 +101,8 @@ async function main() {
   const seedPer = { data: await paged<{ id: string }>(() => t("person").select("id").eq("country_code", M.countryCode), "test people") };
   const persons = uniq((seedPer.data ?? []).map((r: { id: string }) => r.id), await ids("mention", "id", mentions, "resolved_person_id"));
   const zzFeeds = { data: await paged<{ id: string }>(() => t("feed").select("id").eq("country", M.countryCode), "test feeds") };
-  const feeds = uniq((zzFeeds.data ?? []).map((r: { id: string }) => r.id), await ids("feed", "account_id", accounts));
+  const namedFeeds = (await Promise.all(M.feedNameLikes.map((p) => paged<{ id: string }>(() => t("feed").select("id").like("name", p), "test feed names")))).flat();
+  const feeds = uniq((zzFeeds.data ?? []).map((r: { id: string }) => r.id), namedFeeds.map((r) => r.id), await ids("feed", "account_id", accounts));
 
   // 1b. Internal sources (team notes, pasted text, files: `secura://…`, no test-run address) that DB tests save as
   // evidence on test accounts or people. One counts as a test item only when every fact it supports is about a test
@@ -213,14 +214,11 @@ async function main() {
   await del("source_item_translation", "ai_run_id", aiRuns);
   // V7 tables (10–11 Nov 2026) that point at test rows.
   for (const t of ["account_brief", "contact_summary", "country_summary", "event_why_go", "signal_summary"]) await del(t, "ai_run_id", aiRuns);
-  await unset("campaign_contact", "personal_ai_run_id", aiRuns);
   await unset("country_fact", "ai_run_id", aiRuns);
   await del("account_brief", "account_id", accounts);
   await del("contact_summary", "person_id", persons);
-  for (const t of ["account_change", "account_derived_snapshot", "account_watch", "campaign_contact", "event_meeting", "account_research", "account_review_status"]) await del(t, "account_id", accounts);
-  await del("campaign_contact", "person_id", persons);
+  for (const t of ["account_change", "account_derived_snapshot", "account_watch", "event_meeting", "account_research", "account_review_status"]) await del(t, "account_id", accounts);
   await del("event_meeting", "person_id", persons);
-  await unset("campaign", "audience_account_id", accounts);
   await unset("framework", "framework_holder_account_id", accounts);
   await del("country_fact", "source_item_id", items);
   await del("framework", "source_item_id", items);

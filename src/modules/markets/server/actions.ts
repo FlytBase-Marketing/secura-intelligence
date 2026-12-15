@@ -9,8 +9,7 @@ import { readSnapshot } from "@/modules/extraction/server";
 import { requireUser } from "@/shared/auth/session";
 import { createClient } from "@/shared/supabase/server";
 import { COUNTRY_PRIORITIES } from "../rules/country-priority";
-import { COUNTRY_FACT_SECTIONS, FACT_REJECT_REASONS, MARKET_SEGMENTS, RULE_LEVELS } from "../rules/vocab";
-import { getMessagingSuggestion } from "./messaging";
+import { COUNTRY_FACT_SECTIONS, FACT_REJECT_REASONS, RULE_LEVELS } from "../rules/vocab";
 
 // Server Actions for Markets and the country record (V7-5, S-local-31/40).
 // Each validates with Zod, checks the session and calls an audited RPC. Quotes
@@ -233,67 +232,5 @@ export async function buildReportAction(fd: FormData): Promise<ActionResult> {
   } catch (err) {
     unstable_rethrow(err);
     return { ok: false, error: "The report could not be requested. Try again." };
-  }
-}
-
-/* ---------------- Messaging matrix (V7-5c, S-local-39 messaging_cell) ---------------- */
-
-const cellInput = z.object({
-  country: cc,
-  segment: z.enum(MARKET_SEGMENTS),
-  playbook: z.preprocess(blankToNull, z.uuid().nullable()),
-  note: z.preprocess(blankToNull, z.string().trim().max(1000).nullable().optional()),
-});
-
-const revalidateMessaging = (country: string) => {
-  revalidatePath("/markets/messaging");
-  revalidatePath(`/countries/${country}`, "layout");
-};
-
-/** Edit cells: pick a playbook by hand (counts as confirmed by this person), or clear the cell. */
-export async function setMessagingCellAction(fd: FormData): Promise<ActionResult> {
-  try {
-    await requireUser();
-    const parsed = cellInput.safeParse(Object.fromEntries(fd));
-    if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? "Check the form." };
-    const v = parsed.data;
-    const supabase = await createClient();
-    const { error } = await supabase.rpc("set_messaging_cell", {
-      p_country: v.country,
-      // null clears the cell (SQL accepts null; the generated type has no null).
-      p_playbook_id: v.playbook as string,
-      p_segment: v.segment,
-      p_note: v.note ?? "",
-    });
-    if (error) return { ok: false, error: friendly(error.message) };
-    revalidateMessaging(v.country);
-    return { ok: true, message: v.playbook ? "Cell saved." : "Cell cleared." };
-  } catch (err) {
-    unstable_rethrow(err);
-    return { ok: false, error: "The cell could not be saved. Try again." };
-  }
-}
-
-const confirmInput = z.object({ country: cc, segment: z.enum(MARKET_SEGMENTS), playbook: z.uuid() });
-
-/** Confirm the code's suggestion. The suggestion is recomputed here, so only what the code suggests now can be confirmed. */
-export async function confirmMessagingCellAction(fd: FormData): Promise<ActionResult> {
-  try {
-    await requireUser();
-    const parsed = confirmInput.safeParse(Object.fromEntries(fd));
-    if (!parsed.success) return { ok: false, error: "Check the form." };
-    const v = parsed.data;
-    const supabase = await createClient();
-    const { data: country } = await supabase.from("country").select("iso2, name").eq("iso2", v.country).maybeSingle();
-    if (!country) return { ok: false, error: "That country was not found." };
-    const suggestion = await getMessagingSuggestion({ code: country.iso2, name: country.name }, v.segment);
-    if (!suggestion || suggestion.playbookId !== v.playbook) return { ok: false, error: "The suggestion has changed. Reload the page and check it again." };
-    const { error } = await supabase.rpc("confirm_messaging_cell", { p_country: v.country, p_segment: v.segment, p_playbook_id: v.playbook, p_reason: suggestion.reason });
-    if (error) return { ok: false, error: friendly(error.message) };
-    revalidateMessaging(v.country);
-    return { ok: true, message: "Suggestion confirmed." };
-  } catch (err) {
-    unstable_rethrow(err);
-    return { ok: false, error: "The suggestion could not be confirmed. Try again." };
   }
 }

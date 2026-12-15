@@ -30,11 +30,11 @@ async function main() {
   };
 
   if (step === "account_brief") {
-    const { data } = await db.from("v_dfr_account_profile").select("account_id, canonical_name").gt("claim_count", 2).not("canonical_name", "ilike", "Agency %").order("claim_count", { ascending: false }).limit(n + 5);
+    const { data } = await db.from("v_dfr_account_profile").select("account_id, canonical_name").gt("claim_count", 2).not("canonical_name", "ilike", "Agency %").order("claim_count", { ascending: false }).limit(n + 5).throwOnError();
     const rows = [...(data ?? [])];
     const nps = rows.findIndex((r) => r.canonical_name === "Norwegian Police Service");
     if (nps < 0) {
-      const { data: np } = await db.from("v_dfr_account_profile").select("account_id, canonical_name").eq("canonical_name", "Norwegian Police Service").limit(1);
+      const { data: np } = await db.from("v_dfr_account_profile").select("account_id, canonical_name").eq("canonical_name", "Norwegian Police Service").limit(1).throwOnError();
       rows.unshift(...(np ?? []));
     }
     for (const r of rows.slice(0, n)) push(r.canonical_name ?? "", await inputs.accountBriefInput(db, r.account_id ?? ""));
@@ -48,7 +48,8 @@ async function main() {
       .neq("account.country_code", "ZZ")
       .not("account.canonical_name", "ilike", "Agency %")
       .order("created_at", { ascending: false })
-      .limit(n * 4);
+      .limit(n * 4)
+      .throwOnError();
     for (const r of data ?? []) if (built.length < n) push(`claim:${r.id} (${r.claim_type})`, await inputs.signalInput(db, `claim:${r.id}`));
   } else if (step === "contact_summary") {
     // Real people only (DB tests create people in country ZZ).
@@ -59,27 +60,26 @@ async function main() {
       .neq("status", "archived")
       .or("country_code.is.null,country_code.neq.ZZ", { referencedTable: "person" })
       .order("created_at", { ascending: false })
-      .limit(200);
+      .limit(200)
+      .throwOnError();
     for (const pid of [...new Set((data ?? []).map((r) => r.subject_person_id ?? ""))]) if (built.length < n) push(pid, await inputs.contactInput(db, pid));
   } else if (step === "country_summary") {
     note = "Dev has no accepted country facts yet (10 Nov 2026): these cases use the proposed ones. The app reads accepted facts only.";
-    const { data } = await db.from("country_fact").select("country").limit(1000);
+    const { data } = await db.from("country_fact").select("country").limit(1000).throwOnError();
     for (const cc of [...new Set((data ?? []).map((r) => r.country))]) if (built.length < n) push(cc, await inputs.countryInput(db, cc, { includeProposed: true }));
   } else if (step === "event_synopsis") {
     // S-local-91: upcoming editions with a programme first (the event pages people open), then any edition with rows.
     const today = new Date().toISOString().slice(0, 10);
-    const { data: up } = await db.from("event_edition").select("id, edition_label").gte("end_date", today).order("start_date", { ascending: true }).limit(60);
-    const [p, a] = await Promise.all([db.from("event_presence").select("edition_id").limit(500), db.from("event_appearance").select("edition_id").limit(500)]);
+    const { data: up } = await db.from("event_edition").select("id, edition_label").gte("end_date", today).order("start_date", { ascending: true }).limit(60).throwOnError();
+    const [p, a] = await Promise.all([db.from("event_presence").select("edition_id").limit(500).throwOnError(), db.from("event_appearance").select("edition_id").limit(500).throwOnError()]);
     const withRows = new Set([...(p.data ?? []), ...(a.data ?? [])].map((r) => r.edition_id));
     const order = [...(up ?? []).map((r) => r.id).filter((id) => withRows.has(id)), ...(up ?? []).map((r) => r.id), ...withRows];
     for (const id of [...new Set(order)]) if (built.length < n) push(id, await inputs.eventSynopsisInput(db, id));
   } else if (step === "event_why_go") {
-    const [p, a] = await Promise.all([db.from("event_presence").select("edition_id").limit(500), db.from("event_appearance").select("edition_id").limit(500)]);
+    const [p, a] = await Promise.all([db.from("event_presence").select("edition_id").limit(500).throwOnError(), db.from("event_appearance").select("edition_id").limit(500).throwOnError()]);
     for (const id of [...new Set([...(p.data ?? []), ...(a.data ?? [])].map((r) => r.edition_id))]) if (built.length < n) push(id, await inputs.editionInput(db, id));
   } else {
-    note = "No campaign contacts on dev yet (10 Nov 2026): each case is a named contact at their account, as a campaign contact would be.";
-    const { data } = await db.from("champion").select("person_id, agency_account_id").not("contact_status", "is", null).limit(80);
-    for (const r of data ?? []) if (built.length < n) push(`${r.person_id} @ ${r.agency_account_id}`, await inputs.personalInputFor(db, { key: `${r.person_id}:${r.agency_account_id}`, personId: r.person_id, accountId: r.agency_account_id, campaignName: "Fire services went first", playbookId: null }));
+    throw new Error(`Unknown step: ${step}`);
   }
 
   const dir = path.join("src", "modules", "extraction", "evals", step);

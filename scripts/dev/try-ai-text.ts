@@ -30,7 +30,7 @@ async function main() {
   for (const key of keys) {
     const r = await writeAiText(db as never, step as never, key, { trigger: "ui", force: true });
     console.log(`\n== ${step} ${key}: ${JSON.stringify(r)}`);
-    const table = { account_brief: ["account_brief", "account_id"], signal_summary: ["signal_summary", "signal_key"], contact_summary: ["contact_summary", "person_id"], country_summary: ["country_summary", "country"], event_why_go: ["event_why_go", "edition_id"], event_synopsis: ["event_synopsis", "edition_id"], personal_fields: ["campaign_contact", "id"] }[step as "account_brief"];
+    const table = { account_brief: ["account_brief", "account_id"], signal_summary: ["signal_summary", "signal_key"], contact_summary: ["contact_summary", "person_id"], country_summary: ["country_summary", "country"], event_why_go: ["event_why_go", "edition_id"], event_synopsis: ["event_synopsis", "edition_id"] }[step as "account_brief"];
     const { data } = await db.from(table[0] as "account_brief").select("*").eq(table[1] as "account_id", key).maybeSingle();
     console.log(JSON.stringify(data, null, 1));
     if (r.status === "written") {

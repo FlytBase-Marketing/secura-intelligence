@@ -46,7 +46,6 @@ export {
   getEventWhyGo,
   getEventSynopses,
   type EventSynopsisText,
-  personalFieldsOn,
   type AccountBriefText,
   type CountrySummaryText,
 } from "./server/ai-text/read";

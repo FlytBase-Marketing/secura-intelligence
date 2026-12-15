@@ -9,7 +9,6 @@ import { DFR_STAGES } from "@/modules/claims";
 import { listLeads } from "@/modules/leads/server";
 import { RULE_LEVEL_WORDS } from "@/modules/markets";
 import { getCountryMarket, getDockAccounts, type CountryMarketRow } from "@/modules/markets/server";
-import { listCampaigns, listPlaybooks, listResources } from "@/modules/outreach/server";
 import { getSignalsPage, listAccountChanges, type SignalListItem } from "@/modules/recommendations/server";
 import { V8_JOBS_WORDS } from "@/shared/ui/words-v8-jobs";
 import { isCrmKey, isCrmName } from "../rules/no-crm";
@@ -297,28 +296,16 @@ export async function contactsList(input: ContactsInput): Promise<AppRead> {
 
 /* ---------------- get_outreach ---------------- */
 
-export async function outreachSummary(what: "all" | "campaigns" | "playbooks" | "resources"): Promise<AppRead> {
-  const [campaigns, playbooks, resources] = await Promise.all([
-    what === "all" || what === "campaigns" ? listCampaigns(0, 50) : null,
-    what === "all" || what === "playbooks" ? listPlaybooks() : null,
-    what === "all" || what === "resources" ? listResources() : null,
-  ]);
-  const data: Record<string, unknown> = { note: "Nothing is sent from the app: campaigns, playbooks and resources are screens and data only." };
-  const parts: string[] = [];
-  if (campaigns) {
-    parts.push(`${campaigns.total} campaigns (${campaigns.people} people in them)`);
-    data.campaigns = campaigns.rows.map((c) => ({ name: c.name, status: c.status, audienceAccounts: c.audienceAccounts, contacts: c.contacts, playbook: c.playbook?.name, href: `/outreach/campaigns/${c.id}` }));
-  }
-  if (playbooks) {
-    parts.push(`${playbooks.length} playbooks`);
-    data.playbooks = playbooks.map((p) => ({ name: p.name, status: p.status, fits: p.fits, fitsView: p.fitsViewName, version: p.version, steps: p.steps.length, campaigns: p.campaigns, href: `/outreach/playbooks/${p.id}` }));
-  }
-  if (resources) {
-    parts.push(`${resources.length} resources`);
-    data.resources = resources.map((r) => ({ name: r.name, kind: r.kind, campaignsGet: r.campaignsGet, latestFile: r.latest?.fileName, usedByPlaybooks: r.usedBy, href: "/outreach/resources" }));
-  }
-  data.count = (campaigns?.total ?? 0) + (playbooks?.length ?? 0) + (resources?.length ?? 0);
-  return { summary: `${parts.join(", ")}.`, data, links: [{ label: "Open Outreach", href: "/outreach" }] };
+/**
+ * Owner decision 32 (27 Nov 2026): campaigns, playbooks and resources were removed. The outreach
+ * tracker report replaces this read in O1 step 6; until then it says so.
+ */
+export async function outreachSummary(): Promise<AppRead> {
+  return {
+    summary: "Outreach is being rebuilt: campaigns, playbooks and resources were removed on 27 Nov 2026. The outreach tracker (tracked accounts, touches, next steps) is not in the app yet.",
+    data: { count: 0, note: "Nothing is sent automatically from the app." },
+    links: [],
+  };
 }
 
 /* ---------------- get_jobs ---------------- */

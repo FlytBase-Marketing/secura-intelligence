@@ -312,9 +312,9 @@ export function researcherTools(opts: ResearcherToolsOptions): ToolSet {
       execute: run("get_contacts", false, async (input) => fromRead(await contactsList(input))),
     }),
     get_outreach: tool({
-      description: "Outreach: campaigns (status, audience accounts, contacts), playbooks (status, steps, campaigns using them) and resources. Read-only; nothing is ever sent from the app.",
-      inputSchema: z.object({ what: z.enum(["all", "campaigns", "playbooks", "resources"]).default("all") }),
-      execute: run("get_outreach", false, async ({ what }) => fromRead(await outreachSummary(what))),
+      description: "Outreach: who we contacted, when, and what is next. Read-only; nothing is ever sent automatically from the app.",
+      inputSchema: z.object({ what: z.string().max(40).optional() }),
+      execute: run("get_outreach", false, async () => fromRead(await outreachSummary())),
     }),
     get_jobs: tool({
       description:

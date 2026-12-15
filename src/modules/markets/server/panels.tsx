@@ -12,7 +12,6 @@ import {
   Disclosure,
   EvidenceLine,
   H3,
-  HelpTip,
   KeyFields,
   LinkButton,
   Muted,
@@ -45,10 +44,9 @@ import { Icon } from "@/shared/shell/icons";
 import { COUNTRY_PRIORITY_WORDS as PW } from "@/shared/ui/words";
 import { getCountrySummaryText, WriteNowButton } from "@/modules/extraction/server";
 import { createClient } from "@/shared/supabase/server";
-import { MARKET_SEGMENTS, NO_RULE_FOUND, PRIORITY_WORDS, RULE_LEVEL_WORDS, SECTION_WORDS, SEGMENT_WORDS, type CountryFactSection } from "../rules/vocab";
+import { NO_RULE_FOUND, PRIORITY_WORDS, RULE_LEVEL_WORDS, SECTION_WORDS, type CountryFactSection } from "../rules/vocab";
 import { NotFoundYet, FactRows, SourceLine, checkedLine, researchHref } from "../ui/fact-rows";
-import { AddFactButton, AddFrameworkButton, BuildReportButton, ConfirmCellButton, DecideButtons, EditCellButton, SetPriorityButton } from "../ui/forms";
-import { cellKey, getMessagingMatrix, type MessagingCellView } from "./messaging";
+import { AddFactButton, AddFrameworkButton, BuildReportButton, DecideButtons, SetPriorityButton } from "../ui/forms";
 import m from "../ui/markets.module.css";
 import {
   getAgencyTypeCounts,
@@ -73,7 +71,6 @@ type SearchParams = Record<string, string | string[] | undefined>;
 
 const MARKET_TABS = [
   { label: "Countries", href: "/markets" },
-  { label: "Messaging matrix", href: "/markets/messaging" },
   { label: "Reports", href: "/markets/reports" },
 ];
 
@@ -257,114 +254,6 @@ export async function marketsCsv(view: string): Promise<string> {
 }
 
 /* =====================================================================
- * /markets/messaging (V7-5c, S-local-39 messaging_cell; board V7_Messaging)
- * ===================================================================== */
-
-const cellBy = (cell: MessagingCellView | undefined) => {
-  const c = cell?.confirmed;
-  if (!c) return null;
-  const who = c.byName ? ` by ${c.byName}` : "";
-  return c.byHand ? `Set by hand${who} on ${formatDay(c.at)}` : `Confirmed${who} on ${formatDay(c.at)}`;
-};
-
-function MessagingCell({ cell, editing, countryName }: { cell: MessagingCellView | undefined; editing: { playbooks: Array<{ value: string; label: string }> } | null; countryName: string }) {
-  if (!cell) return <Small>Not set yet</Small>;
-  const edit = editing ? (
-    <EditCellButton
-      country={cell.country}
-      segment={cell.segment}
-      title={`${countryName}: ${SEGMENT_WORDS[cell.segment]}`}
-      playbooks={editing.playbooks}
-      current={cell.confirmed?.playbook.id ?? null}
-      note={cell.confirmed?.note ?? null}
-    />
-  ) : null;
-  if (cell.confirmed) {
-    return (
-      <Stack gap={1}>
-        <TextLink href={`/outreach/playbooks/${cell.confirmed.playbook.id}`}>{cell.confirmed.playbook.name}</TextLink>
-        <Small>{cellBy(cell)}</Small>
-        {cell.confirmed.note ? <Small>{cell.confirmed.note}</Small> : null}
-        {edit}
-      </Stack>
-    );
-  }
-  if (cell.suggestion) {
-    return (
-      <Stack gap={1}>
-        <TextLink href={`/outreach/playbooks/${cell.suggestion.playbookId}`}>{cell.suggestion.playbookName}</TextLink>
-        {editing ? (
-          <Small>{cell.suggestion.reason}</Small>
-        ) : (
-          <Row gap={1}>
-            <Small>Suggested</Small>
-            <HelpTip text={cell.suggestion.reason} />
-          </Row>
-        )}
-        {editing ? (
-          <Row gap={2}>
-            <ConfirmCellButton country={cell.country} segment={cell.segment} playbook={cell.suggestion.playbookId} />
-            {edit}
-          </Row>
-        ) : null}
-      </Stack>
-    );
-  }
-  return (
-    <Stack gap={1}>
-      <Small>{cell.dockAccounts === 0 ? "No evidence yet" : "Not set yet"}</Small>
-      {edit}
-    </Stack>
-  );
-}
-
-export async function MarketsMessagingPanel({ searchParams }: { searchParams: Promise<SearchParams> }) {
-  const sp = await searchParams;
-  const editOn = (Array.isArray(sp.edit) ? sp.edit[0] : sp.edit) === "1";
-  const [market, scope] = await Promise.all([getCountryMarket(), getScopeCountry()]);
-  const all = inEurope(market);
-  const rows = (scope ? all.filter((r) => r.code === scope) : all).filter((r) => r.bucket !== "no_dock");
-  const matrix = await getMessagingMatrix(rows.map((r) => ({ code: r.code, name: r.name })));
-  const editing = editOn ? { playbooks: matrix.playbooks.map((p) => ({ value: p.id, label: p.status === "ready" ? p.name : `${p.name} (Draft)` })) } : null;
-  const columns: Column<CountryMarketRow>[] = [
-    { key: "country", header: "Country", frozen: true, cell: (r) => <TextLink href={`/countries/${r.code}`}><b>{r.name}</b></TextLink> },
-    ...MARKET_SEGMENTS.map((seg) => ({
-      key: seg,
-      header: SEGMENT_WORDS[seg],
-      cell: (r: CountryMarketRow) => <MessagingCell cell={matrix.cells.get(cellKey(r.code, seg))} editing={editing} countryName={r.name} />,
-    })),
-  ];
-  return (
-    <>
-      <PageHeader
-        title="Markets"
-        description="Which message to lead with, per country and agency type. Open a cell to see the fact behind it."
-        actions={editOn ? <LinkButton href="/markets/messaging">Done</LinkButton> : <LinkButton href="/markets/messaging?edit=1">Edit cells</LinkButton>}
-      />
-      <Tabs items={MARKET_TABS} active="/markets/messaging" label="Markets" />
-      {matrix.playbooks.length === 0 ? (
-        <Banner title="No playbooks yet.">
-          Marketing writes the playbook first; then pick it here. <TextLink href="/outreach/playbooks/new">New playbook</TextLink>
-        </Banner>
-      ) : null}
-      <DataTable
-        caption="Messaging matrix"
-        columns={columns}
-        rows={rows}
-        rowKey={(r) => r.code}
-        howToRead={[
-          { term: "Country", text: "Countries with at least one account with a dock; opens the country's record." },
-          ...MARKET_SEGMENTS.map((seg) => ({
-            term: SEGMENT_WORDS[seg],
-            text: "The playbook to lead with for this agency type in this country. Code suggests the playbook whose Fits view covers the country or agency type when at least one such account has a dock fact; marketing confirms it or sets another, shown as Set by hand. No evidence yet: no account of this type there has a dock fact. Not set yet: no playbook fits.",
-          })),
-        ]}
-      />
-    </>
-  );
-}
-
-/* =====================================================================
  * /markets/reports
  * ===================================================================== */
 
@@ -526,27 +415,6 @@ function FactSection({
   );
 }
 
-async function MessagingLine({ row }: { row: CountryMarketRow }) {
-  const m = await getMessagingMatrix([{ code: row.code, name: row.name }]);
-  const part = (seg: "police" | "fire") => {
-    const c = m.cells.get(cellKey(row.code, seg));
-    const pb = c?.confirmed?.playbook ?? (c?.suggestion ? { id: c.suggestion.playbookId, name: c.suggestion.playbookName } : null);
-    return (
-      <span key={seg}>
-        {SEGMENT_WORDS[seg]}: {pb ? <TextLink href={`/outreach/playbooks/${pb.id}`}>{pb.name}</TextLink> : c && c.dockAccounts === 0 ? "No evidence yet" : "Not set yet"}
-        {pb && !c?.confirmed ? " (Suggested)" : ""}
-      </span>
-    );
-  };
-  return (
-    <Section title="Messaging" id="messaging" action={<TextLink href="/markets/messaging">Messaging matrix</TextLink>}>
-      <Small>
-        {part("police")} · {part("fire")}
-      </Small>
-    </Section>
-  );
-}
-
 /** V7-10: the AI country Summary / Procurement summary, written from accepted country facts only (null → "Not written yet"). */
 async function CountryAiSummary({ row, facts, canDecide, field }: { row: CountryMarketRow; facts: CountryFactRow[]; canDecide: boolean; field: "summary" | "procurement" }) {
   const text = await getCountrySummaryText(row.code);
@@ -600,7 +468,6 @@ async function OverviewTab({ row, facts, canDecide }: { row: CountryMarketRow; f
       <Section title="Rules on Chinese drones" id="sec-chinese_drones" action={<AddFactButton country={row.code} section="chinese_drones" />}>
         {china.length === 0 ? <NotFoundYet countryName={row.name} topic="rules on Chinese drones for police and fire" /> : <FactRows facts={china} canDecide={canDecide} country={row.code} />}
       </Section>
-      <MessagingLine row={row} />
     </>
   );
 }
@@ -862,7 +729,6 @@ async function MarketTab({ row }: { row: CountryMarketRow }) {
           ]}
         />
       </Section>
-      <MessagingLine row={row} />
     </>
   );
 }

@@ -14,8 +14,7 @@ import { writeAiText } from "./generate";
  * switches per step (all → step), the monthly budget, and at most
  * `ai_budget.pagesPerJob` model calls per run. Order: Priority signals, then
  * other signals, Account Briefs (Tier 1 first), contacts, editions,
- * countries, then campaign contacts' personal fields (never an approved
- * one). These are texts, not proposals: they never add to the review queue,
+ * countries. These are texts, not proposals: they never add to the review queue,
  * so the queue limit does not apply. No transaction is held during a call.
  */
 export const AI_TEXT_JOB = "ai_text";
@@ -64,15 +63,10 @@ async function candidates(db: Db, step: AiTextStep): Promise<string[]> {
       if (error) throw new Error(`country facts: ${error.message}`);
       return [...new Set((data ?? []).map((r) => r.country.toUpperCase()))];
     }
-    case "personal_fields": {
-      const { data, error } = await db.from("campaign_contact").select("id, personal_status, campaign:campaign_id(status)").is("removed_at", null).or("personal_status.is.null,personal_status.eq.proposed").limit(SCAN);
-      if (error) throw new Error(`campaign contacts: ${error.message}`);
-      return (data ?? []).filter((r) => ["draft", "ready"].includes((r.campaign as { status?: string } | null)?.status ?? "")).map((r) => r.id);
-    }
   }
 }
 
-const ORDER: AiTextStep[] = ["signal_summary", "account_brief", "contact_summary", "event_why_go", "event_synopsis", "country_summary", "personal_fields"];
+const ORDER: AiTextStep[] = ["signal_summary", "account_brief", "contact_summary", "event_why_go", "event_synopsis", "country_summary"];
 
 export async function runAiTextJob(opts: { trigger: "job" | "ui"; maxCalls?: number }): Promise<AiTextJobResult> {
   const provider = aiProviderConfig();

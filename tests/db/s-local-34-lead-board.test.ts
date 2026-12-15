@@ -6,10 +6,9 @@ import { addEvidence, addItem, anonClient, cleanupRun, created, expectData, loos
  * S-local-34 (V7-4): v_lead_board puts each account in one Leads board column,
  * in parity with leads/rules/board-column.ts. Seeded on the test country ZZ:
  * candidate, one step away, two parts missing (off the board), MQL (Ready to
- * contact), MQL with a Ready campaign contact (In outreach), disqualified (Not
+ * contact), MQL with a logged outbound touch (In outreach, S-local-121), disqualified (Not
  * now) and an open FlytForce deal (Handed to sales). Cleaned up after.
  */
-const mine = { campaigns: new Set<string>() };
 
 describe.skipIf(!runDbTests)("S-local-34 Leads board", { timeout: 180_000 }, () => {
   let member: Db;
@@ -21,10 +20,6 @@ describe.skipIf(!runDbTests)("S-local-34 Leads board", { timeout: 180_000 }, () 
   }, 30_000);
 
   afterAll(async () => {
-    if (mine.campaigns.size) {
-      await svc.from("campaign_contact").delete().in("campaign_id", [...mine.campaigns]);
-      await svc.from("campaign").delete().in("id", [...mine.campaigns]);
-    }
     if (created.accounts.size) {
       const { data } = await loose(svc).from("lead").select("id").in("account_id", [...created.accounts]);
       const ids = ((data ?? []) as { id: string }[]).map((l) => l.id);
@@ -84,12 +79,11 @@ describe.skipIf(!runDbTests)("S-local-34 Leads board", { timeout: 180_000 }, () 
     expectData(await approver.rpc("qualify_lead", { p_account_id: mql.a, p_champion_id: mql.championId, p_dock_claim_id: mql.d }), "qualify mql");
     const outreach = await full();
     expectData(await approver.rpc("qualify_lead", { p_account_id: outreach.a, p_champion_id: outreach.championId, p_dock_claim_id: outreach.d }), "qualify outreach");
-    const camp = expectData(await svc.from("campaign").insert({ name: `ZZ board ${token()}`, status: "ready" }).select("id").single(), "campaign");
-    mine.campaigns.add(camp.id);
-    expect((await svc.from("campaign_contact").insert({ campaign_id: camp.id, person_id: outreach.personId, account_id: outreach.a }).select("id").single()).error).toBeNull();
-    const draftCamp = expectData(await svc.from("campaign").insert({ name: `ZZ draft ${token()}`, status: "draft" }).select("id").single(), "draft campaign");
-    mine.campaigns.add(draftCamp.id);
-    expect((await svc.from("campaign_contact").insert({ campaign_id: draftCamp.id, person_id: mql.personId, account_id: mql.a }).select("id").single()).error).toBeNull();
+    // In outreach = a logged outbound touch (S-local-121). A voided one, or an inbound one, does not count.
+    expectData(await member.rpc("outreach_save_touch", { p_id: null as unknown as string, p_fields: { account_id: outreach.a, person_id: outreach.personId, touched_on: "2026-12-01", channel: "email" }, p_source: "ui" }), "touch");
+    const voided = expectData(await member.rpc("outreach_save_touch", { p_id: null as unknown as string, p_fields: { account_id: mql.a, touched_on: "2026-12-01", channel: "call" }, p_source: "ui" }), "voided touch");
+    expect((await member.rpc("outreach_void_touch", { p_id: voided, p_reason: "test", p_source: "ui" })).error).toBeNull();
+    expectData(await member.rpc("outreach_save_touch", { p_id: null as unknown as string, p_fields: { account_id: mql.a, touched_on: "2026-12-02", channel: "email", direction: "in", outcome: "replied" }, p_source: "ui" }), "inbound touch");
     const notNow = await full();
     const lead = expectData(await approver.rpc("qualify_lead", { p_account_id: notNow.a, p_champion_id: notNow.championId, p_dock_claim_id: notNow.d }), "qualify notNow");
     expect((await approver.rpc("disqualify_lead", { p_lead_id: lead, p_reason: "wrong_unit", p_note: "test" })).error).toBeNull();

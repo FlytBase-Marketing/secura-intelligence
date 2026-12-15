@@ -1,27 +1,18 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { anonClient, cleanupRun, expectData, loose, newAccount, newPerson, runDbTests, serviceClient, signInAs, token, type Db } from "./helpers";
+import { anonClient, cleanupRun, loose, newAccount, newPerson, runDbTests, serviceClient, signInAs, type Db } from "./helpers";
 
 /**
  * S-local-43 (V7-10 AI text fields): the cache tables are read-only to the
  * app and invisible to anon; only the service role or an approver/admin
- * (`ai.write`) writes AI text; the personal fields of a campaign contact are
- * proposed by AI, approved (or rewritten) by a person, never overwritten by
- * AI once approved, and a contact is Ready only after approval.
+ * (`ai.write`) writes AI text. (The personal fields of campaign contacts were
+ * removed with the campaigns, S-local-120.)
  */
 
-const mine = { accounts: new Set<string>(), persons: new Set<string>(), campaigns: new Set<string>() };
+const mine = { accounts: new Set<string>(), persons: new Set<string>() };
 
 async function cleanup() {
   if (!runDbTests) return;
   const svc = loose(serviceClient());
-  if (mine.campaigns.size) {
-    const { data } = await svc.from("campaign_contact").select("id").in("campaign_id", [...mine.campaigns]);
-    const ccIds = (data ?? []).map((r: { id: string }) => r.id);
-    if (ccIds.length) await svc.from("audit_log").delete().in("entity_id", ccIds);
-    await svc.from("audit_log").delete().in("entity_id", [...mine.campaigns]);
-    await svc.from("campaign_contact").delete().in("campaign_id", [...mine.campaigns]);
-    await svc.from("campaign").delete().in("id", [...mine.campaigns]);
-  }
   if (mine.accounts.size) {
     await svc.from("account_brief").delete().in("account_id", [...mine.accounts]);
     await svc.from("audit_log").delete().eq("entity_table", "account_brief").in("entity_id", [...mine.accounts]);
@@ -73,40 +64,5 @@ describe.skipIf(!runDbTests)("S-local-43 AI text fields", { timeout: 90_000 }, (
     mine.persons.add(person);
     expect((await approver.rpc("save_ai_text", { p_kind: "contact_summary", p_key: person, p_fields: { text: null }, p_cited: [], p_input_hash: "e", p_ai_run_id: null as unknown as string })).error).toBeNull();
     expect((await member.from("contact_summary").select("text").eq("person_id", person).single()).data?.text).toBeNull();
-  });
-
-  it("personal fields: AI proposes, a person approves; Ready only after approval; AI never overwrites an approved pair", async () => {
-    const account = await newAccount(approver, { country: "US" });
-    const person = await newPerson(approver, `Chief ${token()}`);
-    mine.accounts.add(account);
-    mine.persons.add(person);
-    const svc = loose(serviceClient());
-    expect((await svc.from("person_email").insert({ person_id: person, email: `zz-${token()}@example.invalid`, status: "valid", verified_at: new Date().toISOString() })).error).toBeNull();
-    const campaign = expectData(await member.rpc("create_campaign", { p_name: `ZZ campaign ${token()}`, p_audience_view_id: null as unknown as string, p_audience_account_id: account }), "create_campaign");
-    mine.campaigns.add(campaign);
-    expect((await member.rpc("set_campaign_contacts", { p_campaign_id: campaign, p_contacts: [{ person_id: person, account_id: account }] })).error).toBeNull();
-    const cc = (await member.from("v_campaign_contact").select("id, sending_state, personal_status").eq("campaign_id", campaign).single()).data;
-    expect(cc?.sending_state).toBe("needs_approval");
-    const ccId = cc?.id ?? "";
-
-    expect(expectData(await serviceClient().rpc("save_personal_fields", { p_campaign_contact_id: ccId, p_opening_line: "Your service runs two docks.", p_why_now: "", p_cited: [], p_input_hash: "p1", p_ai_run_id: null as unknown as string }), "save_personal_fields")).toBe(true);
-    let row = (await member.from("v_campaign_contact").select("opening_line, why_now, personal_status, personal_origin, sending_state").eq("id", ccId).single()).data;
-    expect(row).toMatchObject({ opening_line: "Your service runs two docks.", why_now: null, personal_status: "proposed", personal_origin: "ai", sending_state: "needs_approval" });
-
-    // Approving unchanged keeps the AI origin; the contact becomes Ready.
-    expect((await member.rpc("approve_personal_fields", { p_campaign_contact_id: ccId, p_opening_line: "Your service runs two docks.", p_why_now: "" })).error).toBeNull();
-    row = (await member.from("v_campaign_contact").select("opening_line, why_now, personal_status, personal_origin, sending_state").eq("id", ccId).single()).data;
-    expect(row).toMatchObject({ personal_status: "approved", personal_origin: "ai", sending_state: "ready" });
-
-    // A person always wins: the AI cannot replace an approved pair.
-    expect(expectData(await serviceClient().rpc("save_personal_fields", { p_campaign_contact_id: ccId, p_opening_line: "Other", p_why_now: "Other", p_cited: [], p_input_hash: "p2", p_ai_run_id: null as unknown as string }), "save_personal_fields")).toBe(false);
-
-    // Editing makes it the person's own words.
-    expect((await member.rpc("approve_personal_fields", { p_campaign_contact_id: ccId, p_opening_line: "Your two docks at Kiel.", p_why_now: "" })).error).toBeNull();
-    expect((await member.from("v_campaign_contact").select("personal_origin, opening_line").eq("id", ccId).single()).data).toEqual({ personal_origin: "manual", opening_line: "Your two docks at Kiel." });
-
-    expect((await member.rpc("reject_personal_fields", { p_campaign_contact_id: ccId })).error).toBeNull();
-    expect((await member.from("v_campaign_contact").select("personal_status, opening_line, sending_state").eq("id", ccId).single()).data).toEqual({ personal_status: null, opening_line: null, sending_state: "needs_approval" });
-    expect((await anonClient().rpc("approve_personal_fields", { p_campaign_contact_id: ccId, p_opening_line: "x", p_why_now: "" })).error).not.toBeNull();
   });
 });

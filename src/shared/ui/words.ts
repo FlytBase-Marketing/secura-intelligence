@@ -947,7 +947,7 @@ export const AI_FEATURE_WORDS = {
   country_summary: { label: "Country summary", hint: "The country Summary and Procurement summary, from accepted country facts." },
   event_why_go: { label: "Event summary", hint: "Why an edition is worth attending, from who presented or exhibited." },
   event_synopsis: { label: "Event synopsis", hint: "The event page Synopsis: what the event is, partners and accounts attending, and any drone talks, from saved records." },
-  personal_fields: { label: "Opening line and Trigger event", hint: "Drafts per campaign contact; a person approves before the contact is Ready." },
+  personal_fields: { label: "Opening line and Trigger event", hint: "No longer used: campaigns were removed on 27 Nov 2026." },
   vision: { label: "Image and video analysis", hint: "Reads the photos and video frames on saved pages and describes any dock, drone or control screen it sees." },
 } as const;
 
