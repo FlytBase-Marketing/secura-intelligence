@@ -25,7 +25,7 @@ import { readOrTimeout, TIMED_OUT } from "@/shared/db-errors";
 import { AddedAutomaticallyCard } from "./auto-accept-panels";
 import { AccountScoreCard } from "./score-card";
 import { CompanyProfileCard } from "./company-profile-card";
-import { SspAccountsPanel } from "./ssp-panels";
+import { ExportCsvLink, SspAccountsPanel } from "./ssp-panels";
 import { AccountPendingEventsCard } from "@/modules/events/server";
 import { AccountLeadQualificationCard } from "@/modules/leads/server";
 import { AccountOutreachHeaderAction, AccountOutreachTab } from "@/modules/outreach/server";
@@ -99,7 +99,7 @@ import {
 import { AGENCY_TYPES } from "../rules/agency-type";
 import { docksText, dockSummary, type DockSummary } from "@/modules/claims";
 import { formatAgo } from "./format";
-import { FRESHNESS_WORDS, newestDate } from "../rules/freshness";
+import { newestDate } from "../rules/freshness";
 import { historyFieldWord } from "../rules/history-words";
 import { AGENCY_TYPE_LABELS, relationshipLabel } from "../ui/labels";
 import { KundliMarkdown, splitKundli } from "../ui/kundli-markdown";
@@ -447,6 +447,7 @@ export async function AccountsListV7Panel({
               basePath="/accounts"
               views={views}
             />
+            <ExportCsvLink searchParams={searchParams} />
             <AddAccountButton
               countries={countryOptions}
               defaultCountry={scope}
@@ -547,72 +548,6 @@ export async function AccountsListV7Panel({
       </AccountsSelection>
     </>
   );
-}
-
-/** CSV for Export (route `/accounts/export`): the selected ids, or the list's own filters. */
-export async function accountsCsv(searchParams: SP): Promise<string> {
-  const scope = await getScopeCountry();
-  const raw: SP = { ...searchParams, pageSize: "100" };
-  if (scope) raw.country = scope;
-  const params = parseAccountListParams(raw);
-  const rows: AccountListRow[] = [];
-  for (let page = 1; page <= 20; page++) {
-    const res = await listAccounts({ ...params, page });
-    rows.push(...res.rows);
-    if (
-      res.page !== page ||
-      rows.length >= res.total ||
-      res.rows.length < params.pageSize
-    )
-      break;
-  }
-  const extras = await accountRowExtras(rows);
-  const esc = (v: string | number | null | undefined) => {
-    const s = v === null || v === undefined ? "" : String(v);
-    return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-  };
-  const head = [
-    "Account",
-    "Agency type",
-    "Country",
-    "Dock stage",
-    "Drone stage",
-    "Evidence",
-    "Tier",
-    "Score",
-    "Freshness",
-    "Newest fact",
-    "Top contact",
-    "Email",
-    "Kundli",
-    "Next step",
-    "Owner",
-  ];
-  const lines = rows.map((r) => {
-    const x = extras.get(r.id);
-    return [
-      r.name,
-      typeWord(r.agencyType),
-      r.countryName,
-      stageWord(r.dockStage),
-      stageWord(r.stage),
-      x?.evidence
-        ? `${x.evidence.value === "verified" ? "Verified" : x.evidence.value === "likely" ? "Likely" : x.evidence.value === "single_weak_source" ? "Single weak source" : "Sources disagree"}${x.evidence.setByHand ? " (Set by hand)" : ""}`
-        : "",
-      r.tier ? `Tier ${r.tier}` : W.notScored,
-      r.score,
-      x?.freshness ? FRESHNESS_WORDS[x.freshness] : "",
-      x?.newestFact,
-      x?.topContact?.name ?? W.nobodyNamed,
-      x?.topContact ? emailWord(x.topContact.emailState) : "",
-      x?.kundliVersion ? `Version ${x.kundliVersion}` : "",
-      x?.next?.label ?? "",
-      r.ownerName ?? "",
-    ]
-      .map(esc)
-      .join(",");
-  });
-  return [head.join(","), ...lines].join("\n") + "\n";
 }
 
 /* ====================================================================

@@ -56,7 +56,8 @@ export { AgencyReviewSkeleton } from "./ui/review/skeleton";
 export { PageFindingsCard, PageFindingsPanel } from "./ui/review/page-findings-card";
 export { getPageFindings, type PageFindings, type PageFactRow } from "./server/page-findings";
 // V7-2 (owner decision 18): Accounts list, Account record tabs, the Kundli document, CSV export.
-export { AccountsListV7Panel, AccountRecordPanel, KundliDocumentPanel, accountsCsv, type AccountTab } from "./server/v7-panels";
+export { AccountsListV7Panel, AccountRecordPanel, KundliDocumentPanel, type AccountTab } from "./server/v7-panels";
+export { accountsCsv } from "./server/export-csv";
 export { accountViewCounts, dockAccountIds } from "./server/queries";
 export { getKundliStatus, type KundliStatus } from "./server/v7-queries";
 export { getApproachableContacts, getDockSummaries } from "./server/v7-queries";

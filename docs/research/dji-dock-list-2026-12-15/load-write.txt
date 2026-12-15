@@ -1,0 +1,70 @@
+Team note saved: 873a6841-e579-432a-aa2f-5dcae8a48f6e
+- Dubai Police → Dubai Police: DJI Dock 4 WRITTEN
+- Yeongdeok County Government → Yeongdeok County Government: DJI Dock 3 WRITTEN
+- Norwegian Police (Politiet) → Norwegian Police Service: DJI Dock 3 WRITTEN
+- Turkish National Police (Emniyet Genel Müdürlüğü) → General Directorate of Security (Turkish National Police): DJI Dock 3 WRITTEN
+- British Transport Police → British Transport Police: DJI Dock 3 WRITTEN
+- Mandela Bay Development Agency → Mandela Bay Development Agency: DJI Dock WRITTEN
+- Sant Josep de sa Talaia Town Council → Sant Josep de sa Talaia Town Council: DJI Dock 3 WRITTEN
+- Busan Metropolitan City → Busan Metropolitan City: DJI Dock WRITTEN
+- Gustavo A. Madero Borough (Alcaldía Gustavo A. Madero) → Gustavo A. Madero Borough: DJI Dock 3 WRITTEN
+- Tonosho Town → Tonosho Town: DJI Dock 3 WRITTEN
+- Santa Eulària des Riu Town Council → Santa Eulària des Riu Town Council: DJI Dock 3 WRITTEN
+- Uwajima City → Uwajima City: DJI Dock 2 WRITTEN
+- Uwajima City → Uwajima City: DJI Dock 3 WRITTEN
+- Municipality of San Miguel (Municipalidad de San Miguel) → Municipality of San Miguel: DJI Dock 3 WRITTEN
+- Kristiansand Fire and Rescue (KBR) → Kristiansandsregionen brann og redning IKS: DJI Dock 3 WRITTEN
+- Celaya Public Security Department → Celaya Public Security Department: DJI Dock 3 WRITTEN
+- Wavre Local Police (Police locale de Wavre) → Police zone Wavre (5271): DJI Dock 3 WRITTEN
+- Hamilton Police Service → Hamilton Police Service: DJI Dock 3 WRITTEN
+- NSW Police Force → NSW Police Force: DJI Dock 3 WRITTEN
+- Uljin County → Uljin County: DJI Dock WRITTEN
+- Ichinomiya Town → Ichinomiya Town: DJI Dock WRITTEN
+- Cambridgeshire Constabulary → Cambridgeshire Constabulary: DJI Dock WRITTEN
+- Mirabel Police Department → Mirabel Police Department: DJI Dock 3 WRITTEN
+- Balneário Camboriú Municipal Guard → Balneário Camboriú Municipal Guard: DJI Dock 3 WRITTEN
+- WA Police Force → WA Police Force: DJI Dock 3 WRITTEN
+- Tatra Volunteer Rescue Service (TOPR) → Tatra Volunteer Mountain Rescue: DJI Dock 4 WRITTEN
+- Croatian Mountain Rescue Service (HGSS) → Croatian Mountain Rescue Service: DJI Dock WRITTEN
+- Lipowa Municipality (Gmina Lipowa) → Lipowa Municipality: DJI Dock 3 WRITTEN
+- Calabria Region (Regione Calabria) → Calabria Region: DJI Dock 2 WRITTEN
+- Spanish National Police (Policía Nacional) → National Police: DJI Dock 3 WRITTEN
+- São Bernardo do Campo Municipal Civil Guard → São Bernardo do Campo Municipal Civil Guard: DJI Dock 3 WRITTEN
+- San Miguel de Allende Municipal Police → San Miguel de Allende Municipal Police: DJI Dock 2 WRITTEN
+- Sandton Central Management District → Sandton Central Management District: DJI Dock WRITTEN
+- Wiikwemkoong Unceded Territory → Wiikwemkoong Unceded Territory: DJI Dock WRITTEN
+- Westkust Police Zone (Politiezone Westkust) → Police zone Westkust (5461): DJI Dock 3 WRITTEN
+- Tenerife Fire and Rescue Consortium → Tenerife Island Fire and Rescue Consortium: DJI Dock 3 WRITTEN
+- Central Netherlands Emergency Control Room (Meldkamer Midden-Nederland) → Central Netherlands Emergency Control Room: DJI Dock 3 WRITTEN
+- Durham Regional Police Service → Durham Regional Police Service: DJI Dock 3 WRITTEN
+- Delta Police Department → Delta Police Department: DJI Dock 2 WRITTEN
+- Canton of Valais (Kanton Wallis) → Canton of Valais: DJI Dock 3 WRITTEN
+- Americana Municipal Guard (GAMA) → Americana Municipal Guard (GAMA): DJI Dock 2 WRITTEN
+- Municipality of Tulancingo de Bravo → Municipality of Tulancingo de Bravo: DJI Dock 3 WRITTEN
+- Municipality of Lo Barnechea → Lo Barnechea Seguridad: DJI Dock 2 WRITTEN
+- NSW National Parks and Wildlife Service (NPWS) → NSW National Parks and Wildlife Service (NPWS): DJI Dock WRITTEN
+- Yangju City Hall → Yangju City Hall: DJI Dock 2 WRITTEN
+- Icelandic Civil Protection → Department of Civil Protection and Emergency Management: DJI Dock WRITTEN
+- Swiss Cantonal Police (canton undisclosed): no account (import skipped), skipped
+- Municipality of Breda (Gemeente Breda) → Municipality of Breda: DJI Dock 2 WRITTEN
+- City of Cape Town → City of Cape Town: DJI Dock 3 WRITTEN
+- Kraków City State Fire Service Headquarters → Komenda Miejska Państwowej Straży Pożarnej w Krakowie: DJI Dock 3 WRITTEN
+- NSW Government → NSW Government: DJI Dock 2 WRITTEN
+- Rio Grande do Sul Military Police (Brigada Militar) → Rio Grande do Sul Military Police: DJI Dock 3 WRITTEN
+- Neuquén Provincial Police → Neuquén Provincial Police: DJI Dock 3 WRITTEN
+- Polish State Fire Service Headquarters → State Fire Service Headquarters: DJI Dock 3 WRITTEN
+- Government of the Canary Islands (Gobierno de Canarias) → Autonomous Community of the Canary Islands: DJI Dock 3 WRITTEN
+- Sapiranga City Hall (Município de Sapiranga) → Sapiranga City Hall: DJI Dock 2 WRITTEN
+- Municipality of Colina (Municipalidad de Colina) → Municipality of Colina: DJI Dock 2 WRITTEN
+- Brazilian Air Force (Força Aérea Brasileira) → Brazilian Air Force: DJI Dock 3 WRITTEN
+- Atsuma Town → Atsuma Town: DJI Dock 3 WRITTEN
+- Komatsu Fire HQ → Komatsu Fire HQ: DJI Dock 3 WRITTEN
+- North East Iceland Police (Lögreglan á Norðurlandi eystra) → Police Commissioner for Northeast Iceland: DJI Dock 3 WRITTEN
+- Spanish Civil Guard (Guardia Civil) → Civil Guard: DJI Dock 3 WRITTEN
+- Shima City (志摩市) → Shima City: DJI Dock WRITTEN
+- Kameoka City → Kameoka City: DJI Dock 3 WRITTEN
+- Chapecó Municipal Guard (Guarda Municipal de Chapecó) → Chapecó Municipal Guard: DJI Dock WRITTEN
+- Royal Netherlands Sea Rescue Institution (KNRM) → Royal Netherlands Sea Rescue Institution (KNRM): DJI Dock WRITTEN
+- RAK Police → RAK Police: DJI Dock WRITTEN
+
+WRITE: written 66 · no account 1 · failed 0

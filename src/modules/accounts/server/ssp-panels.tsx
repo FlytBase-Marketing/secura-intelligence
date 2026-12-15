@@ -18,10 +18,12 @@ import {
   Tag,
   formatDay,
   listParams,
+  kitStyles,
   type Column,
   type SubRow,
 } from "@/shared/kit";
-import { COMPANY_PROFILE_WORDS as CW, CONFIDENCE_WORDS, SSP_ACCOUNT_WORDS as W } from "@/shared/ui/words";
+import { COMPANY_PROFILE_WORDS as CW, CONFIDENCE_WORDS, SSP_ACCOUNT_WORDS as W, V7_ACCOUNT_WORDS } from "@/shared/ui/words";
+import { exportHref } from "../rules/csv-export";
 import { contactStatusWord, isContactStatus } from "@/modules/champions";
 import { buildTree, countNodes, descendants, filterTree, type TreeNode } from "../rules/ssp-tree";
 import { reachTierOf } from "../rules/ssp-reach";
@@ -42,6 +44,37 @@ import { getAccountClaims } from "./queries";
 type SP = Record<string, string | string[] | undefined>;
 type Node = TreeNode<SspRow>;
 const PAGE_SIZE = 50;
+
+/**
+ * Accounts › Export CSV in the page header: every account the page's filters, quick view and tab select, all pages
+ * (owner, 15 Dec 2026). A plain download link: the route answers with a file, not a page.
+ */
+export function ExportCsvLink({ searchParams }: { searchParams: SP }) {
+  return (
+    <a className={kitStyles.btn} href={exportHref(searchParams)} download>
+      {V7_ACCOUNT_WORDS.bulk.exportCsv}
+    </a>
+  );
+}
+
+/**
+ * The SSP table's rows as the filters leave them: groups with their child accounts, filtered by search, country,
+ * status and evidence. One definition for the table and Export CSV.
+ */
+export function sspTree(rows: SspRow[], get: (name: string) => string): { tree: Node[]; filtered: boolean } {
+  const q = get("q").trim().toLowerCase();
+  const country = get("country");
+  const status = get("status");
+  const evidence = get("evidence");
+  const match = (r: SspRow) =>
+    (!q || [r.name, r.domain, r.website, ...r.partners].filter(Boolean).join(" ").toLowerCase().includes(q)) &&
+    (!country || r.countryCode === country) &&
+    (!status || (status === "none" ? !r.status : r.status === status)) &&
+    (!evidence || r.evidence === evidence);
+  const filtered = Boolean(q || country || status || evidence);
+  return { tree: filtered ? filterTree(buildTree(rows), match) : buildTree(rows), filtered };
+}
+
 
 const money = (amount: number, currency: string) => {
   try {
@@ -79,17 +112,7 @@ export async function SspAccountsPanel({ searchParams }: { searchParams: SP }) {
   const lp = listParams("/accounts", searchParams, PAGE_SIZE);
   const rows = await listSspRows();
 
-  const q = lp.get("q").trim().toLowerCase();
-  const country = lp.get("country");
-  const status = lp.get("status");
-  const evidence = lp.get("evidence");
-  const match = (r: SspRow) =>
-    (!q || [r.name, r.domain, r.website, ...r.partners].filter(Boolean).join(" ").toLowerCase().includes(q)) &&
-    (!country || r.countryCode === country) &&
-    (!status || (status === "none" ? !r.status : r.status === status)) &&
-    (!evidence || r.evidence === evidence);
-  const filtered = Boolean(q || country || status || evidence);
-  const tree = filtered ? filterTree(buildTree(rows), match) : buildTree(rows);
+  const { tree, filtered } = sspTree(rows, lp.get);
   const reachOf = (r: SspRow) => reachTierOf(r, rows);
   const order = tree.flatMap((n) => [n.row, ...descendants(n).map((d) => d.row)]);
   const top = tree.slice(lp.offset, lp.offset + lp.pageSize);
@@ -176,7 +199,7 @@ export async function SspAccountsPanel({ searchParams }: { searchParams: SP }) {
 
   return (
     <>
-      <PageHeader title="Accounts" description={W.description(rows.length, groups)} />
+      <PageHeader title="Accounts" description={W.description(rows.length, groups)} actions={<ExportCsvLink searchParams={searchParams} />} />
       <SegmentTabs lp={lp} segment="ssp" />
       <FilterBar
         keep={["seg"]}
