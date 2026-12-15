@@ -4,7 +4,7 @@ import Link from "next/link";
 import { createContext, useContext, useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { useAssistantPanel } from "@/shared/ui/assistant-panel";
-import { V7_FOOTER, V7_NAV, isActive, sectionFor, type V7NavItem } from "./nav-v7";
+import { V7_FOOTER, V7_NAV, isActive, isEventPage, sectionFor, type V7NavItem } from "./nav-v7";
 import { setScopeCountry } from "./scope-actions";
 import { Chevron, Icon } from "./icons";
 import { CountBadge, LinkPending, kitStyles, useReportPending } from "@/shared/kit";
@@ -32,6 +32,14 @@ export function SidebarFrame({ children }: { children: ReactNode }) {
       {children}
     </aside>
   );
+}
+
+/**
+ * Owner, 10 Dec 2026: event pages show no top bar on wide screens (the page has its own breadcrumb). This marks the
+ * bar; `.topbar:has(.bareMark)` hides it there. Phones keep it, because it holds the Menu button.
+ */
+export function TopbarBareMark() {
+  return isEventPage(usePathname() ?? "") ? <span className={s.bareMark} hidden /> : null;
 }
 
 export function MenuButton() {

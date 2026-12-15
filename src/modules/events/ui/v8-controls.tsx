@@ -6,6 +6,7 @@ import { EVENTS_V8_WORDS as W } from "@/shared/ui/words-v8-events";
 import { EVENT_SEGMENTS, type EventSegment, type ParticipationDecision } from "../rules/vocab";
 import { setAttendingAction, setEditionDetailsAction, setSeriesSegmentsAction } from "../server/v8-actions";
 import st from "./events-v8.module.css";
+import st9 from "./events-v9.module.css";
 
 /** Attending: Not set / Yes / Maybe / No on a card or the edition header (S-local-60). */
 export function AttendingSelect({ editionId, decision, disabled }: { editionId: string; decision: ParticipationDecision; disabled?: boolean }) {
@@ -61,7 +62,10 @@ export function EditDetailsButton({
   editionId,
   seriesId,
   current,
+  icon,
 }: {
+  /** A square pen button (the event page, owner 10 Dec 2026) instead of the text button. */
+  icon?: boolean;
   editionId: string;
   seriesId: string;
   current: {
@@ -89,7 +93,25 @@ export function EditDetailsButton({
   };
 }) {
   return (
-    <Modal trigger={W.editDetails} triggerVariant="text" title={W.editDetails}>
+    <Modal
+      trigger={
+        icon ? (
+          <>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 20h4L19 9l-4-4L4 16v4z" />
+              <path d="M13.5 6.5l4 4" />
+            </svg>
+            <span className={st9.visuallyHidden}>{W.editDetails}</span>
+          </>
+        ) : (
+          W.editDetails
+        )
+      }
+      triggerVariant={icon ? "secondary" : "text"}
+      triggerTitle={icon ? W.editDetails : undefined}
+      triggerClassName={icon ? st9.iconBtn : undefined}
+      title={W.editDetails}
+    >
       {(close) => (
         <ActionForm action={setEditionDetailsAction} onDone={close}>
           {(pending) => (

@@ -4,7 +4,7 @@ import { Fragment, useEffect, useRef, useState, useTransition, type ReactNode } 
 import { Button, useToast } from "@/shared/kit";
 import { EVENTS_V9_WORDS as W } from "@/shared/ui/words-v8-events";
 import { ATTENDANCE_LEVELS, ATTENDANCE_VALUES, type AttendanceLevel, type AttendanceValue } from "../rules/attendance";
-import { setEventAttendanceAction, setEventNotesAction, setSeriesClosedAction } from "../server/v9-actions";
+import { setBoothRatesAction, setEventAttendanceAction, setEventNotesAction, setSeriesClosedAction } from "../server/v9-actions";
 import { useRouter } from "next/navigation";
 import st from "./events-v9.module.css";
 
@@ -31,7 +31,7 @@ function useAttendance(editionId: string, initial: AttendanceValue) {
 /** Attendance select (All events rows, event page header): Not set, Going, Not going, L1, L2, L3. */
 export function AttendanceSelect({ editionId, value: initial, label, large }: { editionId: string; value: AttendanceValue; label: string; large?: boolean }) {
   const { value, pending, save } = useAttendance(editionId, initial);
-  return (
+  const select = (
     <select
       className={`${st.attSelect}${large ? ` ${st.large}` : ""}`}
       aria-label={label}
@@ -46,6 +46,16 @@ export function AttendanceSelect({ editionId, value: initial, label, large }: { 
         </option>
       ))}
     </select>
+  );
+  if (!large) return select;
+  // The event page (owner, 10 Dec 2026): as wide as its words, with a drawn chevron that stays inside the box.
+  return (
+    <span className={st.attWrap}>
+      {select}
+      <svg className={st.attChev} width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
+        <path d="M2.5 4.5 6 8l3.5-3.5" />
+      </svg>
+    </span>
   );
 }
 
@@ -272,5 +282,105 @@ export function ReopenCompaniesButton({ seriesId }: { seriesId: string }) {
     >
       {W.closed.reopen}
     </button>
+  );
+}
+
+/**
+ * S-local-123 (owner, 15 Dec 2026): booth rates edited in place on the event page. The value (or "Add booth rates")
+ * is a button; clicking it opens a text box. Enter or Save keeps it, Esc or Cancel leaves it; empty clears it.
+ */
+export function BoothRatesEdit({ editionId, initial, meta, canEdit }: { editionId: string; initial: string; meta: string | null; canEdit: boolean }) {
+  const [value, setValue] = useState(initial);
+  const [draft, setDraft] = useState(initial);
+  const [editing, setEditing] = useState(false);
+  const [pending, start] = useTransition();
+  const toast = useToast();
+  const router = useRouter();
+  const input = useRef<HTMLInputElement>(null);
+  const button = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (editing) input.current?.focus();
+  }, [editing]);
+  const close = () => {
+    setEditing(false);
+    requestAnimationFrame(() => button.current?.focus());
+  };
+  const save = () => {
+    const next = draft.trim();
+    if (next === value) return close();
+    start(async () => {
+      const r = await setBoothRatesAction({ editionId, boothRates: next });
+      if (!r.ok) return toast(r.error, "error");
+      setValue(next);
+      close();
+      toast(r.message ?? W.page.booth.saved);
+      router.refresh();
+    });
+  };
+  if (!canEdit) return value ? <span>{value}</span> : <span className={st.faint}>{W.page.notFound}</span>;
+  if (editing)
+    return (
+      <div className={st.boothEdit}>
+        <input
+          ref={input}
+          className={st.boothInput}
+          type="text"
+          aria-label={W.page.booth.label}
+          placeholder={W.page.booth.placeholder}
+          maxLength={500}
+          value={draft}
+          disabled={pending}
+          onChange={(e) => setDraft(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              save();
+            } else if (e.key === "Escape") {
+              e.preventDefault();
+              setDraft(value);
+              close();
+            }
+          }}
+        />
+        <div className={st.boothActions}>
+          <Button variant="primary" disabled={pending} onClick={save}>
+            {W.page.booth.save}
+          </Button>
+          <Button
+            variant="secondary"
+            disabled={pending}
+            onClick={() => {
+              setDraft(value);
+              close();
+            }}
+          >
+            {W.page.booth.cancel}
+          </Button>
+          <span className={st.small}>{W.page.booth.hint}</span>
+        </div>
+      </div>
+    );
+  return (
+    <>
+      <button
+        ref={button}
+        type="button"
+        className={st.boothValue}
+        data-empty={value ? undefined : "yes"}
+        title={W.page.booth.edit}
+        onClick={() => {
+          setDraft(value);
+          setEditing(true);
+        }}
+      >
+        <span>{value || W.page.booth.add}</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M4 20h4L19 9l-4-4L4 16v4z" />
+          <path d="M13.5 6.5l4 4" />
+        </svg>
+        <span className={st.visuallyHidden}>{`, ${W.page.booth.edit}`}</span>
+      </button>
+      {value && meta ? <span className={st.small}>{meta}</span> : null}
+    </>
   );
 }

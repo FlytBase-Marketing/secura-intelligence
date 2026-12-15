@@ -1340,7 +1340,7 @@ export const V7_EVENT_WORDS = {
   seriesLink: (name: string) => `Series: ${name}`,
   goNoGoLine: { undecided: "Go/No-Go not decided", go: "Go", maybe: "Maybe", no_go: "No-Go" },
   decide: "Decide Go/No-Go",
-  tabs: { overview: "Overview", programme: "Programme", exhibitors: "Exhibitors", attendees: "Attendees", meetings: "Meetings", outcome: "Outcome" },
+  tabs: { overview: "Overview", accounts: "Accounts", exhibitors: "Exhibitors", notes: "Notes", programme: "Programme", attendees: "Attendees", meetings: "Meetings", outcome: "Outcome" },
   kfWithDock: "With a dock",
   kfContactsExpected: "Contacts attending",
   programmeNotPublished: "Programme not published",

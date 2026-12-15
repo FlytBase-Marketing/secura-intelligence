@@ -18,6 +18,7 @@ import {
   MobileNavProvider,
   ScopeMenu,
   SectionCrumb,
+  TopbarBareMark,
   SidebarFooterNav,
   SidebarFooterNavStatic,
   SidebarFrame,
@@ -62,6 +63,9 @@ export function V7Shell({ children, assistant }: { children: ReactNode; assistan
               <ContentColumn>
                 <NavPendingBar />
                 <header className={s.topbar}>
+                  <Suspense fallback={null}>
+                    <TopbarBareMark />
+                  </Suspense>
                   <MenuButton />
                   <Suspense fallback={<span className={s.crumb} />}>
                     <SectionCrumb />

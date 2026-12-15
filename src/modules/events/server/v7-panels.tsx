@@ -179,11 +179,25 @@ export async function SeriesRecordPanel({ params }: { params: Promise<{ id: stri
  * /events/[editionId] and its tabs
  * ===================================================================== */
 
-export type EditionTab = "overview" | "programme" | "exhibitors" | "attendees" | "meetings" | "outcome";
-const TAB_PATH: Record<EditionTab, string> = { overview: "", programme: "/programme", exhibitors: "/exhibitors", attendees: "/attendees", meetings: "/meetings", outcome: "/outcome" };
+export type EditionTab = "overview" | "accounts" | "exhibitors" | "notes" | "programme" | "attendees" | "meetings" | "outcome";
+const TAB_PATH: Record<EditionTab, string> = {
+  overview: "",
+  accounts: "/accounts",
+  exhibitors: "/exhibitors",
+  notes: "/notes",
+  programme: "/programme",
+  attendees: "/attendees",
+  meetings: "/meetings",
+  outcome: "/outcome",
+};
 /** Owner, 19 Nov 2026: Programme, Meetings and Outcome are switched off on the event page for now; their links open Overview. */
 const HIDDEN_TABS = new Set<EditionTab>(["programme", "meetings", "outcome"]);
-const SHOWN_TABS = (Object.keys(TAB_PATH) as EditionTab[]).filter((t) => !HIDDEN_TABS.has(t));
+/**
+ * Owner, 10 Dec 2026: the tab bar is Overview, Accounts (accounts attending), Exhibitors, Notes. Attendees left the bar;
+ * its page still answers for the links that open it with a quick view (Champions, Leads, Customers).
+ */
+const SHOWN_TABS: EditionTab[] = ["overview", "accounts", "exhibitors", "notes"];
+
 
 export async function EditionRecordPanel({ params, tab, searchParams }: { params: Promise<{ id: string }>; tab: EditionTab; searchParams?: Promise<SearchParams> }) {
   const { id } = await params;
@@ -213,7 +227,7 @@ export async function EditionRecordPanel({ params, tab, searchParams }: { params
     />
   );
   // S-local-91: the Overview tab is the event page from board V15_EventPage.
-  if (tab === "overview") return <EditionPageV9 header={header} tabs={editionTabs} />;
+  if (tab === "overview" || tab === "accounts" || tab === "notes") return <EditionPageV9 header={header} tabs={editionTabs} view={tab} />;
   const partners = await getEditionPartners(edition.id);
 
   const body =

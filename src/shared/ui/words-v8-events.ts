@@ -303,8 +303,31 @@ export const EVENTS_V9_WORDS = {
       field: { website: "Website", organiser: "Organiser", venue: "Venue", cfs_url: "Call for speakers page", cfs_deadline: "Call for speakers closes" },
     },
     originalName: "Name as the organiser writes it",
-    back: "Events",
-    seriesLink: (name: string, n: number) => `${name} series, ${n} ${n === 1 ? "edition" : "editions"} in the app`,
+    back: "Industry Events",
+    /** Owner, 10 Dec 2026: breadcrumb Industry Events / <series> series / <edition>, and "View event series" under the title. */
+    crumbSeries: (name: string) => `${name} series`,
+    crumbLabel: "Breadcrumb",
+    seriesLink: "View event series",
+    /** The details card (owner, 10 Dec 2026, canvas option B): when and where on the left, the facts on the right. */
+    venue: "Venue",
+    days: (n: number) => (n === 1 ? "1 day" : `${n} days`),
+    opensNewTab: "Opens in a new tab",
+    openThePage: "Open the page",
+    priorityKey: "Priority partner",
+    /** S-local-123 (owner, 15 Dec 2026): booth rates, typed by the team and edited in place. */
+    booth: {
+      label: "Booth rates",
+      add: "Add booth rates",
+      edit: "Edit booth rates",
+      placeholder: "e.g. €450 per m² (space only), €520 with shell",
+      hint: "Enter to save · Esc to cancel",
+      save: "Save",
+      cancel: "Cancel",
+      saved: "Booth rates saved.",
+      cleared: "Booth rates cleared.",
+      by: (who: string | null, day: string) => (who ? `Added by ${who} · ${day}` : `Added ${day}`),
+      tooLong: "Keep booth rates under 500 characters.",
+    },
     openWebsite: "Open website",
     details: { date: "Date", website: "Website", organiser: "Organiser", slots: "Speaker slots", partners: "Partners attending", cadence: "Cadence" },
     // S-local-108: cadence with its proof; the default value is shown as not proven.

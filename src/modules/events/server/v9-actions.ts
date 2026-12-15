@@ -99,6 +99,24 @@ export async function setSeriesClosedAction(input: z.input<typeof closedSchema>)
  * list instead of sitting under Not going. The whole series goes (its next edition stays out too); `removed: false`
  * is Undo. Kept and audited in the database.
  */
+/** S-local-123 (owner, 15 Dec 2026): an edition's booth rates, typed on the event page; empty clears them. */
+const boothSchema = z.object({ editionId: z.uuid(), boothRates: z.string().trim().max(500, W.page.booth.tooLong) });
+
+export async function setBoothRatesAction(input: z.input<typeof boothSchema>): Promise<ActionResult> {
+  try {
+    await requireUser();
+    const parsed = boothSchema.safeParse(input);
+    if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? "Could not read the booth rates." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("set_edition_booth_rates", { p_edition_id: parsed.data.editionId, p_booth_rates: parsed.data.boothRates });
+    if (error) return { ok: false, error: plainEventsError(error, "Could not save the booth rates. Try again.") };
+    revalidatePath(`/events/${parsed.data.editionId}`, "layout");
+    return { ok: true, message: parsed.data.boothRates ? W.page.booth.saved : W.page.booth.cleared };
+  } catch (err) {
+    return failed(err, "save the booth rates");
+  }
+}
+
 const removedSchema = z.object({ seriesId: z.uuid(), removed: z.boolean() });
 
 export async function setSeriesRemovedAction(input: z.input<typeof removedSchema>): Promise<ActionResult> {
