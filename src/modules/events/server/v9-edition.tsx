@@ -169,6 +169,14 @@ export async function EditionPageV9({ header, tabs }: { header: EditionHeader; t
               editionId={e.id}
               seriesId={series.id}
               current={{
+                name: series.name,
+                website,
+                websiteOwn: e.url,
+                start: e.datePrecision === "day" ? e.startDate : null,
+                end: e.datePrecision === "day" ? e.endDate : null,
+                city: e.city,
+                country: e.countryCode ?? series.usualCountry,
+                countryOwn: e.countryCode,
                 venue: e.venue,
                 organiserEmail: e.organiserEmail,
                 cfsDeadline: e.cfsDeadline,

@@ -91,9 +91,11 @@ export const seriesSchema = z.object({
   closed_to_companies: z.boolean(),
   closed_source_item_id: z.uuid().nullable(),
   closed_words: z.string().nullable(),
+  /** S-local-116: deleted from the Events screens by a person; null = shown. */
+  removed_at: z.string().nullable(),
 });
 export const SERIES_COLUMNS =
-  "id, name, cadence, event_type, usual_city, usual_country_code, website, organiser_account_id, segments, closed_to_companies, closed_source_item_id, closed_words";
+  "id, name, cadence, event_type, usual_city, usual_country_code, website, organiser_account_id, segments, closed_to_companies, closed_source_item_id, closed_words, removed_at";
 export type V7Series = {
   id: string;
   name: string;
@@ -114,8 +116,17 @@ export type V7Series = {
   /** S-local-94: no private company can attend (set by a person with the page and words); hidden from the Events lists. */
   closedToCompanies: boolean;
   closedProof: { sourceItemId: string; words: string } | null;
+  /** S-local-116: deleted from the Events screens (kept, audited, can be undone). The lists leave it out. */
+  removed: boolean;
 };
-export const toSeries = (r: z.infer<typeof seriesSchema>): V7Series => ({ id: r.id, name: r.name, cadence: r.cadence, eventType: r.event_type, usualCity: r.usual_city, usualCountry: r.usual_country_code, website: r.website, organiserAccountId: r.organiser_account_id, segments: r.segments ?? [], segmentsHand: r.segments, segmentsFromAccounts: [], nameOriginal: null, closedToCompanies: r.closed_to_companies, closedProof: r.closed_to_companies && r.closed_source_item_id ? { sourceItemId: r.closed_source_item_id, words: r.closed_words ?? "" } : null });
+export const toSeries = (r: z.infer<typeof seriesSchema>): V7Series => ({ id: r.id, name: r.name, cadence: r.cadence, eventType: r.event_type, usualCity: r.usual_city, usualCountry: r.usual_country_code, website: r.website, organiserAccountId: r.organiser_account_id, segments: r.segments ?? [], segmentsHand: r.segments, segmentsFromAccounts: [], nameOriginal: null, closedToCompanies: r.closed_to_companies, closedProof: r.closed_to_companies && r.closed_source_item_id ? { sourceItemId: r.closed_source_item_id, words: r.closed_words ?? "" } : null, removed: r.removed_at !== null });
+
+/** S-local-116: the series the Events lists show (deleted ones left out) and their editions. */
+export function withoutRemoved<S extends { id: string; removed_at: string | null }, E extends { series_id: string }>(series: S[], editions: E[]): { series: S[]; editions: E[] } {
+  const gone = new Set(series.filter((r) => r.removed_at !== null).map((r) => r.id));
+  if (gone.size === 0) return { series, editions };
+  return { series: series.filter((r) => !gone.has(r.id)), editions: editions.filter((e) => !gone.has(e.series_id)) };
+}
 
 /**
  * Event names in English first (owner, 18 and 19 Nov 2026: "english names i prefer"): `name` becomes the English from
@@ -314,7 +325,8 @@ const eventsRaw = cache(async () => {
     readAll((f, t) => supabase.from("event_edition").select(EDITION_COLUMNS).order("id").range(f, t), editionSchema, "editions"),
     readAll((f, t) => supabase.from("event_participation").select("edition_id, decision, kind").order("edition_id").range(f, t), participationSchema.pick({ edition_id: true, decision: true, kind: true }), "Go/No-Go"),
   ]);
-  return { series: await withSegments(seriesRows.map(toSeries), supabase), editions: editionRows.map(toEdition), participation };
+  const kept = withoutRemoved(seriesRows, editionRows);
+  return { series: await withSegments(kept.series.map(toSeries), supabase), editions: kept.editions.map(toEdition), participation };
 });
 
 /** Series (English names), editions and Go/No-Go rows, read once per request (the Events list and the Dashboard widget share them). */

@@ -15,7 +15,7 @@ import { DEFAULT_EVENT_PRIORITY_PARAMS, eventPriority, priorityAccounts, eventPr
 import { bySoonest, isUpcomingEdition, latestPast } from "../rules/v7";
 import { editionOrdinals } from "../rules/v8";
 import { isDroneSession, type EventSegment } from "../rules/vocab";
-import { accountsAt, EDITION_COLUMNS, editionSchema, englishSeries, readAll, SERIES_COLUMNS, seriesSchema, toEdition, toSeries, type Supabase, type V7Edition, type V7Series, applySegments, readSeriesSegments } from "./v7-queries";
+import { accountsAt, EDITION_COLUMNS, editionSchema, englishSeries, readAll, SERIES_COLUMNS, seriesSchema, toEdition, toSeries, type Supabase, type V7Edition, type V7Series, applySegments, readSeriesSegments, withoutRemoved } from "./v7-queries";
 
 /**
  * Events boards V12 Overview, V13 By partner, V15 All events (S-local-91): one read of every upcoming edition in the
@@ -191,10 +191,12 @@ export async function buildEventsBoard(supabase: Supabase, scope: string | null)
   // S-local-95: English names are read alongside the stage-3 reads below (they only change names, which the scope
   // and date filters here never look at) and swapped in before any row is built.
   // S-local-106: the shown DFR / SSP tags come from the accounts present (set by hand wins).
-  const rawSeries = applySegments(seriesRows.map(toSeries), segmentRows);
+  // S-local-116: a deleted series and its editions leave the board (and so the events radar, which reads it).
+  const kept = withoutRemoved(seriesRows, editionRows);
+  const rawSeries = applySegments(kept.series.map(toSeries), segmentRows);
   const englishRead = englishSeries(rawSeries, supabase);
   const series = new Map<string, V7Series>(rawSeries.map((s) => [s.id, s]));
-  const editions = editionRows.map(toEdition);
+  const editions = kept.editions.map(toEdition);
   const ordinals = editionOrdinals(editions);
   const perSeries = new Map<string, number>();
   for (const e of editions) perSeries.set(e.seriesId, (perSeries.get(e.seriesId) ?? 0) + 1);

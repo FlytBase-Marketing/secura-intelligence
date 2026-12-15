@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { ActionForm, Button, Checkbox, Field, Input, Modal, Stack, useToast } from "@/shared/kit";
+import { ActionForm, Button, Checkbox, Field, Input, Modal, Select, Stack, useToast } from "@/shared/kit";
 import { EVENTS_V8_WORDS as W } from "@/shared/ui/words-v8-events";
 import { EVENT_SEGMENTS, type EventSegment, type ParticipationDecision } from "../rules/vocab";
 import { setAttendingAction, setEditionDetailsAction, setSeriesSegmentsAction } from "../server/v8-actions";
@@ -45,7 +45,18 @@ export function AttendingSelect({ editionId, decision, disabled }: { editionId: 
   );
 }
 
-/** Edit details: venue, organiser email, call for speakers, and the series' segment. */
+/** Every two-letter region code the browser can name in English, by name (S-local-122 country box). */
+const REGION_NAMES = new Intl.DisplayNames(["en-GB"], { type: "region", fallback: "none" });
+const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const COUNTRY_OPTIONS = [...LETTERS]
+  .flatMap((a) => [...LETTERS].map((b) => a + b))
+  .flatMap((code) => {
+    const label = REGION_NAMES.of(code);
+    return label && label !== code && !/^(XA|XB|ZZ|EU|EZ|UN|QO)$/.test(code) ? [{ value: code, label }] : [];
+  })
+  .sort((x, y) => x.label.localeCompare(y.label));
+
+/** Edit details: the event's name, website, dates, city and country (S-local-122), venue, organiser email, call for speakers, and the series' segment. */
 export function EditDetailsButton({
   editionId,
   seriesId,
@@ -54,6 +65,18 @@ export function EditDetailsButton({
   editionId: string;
   seriesId: string;
   current: {
+    /** The event's name as shown (renamed with S-local-113 only when changed). */
+    name: string;
+    /** The website the page shows (the edition's own, else the series' or research's) and the edition's own. */
+    website: string | null;
+    websiteOwn: string | null;
+    /** Exact day dates only; a month or year estimate opens empty. */
+    start: string | null;
+    end: string | null;
+    city: string | null;
+    /** The country the page shows (the edition's, else the series' usual country) and the edition's own. */
+    country: string | null;
+    countryOwn: string | null;
     venue: string | null;
     organiserEmail: string | null;
     cfsDeadline: string | null;
@@ -74,6 +97,34 @@ export function EditDetailsButton({
               <input type="hidden" name="editionId" value={editionId} />
               <input type="hidden" name="seriesId" value={seriesId} />
               <input type="hidden" name="segmentsShown" value={current.segments.join(",")} />
+              <input type="hidden" name="nameShown" value={current.name} />
+              <input type="hidden" name="websiteShown" value={current.website ?? ""} />
+              <input type="hidden" name="websiteOwn" value={current.websiteOwn ?? ""} />
+              <input type="hidden" name="countryShown" value={current.country ?? ""} />
+              <input type="hidden" name="countryOwn" value={current.countryOwn ?? ""} />
+              <input type="hidden" name="datesShown" value={`${current.start ?? ""}|${current.end ?? ""}`} />
+              <Field label={W.eventName}>
+                <Input name="name" required minLength={2} maxLength={300} defaultValue={current.name} />
+              </Field>
+              <Field label={W.website}>
+                <Input name="website" type="url" placeholder="https://" maxLength={2000} defaultValue={current.website ?? ""} />
+              </Field>
+              <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)", gap: "var(--s3)" }}>
+                <Field label={W.startDate}>
+                  <Input name="start" type="date" defaultValue={current.start ?? ""} />
+                </Field>
+                <Field label={W.endDate}>
+                  <Input name="end" type="date" defaultValue={current.end ?? ""} />
+                </Field>
+              </div>
+              <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)", gap: "var(--s3)" }}>
+                <Field label={W.city}>
+                  <Input name="city" maxLength={120} defaultValue={current.city ?? ""} />
+                </Field>
+                <Field label={W.country}>
+                  <Select name="country" options={COUNTRY_OPTIONS} placeholder="" defaultValue={current.country ?? ""} />
+                </Field>
+              </div>
               <fieldset style={{ border: 0, padding: 0, margin: 0 }}>
                 <legend className={st.small}>{W.segmentLabel}</legend>
                 <div style={{ display: "flex", gap: "var(--s4)" }}>

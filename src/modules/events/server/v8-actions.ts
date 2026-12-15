@@ -60,6 +60,20 @@ const detailsSchema = z.object({
 });
 const optional = (v: string) => (v === "" ? undefined : v);
 
+/** S-local-122 (owner, 10 Dec 2026): the edition's website, dates, city and country, and the event's name (S-local-113). */
+const infoSchema = z
+  .object({
+    editionId: z.uuid(),
+    name: z.string().min(2, "Give the event's name.").max(300, "The name is at most 300 characters."),
+    website: z.url({ protocol: /^https?$/, error: "The website starts with http:// or https://." }).max(2000).optional(),
+    start: isoDay.optional(),
+    end: isoDay.optional(),
+    city: z.string().max(120, "The city is at most 120 characters.").optional(),
+    country: z.string().regex(/^[A-Z]{2}$/, "Choose a country.").optional(),
+  })
+  .refine((v) => !v.end || !!v.start, { message: "Give the start date too.", path: ["start"] })
+  .refine((v) => !v.end || !v.start || v.end >= v.start, { message: "The end date is before the start date.", path: ["end"] });
+
 export async function setEditionDetailsAction(fd: FormData): Promise<ActionResult> {
   try {
     await requireUser();
@@ -73,6 +87,9 @@ export async function setEditionDetailsAction(fd: FormData): Promise<ActionResul
     if (!parsed.success) return { ok: false, error: firstIssue(parsed.error, "Check the form.") };
     const d = parsed.data;
     const supabase = await createClient();
+    // S-local-122 first: its checks (website, dates, country) refuse the whole form before anything is saved.
+    const info = await saveEditionInfo(supabase, fd);
+    if (!info.ok) return info;
     const { error } = await supabase.rpc("set_edition_details", {
       p_edition_id: d.editionId,
       p_venue: d.venue,
@@ -94,6 +111,44 @@ export async function setEditionDetailsAction(fd: FormData): Promise<ActionResul
   } catch (err) {
     return failed(err, "save the details");
   }
+}
+
+/**
+ * S-local-122: website, city and country are written as the form shows them (empty clears). Dates are sent only when
+ * a person changed them, so saving other fields never turns an Expected month into confirmed day dates. The name is
+ * renamed (S-local-113, old name kept as an alias) only when it changed.
+ */
+async function saveEditionInfo(supabase: Awaited<ReturnType<typeof createClient>>, fd: FormData): Promise<ActionResult> {
+  // The website and country boxes open on what the page shows, which may come from the series or from research; left
+  // unchanged, the edition keeps its own value (`…Own`), so a research value is never copied in by saving the form.
+  const ownUnlessChanged = (name: string) => (str(fd, name) === str(fd, `${name}Shown`) ? str(fd, `${name}Own`) : str(fd, name));
+  const parsed = infoSchema.safeParse({
+    editionId: str(fd, "editionId"),
+    name: str(fd, "name"),
+    website: optional(ownUnlessChanged("website")),
+    start: optional(str(fd, "start")),
+    end: optional(str(fd, "end")),
+    city: optional(str(fd, "city")),
+    country: optional(ownUnlessChanged("country")),
+  });
+  if (!parsed.success) return { ok: false, error: firstIssue(parsed.error, "Check the form.") };
+  const d = parsed.data;
+  const datesChanged = `${d.start ?? ""}|${d.end ?? ""}` !== str(fd, "datesShown");
+  if (datesChanged && !d.start) return { ok: false, error: "Give the start date." };
+  const { error } = await supabase.rpc("set_edition_info", {
+    p_edition_id: d.editionId,
+    p_url: d.website,
+    p_city: d.city,
+    p_country_code: d.country,
+    ...(datesChanged ? { p_start: d.start, p_end: d.end } : {}),
+  });
+  if (error) return { ok: false, error: plainEventsError(error, "Could not save the details. Try again.") };
+  const seriesId = str(fd, "seriesId");
+  if (d.name !== str(fd, "nameShown") && z.uuid().safeParse(seriesId).success) {
+    const r = await supabase.rpc("rename_event_series", { p_series_id: seriesId, p_name: d.name, p_reason: "Changed in Edit details" });
+    if (r.error) return { ok: false, error: plainEventsError(r.error, "Saved the details, but not the name. Try again.") };
+  }
+  return { ok: true };
 }
 
 /* ---------------- Segment (DFR / SSP) toggles on a card ---------------- */

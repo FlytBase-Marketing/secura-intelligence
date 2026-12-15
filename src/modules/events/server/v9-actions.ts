@@ -93,3 +93,25 @@ export async function setSeriesClosedAction(input: z.input<typeof closedSchema>)
     return failed(err, "save this");
   }
 }
+
+/**
+ * S-local-116 (owner, 10 Dec 2026): delete an event the agent found that is not relevant, so it leaves every Events
+ * list instead of sitting under Not going. The whole series goes (its next edition stays out too); `removed: false`
+ * is Undo. Kept and audited in the database.
+ */
+const removedSchema = z.object({ seriesId: z.uuid(), removed: z.boolean() });
+
+export async function setSeriesRemovedAction(input: z.input<typeof removedSchema>): Promise<ActionResult> {
+  try {
+    await requireUser();
+    const parsed = removedSchema.safeParse(input);
+    if (!parsed.success) return { ok: false, error: "Choose the event." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("set_series_removed", { p_series_id: parsed.data.seriesId, p_removed: parsed.data.removed });
+    if (error) return { ok: false, error: plainEventsError(error, parsed.data.removed ? "Could not delete the event. Try again." : "Could not undo. Try again.") };
+    revalidatePath("/events", "layout");
+    return { ok: true, message: parsed.data.removed ? W.overview.deleted : W.overview.restored };
+  } catch (err) {
+    return failed(err, input.removed === false ? "undo" : "delete the event");
+  }
+}

@@ -15,6 +15,7 @@ import {
   participationSchema,
   readAll,
   SERIES_COLUMNS,
+  withoutRemoved,
   englishSeries,
   withSegments,
   seriesSchema,
@@ -67,9 +68,10 @@ async function loadBase(supabase: Supabase): Promise<Base> {
     readAll((f, t) => supabase.from("event_edition").select(EDITION_COLUMNS).order("id").range(f, t), editionSchema, "editions"),
     readAll((f, t) => supabase.from("event_participation").select("edition_id, decision").order("edition_id").range(f, t), participationSchema.pick({ edition_id: true, decision: true }), "Attending"),
   ]);
-  const editions = editionRows.map(toEdition);
+  const kept = withoutRemoved(seriesRows, editionRows);
+  const editions = kept.editions.map(toEdition);
   return {
-    series: new Map((await englishSeries(await withSegments(seriesRows.map(toSeries), supabase))).map((s) => [s.id, s])),
+    series: new Map((await englishSeries(await withSegments(kept.series.map(toSeries), supabase))).map((s) => [s.id, s])),
     editions,
     decisions: new Map(part.map((p) => [p.edition_id, p.decision])),
     ordinals: editionOrdinals(editions),

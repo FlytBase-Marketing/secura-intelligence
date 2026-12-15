@@ -85,7 +85,7 @@ export {
 export { ReadWithAiButton } from "./ui/read-with-ai-button";
 // Owner decision 29: every screen in English, translated in the browser by Chrome's built-in Translator.
 // The components live in @/shared/ui/english (any module can use them); re-exported for existing imports.
-export { EnglishText, LanguageDownloadBar, PageEnglishStatus, QuoteText, QuoteTranslate, usePageEnglish, type PageEnglishState } from "@/shared/ui/english";
+export { EnglishText, PageEnglishStatus, QuoteText, QuoteTranslate, usePageEnglish, type PageEnglishState } from "@/shared/ui/english";
 export type * from "./server/types";
 export { RESEARCH_TOOLS, PLAYBOOKS, PLAYBOOK_WORDS, researchStepSchema, agentCapsSchema, agentStopReason, availableTools, discoveryCapsSchema, askPlanSchema, type ResearchTool, type Playbook, type ResearchStep, type AgentCaps, type AgentUsage, type DiscoveryCaps, type AskPlan } from "./rules/research-step";
 export { checkKundliDoc, citedPageIds, stripCrmLines, quotedPassages, KUNDLI_CITE, type KundliCheck, type KundliPage, type CrmStrip } from "./rules/kundli-doc";

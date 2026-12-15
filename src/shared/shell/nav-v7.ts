@@ -25,7 +25,7 @@ export const V7_NAV: V7NavGroup[] = [
       { href: "/accounts", label: "Accounts", icon: "accounts" },
       { href: "/partners", label: "Partners", icon: "accounts" },
       { href: "/contacts", label: "Contacts", match: ["/people"], icon: "contacts" },
-      { href: "/events", label: "Events", icon: "events" },
+      { href: "/events", label: "Industry Events", icon: "events" },
     ],
   },
   { label: "Market", items: [{ href: "/markets", label: "Markets", match: ["/countries"], icon: "markets" }] },

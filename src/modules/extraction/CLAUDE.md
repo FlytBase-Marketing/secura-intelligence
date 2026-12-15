@@ -248,8 +248,9 @@ Switch `auto_accept_events` (Settings › Auto-accept "Speakers"), created **off
 
 ## Owner decision 29 (23 Nov 2026): English on every screen, translated by Chrome
 - The AI `translate` step is retired: `translateText`, `translateQuoteAction`, `translatePageAction` removed; `translatePage` (`server/translate.ts`) only reads `source_item_translation`; `runTextTranslateJob` answers "off" and the radar lane `translating` is out of `ALL_LANES`. The `translate` prompt, switch and `ai_run` step stay in history.
-- The components moved to `@/shared/ui/english` (re-exported here for old imports): `chrome-translator.ts` (Chrome Translator + LanguageDetector, per-tab cache, Norwegian `no` → `nb`, saves batched every 1.5 s), `use-english.ts`, `english-text.tsx` (`QuoteText`, `QuoteTranslate`, `EnglishText`), `page-english.tsx` (`usePageEnglish`), `language-download-bar.tsx` (in the app layout), `actions.ts` (server actions, `evidence.write`). `normalizeForKey` / `worthTranslating` moved to `@/shared/text-key`.
+- The components moved to `@/shared/ui/english` (re-exported here for old imports): `chrome-translator.ts` (Chrome Translator + LanguageDetector, per-tab cache, Norwegian `no` → `nb`, saves batched every 1.5 s), `use-english.ts`, `english-text.tsx` (`QuoteText`, `QuoteTranslate`, `EnglishText`), `page-english.tsx` (`usePageEnglish`), `actions.ts` (server actions, `evidence.write`). `normalizeForKey` / `worthTranslating` moved to `@/shared/text-key`.
 - `getEnglish()` is unchanged: server screens pass cached English down; the browser fills what is missing.
 - Reader `wordsEnglish` / `nameEnglish` are unchanged (prompt changes need the gate).
 
 **Decision 30 (23 Nov 2026):** AI logs (`ui/ai-settings-view.tsx`, newest first) and monitoring (`ui/monitoring-view.tsx`) freeze their first column.
+- **Owner, 10 Dec 2026:** the "Translate to English" language download box (owner decision 29, `language-download-bar.tsx` in the app layout) is removed from the UI. Texts whose language pack is already on the laptop still show in English; the per-quote Translate to English buttons stay.

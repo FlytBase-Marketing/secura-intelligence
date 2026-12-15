@@ -370,12 +370,15 @@ export function Breadcrumb({ items }: { items: Crumb[] }) {
 }
 
 export type TabItem = { label: string; href: string; count?: number };
-/** Route-based tabs: each tab is a link; `active` is the current tab's href. */
+/**
+ * Route-based tabs: each tab is a link; `active` is the current tab's href. Switching tabs keeps the scroll position,
+ * except a tab that points at a section (`#id`, e.g. Events › All events): that one scrolls to the section.
+ */
 export function Tabs({ items, active, label = "Sections" }: { items: TabItem[]; active: string; label?: string }) {
   return (
     <nav aria-label={label} className={s.tabs}>
       {items.map((t) => (
-        <Link key={t.href} href={t.href} className={s.tab} aria-current={t.href === active ? "page" : undefined} scroll={false}>
+        <Link key={t.href} href={t.href} className={s.tab} aria-current={t.href === active ? "page" : undefined} scroll={t.href.includes("#") ? undefined : false}>
           {t.label}
           {t.count !== undefined ? <span className={s.num}>{t.count.toLocaleString("en-GB")}</span> : null}
           <LinkPending />
