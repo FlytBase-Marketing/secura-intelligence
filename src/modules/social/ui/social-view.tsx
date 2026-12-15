@@ -279,11 +279,11 @@ function Column({
               if (e.key === "Escape") setAdding(false);
             }}
           />
-          <div className={k.row} style={{ gap: "var(--s2)" }}>
-            <Button variant="secondary" onClick={add} disabled={pending || !draft.trim()} aria-busy={pending} style={{ height: 36, background: "var(--night)", color: "var(--paper)", borderColor: "var(--night)" }}>
-              {W.addIdea}
+          <div className={s.composerActions}>
+            <Button onClick={add} disabled={pending || !draft.trim()} aria-busy={pending} className={cx(s.composerBtn, s.composerAdd)}>
+              {W.add}
             </Button>
-            <Button style={{ height: 36 }} onClick={() => setAdding(false)}>
+            <Button onClick={() => setAdding(false)} className={s.composerBtn}>
               {W.cancel}
             </Button>
           </div>
