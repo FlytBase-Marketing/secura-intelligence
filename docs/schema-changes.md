@@ -1389,6 +1389,11 @@
 - **RPCs** (`outreach.write`, Auto-accept user refused, `write_audit`, `p_source` ui | ai_agent): `outreach_add_accounts`, `outreach_update_account`, `outreach_close_account`, `outreach_reopen_account`, `outreach_remove_account`, `outreach_save_touch`, `outreach_void_touch`, `outreach_mark_handled`, `outreach_save_next_step`, `outreach_finish_next_step`, `outreach_save_route`, `outreach_end_route`, `outreach_save_contact_details`, `gmail_link_thread`, `gmail_unlink_thread`. Service role only: `gmail_save_connection`, `gmail_disconnect`, `gmail_sync_thread`, `gmail_record_sync`.
 - **Also:** `merge_account` / `merge_person` re-point every new FK and the `about_account_ids` arrays; `v_lead_standing` "In outreach" = a logged outbound touch; `rule_version 'outreach'` v1 `{slaDays 3, cadenceDays [3,5,7,14], recycleDays 90, timeZone 'Asia/Kolkata'}`; `job_switch 'gmail_sync'`; the 4 `account_activity` rows copied into `outreach_touch`, then `account_activity`, its views and RPCs dropped.
 
+### S-local-128: posting slots on the Social Calendar (owner decision 35, 17 Dec 2026)
+
+- **Status:** **approved and applied to dev** (owner, 17 Dec 2026, approved plan). Migration `20261217100000_s_local_128_social_slots.sql`; test `tests/db/s-local-128-social-slots.test.ts`; passed on a throw-away database first.
+- **Change:** table `social_slot` (`slot_date`, `pillar_id`, `removed_at`; RLS read with `social.write`, no direct writes, nothing for anon). RPCs `create_social_slots(p_slots jsonb)` (1–60, all or nothing), `update_social_slot`, `remove_social_slot`, all audited. Open or filled is derived in TypeScript, never stored. No existing row changes.
+
 ### S-local-127: delete a Social Calendar idea (owner, 15 Dec 2026)
 
 - **Status:** **approved and applied to dev** (owner, 16 Dec 2026; asked 15 Dec: "allow to delete a idea also"). Migration `20261215140000_s_local_127_social_delete_idea.sql`; test `tests/db/s-local-127-social-delete-idea.test.ts`; passed on a throw-away database.

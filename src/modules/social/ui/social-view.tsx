@@ -1,13 +1,6 @@
 "use client";
 
-import {
-  createContext,
-  useContext,
-  useState,
-  useTransition,
-  type ReactNode,
-} from "react";
-import Link from "next/link";
+import { createContext, useContext, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import {
   Button,
@@ -22,8 +15,8 @@ import {
 } from "@/shared/kit";
 import { SOCIAL_WORDS as W } from "@/shared/ui/words";
 import { boardColumns } from "../rules/board";
-import { monthGrid, monthKey, shiftMonth } from "../rules/calendar";
 import { detectMedia } from "../rules/media";
+import { nextOpenSlot } from "../rules/slots";
 import { asksForSchedule, stageAfterTick } from "../rules/stage";
 import {
   LINKEDIN_FIRST_COMMENT_MAX,
@@ -61,7 +54,6 @@ import {
   updateSocialPostAction,
 } from "../server/actions";
 import type {
-  SocialActionResult,
   SocialArchivedView,
   SocialBoardData,
   SocialMediaView,
@@ -69,99 +61,34 @@ import type {
   SocialPillarView,
   SocialPostView,
 } from "../server/types";
+import { Calendar } from "./calendar";
 import { ChannelLogo } from "./channel-logo";
+import {
+  CAL,
+  CHECK,
+  CHEV_DOWN,
+  CHEV_RIGHT,
+  CLOSE,
+  Message,
+  PENCIL,
+  PERSON_PLUS,
+  PLAY,
+  PLUS,
+  Svg,
+  UPLOAD,
+  VIEW_HREF,
+  channelNames,
+  colorClass,
+  cx,
+  dayLabel,
+  useAction,
+} from "./common";
 import s from "./social.module.css";
+import { TodoList } from "./todo";
 
 /** Buffer is set up (BUFFER_ACCESS_TOKEN); read by the cards. */
 const BufferReady = createContext(false);
 
-const colorClass = (c: PillarColor) => s[`c-${c}`];
-const cx = (...v: Array<string | false | null | undefined>) =>
-  v.filter(Boolean).join(" ");
-
-const dayLabel = (iso: string) =>
-  new Intl.DateTimeFormat("en-GB", {
-    weekday: "short",
-    day: "numeric",
-    month: "short",
-    timeZone: "UTC",
-  }).format(new Date(`${iso}T00:00:00Z`));
-const monthLabel = (year: number, month: number) =>
-  new Intl.DateTimeFormat("en-GB", {
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  }).format(new Date(Date.UTC(year, month - 1, 1)));
-const channelNames = (cs: readonly SocialChannel[]) =>
-  cs.map((c) => W.channels[c]).join(", ");
-
-function useAction() {
-  const [pending, start] = useTransition();
-  const [message, setMessage] = useState<SocialActionResult | null>(null);
-  const router = useRouter();
-  const run = (
-    call: () => Promise<SocialActionResult>,
-    after?: (r: SocialActionResult) => void,
-  ) => {
-    setMessage(null);
-    start(async () => {
-      const r = await call();
-      if (!r.ok) setMessage(r);
-      if (r.ok) router.refresh();
-      after?.(r);
-    });
-  };
-  return { run, pending, message, setMessage };
-}
-
-const Message = ({ m }: { m: SocialActionResult | null }) =>
-  m && !m.ok ? (
-    <p className={k.errorText} role="alert">
-      {m.message}
-    </p>
-  ) : null;
-
-const Svg = ({
-  d,
-  size = 16,
-  fill = false,
-}: {
-  d: string;
-  size?: number;
-  fill?: boolean;
-}) => (
-  <svg
-    aria-hidden="true"
-    width={size}
-    height={size}
-    viewBox="0 0 24 24"
-    fill={fill ? "currentColor" : "none"}
-    stroke={fill ? "none" : "currentColor"}
-    strokeWidth="1.75"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-  >
-    <path d={d} />
-  </svg>
-);
-const PENCIL =
-  "M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497zM15 5l4 4";
-const PLUS = "M12 5v14M5 12h14";
-const PLAY = "M8 5v14l11-7z";
-const CHECK = "M5 12.5l4.5 4.5L19 7.5";
-const CHEV_RIGHT = "M9 6l6 6-6 6";
-const CHEV_LEFT = "M15 6l-6 6 6 6";
-const CHEV_DOWN = "M6 9l6 6 6-6";
-const UPLOAD = "M12 15V3M7 8l5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4";
-const CLOSE = "M6 6l12 12M18 6L6 18";
-const PERSON_PLUS =
-  "M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-3.9 3.1-6 7-6s7 2.1 7 6M19 8v6M16 11h6";
-const CAL = "M3.5 5h17v15h-17zM3.5 10h17M8 3v4M16 3v4";
-
-const VIEW_HREF: Record<SocialPageView, string> = {
-  pillars: "/social",
-  calendar: "/social?view=calendar",
-};
 const VIEW_TABS = [
   { label: W.views.pillars, href: VIEW_HREF.pillars },
   { label: W.views.calendar, href: VIEW_HREF.calendar },
@@ -203,6 +130,7 @@ export function SocialView({
           items={VIEW_TABS}
           active={VIEW_HREF[view]}
         />
+        <TodoList data={data} pillarById={pillarById} onOpen={setEditId} />
         {view === "calendar" ? (
           <Calendar
             data={data}
@@ -259,6 +187,15 @@ export function SocialView({
             key={scheduling.id}
             post={scheduling}
             afterCreative={schedule.afterCreative}
+            nextSlot={
+              nextOpenSlot(
+                scheduling.pillarId,
+                data.today,
+                data.slots,
+                data.posts,
+                scheduling.id,
+              )?.date ?? null
+            }
             onClose={() => setSchedule(null)}
           />
         ) : null}
@@ -272,144 +209,6 @@ export function SocialView({
         ) : null}
       </div>
     </BufferReady.Provider>
-  );
-}
-
-// ---------------------------------------------------------------------------
-// Calendar
-// ---------------------------------------------------------------------------
-
-function Calendar({
-  data,
-  pillars,
-  pillarById,
-  onOpen,
-}: {
-  data: SocialBoardData;
-  pillars: SocialPillarView[];
-  pillarById: Map<string, SocialPillarView>;
-  onOpen: (id: string) => void;
-}) {
-  const [openDay, setOpenDay] = useState<string | null>(null);
-  const days = monthGrid(data.year, data.month, data.today, data.posts);
-  const prev = shiftMonth(data.year, data.month, -1);
-  const next = shiftMonth(data.year, data.month, 1);
-  return (
-    <section
-      aria-labelledby="social-calendar"
-      className={k.stack}
-      style={{ gap: "var(--s4)" }}
-    >
-      <div className={s.sectionHead}>
-        <div className={s.monthNav}>
-          <Link href={VIEW_HREF.calendar} scroll={false} className={k.btn}>
-            {W.today}
-          </Link>
-          <div className={s.joined}>
-            <Link
-              href={`${VIEW_HREF.calendar}&month=${monthKey(prev.year, prev.month)}`}
-              scroll={false}
-              className={cx(k.btn, s.iconBtn)}
-              aria-label={W.previousMonth}
-            >
-              <Svg d={CHEV_LEFT} />
-            </Link>
-            <Link
-              href={`${VIEW_HREF.calendar}&month=${monthKey(next.year, next.month)}`}
-              scroll={false}
-              className={cx(k.btn, s.iconBtn)}
-              aria-label={W.nextMonth}
-            >
-              <Svg d={CHEV_RIGHT} />
-            </Link>
-          </div>
-          <h2 id="social-calendar" className={s.sectionTitle}>
-            {monthLabel(data.year, data.month)}
-          </h2>
-        </div>
-        <div className={s.legend}>
-          {pillars.map((p) => (
-            <span key={p.id} className={cx(s.legendItem, colorClass(p.color))}>
-              <span className={s.dot} aria-hidden="true" />
-              {p.name}
-            </span>
-          ))}
-        </div>
-      </div>
-      <div className={s.calendar}>
-        <div className={s.weekdays} aria-hidden="true">
-          {W.weekdays.map((d) => (
-            <span key={d}>{d}</span>
-          ))}
-        </div>
-        <div className={s.days}>
-          {days.map((d) => {
-            const expanded = openDay === d.iso;
-            const shown = expanded ? d.posts : d.posts.slice(0, 3);
-            return (
-              <div
-                key={d.iso}
-                className={cx(
-                  s.day,
-                  !d.inMonth && s.outside,
-                  d.inMonth && d.isWeekend && s.weekend,
-                )}
-                aria-label={dayLabel(d.iso)}
-              >
-                <span
-                  className={cx(s.dayNum, d.isToday && s.today)}
-                  aria-current={d.isToday ? "date" : undefined}
-                >
-                  {d.day}
-                </span>
-                {shown.map((p) => {
-                  const pillar = pillarById.get(p.pillarId);
-                  return (
-                    <button
-                      key={p.id}
-                      type="button"
-                      className={cx(
-                        s.chip,
-                        pillar && colorClass(pillar.color),
-                        p.stage === "posted" && s.chipPosted,
-                      )}
-                      onClick={() => onOpen(p.id)}
-                      aria-haspopup="dialog"
-                    >
-                      <span className={s.dot} aria-hidden="true" />
-                      <span className={s.chipText}>
-                        <span className={s.chipTitle}>
-                          {p.postTime ? (
-                            <span className={s.chipTime}>{p.postTime}</span>
-                          ) : null}
-                          {p.title}
-                        </span>
-                        <span className={s.chipMeta}>
-                          {[channelNames(p.channels), W.stages[p.stage]]
-                            .filter(Boolean)
-                            .join(", ")}
-                        </span>
-                      </span>
-                    </button>
-                  );
-                })}
-                {d.posts.length > 3 ? (
-                  <button
-                    type="button"
-                    className={s.moreBtn}
-                    onClick={() => setOpenDay(expanded ? null : d.iso)}
-                    aria-expanded={expanded}
-                  >
-                    {expanded ? W.less : W.more(d.posts.length - 3)}
-                  </button>
-                ) : null}
-              </div>
-            );
-          })}
-        </div>
-      </div>
-      <p className={s.note}>{W.calendarNote}</p>
-    </section>
   );
 }
 
@@ -484,6 +283,7 @@ function Column({
   };
   return (
     <section
+      id={`pillar-${pillar.id}`}
       className={cx(s.column, colorClass(pillar.color))}
       aria-label={pillar.name}
     >
@@ -1326,13 +1126,16 @@ function EditPostDialog({
 function ScheduleDialog({
   post,
   afterCreative,
+  nextSlot,
   onClose,
 }: {
   post: SocialPostView;
   afterCreative: boolean;
+  /** The next open slot for this pillar; the date to start from. */
+  nextSlot: string | null;
   onClose: () => void;
 }) {
-  const [date, setDate] = useState(post.postDate ?? "");
+  const [date, setDate] = useState(post.postDate ?? nextSlot ?? "");
   const [time, setTime] = useState(post.postTime ?? "");
   const [channels, setChannels] = useState<SocialChannel[]>(post.channels);
   const { run, pending, message } = useAction();
@@ -1373,7 +1176,10 @@ function ScheduleDialog({
     >
       <p className={s.lead}>{post.title}</p>
       <div className={s.grid2}>
-        <Field label={W.fields.postDate}>
+        <Field
+          label={W.fields.postDate}
+          hint={nextSlot ? W.slots.next(dayLabel(nextSlot)) : W.slots.noNext}
+        >
           <Input
             type="date"
             value={date}

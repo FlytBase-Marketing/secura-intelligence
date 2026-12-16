@@ -6,6 +6,7 @@ import { z } from "zod";
 import { requireUser } from "@/shared/auth/session";
 import { createClient } from "@/shared/supabase/server";
 import { MEDIA_EXTS, detectMedia } from "../rules/media";
+import { SLOTS_PER_SAVE, moveBlocker, todayIn } from "../rules/slots";
 import { PILLAR_COLORS, SOCIAL_CHANNELS, SOCIAL_MEDIA_MAX_BYTES, SOCIAL_STAGES } from "../rules/vocab";
 import { SOCIAL_BUCKET } from "./queries";
 import { createAdminClient } from "@/shared/supabase/admin";
@@ -32,6 +33,8 @@ function plain(e: DbError, fallback: string): string {
       return "Someone already picked this up. Reload the page.";
     case "owner":
       return "Pick an owner from the team.";
+    case "slots":
+      return `Pick a date for every slot, up to ${SLOTS_PER_SAVE} at a time.`;
     case "path":
       return "The file could not be attached. Try again.";
   }
@@ -136,6 +139,95 @@ export async function scheduleSocialPostAction(input: z.input<typeof scheduleSch
   }
 }
 
+const idSchema = z.object({ id: z.uuid() });
+
+/** Moves a post to another day (drag and drop). Everything else stays as it is; Buffer is not called. */
+const moveSchema = z.object({ id: z.uuid(), postDate: dateSchema });
+export async function moveSocialPostAction(input: z.input<typeof moveSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = moveSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Pick a post date." };
+    if (p.data.postDate < todayIn(new Date())) return { ok: false, message: "Pick today or a later day." };
+    const supabase = await createClient();
+    const { data: row, error: readError } = await supabase
+      .from("social_post")
+      .select("pillar_id, title, notes, owner_id, channels, post_time, creative_made_at, posted_at, buffer_post_id, buffer_status")
+      .eq("id", p.data.id)
+      .is("archived_at", null)
+      .maybeSingle();
+    if (readError || !row) return { ok: false, message: "It was not found. Reload the page." };
+    const blocked = moveBlocker({ creativeMadeAt: row.creative_made_at, postedAt: row.posted_at, bufferStatus: row.buffer_status });
+    if (blocked === "posted") return { ok: false, message: "This post is already posted, so it stays on its day." };
+    if (blocked === "in_buffer") return { ok: false, message: "This post is scheduled in Buffer. Change the day in Buffer first." };
+    const { error } = await supabase.rpc("update_social_post", {
+      p_id: p.data.id,
+      p_pillar_id: row.pillar_id,
+      p_title: row.title,
+      p_notes: row.notes ?? "",
+      p_owner_id: row.owner_id as string,
+      p_channels: row.channels,
+      p_post_date: p.data.postDate,
+      p_post_time: row.post_time as string,
+    });
+    if (error) return { ok: false, message: plain(error, "Could not move the post.") };
+    if (row.buffer_post_id && row.buffer_status === "draft") {
+      return { ...done("Moved. The Buffer draft still has the old date: click Update Buffer draft on the idea."), notice: true };
+    }
+    return done("Moved.");
+  } catch (err) {
+    return failed(err, "move the post");
+  }
+}
+
+const slotsSchema = z.array(z.object({ date: dateSchema, pillarId: z.uuid() })).min(1).max(SLOTS_PER_SAVE);
+/** Plan slots and Add slot: all of them, or none. */
+export async function createSocialSlotsAction(input: z.input<typeof slotsSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = slotsSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: `Pick a date and a pillar for every slot, up to ${SLOTS_PER_SAVE} at a time.` };
+    const today = todayIn(new Date());
+    if (p.data.some((s) => s.date < today)) return { ok: false, message: "Pick today or a later day." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("create_social_slots", { p_slots: p.data.map((s) => ({ date: s.date, pillar_id: s.pillarId })) });
+    if (error) return { ok: false, message: plain(error, "Could not add the slots.") };
+    return done("Slots added.");
+  } catch (err) {
+    return failed(err, "add the slots");
+  }
+}
+
+const updateSlotSchema = z.object({ id: z.uuid(), date: dateSchema, pillarId: z.uuid() });
+export async function updateSocialSlotAction(input: z.input<typeof updateSlotSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = updateSlotSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Pick a date and a pillar." };
+    if (p.data.date < todayIn(new Date())) return { ok: false, message: "Pick today or a later day." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("update_social_slot", { p_id: p.data.id, p_slot_date: p.data.date, p_pillar_id: p.data.pillarId });
+    if (error) return { ok: false, message: plain(error, "Could not change the slot.") };
+    return done("Saved.");
+  } catch (err) {
+    return failed(err, "change the slot");
+  }
+}
+
+export async function removeSocialSlotAction(input: z.input<typeof idSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = idSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Unknown slot." };
+    const supabase = await createClient();
+    const { error } = await supabase.rpc("remove_social_slot", { p_id: p.data.id });
+    if (error) return { ok: false, message: plain(error, "Could not remove the slot.") };
+    return done("Slot removed.");
+  } catch (err) {
+    return failed(err, "remove the slot");
+  }
+}
+
 const stageSchema = z.object({ id: z.uuid(), stage: z.enum(SOCIAL_STAGES) });
 export async function setSocialPostStageAction(input: z.input<typeof stageSchema>): Promise<SocialActionResult> {
   try {
@@ -151,7 +243,6 @@ export async function setSocialPostStageAction(input: z.input<typeof stageSchema
   }
 }
 
-const idSchema = z.object({ id: z.uuid() });
 export async function pickUpSocialPostAction(input: z.input<typeof idSchema>): Promise<SocialActionResult> {
   try {
     await requireUser();

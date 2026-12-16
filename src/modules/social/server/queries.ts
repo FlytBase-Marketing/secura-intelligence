@@ -6,10 +6,11 @@ import { inChunks, selectAll, selectIn } from "@/shared/paging";
 import { createClient } from "@/shared/supabase/server";
 import { parseMonth } from "../rules/calendar";
 import { isVideoType } from "../rules/media";
+import { todayIn } from "../rules/slots";
 import { stageOf } from "../rules/stage";
 import { PILLAR_COLORS, SOCIAL_CHANNELS } from "../rules/vocab";
 import { bufferConfigured } from "./buffer";
-import type { SocialBoardData, SocialMediaView, SocialPillarView, SocialPostView } from "./types";
+import type { SocialBoardData, SocialMediaView, SocialPillarView, SocialPostView, SocialSlotView } from "./types";
 
 // Reads for the Social Calendar (S-local-124, S-local-126). Buffer is called only from server/buffer.ts.
 
@@ -38,14 +39,15 @@ const postRow = z.object({
   linkedin_url: z.string().nullable(),
   posted_via: z.enum(["buffer", "self"]).nullable(),
 });
+const slotRow = z.object({ id: z.uuid(), slot_date: z.string(), pillar_id: z.uuid() });
 const mediaRow = z.object({ id: z.uuid(), post_id: z.uuid(), file_path: z.string(), file_name: z.string(), file_type: z.string(), size_bytes: z.number(), alt_text: z.string().nullable() });
 
 export async function getSocialBoard(input: { month?: string | null }): Promise<SocialBoardData> {
   const me = await requireUser();
   const supabase = await createClient();
-  const today = new Date().toISOString().slice(0, 10);
+  const today = todayIn(new Date());
   const { year, month } = parseMonth(input.month, today);
-  const [pillars, posts, users, archived] = await Promise.all([
+  const [pillars, posts, users, archived, slots] = await Promise.all([
     supabase.from("social_pillar").select("id, name, color, sort_order, archived_at").order("sort_order").limit(200),
     selectAll(
       (from, to) =>
@@ -65,6 +67,7 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
       .is("deleted_at", null)
       .order("archived_at", { ascending: false })
       .limit(200),
+    selectAll((from, to) => supabase.from("social_slot").select("id, slot_date, pillar_id").is("removed_at", null).order("slot_date").order("id").range(from, to), { what: "posting slots", cap: 10000 }),
   ]);
   if (pillars.error) throw new Error(`social: pillars: ${pillars.error.message}`);
   if (archived.error) throw new Error(`social: archived ideas: ${archived.error.message}`);
@@ -125,9 +128,17 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
     };
   });
 
+  const active = new Set(pillarViews.filter((p) => p.archivedAt === null).map((p) => p.id));
+  const slotViews: SocialSlotView[] = z
+    .array(slotRow)
+    .parse(slots)
+    .filter((s) => active.has(s.pillar_id))
+    .map((s) => ({ id: s.id, date: s.slot_date, pillarId: s.pillar_id }));
+
   return {
     pillars: pillarViews,
     posts: postViews,
+    slots: slotViews,
     users: users.filter((u) => u.active).map((u) => ({ id: u.id, name: u.display_name ?? u.email })),
     meId: me.id,
     today,
