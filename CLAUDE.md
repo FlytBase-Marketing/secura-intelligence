@@ -19,7 +19,7 @@ Rules:
 
 ## Owner decisions that override the PRD (29 Oct 2026)
 
-These are binding. Where the PRD says otherwise, these win. **Decision 34 (15 Dec 2026) is the newest; where it clashes with an older decision, the newer one wins.**
+These are binding. Where the PRD says otherwise, these win. **Decision 35 (17 Dec 2026) is the newest; where it clashes with an older decision, the newer one wins.**
 
 1. **(Partly replaced by decision 18: Outreach screens and data are in; sending stays off.)** **Outbound is marketing intelligence that aims to create inbound, not a sales motion.** Our job is to find and qualify the right agencies and champions, then get them to reach out to Secura. Sales takes it from there. Secura Marketing Intelligence does **not** book meetings or run deals.
    - **In scope now:** everything up to and including a **Qualified lead** (rule 9.12 + the owner qualifies or disqualifies).
@@ -176,6 +176,13 @@ These are binding. Where the PRD says otherwise, these win. **Decision 34 (15 De
    - Post text (≤ 3,000) and first comment (≤ 1,250) per post; alt text per image (Buffer requires it); images ≤ 10 MB for Buffer.
    - **Creatives live in our private bucket only**; they are uploaded to Buffer when the draft is made. **Delete** removes the file from storage (the row keeps the record). Key: `BUFFER_ACCESS_TOKEN` (server only).
    - **Archive or delete an idea** (owner, 15 Dec 2026, S-local-127): archived ideas are listed under the board with Restore; Delete hides an idea for good and deletes its creatives from storage (and its Buffer draft while still a draft). The row is kept (no hard deletes).
+35. **Posting slots on the Social Calendar (17 Dec 2026).** From the Content Calendar meeting (two posts per weekday, planned two weeks at a time); plan approved by the owner. S-local-128.
+   - A **slot** is a day + a content pillar: never an idea, never a time (owner's choices). **Plan slots** proposes them for the weekdays, pillars taking turns and no more than a pillar has ideas to make; a person changes or leaves out any before saving (25 Dec and 1 Jan start unticked). Nothing creates slots automatically.
+   - Calendar: dotted = open slot, solid = post with its creative made. **Open is derived, never stored** (`social/rules/slots.ts`): move, archive or delete a post and its slot opens again.
+   - Ticking Creative made suggests the pillar's **next open slot**; the person can change it.
+   - **To do** on both views: creatives needed in the next 7 days, plus overdue dated ideas. In the app only (no email or Slack).
+   - Slots and posts are dragged to another day, or changed in their dialog. A posted post, or one scheduled in Buffer, does not move; a Buffer draft is not updated by a move (the app says to click Update Buffer draft).
+   - "Today" on the Social Calendar is India's day.
 
 ## Read first
 
@@ -318,7 +325,7 @@ src/
     markets/      country, country_fact, framework, v_country_market, messaging matrix, market reports (V7, S-local-31/32)
     partners/     partner, v_event_partners: Partners list and partner event presence (/partners, S-local-58)
     outreach/     the outreach tracker (decision 32, S-local-121): outreach_account, outreach_touch, outreach_next_step, outreach_route, outreach_contact, gmail_connection, gmail_thread, compliance_signoff. No lemlist
-    social/       social_pillar, social_post, social_post_media: the Social Calendar (decisions 33, 34; S-local-124, 126). Buffer drafts only (LinkedIn, Secura by FlytBase); never posts
+    social/       social_pillar, social_post, social_post_media, social_slot: the Social Calendar (decisions 33–35; S-local-124, 126–128). Buffer drafts only (LinkedIn, Secura by FlytBase); never posts
     <module>/  CLAUDE.md · spec.md · index.ts (client-safe entry) · server.ts (server entry) · rules/ · server/ · ui/
   shared/         Supabase clients, env, auth, permissions, audit helpers, identity helpers, UI kit
 supabase/migrations/   SQL: tables, CHECKs, RLS, RPCs, triggers, cron jobs

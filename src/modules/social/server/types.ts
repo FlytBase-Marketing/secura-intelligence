@@ -30,15 +30,20 @@ export type SocialPostView = {
   media: SocialMediaView[];
 };
 
+/** A posting slot (S-local-128): a day and a pillar. Open or filled is derived (rules/slots.ts). */
+export type SocialSlotView = { id: string; date: string; pillarId: string };
+
 /** The two views of /social: ?view=calendar, else the content pillars. */
 export type SocialPageView = "pillars" | "calendar";
 
 export type SocialBoardData = {
   pillars: SocialPillarView[];
   posts: SocialPostView[];
+  /** Slots of active pillars, soonest first. */
+  slots: SocialSlotView[];
   users: Array<{ id: string; name: string }>;
   meId: string;
-  /** YYYY-MM-DD (UTC). */
+  /** YYYY-MM-DD, India time. */
   today: string;
   year: number;
   month: number;
@@ -50,4 +55,5 @@ export type SocialBoardData = {
 
 export type SocialArchivedView = { id: string; title: string; pillarId: string; archivedAt: string; postDate: string | null; posted: boolean };
 
-export type SocialActionResult = { ok: boolean; message: string; id?: string };
+/** `notice`: a success the person should still read. */
+export type SocialActionResult = { ok: boolean; message: string; id?: string; notice?: boolean };

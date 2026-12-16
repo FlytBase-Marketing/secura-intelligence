@@ -12581,6 +12581,52 @@ export type Database = {
           },
         ]
       }
+      social_slot: {
+        Row: {
+          created_at: string
+          created_by: string | null
+          id: string
+          pillar_id: string
+          removed_at: string | null
+          slot_date: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          pillar_id: string
+          removed_at?: string | null
+          slot_date: string
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          pillar_id?: string
+          removed_at?: string | null
+          slot_date?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "social_slot_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "app_user"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "social_slot_pillar_id_fkey"
+            columns: ["pillar_id"]
+            isOneToOne: false
+            referencedRelation: "social_pillar"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       source: {
         Row: {
           cadence: string | null
@@ -17691,6 +17737,7 @@ export type Database = {
         Args: { p_pillar_id: string; p_title: string }
         Returns: string
       }
+      create_social_slots: { Args: { p_slots: Json }; Returns: number }
       crm_match_params: { Args: Record<PropertyKey, never>; Returns: Json }
       crm_name_key: {
         Args: { p_name: string; p_params: Json }
@@ -18368,6 +18415,7 @@ export type Database = {
         Returns: undefined
       }
       remove_social_media: { Args: { p_id: string }; Returns: undefined }
+      remove_social_slot: { Args: { p_id: string }; Returns: undefined }
       rename_event_series: {
         Args: {
           p_name: string
@@ -19188,6 +19236,10 @@ export type Database = {
           p_post_time: string
           p_title: string
         }
+        Returns: undefined
+      }
+      update_social_slot: {
+        Args: { p_id: string; p_pillar_id: string; p_slot_date: string }
         Returns: undefined
       }
       upsert_account_research: {
