@@ -16,6 +16,7 @@ import {
   Input,
   PageHeader,
   Select,
+  Tabs,
   TextArea,
   kitStyles as k,
 } from "@/shared/kit";
@@ -64,6 +65,7 @@ import type {
   SocialArchivedView,
   SocialBoardData,
   SocialMediaView,
+  SocialPageView,
   SocialPillarView,
   SocialPostView,
 } from "../server/types";
@@ -156,7 +158,22 @@ const PERSON_PLUS =
   "M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-3.9 3.1-6 7-6s7 2.1 7 6M19 8v6M16 11h6";
 const CAL = "M3.5 5h17v15h-17zM3.5 10h17M8 3v4M16 3v4";
 
-export function SocialView({ data }: { data: SocialBoardData }) {
+const VIEW_HREF: Record<SocialPageView, string> = {
+  pillars: "/social",
+  calendar: "/social?view=calendar",
+};
+const VIEW_TABS = [
+  { label: W.views.pillars, href: VIEW_HREF.pillars },
+  { label: W.views.calendar, href: VIEW_HREF.calendar },
+];
+
+export function SocialView({
+  data,
+  view,
+}: {
+  data: SocialBoardData;
+  view: SocialPageView;
+}) {
   const [editId, setEditId] = useState<string | null>(null);
   const [schedule, setSchedule] = useState<{
     id: string;
@@ -181,40 +198,50 @@ export function SocialView({ data }: { data: SocialBoardData }) {
     <BufferReady.Provider value={data.bufferReady}>
       <div className={s.page}>
         <PageHeader title={W.title} />
-        <section
-          aria-labelledby="social-board"
-          className={k.stack}
-          style={{ gap: "var(--s4)" }}
-        >
-          <div className={s.sectionHead}>
-            <h2 id="social-board" className={s.sectionTitle}>
-              {W.board}
-            </h2>
-            <Button
-              onClick={() => setPillarDialog({ id: null })}
-              aria-haspopup="dialog"
-            >
-              <Svg d={PLUS} size={14} />
-              {W.addPillar}
-            </Button>
-          </div>
-          <Board
+        <Tabs
+          label={W.views.label}
+          items={VIEW_TABS}
+          active={VIEW_HREF[view]}
+        />
+        {view === "calendar" ? (
+          <Calendar
             data={data}
             pillars={pillars}
-            onEdit={setEditId}
-            onEditPillar={(id) => setPillarDialog({ id })}
-            onSchedule={(id, afterCreative) =>
-              setSchedule({ id, afterCreative })
-            }
+            pillarById={pillarById}
+            onOpen={setEditId}
           />
-        </section>
-        <ArchivedIdeas archived={data.archived} pillarById={pillarById} />
-        <Calendar
-          data={data}
-          pillars={pillars}
-          pillarById={pillarById}
-          onOpen={setEditId}
-        />
+        ) : (
+          <>
+            <section
+              aria-labelledby="social-board"
+              className={k.stack}
+              style={{ gap: "var(--s4)" }}
+            >
+              <div className={s.sectionHead}>
+                <h2 id="social-board" className={s.sectionTitle}>
+                  {W.board}
+                </h2>
+                <Button
+                  onClick={() => setPillarDialog({ id: null })}
+                  aria-haspopup="dialog"
+                >
+                  <Svg d={PLUS} size={14} />
+                  {W.addPillar}
+                </Button>
+              </div>
+              <Board
+                data={data}
+                pillars={pillars}
+                onEdit={setEditId}
+                onEditPillar={(id) => setPillarDialog({ id })}
+                onSchedule={(id, afterCreative) =>
+                  setSchedule({ id, afterCreative })
+                }
+              />
+            </section>
+            <ArchivedIdeas archived={data.archived} pillarById={pillarById} />
+          </>
+        )}
 
         {editing ? (
           <EditPostDialog
@@ -275,12 +302,12 @@ function Calendar({
     >
       <div className={s.sectionHead}>
         <div className={s.monthNav}>
-          <Link href="/social" scroll={false} className={k.btn}>
+          <Link href={VIEW_HREF.calendar} scroll={false} className={k.btn}>
             {W.today}
           </Link>
           <div className={s.joined}>
             <Link
-              href={`/social?month=${monthKey(prev.year, prev.month)}`}
+              href={`${VIEW_HREF.calendar}&month=${monthKey(prev.year, prev.month)}`}
               scroll={false}
               className={cx(k.btn, s.iconBtn)}
               aria-label={W.previousMonth}
@@ -288,7 +315,7 @@ function Calendar({
               <Svg d={CHEV_LEFT} />
             </Link>
             <Link
-              href={`/social?month=${monthKey(next.year, next.month)}`}
+              href={`${VIEW_HREF.calendar}&month=${monthKey(next.year, next.month)}`}
               scroll={false}
               className={cx(k.btn, s.iconBtn)}
               aria-label={W.nextMonth}

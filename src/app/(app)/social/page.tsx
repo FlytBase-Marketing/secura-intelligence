@@ -10,10 +10,12 @@ type SP = Promise<Record<string, string | string[] | undefined>>;
 async function Body({ searchParams }: { searchParams: SP }) {
   const sp = await searchParams;
   const month = typeof sp.month === "string" ? sp.month : null;
-  return <SocialCalendarPanel month={month} />;
+  // An older ?month= link without a view still opens the calendar.
+  const view = sp.view === "calendar" || (sp.view === undefined && month) ? "calendar" : "pillars";
+  return <SocialCalendarPanel view={view} month={month} />;
 }
 
-/** Social Calendar (S-local-124): which post goes out on which day, and the ideas by content pillar. */
+/** Social Calendar (S-local-124): two views, the ideas by content pillar and the calendar (`?view=calendar`). */
 export default function SocialPage({ searchParams }: { searchParams: SP }) {
   return (
     <SectionErrorBoundary label="the social calendar">

@@ -30,6 +30,9 @@ export type SocialPostView = {
   media: SocialMediaView[];
 };
 
+/** The two views of /social: ?view=calendar, else the content pillars. */
+export type SocialPageView = "pillars" | "calendar";
+
 export type SocialBoardData = {
   pillars: SocialPillarView[];
   posts: SocialPostView[];

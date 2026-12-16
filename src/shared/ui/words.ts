@@ -2353,6 +2353,7 @@ export const SOCIAL_WORDS = {
   less: "Show less",
   calendarNote: "A post shows on the calendar once its creative is made and it has a post date.",
   board: "Ideas by content pillar",
+  views: { label: "View", pillars: "Content pillars", calendar: "Calendar" },
   addPillar: "Add pillar",
   editPillar: "Edit pillar",
   archivePillar: "Archive pillar",
