@@ -181,12 +181,6 @@ export function SocialView({ data }: { data: SocialBoardData }) {
     <BufferReady.Provider value={data.bufferReady}>
       <div className={s.page}>
         <PageHeader title={W.title} />
-        <Calendar
-          data={data}
-          pillars={pillars}
-          pillarById={pillarById}
-          onOpen={setEditId}
-        />
         <section
           aria-labelledby="social-board"
           className={k.stack}
@@ -215,6 +209,12 @@ export function SocialView({ data }: { data: SocialBoardData }) {
           />
         </section>
         <ArchivedIdeas archived={data.archived} pillarById={pillarById} />
+        <Calendar
+          data={data}
+          pillars={pillars}
+          pillarById={pillarById}
+          onOpen={setEditId}
+        />
 
         {editing ? (
           <EditPostDialog
@@ -275,12 +275,13 @@ function Calendar({
     >
       <div className={s.sectionHead}>
         <div className={s.monthNav}>
-          <Link href="/social" className={k.btn}>
+          <Link href="/social" scroll={false} className={k.btn}>
             {W.today}
           </Link>
           <div className={s.joined}>
             <Link
               href={`/social?month=${monthKey(prev.year, prev.month)}`}
+              scroll={false}
               className={cx(k.btn, s.iconBtn)}
               aria-label={W.previousMonth}
             >
@@ -288,6 +289,7 @@ function Calendar({
             </Link>
             <Link
               href={`/social?month=${monthKey(next.year, next.month)}`}
+              scroll={false}
               className={cx(k.btn, s.iconBtn)}
               aria-label={W.nextMonth}
             >
