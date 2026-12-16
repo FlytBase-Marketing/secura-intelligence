@@ -46,6 +46,7 @@ import {
   createSocialPillarAction,
   createSocialPostAction,
   deleteSocialMediaAction,
+  deleteSocialPostAction,
   markPostedSelfAction,
   pickUpSocialPostAction,
   sendToBufferAction,
@@ -60,6 +61,7 @@ import {
 } from "../server/actions";
 import type {
   SocialActionResult,
+  SocialArchivedView,
   SocialBoardData,
   SocialMediaView,
   SocialPillarView,
@@ -147,6 +149,7 @@ const PLAY = "M8 5v14l11-7z";
 const CHECK = "M5 12.5l4.5 4.5L19 7.5";
 const CHEV_RIGHT = "M9 6l6 6-6 6";
 const CHEV_LEFT = "M15 6l-6 6 6 6";
+const CHEV_DOWN = "M6 9l6 6 6-6";
 const UPLOAD = "M12 15V3M7 8l5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4";
 const CLOSE = "M6 6l12 12M18 6L6 18";
 const PERSON_PLUS =
@@ -211,6 +214,7 @@ export function SocialView({ data }: { data: SocialBoardData }) {
             }
           />
         </section>
+        <ArchivedIdeas archived={data.archived} pillarById={pillarById} />
 
         {editing ? (
           <EditPostDialog
@@ -1110,6 +1114,7 @@ function EditPostDialog({
   const [stage, setStage] = useState<SocialStage>(post.stage);
   const [postText, setPostText] = useState(post.postText ?? "");
   const [firstComment, setFirstComment] = useState(post.firstComment ?? "");
+  const [confirmDelete, setConfirmDelete] = useState(false);
   const { run, pending, message, setMessage } = useAction();
   const save = () => {
     if (!title.trim())
@@ -1154,19 +1159,31 @@ function EditPostDialog({
       title={W.editIdea}
       footer={
         <div className={s.footSpread}>
-          <Button
-            variant="text"
-            danger
-            disabled={pending}
-            onClick={() =>
-              run(
-                () => archiveSocialPostAction({ id: post.id, archived: true }),
-                (r) => r.ok && onClose(),
-              )
-            }
-          >
-            {W.archiveIdea}
-          </Button>
+          <div className={s.footRight}>
+            <Button
+              variant="text"
+              danger
+              disabled={pending}
+              onClick={() =>
+                run(
+                  () =>
+                    archiveSocialPostAction({ id: post.id, archived: true }),
+                  (r) => r.ok && onClose(),
+                )
+              }
+            >
+              {W.archiveIdea}
+            </Button>
+            <Button
+              variant="text"
+              danger
+              disabled={pending}
+              onClick={() => setConfirmDelete(true)}
+              aria-haspopup="dialog"
+            >
+              {W.deleteIdea}
+            </Button>
+          </div>
           <div className={s.footRight}>
             <Button onClick={onClose} disabled={pending}>
               {W.cancel}
@@ -1265,6 +1282,14 @@ function EditPostDialog({
       <ChannelToggles value={channels} onChange={setChannels} />
       <CreativeUpload post={post} />
       <Message m={message} />
+      {confirmDelete ? (
+        <DeleteIdeaDialog
+          id={post.id}
+          title={post.title}
+          onClose={() => setConfirmDelete(false)}
+          onDeleted={onClose}
+        />
+      ) : null}
     </ControlledModal>
   );
 }
@@ -1441,6 +1466,155 @@ function PillarDialog({
           ))}
         </div>
       </fieldset>
+      <Message m={message} />
+    </ControlledModal>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Archived ideas and delete (S-local-127)
+// ---------------------------------------------------------------------------
+
+function ArchivedIdeas({
+  archived,
+  pillarById,
+}: {
+  archived: SocialArchivedView[];
+  pillarById: Map<string, SocialPillarView>;
+}) {
+  const [open, setOpen] = useState(false);
+  if (!archived.length) return null;
+  return (
+    <section
+      aria-label={W.archivedIdeas(archived.length)}
+      className={s.archived}
+    >
+      <button
+        type="button"
+        className={s.postedToggle}
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <Svg d={open ? CHEV_DOWN : CHEV_RIGHT} size={14} />
+        {W.archivedIdeas(archived.length)}
+      </button>
+      {open ? (
+        <ul className={s.archivedList}>
+          {archived.map((a) => (
+            <ArchivedRow
+              key={a.id}
+              idea={a}
+              pillar={pillarById.get(a.pillarId)}
+            />
+          ))}
+        </ul>
+      ) : null}
+    </section>
+  );
+}
+
+function ArchivedRow({
+  idea,
+  pillar,
+}: {
+  idea: SocialArchivedView;
+  pillar: SocialPillarView | undefined;
+}) {
+  const { run, pending, message } = useAction();
+  const [confirm, setConfirm] = useState(false);
+  return (
+    <li className={s.archivedRow} aria-busy={pending}>
+      <span
+        className={cx(s.archivedDot, pillar && colorClass(pillar.color))}
+        aria-hidden="true"
+      />
+      <span className={s.archivedTitle}>
+        {idea.title}
+        <span className={s.archivedMeta}>
+          {[
+            pillar?.name,
+            idea.posted ? W.stages.posted : null,
+            W.archivedOn(dayLabel(idea.archivedAt.slice(0, 10))),
+          ]
+            .filter(Boolean)
+            .join(", ")}
+        </span>
+      </span>
+      <Button
+        className={s.small}
+        disabled={pending}
+        onClick={() =>
+          run(() => archiveSocialPostAction({ id: idea.id, archived: false }))
+        }
+      >
+        {W.restore}
+      </Button>
+      <Button
+        variant="text"
+        danger
+        className={s.small}
+        disabled={pending}
+        onClick={() => setConfirm(true)}
+        aria-haspopup="dialog"
+      >
+        {W.deleteIdea}
+      </Button>
+      <Message m={message} />
+      {confirm ? (
+        <DeleteIdeaDialog
+          id={idea.id}
+          title={idea.title}
+          onClose={() => setConfirm(false)}
+        />
+      ) : null}
+    </li>
+  );
+}
+
+function DeleteIdeaDialog({
+  id,
+  title,
+  onClose,
+  onDeleted,
+}: {
+  id: string;
+  title: string;
+  onClose: () => void;
+  onDeleted?: () => void;
+}) {
+  const { run, pending, message } = useAction();
+  return (
+    <ControlledModal
+      isOpen
+      onDismiss={onClose}
+      title={W.deleteIdeaTitle}
+      description={W.deleteIdeaLead(title)}
+      footer={
+        <div className={s.footRight}>
+          <Button onClick={onClose} disabled={pending}>
+            {W.cancel}
+          </Button>
+          <Button
+            danger
+            disabled={pending}
+            aria-busy={pending}
+            onClick={() =>
+              run(
+                () => deleteSocialPostAction({ id }),
+                (r) => {
+                  if (r.ok) {
+                    onClose();
+                    onDeleted?.();
+                  }
+                },
+              )
+            }
+          >
+            {W.deleteIdea}
+          </Button>
+        </div>
+      }
+    >
       <Message m={message} />
     </ControlledModal>
   );

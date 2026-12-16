@@ -743,3 +743,53 @@
   flex-direction: column;
   width: 120px;
 }
+
+/* S-local-127: archived ideas. */
+.archived {
+  border-top: 1px solid var(--hairline);
+  padding-top: var(--s2);
+}
+.archivedList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+}
+.archivedRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s3);
+  padding: var(--s2) var(--s3);
+  border-bottom: 1px solid var(--hairline);
+}
+.archivedRow:last-child {
+  border-bottom: 0;
+}
+.archivedDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--pc, var(--faint));
+  flex: none;
+}
+.archivedTitle {
+  flex: 1 1 240px;
+  display: flex;
+  flex-direction: column;
+  color: var(--ink);
+}
+.archivedMeta {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Channels not in use yet (decision 34). */
+.toggle:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

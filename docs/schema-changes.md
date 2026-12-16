@@ -1389,6 +1389,11 @@
 - **RPCs** (`outreach.write`, Auto-accept user refused, `write_audit`, `p_source` ui | ai_agent): `outreach_add_accounts`, `outreach_update_account`, `outreach_close_account`, `outreach_reopen_account`, `outreach_remove_account`, `outreach_save_touch`, `outreach_void_touch`, `outreach_mark_handled`, `outreach_save_next_step`, `outreach_finish_next_step`, `outreach_save_route`, `outreach_end_route`, `outreach_save_contact_details`, `gmail_link_thread`, `gmail_unlink_thread`. Service role only: `gmail_save_connection`, `gmail_disconnect`, `gmail_sync_thread`, `gmail_record_sync`.
 - **Also:** `merge_account` / `merge_person` re-point every new FK and the `about_account_ids` arrays; `v_lead_standing` "In outreach" = a logged outbound touch; `rule_version 'outreach'` v1 `{slaDays 3, cadenceDays [3,5,7,14], recycleDays 90, timeZone 'Asia/Kolkata'}`; `job_switch 'gmail_sync'`; the 4 `account_activity` rows copied into `outreach_touch`, then `account_activity`, its views and RPCs dropped.
 
+### S-local-127: delete a Social Calendar idea (owner, 15 Dec 2026)
+
+- **Status:** **approved and applied to dev** (owner, 16 Dec 2026; asked 15 Dec: "allow to delete a idea also"). Migration `20261215140000_s_local_127_social_delete_idea.sql`; test `tests/db/s-local-127-social-delete-idea.test.ts`; passed on a throw-away database.
+- **Change:** `social_post.deleted_at` (deleted implies archived). RPC `delete_social_post(p_id)` marks the idea and its creatives deleted and returns their file paths and the Buffer draft id; the server deletes the files from the `social_media` bucket and the Buffer draft while it is still a draft. No hard delete: the row stays, hidden everywhere. `archive_social_post` refuses to restore a deleted idea. Archived ideas are listed under the board with Restore and Delete.
+
 ### S-local-126: Social Calendar → Buffer drafts (owner decision 34, 15 Dec 2026)
 
 - **Status:** **approved and applied to dev** (owner, 15 Dec 2026: drafts only, LinkedIn only, Supabase storage with delete, "I posted it myself"). Migration `20261215120000_s_local_126_social_buffer.sql`; test `tests/db/s-local-126-social-buffer.test.ts`. Tried on a throw-away database first.

@@ -45,7 +45,7 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
   const supabase = await createClient();
   const today = new Date().toISOString().slice(0, 10);
   const { year, month } = parseMonth(input.month, today);
-  const [pillars, posts, users] = await Promise.all([
+  const [pillars, posts, users, archived] = await Promise.all([
     supabase.from("social_pillar").select("id, name, color, sort_order, archived_at").order("sort_order").limit(200),
     selectAll(
       (from, to) =>
@@ -58,8 +58,16 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
       { what: "social posts", cap: 5000 },
     ),
     listAppUsers(),
+    supabase
+      .from("social_post")
+      .select("id, title, pillar_id, archived_at, post_date, posted_at")
+      .not("archived_at", "is", null)
+      .is("deleted_at", null)
+      .order("archived_at", { ascending: false })
+      .limit(200),
   ]);
   if (pillars.error) throw new Error(`social: pillars: ${pillars.error.message}`);
+  if (archived.error) throw new Error(`social: archived ideas: ${archived.error.message}`);
   const postRows = z.array(postRow).parse(posts);
 
   const ids = postRows.map((p) => p.id);
@@ -126,5 +134,6 @@ export async function getSocialBoard(input: { month?: string | null }): Promise<
     year,
     month,
     bufferReady: bufferConfigured(),
+    archived: (archived.data ?? []).map((a) => ({ id: a.id, title: a.title, pillarId: a.pillar_id, archivedAt: a.archived_at as string, postDate: a.post_date, posted: a.posted_at !== null })),
   };
 }

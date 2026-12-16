@@ -175,6 +175,7 @@ These are binding. Where the PRD says otherwise, these win. **Decision 34 (15 De
    - **Only LinkedIn** can be chosen; the other channels stay listed as "Not in use yet". The other channels connected in Buffer (Life at FlytBase, Instagram, X) belong to other accounts and are never used; the server refuses any channel but Secura by FlytBase.
    - Post text (≤ 3,000) and first comment (≤ 1,250) per post; alt text per image (Buffer requires it); images ≤ 10 MB for Buffer.
    - **Creatives live in our private bucket only**; they are uploaded to Buffer when the draft is made. **Delete** removes the file from storage (the row keeps the record). Key: `BUFFER_ACCESS_TOKEN` (server only).
+   - **Archive or delete an idea** (owner, 15 Dec 2026, S-local-127): archived ideas are listed under the board with Restore; Delete hides an idea for good and deletes its creatives from storage (and its Buffer draft while still a draft). The row is kept (no hard deletes).
 
 ## Read first
 

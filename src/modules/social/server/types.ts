@@ -41,6 +41,10 @@ export type SocialBoardData = {
   month: number;
   /** BUFFER_ACCESS_TOKEN is set. */
   bufferReady: boolean;
+  /** Archived ideas (not deleted), newest first, up to 200 (S-local-127). */
+  archived: SocialArchivedView[];
 };
+
+export type SocialArchivedView = { id: string; title: string; pillarId: string; archivedAt: string; postDate: string | null; posted: boolean };
 
 export type SocialActionResult = { ok: boolean; message: string; id?: string };
