@@ -10,7 +10,7 @@ import { PILLAR_COLORS, SOCIAL_CHANNELS, SOCIAL_MEDIA_MAX_BYTES, SOCIAL_STAGES }
 import { SOCIAL_BUCKET } from "./queries";
 import { createAdminClient } from "@/shared/supabase/admin";
 import { bufferBlockers, type BufferBlocker } from "../rules/buffer";
-import { bufferConfigured, bufferPostStatus, saveBufferDraft } from "./buffer";
+import { bufferConfigured, bufferPostStatus, deleteBufferPost, saveBufferDraft } from "./buffer";
 import type { SocialActionResult } from "./types";
 
 // Server Actions for the Social Calendar (S-local-124). Every change goes through an audited RPC.
@@ -453,5 +453,39 @@ function blockerText(b: BufferBlocker): string {
       return `${b.fileName} is over Buffer's 10 MB image limit.`;
     case "file_too_large":
       return `${b.fileName} is over 100 MB.`;
+  }
+}
+
+const deletedSchema = z.object({ paths: z.array(z.string()), buffer_post_id: z.string().nullable(), buffer_status: z.string().nullable() });
+/** Delete an idea (S-local-127): the row is kept but hidden for good; its creatives are deleted from storage, and its
+ * Buffer draft too while it is still a draft. Scheduled or sent Buffer posts are left alone. */
+export async function deleteSocialPostAction(input: z.input<typeof idSchema>): Promise<SocialActionResult> {
+  try {
+    await requireUser();
+    const p = idSchema.safeParse(input);
+    if (!p.success) return { ok: false, message: "Unknown idea." };
+    const supabase = await createClient();
+    const { data, error } = await supabase.rpc("delete_social_post", { p_id: p.data.id });
+    if (error) return { ok: false, message: plain(error, "Could not delete the idea.") };
+    const out = deletedSchema.parse(data);
+    const problems: string[] = [];
+    if (out.paths.length) {
+      const { error: se } = await createAdminClient().storage.from(SOCIAL_BUCKET).remove(out.paths);
+      if (se) problems.push(`the creatives could not be removed from storage (${se.message})`);
+    }
+    if (out.buffer_post_id && out.buffer_status === "draft" && bufferConfigured()) {
+      try {
+        await deleteBufferPost(out.buffer_post_id);
+      } catch (e) {
+        problems.push(`the Buffer draft could not be deleted (${e instanceof Error ? e.message : String(e)}); delete it in Buffer`);
+      }
+    }
+    if (problems.length) {
+      revalidatePath("/social");
+      return { ok: false, message: `Idea deleted, but ${problems.join(" and ")}.` };
+    }
+    return done("Idea deleted.");
+  } catch (err) {
+    return failed(err, "delete the idea");
   }
 }

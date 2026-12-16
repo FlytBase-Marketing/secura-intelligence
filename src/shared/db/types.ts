@@ -12422,6 +12422,7 @@ export type Database = {
           created_at: string
           created_by: string | null
           creative_made_at: string | null
+          deleted_at: string | null
           first_comment: string | null
           id: string
           linkedin_url: string | null
@@ -12449,6 +12450,7 @@ export type Database = {
           created_at?: string
           created_by?: string | null
           creative_made_at?: string | null
+          deleted_at?: string | null
           first_comment?: string | null
           id?: string
           linkedin_url?: string | null
@@ -12475,6 +12477,7 @@ export type Database = {
           created_at?: string
           created_by?: string | null
           creative_made_at?: string | null
+          deleted_at?: string | null
           first_comment?: string | null
           id?: string
           linkedin_url?: string | null
@@ -17754,6 +17757,7 @@ export type Database = {
         Returns: string
       }
       delete_social_media: { Args: { p_id: string }; Returns: string }
+      delete_social_post: { Args: { p_id: string }; Returns: Json }
       delete_view: { Args: { p_id: string }; Returns: undefined }
       detect_account_changes: {
         Args: { p_priority?: Json; p_run_id: string }
@@ -19278,7 +19282,8 @@ export type Tables<
 
 export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
-    keyof DefaultSchema["Tables"] | { schema: keyof DatabaseWithoutInternals },
+    | keyof DefaultSchema["Tables"]
+    | { schema: keyof DatabaseWithoutInternals },
   TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
@@ -19302,7 +19307,8 @@ export type TablesInsert<
 
 export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
-    keyof DefaultSchema["Tables"] | { schema: keyof DatabaseWithoutInternals },
+    | keyof DefaultSchema["Tables"]
+    | { schema: keyof DatabaseWithoutInternals },
   TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
@@ -19326,7 +19332,8 @@ export type TablesUpdate<
 
 export type Enums<
   DefaultSchemaEnumNameOrOptions extends
-    keyof DefaultSchema["Enums"] | { schema: keyof DatabaseWithoutInternals },
+    | keyof DefaultSchema["Enums"]
+    | { schema: keyof DatabaseWithoutInternals },
   EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
