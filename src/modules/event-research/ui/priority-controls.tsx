@@ -28,7 +28,7 @@ export function PriorityControls({
   name: string;
   priority: boolean;
   decision: string | null;
-  /** main = both switches (Priority events, Calendar); event = the level switch alone (the event page). */
+  /** main = the List view row (stacked); event = the line under the event name (inline). Both show Priority and Level. */
   variant: "main" | "event";
   /** The open AI suggestion for the level, if any. */
   suggestion?: { id: string; proposed: unknown; reason?: string | null; by?: string | null } | null;
@@ -78,19 +78,16 @@ export function PriorityControls({
 
   return (
     <div className={main ? s.controls : s.panelField}>
-      {main ? (
-        <>
-          <span className={s.mono}>Priority?</span>
-          <div role="group" aria-label={`Priority for ${name}`} className={s.switch}>
-            <button type="button" data-kind="yes" aria-pressed={now.priority} disabled={pending} onClick={() => setPriority(true)}>
-              Priority
-            </button>
-            <button type="button" data-kind="no" aria-pressed={!now.priority} disabled={pending} onClick={() => setPriority(false)}>
-              Not priority
-            </button>
-          </div>
-        </>
-      ) : null}
+      {/* Priority on both: the List view rows and the event page line (user, 17 Dec 2026) */}
+      <span className={s.mono}>Priority?</span>
+      <div role="group" aria-label={`Priority for ${name}`} className={s.switch}>
+        <button type="button" data-kind="yes" aria-pressed={now.priority} disabled={pending} onClick={() => setPriority(true)}>
+          Priority
+        </button>
+        <button type="button" data-kind="no" aria-pressed={!now.priority} disabled={pending} onClick={() => setPriority(false)}>
+          Not priority
+        </button>
+      </div>
       <span className={s.mono} id={`level-${id}`}>
         Level
       </span>

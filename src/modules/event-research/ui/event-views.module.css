@@ -1460,3 +1460,8 @@ a.chip:hover {
 .vennCols[aria-busy="true"] .vennSeg { opacity: 0.85; }
 .vennDivider { display: flex; justify-content: space-between; align-items: center; margin-top: var(--s2); padding: var(--s1) var(--s2); border-top: 1px dashed var(--muted); font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--muted); list-style: none; }
 .headCount { margin-left: var(--s1); padding: 0 5px; background: color-mix(in srgb, var(--paper) 14%, transparent); color: var(--paper); }
+
+/* Event page line: a little more room before Level, so Priority and Level read as two controls. */
+.heroLine .panelField > span[id^="level-"] {
+  margin-left: var(--s3);
+}
