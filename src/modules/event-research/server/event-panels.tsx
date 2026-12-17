@@ -7,7 +7,7 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime, type FieldDef } from "../rules/fields";
-import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, techOrder, placeEvent, shownLevel, splitWords, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, techOrder, droneOrder, placeEvent, shownLevel, splitWords, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell, SuggestionLine } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -458,13 +458,9 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
 
   // industry of this edition
   const industry = (group: "tech" | "drone" | "partner") => latestPerOrg(edRows.filter((r) => groupOf(r.type) === group));
-  const droneRank = (n: string) => {
-    const i = ["dji", "skydio", "flock", "brinc", "hextronics"].findIndex((p) => n.toLowerCase().startsWith(p));
-    return i < 0 ? 9 : i;
-  };
   const groups = [
     { label: "Security tech", rows: industry("tech").sort(techOrder) },
-    { label: "Drone industry", rows: industry("drone").sort((a, b) => droneRank(a.name) - droneRank(b.name)) },
+    { label: "Drone industry", rows: industry("drone").sort(droneOrder) },
     { label: "Partners", rows: industry("partner") },
   ];
 

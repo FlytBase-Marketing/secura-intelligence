@@ -43,6 +43,11 @@ const droneRank = (name: string): number => {
   return i < 0 ? DRONE_FIRST.length : i;
 };
 
+/** Drone industry on the event page (owner, 17 Dec 2026): known partners first, then DJI, Skydio, Flock, Brinc, Hextronics, then by name. */
+export function droneOrder(a: { name: string; kp: boolean }, b: { name: string; kp: boolean }): number {
+  return Number(b.kp) - Number(a.kp) || droneRank(a.name) - droneRank(b.name) || a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+}
+
 /** green = verified DJI dock user (accounts) or known partner; dashed = counter-drone. */
 export type ChipMark = "green" | "dashed" | null;
 /** hint = the words shown above a chip on hover (what its colour means, else the organisation's type). */

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, techOrder, splitWords, priorityChange, shownLevel, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, techOrder, droneOrder, splitWords, priorityChange, shownLevel, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -202,5 +202,12 @@ describe("techOrder (event page Security tech)", () => {
     expect([...rows].sort(techOrder).map((r) => r.name)).toEqual([
       "Genetec", "Motorola Solutions", "Axon", "Axis Communications", "Advancis Software", "Brivo", "Hanwha Vision MEA FZE", "Abloy", "Zeta Cams",
     ]);
+  });
+});
+
+describe("droneOrder (event page Drone industry)", () => {
+  it("known partners first, then DJI, Skydio, Flock, Brinc, Hextronics, then by name", () => {
+    const rows = ["Zipline", "Skydio", "AeroPartner", "DJI Enterprise", "Brinc", "Acme Drones"].map((name) => ({ name, kp: name === "AeroPartner" }));
+    expect([...rows].sort(droneOrder).map((r) => r.name)).toEqual(["AeroPartner", "DJI Enterprise", "Skydio", "Brinc", "Acme Drones", "Zipline"]);
   });
 });
