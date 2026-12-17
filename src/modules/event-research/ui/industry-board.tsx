@@ -1,11 +1,13 @@
 "use client";
 
-import { useEffect, useRef, useState, useTransition } from "react";
+import { Fragment, useEffect, useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useToast } from "@/shared/kit";
-import { setIndustryAction } from "../server/actions";
-import { cardLook, type GeoLevel } from "../rules/geography";
+import { setDecisionAction, setIndustryAction, setPriorityAction } from "../server/actions";
+import { LEVEL_WORDS, cardLook, skipsLast, type GeoLevel } from "../rules/geography";
+
+const LEVELS: GeoLevel[] = ["L1", "L2", "L3", "Skip"];
 import s from "./event-views.module.css";
 
 export type BoardCircle = "security" | "both" | "drone";
@@ -41,16 +43,34 @@ const CIRCLE_OF: Record<string, BoardCircle> = { Security: "security", Both: "bo
 export function IndustryBoard({ events, emptyCount }: { events: BoardEvent[]; emptyCount: number }) {
   const [moved, setMoved] = useState<Record<string, string | null>>({});
   const [over, setOver] = useState<BoardCircle | null>(null);
+  const [status, setStatus] = useState<Record<string, { priority?: boolean; level?: GeoLevel }>>({});
   const [pending, start] = useTransition();
   const toast = useToast();
   const router = useRouter();
 
   // While a move is saving, show the event where it was put.
-  const placed = events.map((e) => {
+  // While Priority or a level is saving, show it at once (the page reloads behind it).
+  const placed = events.map((e0) => {
+    const e = e0.id in status ? { ...e0, ...status[e0.id] } : e0;
     if (!(e.id in moved)) return e;
     const to = moved[e.id];
     return to ? { ...e, circle: CIRCLE_OF[to] ?? e.circle, setByHand: true } : e;
   });
+
+  /** Priority and level, set apart as everywhere in Event research (the List view's actions). */
+  function saveStatus(id: string, next: { priority?: boolean; level?: GeoLevel }, run: () => Promise<{ ok: true } | { ok: false; error: string }>) {
+    setStatus((m) => ({ ...m, [id]: { ...m[id], ...next } }));
+    start(async () => {
+      const res = await run();
+      if (!res.ok) toast(res.error, "error");
+      router.refresh();
+      setStatus((m) => {
+        const rest = { ...m };
+        delete rest[id];
+        return rest;
+      });
+    });
+  }
 
   function move(id: string, industry: string | null) {
     setMoved((m) => ({ ...m, [id]: industry }));
@@ -66,7 +86,7 @@ export function IndustryBoard({ events, emptyCount }: { events: BoardEvent[]; em
     });
   }
 
-  const columns = COLUMNS.map((c) => ({ ...c, items: placed.filter((e) => e.circle === c.key).sort(bySize) }));
+  const columns = COLUMNS.map((c) => ({ ...c, items: placed.filter((e) => e.circle === c.key).sort((a, b) => skipsLast(a, b) || bySize(a, b)) }));
   const handSet = placed.filter((e) => e.setByHand).length;
   return (
     <>
@@ -122,8 +142,21 @@ export function IndustryBoard({ events, emptyCount }: { events: BoardEvent[]; em
               {c.title} <span>{c.items.length}</span>
             </h2>
             <ol className={s.vennList}>
-              {c.items.map((e) => (
-                <BoardRow key={e.id} e={e} onMove={(industry) => move(e.id, industry)} />
+              {c.items.map((e, i) => (
+                <Fragment key={e.id}>
+                  {cardLook(e.priority, e.level) === "skip" && (i === 0 || cardLook(c.items[i - 1]!.priority, c.items[i - 1]!.level) !== "skip") ? (
+                    <li className={s.vennDivider}>
+                      <span>Skip</span>
+                      <span aria-label={`${c.items.length - i} events`}>{c.items.length - i}</span>
+                    </li>
+                  ) : null}
+                  <BoardRow
+                    e={e}
+                    onMove={(industry) => move(e.id, industry)}
+                    onPriority={(v) => saveStatus(e.id, { priority: v }, () => setPriorityAction({ id: e.id, priority: v }))}
+                    onLevel={(l) => saveStatus(e.id, { level: l }, () => setDecisionAction({ id: e.id, decision: l }))}
+                  />
+                </Fragment>
               ))}
               {c.items.length === 0 ? <li className={s.vennEmpty}>Drop an event here</li> : null}
             </ol>
@@ -136,7 +169,17 @@ export function IndustryBoard({ events, emptyCount }: { events: BoardEvent[]; em
 
 const bySize = (a: BoardEvent, b: BoardEvent) => b.security + b.drone - (a.security + a.drone) || a.name.localeCompare(b.name);
 
-function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | null) => void }) {
+function BoardRow({
+  e,
+  onMove,
+  onPriority,
+  onLevel,
+}: {
+  e: BoardEvent;
+  onMove: (industry: string | null) => void;
+  onPriority: (v: boolean) => void;
+  onLevel: (l: GeoLevel) => void;
+}) {
   const [open, setOpen] = useState(false);
   const wrap = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -242,15 +285,21 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
           ) : null}
         </div>
       </div>
+      {e.parts ? <span className={s.vennParts}>{e.parts}</span> : null}
       <div className={s.vennFoot}>
-        {e.parts ? <span className={s.vennParts}>{e.parts}</span> : <span />}
-        <span className={s.vennStatus}>
-          <span className={s.vennPri} data-on={e.priority ? "yes" : undefined}>
-            {e.priority ? "Priority" : "Not priority"}
-          </span>
-          <span className={s.geoTag} data-none={e.level ? undefined : "yes"}>
-            {e.level ?? "No level"}
-          </span>
+        <span role="group" aria-label={`Priority for ${e.name}`} className={s.vennSeg}>
+          {([true, false] as const).map((v) => (
+            <button key={String(v)} type="button" draggable={false} data-kind={v ? "yes" : "no"} aria-pressed={e.priority === v} onClick={() => e.priority !== v && onPriority(v)}>
+              {v ? "Priority" : "Not priority"}
+            </button>
+          ))}
+        </span>
+        <span role="group" aria-label={`Level for ${e.name}`} className={s.vennSeg}>
+          {LEVELS.map((l) => (
+            <button key={l} type="button" draggable={false} data-kind={l === "Skip" ? "no" : "yes"} title={LEVEL_WORDS[l]} aria-pressed={e.level === l} onClick={() => e.level !== l && onLevel(l)}>
+              {l}
+            </button>
+          ))}
         </span>
       </div>
 
