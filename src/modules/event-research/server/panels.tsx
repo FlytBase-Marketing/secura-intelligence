@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/shared/auth/session";
 import {
-  Breadcrumb,
   Button,
   DataTable,
   DetailList,
@@ -25,6 +24,7 @@ import {
 import { displayValue, formatDateTime, sourceWord, type FieldDef } from "../rules/fields";
 import { AddFieldButton, AddRecordButton, DeleteRecordButton } from "../ui/controls";
 import { EditableCell } from "../ui/editable-cell";
+import { TrailCrumbs } from "../ui/trail";
 import s from "../ui/event-research.module.css";
 import { eventsDbConfigured } from "./client";
 import { describeEventsDb, getRecordPage, listRecords, type ListFilter } from "./queries";
@@ -245,7 +245,7 @@ export async function EventResearchRecordPanel({ object, id }: { object: string;
 
   return (
     <Stack gap={4}>
-      <Breadcrumb items={[{ label: "Event research", href: BASE }, { label: obj.label_plural, href: listHref }, { label: title }]} />
+      <TrailCrumbs here={{ label: title, href: `${BASE}/${obj.name}/${row.id}` }} kind="page" />
       <PageHeader
         title={title}
         description={

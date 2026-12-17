@@ -14,10 +14,13 @@ import s from "../ui/event-views.module.css";
 import { IndustryBoard, type BoardEvent } from "../ui/industry-board";
 import { IndustrySelect } from "../ui/industry-select";
 import { PriorityControls } from "../ui/priority-controls";
+import { ScrollMemory, TrailCrumbs } from "../ui/trail";
+import { YearByGeography } from "../ui/year-by-geography";
+import { cityOfPlace, geoPeople, monthDay, type GeoEvent } from "../rules/geography";
 import { eventsDbConfigured } from "./client";
 import { getEventOverview, getEventPageData, type AttendanceRow } from "./overview-queries";
 import { EventResearchListPanel, EventResearchRecordPanel } from "./panels";
-import { describeEventsDb } from "./queries";
+import { describeEventsDb, listRecords } from "./queries";
 import type { RecordRow } from "./types";
 
 const BASE = "/event-research";
@@ -28,11 +31,72 @@ const text = (row: RecordRow, field: string): string | null => {
   return typeof v === "string" && v.trim() !== "" ? v : null;
 };
 
-type HomeParams = { tab?: string; object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string };
+type HomeParams = { tab?: string; object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string; show?: string };
+type Show = "priority" | "all";
+
+/** The address of a view with its search and toggle, as the trail and the scroll memory key it. */
+function homeHref(sp: HomeParams, tab: "list" | "geo" | "venn" | "table"): string {
+  const u = new URLSearchParams();
+  if (tab === "venn") u.set("tab", "venn");
+  if (tab === "geo") u.set("tab", "geo");
+  if (tab === "table") {
+    u.set("tab", "table");
+    for (const k of ["object", "view", "sort", "dir", "page", "rel"] as const) if (sp[k]) u.set(k, sp[k] as string);
+  }
+  if (tab === "list" && sp.show === "all") u.set("show", "all");
+  if (sp.q?.trim()) u.set("q", sp.q.trim());
+  const qs = u.toString();
+  return qs ? `${BASE}?${qs}` : BASE;
+}
+
+const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
+/** A country as a name: ISO-2 codes become their English name, anything else is kept as written. */
+function countryName(v: string | null): string | null {
+  if (!v) return null;
+  if (/^[A-Za-z]{2}$/.test(v.trim())) {
+    try {
+      return regionNames.of(v.trim().toUpperCase()) ?? v;
+    } catch {
+      return v;
+    }
+  }
+  return v.trim();
+}
+
+/** Year by geography's events (LOGIC.md §1), from Event and the attendance summary. */
+function geoEvents(events: RecordRow[], byEvent: Map<string, SummaryRow[]>): GeoEvent[] {
+  return events.map((e) => {
+    return {
+      id: e.id,
+      name: e.name?.trim() || "No name",
+      dates: text(e, "dates_2027"),
+      ...monthDay(text(e, "start_date")),
+      city: cityOfPlace(text(e, "place")),
+      country: countryName(text(e, "country")) ?? "Country not set",
+      region: text(e, "region") ?? "Region not set",
+      priority: val(e, "priority") === true,
+      level: shownLevel(val(e, "priority") === true, text(e, "decision")),
+      ...geoPeople(byEvent.get(e.id) ?? []),
+    };
+  });
+}
+
+/** "Refer to": the regional partners in the events database, by country. */
+async function localPartnersByCountry(): Promise<Record<string, string[]>> {
+  const list = await listRecords({ object: "org", filters: [{ field: "type", operator: "eq", value: "Regional partner" }], limit: 1000, offset: 0 });
+  const out: Record<string, string[]> = {};
+  for (const o of list.rows) {
+    const co = countryName(text(o, "country"));
+    const name = o.name?.trim();
+    if (co && name) out[co] = [...(out[co] ?? []), name].sort((a, b) => a.localeCompare(b));
+  }
+  return out;
+}
 
 /**
- * Event research home. Four views of the same data: Priority events, Calendar: all events, Security vs drone (the user's designs
- * "Main page", 17 Dec 2026) and Table (every list as an editable table).
+ * Event research home (owner, 17 Dec 2026): four views of the same data. List view (Priority / All events, a toggle
+ * beside the search), Year by geography (region, country and month), Venn diagram (security vs drone) and Master sheet (every list as an editable table). Old
+ * addresses (?tab=calendar, ?tab=security-drone) still open the matching view.
  */
 export async function EventResearchHome({ sp }: { sp: HomeParams }) {
   await requireUser();
@@ -43,49 +107,38 @@ export async function EventResearchHome({ sp }: { sp: HomeParams }) {
       </EmptyState>
     );
   }
-  const tab = sp.tab === "table" || sp.object ? "table" : sp.tab === "calendar" ? "calendar" : sp.tab === "security-drone" ? "security-drone" : "priority";
+  const tab = sp.tab === "table" || sp.object ? "table" : sp.tab === "venn" || sp.tab === "security-drone" ? "venn" : sp.tab === "geo" ? "geo" : "list";
+  const show: Show = sp.show === "all" || sp.tab === "calendar" ? "all" : "priority";
+  const view = { ...sp, show };
   const { events, byEvent } = await getEventOverview();
   const tabs = [
-    { label: "Priority events", href: BASE, count: events.filter((e) => val(e, "priority") === true).length },
-    { label: "Calendar: all events", href: `${BASE}?tab=calendar`, count: events.length },
-    { label: "Security vs drone", href: `${BASE}?tab=security-drone` },
-    { label: "Table", href: `${BASE}?tab=table` },
+    { label: "List view", href: BASE },
+    { label: "Year by geography", href: `${BASE}?tab=geo` },
+    { label: "Venn diagram", href: `${BASE}?tab=venn` },
+    { label: "Master sheet", href: `${BASE}?tab=table` },
   ];
-  const active = tab === "priority" ? BASE : `${BASE}?tab=${tab}`;
+  const active = tab === "list" ? BASE : `${BASE}?tab=${tab}`;
+  const here = homeHref(view, tab);
+  const label = tab === "geo" ? "Year by geography" : tab === "venn" ? "Venn diagram" : tab === "table" ? "Master sheet" : show === "all" ? "List view · All events" : "List view · Priority";
   return (
     <Stack gap={4}>
+      <TrailCrumbs here={{ label, href: here }} kind="view" />
       <PageHeader title="Secura - 2027 Event Prioritization" />
       <Tabs label="View" active={active} items={tabs} />
       {tab === "table" ? (
-        <EventResearchListPanel sp={sp} embedded />
-      ) : tab === "security-drone" ? (
-        <SecurityDroneView events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
+        <ScrollMemory id={here}>
+          <EventResearchListPanel sp={sp} embedded />
+        </ScrollMemory>
+      ) : tab === "geo" ? (
+        <YearByGeography events={geoEvents(events, byEvent)} localPartners={await localPartnersByCountry()} scrollId={here} />
+      ) : tab === "venn" ? (
+        <ScrollMemory id={here}>
+          <SecurityDroneView events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
+        </ScrollMemory>
       ) : (
-        <MainTable tab={tab} events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
+        <MainTable show={show} events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} here={here} />
       )}
     </Stack>
-  );
-}
-
-function Legend() {
-  return (
-    <div className={s.legend}>
-      <span>
-        <span className={s.chip} data-mark="green">Genetec</span> known partner (security tech)
-      </span>
-      <span>
-        <span className={s.chip}>Skydio</span> competitor
-      </span>
-      <span>
-        <span className={s.chip} data-mark="dashed">Dedrone</span> counter-drone
-      </span>
-      <span>
-        <span className={s.chip} data-mark="green">Chula Vista PD</span> verified dock user (account columns)
-      </span>
-      <span>
-        <span className={s.aiMark} aria-hidden="true" /> outlined level = AI suggestion (click to accept)
-      </span>
-    </div>
   );
 }
 
@@ -93,8 +146,9 @@ function ChipCell({ col, empty, keyColumn }: { col: ChipColumn; empty: { text: s
   return (
     <div className={s.chipCell} data-key={keyColumn ? "yes" : undefined}>
       {col.chips.map((c) => (
-        <Link key={c.org} href={`${BASE}/org/${c.org}`} className={s.chip} data-mark={c.mark ?? undefined}>
+        <Link key={c.org} href={`${BASE}/org/${c.org}`} className={s.chip} data-mark={c.mark ?? undefined} data-hint={c.hint ?? undefined}>
           {c.label}
+          {c.hint ? <span className={s.visuallyHidden}>{`, ${c.hint}`}</span> : null}
         </Link>
       ))}
       {col.more > 0 ? <span className={s.more}>+{col.more} more</span> : null}
@@ -147,23 +201,47 @@ function EventRow({ e, cols, today }: { e: RecordRow; cols: EventColumns; today:
   );
 }
 
-/** The search bar above the Priority / Calendar table: a plain GET form, so a search is a link that can be shared. */
-function SearchBar({ tab, q, shown, total }: { tab: "priority" | "calendar" | "security-drone"; q: string; shown: number; total: number }) {
-  const clear = tab === "priority" ? BASE : `${BASE}?tab=${tab}`;
+/**
+ * The search bar above a view: a plain GET form, so a search is a link that can be shared. On the List view the
+ * Priority / All events toggle sits on its right.
+ */
+function SearchBar({ tab, show, q, shown, total }: { tab: "list" | "venn"; show?: Show; q: string; shown: number; total: number }) {
+  const at = (next: { show?: Show; q?: string }) => {
+    const u = new URLSearchParams();
+    if (tab === "venn") u.set("tab", "venn");
+    if (tab === "list" && (next.show ?? show) === "all") u.set("show", "all");
+    const query = next.q ?? q;
+    if (query) u.set("q", query);
+    const qs = u.toString();
+    return qs ? `${BASE}?${qs}` : BASE;
+  };
   return (
-    <form method="get" action={BASE} role="search" className={s.searchBar}>
-      {tab !== "priority" ? <input type="hidden" name="tab" value={tab} /> : null}
-      <Input className={s.searchInput} type="search" name="q" defaultValue={q} placeholder="Search events, places, accounts, partners" aria-label="Search events" />
-      <Button type="submit">Search</Button>
-      {q ? (
-        <>
-          <Small>
-            {shown} of {total} {total === 1 ? "event" : "events"} match
-          </Small>
-          <TextLink href={clear}>Clear</TextLink>
-        </>
+    <div className={s.searchRow}>
+      <form method="get" action={BASE} role="search" className={s.searchBar}>
+        {tab === "venn" ? <input type="hidden" name="tab" value="venn" /> : null}
+        {tab === "list" && show === "all" ? <input type="hidden" name="show" value="all" /> : null}
+        <Input className={s.searchInput} type="search" name="q" defaultValue={q} placeholder="Search events, places, accounts, partners" aria-label="Search events" />
+        <Button type="submit">Search</Button>
+        {q ? (
+          <>
+            <Small>
+              {shown} of {total} {total === 1 ? "event" : "events"} match
+            </Small>
+            <TextLink href={at({ q: "" })}>Clear</TextLink>
+          </>
+        ) : null}
+      </form>
+      {tab === "list" ? (
+        <nav aria-label="Which events" className={s.switch}>
+          <Link href={at({ show: "priority" })} data-kind="yes" aria-current={show === "priority" ? "page" : undefined}>
+            Priority
+          </Link>
+          <Link href={at({ show: "all" })} data-kind="yes" aria-current={show === "all" ? "page" : undefined}>
+            All events
+          </Link>
+        </nav>
       ) : null}
-    </form>
+    </div>
   );
 }
 
@@ -199,7 +277,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
   const legend = ["L1", "L2", "L3", "Skip"];
   return (
     <Stack gap={4}>
-      <SearchBar tab="security-drone" q={q} shown={rows.length} total={all.length} />
+      <SearchBar tab="venn" q={q} shown={rows.length} total={all.length} />
       <div className={s.tabRow}>
         <p className={s.vennIntro}>
           Security industry means buyers (police, public safety, security companies, enterprise security, government) plus security and public-safety tech. Drone industry means DJI,
@@ -219,7 +297,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
   );
 }
 
-async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calendar"; events: RecordRow[]; byEvent: Map<string, SummaryRow[]>; q: string }) {
+async function MainTable({ show, events, byEvent, q, here }: { show: Show; events: RecordRow[]; byEvent: Map<string, SummaryRow[]>; q: string; here: string }) {
   const today = todayIso(new Date());
   const sorted = [...events].sort((a, b) => {
     const x = text(a, "start_date");
@@ -228,41 +306,35 @@ async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calen
     return (a.name ?? "").localeCompare(b.name ?? "");
   });
   const all = sorted.map((e) => ({ e, cols: buildColumns(byEvent.get(e.id) ?? []) }));
-  const inTab = tab === "priority" ? all.filter((r) => val(r.e, "priority") === true) : all;
+  const inTab = show === "priority" ? all.filter((r) => val(r.e, "priority") === true) : all;
   const rows = inTab.filter((r) => matchesSearch([r.e.name, text(r.e, "place"), text(r.e, "country"), text(r.e, "dates_2027")], byEvent.get(r.e.id) ?? [], q));
-  const search = <SearchBar tab={tab} q={q} shown={rows.length} total={inTab.length} />;
+  const search = <SearchBar tab="list" show={show} q={q} shown={rows.length} total={inTab.length} />;
   const noMatch = q && rows.length === 0 && inTab.length > 0 ? (
     <div className={s.empty}>
       <EmptyState title={`No events match “${q}”.`}>
-        <TextLink href={tab === "calendar" ? `${BASE}?tab=calendar` : BASE}>Clear the search</TextLink>
+        <TextLink href={show === "all" ? `${BASE}?show=all` : BASE}>Clear the search</TextLink>
       </EmptyState>
     </div>
   ) : null;
   const row = (r: (typeof rows)[number]) => <EventRow key={r.e.id} e={r.e} cols={r.cols} today={today} />;
 
-  if (tab === "priority") {
+  if (show === "priority") {
     const pri = rows;
     return (
       <Stack gap={3}>
         {search}
-        <div className={s.tabRow}>
-          <Small>
-            {inTab.length} priority {inTab.length === 1 ? "event" : "events"}, soonest first.
-          </Small>
-          <Legend />
-        </div>
-        <div className={s.scroll}>
+        <ScrollMemory id={here} className={s.scroll}>
           {HEAD}
           {pri.map(row)}
           {noMatch}
           {inTab.length === 0 ? (
             <div className={s.empty}>
               <EmptyState title="No priority events yet.">
-                <TextLink href={`${BASE}?tab=calendar`}>Open the calendar and set an event to Priority</TextLink>
+                <TextLink href={`${BASE}?show=all`}>Show all events and set one to Priority</TextLink>
               </EmptyState>
             </div>
           ) : null}
-        </div>
+        </ScrollMemory>
       </Stack>
     );
   }
@@ -277,11 +349,7 @@ async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calen
   return (
     <Stack gap={3}>
       {search}
-      <div className={s.tabRow}>
-        <Small>All {inTab.length} events by month. An event that is not a priority shows Skip until you pick a level.</Small>
-        <Legend />
-      </div>
-      <div className={s.scroll}>
+      <ScrollMemory id={here} className={s.scroll}>
         {HEAD}
         {noMatch}
         {months.map((m) => {
@@ -298,7 +366,7 @@ async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calen
             </div>
           );
         })}
-      </div>
+      </ScrollMemory>
     </Stack>
   );
 }
@@ -403,9 +471,7 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
 
   return (
     <Stack gap={4}>
-      <Link href={BASE} className={s.back}>
-        ← All events
-      </Link>
+      <TrailCrumbs here={{ label: name, href: `${BASE}/event/${e.id}` }} kind="page" />
       <header className={s.hero}>
         <div className={s.heroText}>
           <h1>{name}</h1>
