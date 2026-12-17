@@ -109,3 +109,14 @@ export function shownDecision(priority: boolean, decision: string | null | undef
   if (!decision) return priority ? NOT_DECIDED : "Skip";
   return mainPage && decision === "No-go" ? "Skip" : decision;
 }
+
+/**
+ * Search on Priority events and the Calendar (owner, 17 Dec 2026): every word must appear in the event's name, place,
+ * country, dates or the name of anyone listed at it (accounts, tech, partners, drone industry, past editions).
+ */
+export function matchesSearch(fields: Array<string | null | undefined>, people: SummaryRow[], q: string): boolean {
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  if (words.length === 0) return true;
+  const hay = [...fields, ...people.map((p) => p.name)].filter(Boolean).join(" \u0000 ").toLowerCase();
+  return words.every((w) => hay.includes(w));
+}

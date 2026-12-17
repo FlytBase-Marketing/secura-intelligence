@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, priorityChange, shownDecision, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, matchesSearch, priorityChange, shownDecision, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -111,5 +111,18 @@ describe("dates", () => {
     expect(monthOf(null)).toBeNull();
     expect(cityOf("Birmingham, UK")).toBe("Birmingham");
     expect(todayIso(new Date("2026-12-16T20:00:00Z"))).toBe("2026-12-17");
+  });
+});
+
+describe("matchesSearch", () => {
+  const people = [{ event: "e", org: "o", name: "Genetec", type: "Security tech", dji: false, kp: true, in27: true, past: false }];
+  it("an empty search matches everything", () => expect(matchesSearch(["Sectech"], [], "  ")).toBe(true));
+  it("matches the name, place and anyone listed, ignoring case", () => {
+    expect(matchesSearch(["Sectech Sweden", "Stockholm"], people, "stockholm")).toBe(true);
+    expect(matchesSearch(["Sectech Sweden", "Stockholm"], people, "GENETEC")).toBe(true);
+  });
+  it("every word must match", () => {
+    expect(matchesSearch(["Sectech Sweden", "Stockholm"], people, "sectech genetec")).toBe(true);
+    expect(matchesSearch(["Sectech Sweden", "Stockholm"], people, "sectech axis")).toBe(false);
   });
 });

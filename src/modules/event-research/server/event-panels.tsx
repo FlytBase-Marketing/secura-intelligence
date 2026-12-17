@@ -3,11 +3,11 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/shared/auth/session";
-import { CountryFlag, EmptyState, PageHeader, Small, Stack, Tabs, TextLink } from "@/shared/kit";
+import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs, TextLink } from "@/shared/kit";
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime, type FieldDef } from "../rules/fields";
-import { ACCOUNT_TYPES, DECISIONS, HOW_WE_GO, buildColumns, emptyIndustryText, groupOf, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, DECISIONS, HOW_WE_GO, buildColumns, emptyIndustryText, groupOf, matchesSearch, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell, SuggestionLine } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -53,7 +53,7 @@ export async function EventResearchHome({ sp }: { sp: HomeParams }) {
     <Stack gap={4}>
       <PageHeader title="Secura - 2027 Event Prioritization" />
       <Tabs label="View" active={active} items={tabs} />
-      {tab === "table" ? <EventResearchListPanel sp={sp} embedded /> : <MainTable tab={tab} events={events} byEvent={byEvent} />}
+      {tab === "table" ? <EventResearchListPanel sp={sp} embedded /> : <MainTable tab={tab} events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />}
     </Stack>
   );
 }
@@ -136,7 +136,27 @@ function EventRow({ e, cols, today, decisionField }: { e: RecordRow; cols: Event
   );
 }
 
-async function MainTable({ tab, events, byEvent }: { tab: "priority" | "calendar"; events: RecordRow[]; byEvent: Map<string, SummaryRow[]> }) {
+/** The search bar above the Priority / Calendar table: a plain GET form, so a search is a link that can be shared. */
+function SearchBar({ tab, q, shown, total }: { tab: "priority" | "calendar"; q: string; shown: number; total: number }) {
+  const clear = tab === "calendar" ? `${BASE}?tab=calendar` : BASE;
+  return (
+    <form method="get" action={BASE} role="search" className={s.searchBar}>
+      {tab === "calendar" ? <input type="hidden" name="tab" value="calendar" /> : null}
+      <Input className={s.searchInput} type="search" name="q" defaultValue={q} placeholder="Search events, places, accounts, partners" aria-label="Search events" />
+      <Button type="submit">Search</Button>
+      {q ? (
+        <>
+          <Small>
+            {shown} of {total} {total === 1 ? "event" : "events"} match
+          </Small>
+          <TextLink href={clear}>Clear</TextLink>
+        </>
+      ) : null}
+    </form>
+  );
+}
+
+async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calendar"; events: RecordRow[]; byEvent: Map<string, SummaryRow[]>; q: string }) {
   const today = todayIso(new Date());
   const decisionField = (await describeEventsDb()).find((o) => o.name === "event")?.fields.find((f) => f.name === "decision");
   const sorted = [...events].sort((a, b) => {
@@ -145,23 +165,35 @@ async function MainTable({ tab, events, byEvent }: { tab: "priority" | "calendar
     if (x !== y) return x === null ? 1 : y === null ? -1 : x.localeCompare(y);
     return (a.name ?? "").localeCompare(b.name ?? "");
   });
-  const rows = sorted.map((e) => ({ e, cols: buildColumns(byEvent.get(e.id) ?? []) }));
+  const all = sorted.map((e) => ({ e, cols: buildColumns(byEvent.get(e.id) ?? []) }));
+  const inTab = tab === "priority" ? all.filter((r) => val(r.e, "priority") === true) : all;
+  const rows = inTab.filter((r) => matchesSearch([r.e.name, text(r.e, "place"), text(r.e, "country"), text(r.e, "dates_2027")], byEvent.get(r.e.id) ?? [], q));
+  const search = <SearchBar tab={tab} q={q} shown={rows.length} total={inTab.length} />;
+  const noMatch = q && rows.length === 0 && inTab.length > 0 ? (
+    <div className={s.empty}>
+      <EmptyState title={`No events match “${q}”.`}>
+        <TextLink href={tab === "calendar" ? `${BASE}?tab=calendar` : BASE}>Clear the search</TextLink>
+      </EmptyState>
+    </div>
+  ) : null;
   const row = (r: (typeof rows)[number]) => <EventRow key={r.e.id} e={r.e} cols={r.cols} today={today} decisionField={decisionField} />;
 
   if (tab === "priority") {
-    const pri = rows.filter((r) => val(r.e, "priority") === true);
+    const pri = rows;
     return (
       <Stack gap={3}>
+        {search}
         <div className={s.tabRow}>
           <Small>
-            {pri.length} priority {pri.length === 1 ? "event" : "events"}, soonest first. Switch any event to Not priority here, or to Priority in the calendar.
+            {inTab.length} priority {inTab.length === 1 ? "event" : "events"}, soonest first. Switch any event to Not priority here, or to Priority in the calendar.
           </Small>
           <Legend />
         </div>
         <div className={s.scroll}>
           {HEAD}
           {pri.map(row)}
-          {pri.length === 0 ? (
+          {noMatch}
+          {inTab.length === 0 ? (
             <div className={s.empty}>
               <EmptyState title="No priority events yet.">
                 <TextLink href={`${BASE}?tab=calendar`}>Open the calendar and set an event to Priority</TextLink>
@@ -182,12 +214,14 @@ async function MainTable({ tab, events, byEvent }: { tab: "priority" | "calendar
   }
   return (
     <Stack gap={3}>
+      {search}
       <div className={s.tabRow}>
-        <Small>All {rows.length} events by month. An event that is not a priority is a Skip.</Small>
+        <Small>All {inTab.length} events by month. An event that is not a priority is a Skip.</Small>
         <Legend />
       </div>
       <div className={s.scroll}>
         {HEAD}
+        {noMatch}
         {months.map((m) => {
           const accounts = m.rows.reduce((n, r) => n + r.cols.accounts27.total, 0);
           return (
