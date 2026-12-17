@@ -83,12 +83,12 @@ export function emptyIndustryText(exhibitorList: string | null | undefined): { t
 
 /**
  * The level of an event (Event › Decision), the user's rule of 17 Dec 2026: L1, L2, L3 or Skip, set apart from
- * Priority. Migration 006 moved the old words over: Secura → L1, Local partner → L2. Tech partner and No-go stay in
- * the data as they were; No-go reads as Skip.
+ * Priority. Migration 006 moved the old words over: Secura → L1, Local partner and Tech partner → L2. No-go stays in
+ * the data and reads as Skip.
  */
 export const LEVELS = ["L1", "L2", "L3", "Skip"] as const;
 export type Level = (typeof LEVELS)[number];
-const OLD_WORDS: Record<string, Level> = { Secura: "L1", "Local partner": "L2", "No-go": "Skip" };
+const OLD_WORDS: Record<string, Level> = { Secura: "L1", "Local partner": "L2", "Tech partner": "L2", "No-go": "Skip" };
 
 /** Priority alone: setting Priority or Not priority never changes the level. */
 export function priorityChange(priority: boolean): { priority: boolean } {
@@ -102,7 +102,7 @@ export function decisionChange(decision: Level): { decision: Level } {
 
 /**
  * The level shown for an event: the saved level; with none saved, Skip for an event that is not a priority and
- * nothing picked for a priority. A word that is not a level (Tech partner) shows nothing picked.
+ * nothing picked for a priority. The old words read as their level until migration 006 is applied.
  */
 export function shownLevel(priority: boolean, decision: string | null | undefined): Level | null {
   if (!decision) return priority ? null : "Skip";

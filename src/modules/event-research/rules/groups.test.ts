@@ -84,7 +84,7 @@ describe("priority and level are set apart (17 Dec 2026)", () => {
     [true, "Secura", "L1"],
     [true, "Local partner", "L2"],
     [false, "No-go", "Skip"],
-    [true, "Tech partner", null],
+    [true, "Tech partner", "L2"],
   ] as const)("priority %s, saved %s → shows %s", (priority, decision, shown) => {
     expect(shownLevel(priority, decision)).toBe(shown);
   });
