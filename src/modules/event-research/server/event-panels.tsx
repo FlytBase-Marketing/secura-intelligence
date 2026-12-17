@@ -7,7 +7,7 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime } from "../rules/fields";
-import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, splitWords, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, splitWords, accountOrder, cleanNote, revenueLine, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -395,7 +395,7 @@ function latestPerOrg(rows: AttendanceRow[]): AttendanceRow[] {
     const cur = by.get(r.org);
     if (!cur || (r.year ?? "") > (cur.year ?? "")) by.set(r.org, r);
   }
-  return [...by.values()].sort((a, b) => Number(b.dji) - Number(a.dji) || a.name.localeCompare(b.name));
+  return [...by.values()].sort(accountOrder);
 }
 
 /**
@@ -575,29 +575,38 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
                     <span>Person</span>
                     <span>Drone or dock</span>
                   </div>
-                  {acc.map((r) => (
-                    <div key={r.id} className={s.accGrid}>
-                      <span className={s.accName}>
-                        <span className={s.dot} data-dock={r.dji ? "dji" : r.dock_note ? "note" : undefined} />
-                        <Link href={`${BASE}/org/${r.org}`}>{r.name}</Link>
-                      </span>
-                      <span>{r.type}</span>
-                      <span>
-                        {[r.role, r.year].filter(Boolean).join(", ")}
-                        {r.status === "Noted, not counted" || r.status === "Inferred" ? ` (${r.status.toLowerCase()})` : ""}
-                      </span>
-                      <span>{r.person}</span>
-                      <span>
-                        {r.dji ? <span className={s.dockDji}>DJI dock user. </span> : null}
-                        {r.dock_note ?? (r.dji ? "" : (r.dock_brand ?? ""))}{" "}
-                        {r.link && /^https?:\/\//.test(r.link) ? (
-                          <a href={r.link} target="_blank" rel="noreferrer">
-                            source
-                          </a>
-                        ) : null}
-                      </span>
-                    </div>
-                  ))}
+                  {acc.map((r) => {
+                    const note = cleanNote(r.dock_note);
+                    const dock = r.dji ? "dji" : r.dock ? "other" : undefined;
+                    const revenue = revenueLine(r.revenue, r.revenue_period);
+                    return (
+                      <div key={r.id} className={s.accGrid} data-dock={dock}>
+                        <span className={s.accName}>
+                          <span className={s.dot} data-dock={dock ?? (note ? "note" : undefined)} aria-hidden="true" />
+                          <Link href={`${BASE}/org/${r.org}`}>{r.name}</Link>
+                        </span>
+                        <span className={s.typeCell}>
+                          {r.type}
+                          {revenue ? <span className={s.typeSub}>{revenue}</span> : null}
+                        </span>
+                        <span>
+                          {[r.role, r.year].filter(Boolean).join(", ")}
+                          {r.status === "Noted, not counted" || r.status === "Inferred" ? ` (${r.status.toLowerCase()})` : ""}
+                        </span>
+                        <span>{r.person}</span>
+                        <span>
+                          {r.dji ? <span className={s.dockDji}>DJI dock user. </span> : null}
+                          {!r.dji && r.dock ? <span className={s.dockOther}>Dock, DJI not confirmed{r.dock_brand && r.dock_brand !== "unknown" ? ` (${r.dock_brand})` : ""}. </span> : null}
+                          {note ?? ""}{" "}
+                          {r.link && /^https?:\/\//.test(r.link) ? (
+                            <a href={r.link} target="_blank" rel="noreferrer">
+                              source
+                            </a>
+                          ) : null}
+                        </span>
+                      </div>
+                    );
+                  })}
                 </div>
               )}
               <div className={s.industry}>
