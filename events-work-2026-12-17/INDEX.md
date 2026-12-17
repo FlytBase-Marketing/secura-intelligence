@@ -13,6 +13,7 @@ All work now happens in `events-work-2026-12-17/` in the secura-intelligence rep
 | `STATE.md` | Where we are now. Read it first. |
 | `CLAUDE.md` | Rules for Claude in this folder |
 | `memory/` | The 12 topic notes (live since 17 Dec). Index: `memory/MEMORY.md` |
+| `db/` | **The events database** (Supabase `secura-events-work`): `README.md` (how to use it), `migrations/`, `tests/`, `load/load.py` + `parity.py`. CURRENT: the data lives here since 17 Dec. |
 | `pipeline.sh` | Rebuilds the master: clean → build_master → verify (0 fails) → export_sheet |
 | `event-views/` | Current files only |
 | `inbox/` | New files land here first. Give each a row in this INDEX before using it. |
@@ -187,6 +188,6 @@ Note: `network-rail` (15:18) is larger than later backups. This is probably beca
 |---|---|
 | `HANDOFF.md` | Handoff for another agent |
 | `INDEX.md` | This file |
-| `memory/` | Copies of all 12 project memory notes (index: `memory/MEMORY.md`), exported 17 Dec. Since 17 Dec these are the live notes; the claude.ai project is frozen. |
+| `memory/` | Copies of all 12 project memory notes (index: `memory/MEMORY.md`), exported 17 Dec. Since 17 Dec these are the working notes here; the data itself is in the events database (`db/`). |
 | `exports/` | The zip of all these files |
 | `artifact.c9fa0dc9-….link` | Link to Kanchi's list (do not modify it) |

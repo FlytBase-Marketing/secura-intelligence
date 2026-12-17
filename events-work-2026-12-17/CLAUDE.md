@@ -1,6 +1,8 @@
 # Events Work (from 17 Dec 2026): rules for Claude
 
-This folder is the **only** place the Secura 2027 events work happens. It was taken over from Kanchi's claude.ai project, which is now frozen as history. Start a session with `cd events-work-2026-12-17 && claude`.
+The Secura 2027 events work, taken over from Kanchi's claude.ai project on 17 Dec 2026. Start a session with `cd events-work-2026-12-17 && claude`.
+
+**The data lives in the events database** (Supabase project `secura-events-work`, since 17 Dec 2026): read `db/README.md`. The JSON files under `event-views/` are the handed-over inputs it was loaded from, kept as history. Kanchi's claude.ai project stays her workspace and can connect to the same database; her workflow must not be hindered.
 
 ## What we are doing
 
@@ -19,7 +21,20 @@ The work has three parts:
 
 Never read `archive/` (superseded, abandoned, backups) or `private/` (contacts) unless the user asks.
 
-## How work flows
+## Database first (since 17 Dec 2026)
+
+- **Call `select describe();` first** (`db/psql.sh -Atc "select describe()"`). It lists every object, field and saved view. Never guess a table or column.
+- **Write rows, never new data files.** Use `upsert_records` / `update_record` / `create_record` inside a batch (`start_batch`), with a source and your actor name:
+  - `AI_ON_COMMAND` + the person's name when the person told you to make that change
+  - `AGENT` when you act on your own, `RADAR` for radar finds, `IMPORT` for loads
+- **The last write wins.** Nothing is locked. Every change is logged in the record's activity with who made it and how, so always pass the right source and name.
+- A verdict or priority you propose goes in with `suggest()`, so a person can Accept or Dismiss it. Set `decision` or `priority` directly only when the person told you to.
+- A new field is `create_field(...)`: a real column, at once. Give it a description. Fields are retired, never dropped.
+- Attendance and Dock user rows need where they came from (Found in / Source link / Evidence), or for our own finding Recorded by + a note. The database refuses a row with neither.
+- A bad batch is undone with `undo_batch(<id>, '<your name>')`.
+- People see and edit the same data in the app under **Event research** (`/event-research`, module `src/modules/event-research`).
+
+## How work flows (files: the handed-over inputs)
 
 - **New files** (from Kanchi, a download, a research sweep) land in `inbox/` first. A file is not used until it has a row in `INDEX.md` with a status (CURRENT, INPUT → master, SUPERSEDED…) and has been moved to its place.
 - **Data changes** go into the input files: `event-views/org-facts.json`, `extra/<name>.json` with its `-checks.md`, `gaps/`, `exhibitors/`, `org-revenue.json` and `event-facts.json`. Then run `./pipeline.sh`, which runs clean → build_master → verify → export_sheet. **verify must show 0 fails**, or att.json is not replaced.

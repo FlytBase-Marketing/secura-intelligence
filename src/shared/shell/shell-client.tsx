@@ -4,7 +4,7 @@ import Link from "next/link";
 import { createContext, useContext, useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { useAssistantPanel } from "@/shared/ui/assistant-panel";
-import { V7_FOOTER, V7_NAV, isActive, isEventPage, sectionFor, type V7NavItem } from "./nav-v7";
+import { V7_FOOTER, V7_NAV, isActive, isEventPage, sectionFor, type NavFeature, type V7NavItem } from "./nav-v7";
 import { setScopeCountry } from "./scope-actions";
 import { Chevron, Icon } from "./icons";
 import { CountBadge, LinkPending, kitStyles, useReportPending } from "@/shared/kit";
@@ -112,19 +112,21 @@ function NavTree({ item, pathname, count }: { item: V7NavItem; pathname: string;
 }
 
 /** Reads the path: render inside <Suspense> with <SidebarNavStatic> as fallback. */
-export function SidebarNav({ counts }: { counts?: Record<string, number> }) {
-  return <SidebarNavStatic counts={counts} pathname={usePathname() ?? ""} />;
+export function SidebarNav({ counts, features }: { counts?: Record<string, number>; features?: NavFeature[] }) {
+  return <SidebarNavStatic counts={counts} features={features} pathname={usePathname() ?? ""} />;
 }
 
-export function SidebarNavStatic({ counts, pathname = "" }: { counts?: Record<string, number>; pathname?: string }) {
+export function SidebarNavStatic({ counts, pathname = "", features = [] }: { counts?: Record<string, number>; pathname?: string; features?: NavFeature[] }) {
   return (
     <>
       {V7_NAV.map((g) => (
         <nav key={g.label} className={s.group} aria-label={g.label}>
           <span className={s.groupLabel}>{g.label}</span>
-          {g.items.map((item) => (
-            <NavLink key={item.href} item={item} pathname={pathname} count={counts?.[item.href]} />
-          ))}
+          {g.items
+            .filter((item) => !item.needs || features.includes(item.needs))
+            .map((item) => (
+              <NavLink key={item.href} item={item} pathname={pathname} count={counts?.[item.href]} />
+            ))}
         </nav>
       ))}
     </>

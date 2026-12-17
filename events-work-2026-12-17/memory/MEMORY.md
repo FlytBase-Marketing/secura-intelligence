@@ -1,5 +1,5 @@
 # Secura Events
-- START HERE: `../STATE.md` (where we are now). Rules: `../CLAUDE.md`. Since 17 Dec this folder (events-work-2026-12-17 in the secura-intelligence repo) is the only place the work happens.
+- START HERE: `../STATE.md` (where we are now). Rules: `../CLAUDE.md`. Since 17 Dec the data lives in the events database (`../db/README.md`); agents call describe() first and write rows, not files.
 - Project for Kanchi's work on the Secura events app (tracking security-industry events and exhibitors).
 - Goal (from Nitin meeting): rank the many industry events by relevance so budget goes where target accounts show up; aim for 5-10 solid Secura events, partners' events otherwise. Kanchi's list "Events Jan–Mar 2027: accounts and competitors" must not be modified.
 - [events-prioritisation.md](events-prioritisation.md): links to the events Sheets and the wider-net finds.

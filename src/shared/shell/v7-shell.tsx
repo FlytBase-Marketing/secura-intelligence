@@ -25,7 +25,12 @@ import {
   SidebarNav,
   SidebarNavStatic,
 } from "./shell-client";
+import { eventsDbEnv } from "@/shared/events-db-env";
+import type { NavFeature } from "./nav-v7";
 import s from "./shell.module.css";
+
+/** Sidebar items that need a feature to be set up (nav-v7 `needs`). */
+const NAV_FEATURES: NavFeature[] = eventsDbEnv ? ["eventsDb"] : [];
 
 /**
  * V7 app frame (owner decision 18; V7 sitemap and every V7 board): sidebar
@@ -48,8 +53,8 @@ export function V7Shell({ children, assistant }: { children: ReactNode; assistan
                 <Suspense fallback={<ScopeMenu current={null} countries={[]} />}>
                   <Scope />
                 </Suspense>
-                <Suspense fallback={<SidebarNavStatic />}>
-                  <SidebarNav />
+                <Suspense fallback={<SidebarNavStatic features={NAV_FEATURES} />}>
+                  <SidebarNav features={NAV_FEATURES} />
                 </Suspense>
                 <div className={s.footer}>
                   <Suspense fallback={<SidebarFooterNavStatic />}>

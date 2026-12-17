@@ -38,7 +38,10 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 
 ## Recent decisions (newest first; full text in `memory/`)
 
-- 17 Dec (user): this folder is the only place the work happens; the claude.ai project is frozen. Git replaces the `events.before-*` backups.
+- 17 Dec (user): the data moves to its own database built like Twenty CRM; everything editable by hand, new fields and views at any time; the last write wins and every change is logged.
+- 17 Dec (user): Kanchi's workflow must not be hindered: her claude.ai project stays her workspace (this replaces "the claude.ai project is frozen").
+- 17 Dec (user): AI verdicts are suggestions a person accepts or dismisses; an event is on the priority list only when a person ticks Priority.
+- 17 Dec (user): this folder holds the docs, scripts and database code. Git replaces the `events.before-*` backups.
 - 16 Dec (Kanchi): no scoring; five verdicts. Priority v2 was written by reasoning over every event (`event-priority-logic.md`).
 - 16 Dec (Kanchi): data first; dashboards rebuilt once, when she asks (`events-dashboard-rules.md`).
 - 16 Dec (Kanchi): green = any evidence of a DJI dock from any source; other brands are grey (`dock-users-at-events.md`).
@@ -49,7 +52,26 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 - 16 Dec (Kanchi): no keynote or speaking advice.
 - 16 Dec (Kanchi): one name per org, with same_as / not_same (`org-names.md`).
 
+## The events database (new, 17 Dec 2026)
+
+- Supabase project **`secura-events-work`** (`kwjdkoojtbgloipjcteu`, Mumbai, org "Flytbase Pro Plan"), separate from the app's database. Built on Twenty CRM's model: `meta` (objects, fields, saved views), `data` (one real table per object), `activity` (log, suggestions, batches). See `db/README.md`.
+- **Loaded and checked** against the master Sheet (`db/load/parity.py`, all OK): 147 events, 1,078 organisations, 1,997 attendance rows, 242 dock users.
+- **Decisions:** Kanchi's 11 own calls are set as her decisions. The other 136 v2 verdicts are **open AI suggestions** on Decision, to accept or dismiss. No event has Priority ticked yet.
+- **The last write wins** (user, 17 Dec): no value is locked; every change is logged with who and how.
+- **In the app:** sidebar **Event research** (`/event-research`), built and tested, shown only when `EVENTS_DB_URL` / `EVENTS_DB_KEY` are set (they are in `.env.local` on this laptop). One table per list with inline editing, "+ Add field", saved views (All …, Priority list), the record page with Activity.
+- Keys: database password in `db/.env.events-db` (not in git).
+
+## Open for the events database
+
+1. **Owner sign-off** for the second database and the sidebar item (proposed owner decision 36; not yet in the root CLAUDE.md). Not deployed: the server needs the two env keys.
+2. **Kanchi's side, 15-minute test:** connect her claude.ai project to the database (Supabase connector), run `describe()`, a 3-row `upsert_records`, then `undo_batch`.
+3. **The user gives the views to build** (board by decision, calendar, etc.). Creating and editing saved views from the screen is not built yet.
+4. Sheet sync (her Sheets ↔ database) is not built. Until it is, a change made in a Sheet is not in the database, and the reverse.
+5. Not built yet: per-person database roles for agents (everything uses the project's main keys), nightly backup, merge of two records.
+6. The repo's production build stops at its type check on `scripts/research/load-flytforce-in-market.mts` (other work, uncommitted). The Event research code itself compiles and passes its checks.
+
 ## Next step
 
-1. Done 17 Dec: explainer of Kanchi's handoff, artifact "Kanchi's events handoff" https://claude.ai/artifact/34rJXKNFuaPz4rqgGcvYrj (source `explainers/kanchi-handoff.html`). Update it when STATE changes a lot.
-2. Next: ask Kanchi to share the master, priority and design-canvas artifacts with you, then wait for her verdict review, or pick an open item above with the user.
+1. Done 17 Dec: explainer of Kanchi's handoff, artifact "Kanchi's events handoff" https://claude.ai/artifact/34rJXKNFuaPz4rqgGcvYrj (source `explainers/kanchi-handoff.html`).
+2. Done 17 Dec: the events database and the first table view (Event research).
+3. Next: the user names the views to build; then Kanchi's connector test and the owner sign-off.

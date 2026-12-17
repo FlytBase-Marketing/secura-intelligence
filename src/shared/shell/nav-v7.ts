@@ -6,7 +6,16 @@
 import type { NavIcon } from "./icons";
 
 /** `children` render as a nested sub-menu with a guide line (card UI, 12 Nov 2026). */
-export type V7NavItem = { href: string; label: string; match?: string[]; icon?: NavIcon; children?: V7NavItem[] };
+export type V7NavItem = {
+  href: string;
+  label: string;
+  match?: string[];
+  icon?: NavIcon;
+  children?: V7NavItem[];
+  /** Shown only when the shell says this feature is set up (e.g. the events database keys are in the env). */
+  needs?: NavFeature;
+};
+export type NavFeature = "eventsDb";
 export type V7NavGroup = { label: string; items: V7NavItem[] };
 
 export const V7_NAV: V7NavGroup[] = [
@@ -26,6 +35,8 @@ export const V7_NAV: V7NavGroup[] = [
       { href: "/partners", label: "Partners", icon: "accounts" },
       { href: "/contacts", label: "Contacts", match: ["/people"], icon: "contacts" },
       { href: "/events", label: "Industry Events", icon: "events" },
+      // Event research: the 2027 events work on its own database (events-work-2026-12-17/db). Kanchi's words for it.
+      { href: "/event-research", label: "Event research", icon: "events", needs: "eventsDb" },
     ],
   },
   { label: "Market", items: [{ href: "/markets", label: "Markets", match: ["/countries"], icon: "markets" }] },
