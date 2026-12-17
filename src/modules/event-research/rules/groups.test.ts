@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, priorityChange, shownLevel, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, splitWords, priorityChange, shownLevel, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -133,19 +133,19 @@ describe("industrySide and industrySplit (Kanchi's Venn rule)", () => {
   });
   const r = (org: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org, name: org, type, dji: false, kp: false, in27: false, past: true, ...o });
   it.each([
-    [[r("A", "Police & public safety"), r("B", "Security tech")], { security: 2, drone: 0, circle: "security" }],
-    [[r("A", "Police & public safety"), r("D", "Drone competitor")], { security: 1, drone: 1, circle: "both" }],
-    [[r("D", "Drone competitor"), r("C", "Counter-drone")], { security: 0, drone: 2, circle: "drone" }],
-    [[r("P", "Regional partner")], { security: 0, drone: 0, circle: null }],
-    [[r("A", "Police & public safety", { past: false })], { security: 0, drone: 0, circle: null }],
+    [[r("A", "Police & public safety"), r("B", "Security tech")], { security: 2, accounts: 1, tech: 1, drone: 0, circle: "security" }],
+    [[r("A", "Police & public safety"), r("D", "Drone competitor")], { security: 1, accounts: 1, tech: 0, drone: 1, circle: "both" }],
+    [[r("D", "Drone competitor"), r("C", "Counter-drone")], { security: 0, accounts: 0, tech: 0, drone: 2, circle: "drone" }],
+    [[r("P", "Regional partner")], { security: 0, accounts: 0, tech: 0, drone: 0, circle: null }],
+    [[r("A", "Police & public safety", { past: false })], { security: 0, accounts: 0, tech: 0, drone: 0, circle: null }],
   ] as const)("split %#", (rows, expected) => {
     expect(industrySplit(rows)).toEqual(expected);
   });
 });
 
 describe("placeEvent (Industry set by a person wins)", () => {
-  const both = { security: 42, drone: 10, circle: "both" as const };
-  const none = { security: 0, drone: 0, circle: null };
+  const both = { security: 42, accounts: 40, tech: 2, drone: 10, circle: "both" as const };
+  const none = { security: 0, accounts: 0, tech: 0, drone: 0, circle: null };
   it.each([
     [both, null, { circle: "both", setByHand: false, disagrees: false, attendeesSay: "Both" }],
     [both, "Security", { circle: "security", setByHand: true, disagrees: true, attendeesSay: "Both" }],
@@ -155,5 +155,25 @@ describe("placeEvent (Industry set by a person wins)", () => {
     [both, "Something else", { circle: "both", setByHand: false, disagrees: false, attendeesSay: "Both" }],
   ] as const)("%# industry %s", (split, industry, expected) => {
     expect(placeEvent(split, industry)).toEqual(expected);
+  });
+});
+
+describe("splitWords (the parts shown under an event's name)", () => {
+  it.each([
+    [{ accounts: 142, tech: 3, drone: 4 }, "142 accounts · 3 tech · 4 drone"],
+    [{ accounts: 1, tech: 0, drone: 0 }, "1 account"],
+    [{ accounts: 0, tech: 0, drone: 2 }, "2 drone"],
+    [{ accounts: 0, tech: 0, drone: 0 }, ""],
+  ] as const)("%j", (split, words) => {
+    expect(splitWords(split)).toBe(words);
+  });
+  it("the parts add up to the security count (Almedalen Week)", () => {
+    const rows: SummaryRow[] = [
+      ...Array.from({ length: 142 }, (_, i) => ({ event: "e", org: `a${i}`, name: `Acc ${i}`, type: "Government", dji: false, kp: false, in27: false, past: true })),
+      ...Array.from({ length: 3 }, (_, i) => ({ event: "e", org: `t${i}`, name: `Tech ${i}`, type: "Security tech", dji: false, kp: false, in27: false, past: true })),
+      ...Array.from({ length: 4 }, (_, i) => ({ event: "e", org: `d${i}`, name: `Drone ${i}`, type: "Drone competitor", dji: false, kp: false, in27: false, past: true })),
+    ];
+    const s = industrySplit(rows);
+    expect([s.accounts, s.tech, s.security, s.drone, splitWords(s)]).toEqual([142, 3, 145, 4, "142 accounts · 3 tech · 4 drone"]);
   });
 });

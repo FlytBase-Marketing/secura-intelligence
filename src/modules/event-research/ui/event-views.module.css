@@ -1121,3 +1121,18 @@ a.chip:hover {
   border-top: 1px solid var(--hairline);
   color: var(--ink-body);
 }
+
+/* The parts under an event's name on Security vs drone: "142 accounts · 3 tech · 4 drone". One line, never wrapped. */
+.vennParts {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ink-body);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.vennRow {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}

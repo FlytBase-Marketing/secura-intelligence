@@ -13,7 +13,11 @@ export type BoardEvent = {
   name: string;
   decision: string;
   security: number;
+  accounts: number;
+  tech: number;
   drone: number;
+  /** "142 accounts · 3 tech · 4 drone" */
+  parts: string;
   circle: BoardCircle;
   setByHand: boolean;
   /** What the attendees say, when it differs from a hand-set Industry. */
@@ -148,7 +152,6 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
     document.addEventListener("mousedown", onDoc);
     return () => document.removeEventListener("mousedown", onDoc);
   }, [open]);
-  const here = COLUMNS.find((c) => c.key === e.circle);
   const targets = COLUMNS.filter((c) => c.key !== e.circle);
   return (
     <li
@@ -164,9 +167,6 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
         <Link href={`/event-research/event/${e.id}`} className={s.vennName} title={e.name} draggable={false}>
           {e.name}
         </Link>
-        <span className={s.vennNum} aria-label={`${e.security} security, ${e.drone} drone`}>
-          {e.security} + {e.drone}
-        </span>
         <div className={s.moveWrap} ref={wrap}>
           <button
             ref={trigger}
@@ -239,12 +239,8 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
           ) : null}
         </div>
       </div>
-      {e.setByHand ? (
-        <span className={s.vennNote}>
-          Set by hand as {here?.industry ?? ""}
-          {e.attendeesSay ? `. The attendees say ${e.attendeesSay} (${e.security} + ${e.drone}).` : "."}
-        </span>
-      ) : null}
+      {e.parts ? <span className={s.vennParts}>{e.parts}</span> : null}
+
     </li>
   );
 }
