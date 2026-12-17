@@ -1237,3 +1237,93 @@ a.chip:hover {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* ───── Year by geography (owner's design + LOGIC.md, 17 Dec 2026). Prototype colours mapped onto the kit:
+   #A3E635 lime, #0E1A13 ink, #1B2A20 forest, #DDF5B0 lime-200, #F1FADF tint-lime, #5B665E muted,
+   #C9C8BC line-control, #E6E4DA hairline, #F5F4EE paper, #FAFAF6 paper-250. ───── */
+.geo { display: flex; flex-direction: column; gap: var(--s3); }
+.geoTop { display: flex; justify-content: space-between; align-items: center; gap: var(--s4); flex-wrap: wrap; }
+.geoIntro { margin: 0; max-width: 760px; font-size: var(--fs-body); color: var(--ink-body); }
+.geoFilters { display: flex; gap: var(--s2); flex-wrap: wrap; align-items: center; }
+.geoClear,
+.geoToggle { min-height: 36px; padding: 6px 12px; font: inherit; font-size: var(--fs-small); cursor: pointer; }
+.geoClear { border: 1px solid var(--forest); background: var(--forest); color: var(--paper); }
+.geoToggle { border: 1px solid var(--line-control); background: var(--surface); color: var(--ink); }
+.geoToggle[aria-pressed="true"] { border-color: var(--forest); background: var(--forest); color: var(--paper); }
+.geoLegend { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line-control); font-size: var(--fs-small); }
+.geoLegend > span { display: inline-flex; align-items: center; gap: var(--s2); }
+.geoSample { padding: 3px 8px; font-size: 12.5px; }
+.geoSample[data-look="priority"] { background: var(--lime); border: 1px solid var(--lime); }
+.geoSample[data-look="partner"] { background: var(--surface); border: 1.5px solid var(--forest); }
+.geoSample[data-look="skip"] { background: var(--paper-250); color: var(--ink-body); border: 1px dashed var(--faint); }
+.geoTag { flex-shrink: 0; padding: 1px 4px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: var(--tracking-tag); text-transform: uppercase; background: var(--forest); color: var(--paper); }
+.geoDock { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.03em; text-transform: uppercase; color: var(--lime-deep); }
+.geoPartner { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 6px; font-size: 10.5px; line-height: 1.35; border-radius: 9px; border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); background: var(--surface); color: var(--ink); }
+.geoNone { padding: var(--s5); background: var(--surface); border: 1px solid var(--line-control); font-size: var(--fs-body); color: var(--ink-body); }
+.geoFrame { border: 1px solid var(--forest); background: var(--surface); box-shadow: 6px 6px 0 color-mix(in srgb, var(--forest) 8%, transparent); overflow: hidden; }
+.geoRegions { display: flex; flex-wrap: wrap; align-items: stretch; background: var(--forest); }
+.geoRegionsLabel { display: flex; align-items: center; padding: 0 16px; font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: color-mix(in srgb, var(--paper) 60%, transparent); }
+.geoRegions button { display: inline-flex; align-items: center; gap: var(--s2); min-height: 40px; padding: 6px 16px; border: 0; border-left: 1px solid color-mix(in srgb, var(--paper) 16%, transparent); background: transparent; color: var(--paper); font: inherit; font-size: 14px; cursor: pointer; }
+.geoRegions button > span { font-family: var(--font-mono); font-size: 10.5px; color: var(--lime); }
+.geoRegions button[aria-pressed="true"] { background: var(--lime); color: var(--on-lime); font-weight: 600; }
+.geoRegions button[aria-pressed="true"] > span { color: var(--forest); }
+.geoEditor { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 10px 14px; background: var(--ink); color: var(--paper); border-top: 1px solid color-mix(in srgb, var(--paper) 16%, transparent); }
+.geoEditorName { display: flex; flex-direction: column; gap: 2px; min-width: 220px; }
+.geoEditorName b { font-size: 16px; font-weight: 600; }
+.geoEditorName span { font-size: 12.5px; color: color-mix(in srgb, var(--paper) 78%, transparent); }
+.geoSeg { display: inline-flex; border: 1px solid color-mix(in srgb, var(--lime) 40%, transparent); }
+.geoSeg button,
+.geoLevels button { min-height: 34px; padding: 6px 12px; border: 0; background: transparent; color: var(--paper); font: inherit; font-size: var(--fs-small); cursor: pointer; }
+.geoLevels { display: inline-flex; gap: var(--s1); flex-wrap: wrap; }
+.geoLevels button { padding: 6px 10px; border: 1px solid color-mix(in srgb, var(--lime) 40%, transparent); }
+.geoSeg button[aria-pressed="true"],
+.geoLevels button[aria-pressed="true"] { background: var(--lime); border-color: var(--lime); color: var(--on-lime); font-weight: 600; }
+.geoEditorLabel { font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-tag); text-transform: uppercase; color: color-mix(in srgb, var(--paper) 60%, transparent); }
+.geoEditorDesc { flex: 1; min-width: 160px; font-size: var(--fs-small); color: var(--lime-200); }
+.geoEditorLink { font-size: var(--fs-small); color: var(--paper); }
+.geoClose { min-width: 32px; min-height: 32px; border: 1px solid color-mix(in srgb, var(--lime) 40%, transparent); background: transparent; color: var(--paper); font-size: 16px; cursor: pointer; }
+.geoSeg button:focus-visible,
+.geoLevels button:focus-visible,
+.geoRegions button:focus-visible,
+.geoClose:focus-visible,
+.geoCard button:focus-visible,
+.geoUser:focus-visible,
+.geoMore:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.geoVp { position: relative; max-height: 1600px; overflow: auto; overscroll-behavior: contain; background: var(--surface); }
+.geoRow { display: grid; grid-template-columns: 250px repeat(12, minmax(84px, 1fr)) 96px; min-width: 1360px; border-bottom: 1px solid var(--hairline); align-items: stretch; }
+.geoHead { position: sticky; top: 0; z-index: 3; height: 34px; box-sizing: border-box; align-items: center; background: var(--paper); border-bottom: 1px solid var(--forest); font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-tag); text-transform: uppercase; color: var(--muted); }
+.geoHead > span { padding: 0 8px; line-height: 34px; border-left: 1px solid var(--paper-300); }
+.geoHead > span:first-child { padding: 0 14px; border-left: 0; }
+.geoAnchor { height: 0; }
+.geoRegion { position: sticky; top: 34px; z-index: 2; min-width: 1360px; box-sizing: border-box; display: flex; justify-content: space-between; padding: 9px 14px; background: var(--ink); color: var(--paper); font-family: var(--font-mono); font-size: 12px; letter-spacing: var(--tracking-mono); text-transform: uppercase; }
+.geoRegion > span:last-child { color: var(--lime); }
+.geoCountry { display: flex; flex-direction: column; gap: 9px; padding: 12px 14px; border-right: 1px solid var(--hairline); background: var(--paper-250); }
+.geoCountryName { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s2); }
+.geoCountryName b { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+.geoBadge { padding: 2px 6px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: var(--tracking-tag); text-transform: uppercase; background: var(--lime); color: var(--on-lime); }
+.geoPills { display: flex; flex-wrap: wrap; gap: 3px; }
+.geoUser { min-height: 24px; padding: 1px 8px; border-radius: 12px; border: 1px solid var(--lime-200); background: var(--tint-lime); color: var(--forest); font: inherit; font-size: 12px; line-height: 1.2; text-align: left; cursor: pointer; }
+.geoUser[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--lime); font-weight: 600; }
+.geoMore { min-height: 24px; padding: 1px 8px; border-radius: 12px; border: 1px solid var(--forest); background: var(--forest); color: var(--paper); font: inherit; font-size: 11.5px; font-weight: 600; cursor: pointer; }
+.geoMore[data-size="small"] { min-height: 18px; padding: 0 6px; font-size: 10px; }
+.geoRefer { font-size: 12.5px; line-height: 1.45; color: var(--ink); }
+.geoRefer[data-none="yes"] { color: var(--faint); }
+.geoRefer > span { display: block; margin-bottom: 2px; font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--muted); }
+.geoCell { display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: 6px 5px; border-left: 1px solid var(--paper-300); }
+.geoCard { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 7px 8px; transition: box-shadow 0.12s, transform 0.12s; }
+.geoCard:hover { transform: translateY(-1px); box-shadow: 0 2px 8px color-mix(in srgb, var(--ink) 14%, transparent); }
+.geoCard[data-look="priority"] { background: var(--lime); color: var(--on-lime); border: 1px solid var(--lime-strong); }
+.geoCard[data-look="partner"] { background: var(--surface); color: var(--ink); border: 1px solid var(--forest); }
+.geoCard[data-look="skip"] { background: var(--paper-250); color: var(--muted); border: 1px dashed var(--line-control); }
+.geoCard[data-selected="yes"] { box-shadow: 0 0 0 2px var(--ink); }
+.geoCard[data-look="priority"] .geoTag { background: var(--ink); color: var(--lime); }
+.geoCard[data-look="priority"] .geoDock { color: var(--forest); }
+.geoCard[data-look="priority"] .geoPartner { border-color: color-mix(in srgb, var(--ink) 35%, transparent); background: color-mix(in srgb, var(--surface) 55%, transparent); }
+.geoCard > button { display: flex; flex-direction: column; gap: var(--s1); width: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.geoCardTop { display: flex; justify-content: space-between; align-items: center; gap: var(--s1); }
+.geoCardTop > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: var(--tracking-tag); text-transform: uppercase; opacity: 0.75; }
+.geoCardName { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; hyphens: auto; font-size: 12px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+@media (prefers-reduced-motion: reduce) {
+  .geoCard { transition: none; }
+  .geoCard:hover { transform: none; }
+}

@@ -15,10 +15,12 @@ import { IndustryBoard, type BoardEvent } from "../ui/industry-board";
 import { IndustrySelect } from "../ui/industry-select";
 import { PriorityControls } from "../ui/priority-controls";
 import { ScrollMemory, TrailCrumbs } from "../ui/trail";
+import { YearByGeography } from "../ui/year-by-geography";
+import { cityOfPlace, geoPeople, monthDay, type GeoEvent } from "../rules/geography";
 import { eventsDbConfigured } from "./client";
 import { getEventOverview, getEventPageData, type AttendanceRow } from "./overview-queries";
 import { EventResearchListPanel, EventResearchRecordPanel } from "./panels";
-import { describeEventsDb } from "./queries";
+import { describeEventsDb, listRecords } from "./queries";
 import type { RecordRow } from "./types";
 
 const BASE = "/event-research";
@@ -33,9 +35,10 @@ type HomeParams = { tab?: string; object?: string; view?: string; q?: string; so
 type Show = "priority" | "all";
 
 /** The address of a view with its search and toggle, as the trail and the scroll memory key it. */
-function homeHref(sp: HomeParams, tab: "list" | "venn" | "table"): string {
+function homeHref(sp: HomeParams, tab: "list" | "geo" | "venn" | "table"): string {
   const u = new URLSearchParams();
   if (tab === "venn") u.set("tab", "venn");
+  if (tab === "geo") u.set("tab", "geo");
   if (tab === "table") {
     u.set("tab", "table");
     for (const k of ["object", "view", "sort", "dir", "page", "rel"] as const) if (sp[k]) u.set(k, sp[k] as string);
@@ -46,9 +49,53 @@ function homeHref(sp: HomeParams, tab: "list" | "venn" | "table"): string {
   return qs ? `${BASE}?${qs}` : BASE;
 }
 
+const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
+/** A country as a name: ISO-2 codes become their English name, anything else is kept as written. */
+function countryName(v: string | null): string | null {
+  if (!v) return null;
+  if (/^[A-Za-z]{2}$/.test(v.trim())) {
+    try {
+      return regionNames.of(v.trim().toUpperCase()) ?? v;
+    } catch {
+      return v;
+    }
+  }
+  return v.trim();
+}
+
+/** Year by geography's events (LOGIC.md §1), from Event and the attendance summary. */
+function geoEvents(events: RecordRow[], byEvent: Map<string, SummaryRow[]>): GeoEvent[] {
+  return events.map((e) => {
+    return {
+      id: e.id,
+      name: e.name?.trim() || "No name",
+      dates: text(e, "dates_2027"),
+      ...monthDay(text(e, "start_date")),
+      city: cityOfPlace(text(e, "place")),
+      country: countryName(text(e, "country")) ?? "Country not set",
+      region: text(e, "region") ?? "Region not set",
+      priority: val(e, "priority") === true,
+      level: shownLevel(val(e, "priority") === true, text(e, "decision")),
+      ...geoPeople(byEvent.get(e.id) ?? []),
+    };
+  });
+}
+
+/** "Refer to": the regional partners in the events database, by country. */
+async function localPartnersByCountry(): Promise<Record<string, string[]>> {
+  const list = await listRecords({ object: "org", filters: [{ field: "type", operator: "eq", value: "Regional partner" }], limit: 1000, offset: 0 });
+  const out: Record<string, string[]> = {};
+  for (const o of list.rows) {
+    const co = countryName(text(o, "country"));
+    const name = o.name?.trim();
+    if (co && name) out[co] = [...(out[co] ?? []), name].sort((a, b) => a.localeCompare(b));
+  }
+  return out;
+}
+
 /**
- * Event research home (owner, 17 Dec 2026): three views of the same data. List view (Priority / All events, a toggle
- * beside the search), Venn diagram (security vs drone) and Master sheet (every list as an editable table). Old
+ * Event research home (owner, 17 Dec 2026): four views of the same data. List view (Priority / All events, a toggle
+ * beside the search), Year by geography (region, country and month), Venn diagram (security vs drone) and Master sheet (every list as an editable table). Old
  * addresses (?tab=calendar, ?tab=security-drone) still open the matching view.
  */
 export async function EventResearchHome({ sp }: { sp: HomeParams }) {
@@ -60,18 +107,19 @@ export async function EventResearchHome({ sp }: { sp: HomeParams }) {
       </EmptyState>
     );
   }
-  const tab = sp.tab === "table" || sp.object ? "table" : sp.tab === "venn" || sp.tab === "security-drone" ? "venn" : "list";
+  const tab = sp.tab === "table" || sp.object ? "table" : sp.tab === "venn" || sp.tab === "security-drone" ? "venn" : sp.tab === "geo" ? "geo" : "list";
   const show: Show = sp.show === "all" || sp.tab === "calendar" ? "all" : "priority";
   const view = { ...sp, show };
   const { events, byEvent } = await getEventOverview();
   const tabs = [
     { label: "List view", href: BASE },
+    { label: "Year by geography", href: `${BASE}?tab=geo` },
     { label: "Venn diagram", href: `${BASE}?tab=venn` },
     { label: "Master sheet", href: `${BASE}?tab=table` },
   ];
   const active = tab === "list" ? BASE : `${BASE}?tab=${tab}`;
   const here = homeHref(view, tab);
-  const label = tab === "venn" ? "Venn diagram" : tab === "table" ? "Master sheet" : show === "all" ? "List view · All events" : "List view · Priority";
+  const label = tab === "geo" ? "Year by geography" : tab === "venn" ? "Venn diagram" : tab === "table" ? "Master sheet" : show === "all" ? "List view · All events" : "List view · Priority";
   return (
     <Stack gap={4}>
       <TrailCrumbs here={{ label, href: here }} kind="view" />
@@ -81,6 +129,8 @@ export async function EventResearchHome({ sp }: { sp: HomeParams }) {
         <ScrollMemory id={here}>
           <EventResearchListPanel sp={sp} embedded />
         </ScrollMemory>
+      ) : tab === "geo" ? (
+        <YearByGeography events={geoEvents(events, byEvent)} localPartners={await localPartnersByCountry()} scrollId={here} />
       ) : tab === "venn" ? (
         <ScrollMemory id={here}>
           <SecurityDroneView events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
