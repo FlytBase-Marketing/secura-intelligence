@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, priorityChange, shownDecision, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, priorityChange, shownLevel, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -66,37 +66,27 @@ describe("emptyIndustryText", () => {
   });
 });
 
-describe("priorityChange (Not priority means Skip)", () => {
-  it.each([
-    [false, null, { priority: false, decision: "Skip" }],
-    [false, "Secura", { priority: false, decision: "Skip" }],
-    [true, "Skip", { priority: true, decision: null }],
-    [true, "No-go", { priority: true, decision: null }],
-    [true, "Local partner", { priority: true }],
-    [true, null, { priority: true }],
-  ] as const)("priority %s, decision %s", (priority, decision, expected) => {
-    expect(priorityChange(priority, decision)).toEqual(expected);
+describe("priority and level are set apart (17 Dec 2026)", () => {
+  it("setting priority never touches the level", () => {
+    expect(priorityChange(false)).toEqual({ priority: false });
+    expect(priorityChange(true)).toEqual({ priority: true });
   });
-});
-
-describe("decisionChange and shownDecision", () => {
-  it.each([
-    ["Secura", { decision: "Secura", priority: true }],
-    ["Tech partner", { decision: "Tech partner", priority: true }],
-    ["Skip", { decision: "Skip", priority: false }],
-    ["No-go", { decision: "No-go", priority: false }],
-    [null, { decision: null }],
-  ] as const)("pick %s", (decision, expected) => {
-    expect(decisionChange(decision)).toEqual(expected);
+  it("picking a level never touches priority", () => {
+    expect(decisionChange("L2")).toEqual({ decision: "L2" });
+    expect(decisionChange("Skip")).toEqual({ decision: "Skip" });
   });
   it.each([
-    [true, null, true, "Not decided"],
-    [false, null, true, "Skip"],
-    [false, "No-go", true, "Skip"],
-    [false, "No-go", false, "No-go"],
-    [false, "Local partner", true, "Local partner"],
-  ] as const)("priority %s, decision %s, main page %s → %s", (priority, decision, main, shown) => {
-    expect(shownDecision(priority, decision, main)).toBe(shown);
+    [false, null, "Skip"],
+    [true, null, null],
+    [false, "L1", "L1"],
+    [true, "Skip", "Skip"],
+    [true, "L3", "L3"],
+    [true, "Secura", "L1"],
+    [true, "Local partner", "L2"],
+    [false, "No-go", "Skip"],
+    [true, "Tech partner", "L2"],
+  ] as const)("priority %s, saved %s → shows %s", (priority, decision, shown) => {
+    expect(shownLevel(priority, decision)).toBe(shown);
   });
 });
 
