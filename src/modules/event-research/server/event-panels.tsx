@@ -571,6 +571,32 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
               ))}
             </nav>
             <div className={s.editionBody}>
+              {/* Industry above Accounts (owner, 17 Dec 2026). */}
+              <div className={s.industry}>
+                <h3>Industry {groups.reduce((n, g) => n + g.rows.length, 0)}</h3>
+                {groups.map((g) => (
+                  <div key={g.label} className={s.costRow}>
+                    <div className={s.groupHead}>
+                      <h4>{g.label}</h4>
+                      <Small>{g.rows.length}</Small>
+                    </div>
+                    <div className={s.chips}>
+                      {g.rows.map((r) => (
+                        <Link
+                          key={r.org}
+                          href={`${BASE}/org/${r.org}`}
+                          className={s.chip}
+                          data-mark={r.kp ? "green" : r.name.toLowerCase().startsWith("dji") ? "strong" : r.type === "Counter-drone" ? "dashed" : "plain"}
+                          title={[r.role, r.year, r.person].filter(Boolean).join(", ") || undefined}
+                        >
+                          {r.name}
+                        </Link>
+                      ))}
+                      {g.rows.length === 0 ? <span className={s.none}>None</span> : null}
+                    </div>
+                  </div>
+                ))}
+              </div>
               <div className={s.panelHead}>
                 <h3>Accounts {accAll.length}</h3>
                 <div className={s.filters}>
@@ -628,31 +654,6 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
                   ))}
                 </div>
               )}
-              <div className={s.industry}>
-                <h3>Industry {groups.reduce((n, g) => n + g.rows.length, 0)}</h3>
-                {groups.map((g) => (
-                  <div key={g.label} className={s.costRow}>
-                    <div className={s.groupHead}>
-                      <h4>{g.label}</h4>
-                      <Small>{g.rows.length}</Small>
-                    </div>
-                    <div className={s.chips}>
-                      {g.rows.map((r) => (
-                        <Link
-                          key={r.org}
-                          href={`${BASE}/org/${r.org}`}
-                          className={s.chip}
-                          data-mark={r.kp ? "green" : r.name.toLowerCase().startsWith("dji") ? "strong" : r.type === "Counter-drone" ? "dashed" : "plain"}
-                          title={[r.role, r.year, r.person].filter(Boolean).join(", ") || undefined}
-                        >
-                          {r.name}
-                        </Link>
-                      ))}
-                      {g.rows.length === 0 ? <span className={s.none}>None</span> : null}
-                    </div>
-                  </div>
-                ))}
-              </div>
             </div>
           </section>
 
