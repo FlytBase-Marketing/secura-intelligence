@@ -67,10 +67,28 @@ a.chip:hover {
   gap: var(--s3);
   flex-wrap: wrap;
 }
+/* The table is its own viewport (owner, 17 Dec 2026): it scrolls inside the page and its dark header row stays on top. */
 .scroll {
-  overflow-x: auto;
+  overflow: auto;
+  max-height: max(420px, calc(100dvh - 260px));
+  overscroll-behavior: contain;
   border: 1px solid var(--line-control);
   background: var(--surface);
+}
+.scroll > .head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+.searchBar {
+  display: flex;
+  gap: var(--s3);
+  align-items: center;
+  flex-wrap: wrap;
+}
+.searchInput {
+  flex: 0 1 420px;
+  min-width: 0;
 }
 .grid {
   display: grid;
