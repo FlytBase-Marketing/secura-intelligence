@@ -51,5 +51,5 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 
 ## Next step
 
-1. **In progress (user asked 17 Dec):** build a Claude artifact that explains Kanchi's handoff: what she is trying to do, what she did and how, and what is done and still open.
-2. Then: wait for Kanchi's verdict review, or pick an open item above with the user.
+1. Done 17 Dec: explainer of Kanchi's handoff, artifact "Kanchi's events handoff" https://claude.ai/artifact/34rJXKNFuaPz4rqgGcvYrj (source `explainers/kanchi-handoff.html`). Update it when STATE changes a lot.
+2. Next: ask Kanchi to share the master, priority and design-canvas artifacts with you, then wait for her verdict review, or pick an open item above with the user.

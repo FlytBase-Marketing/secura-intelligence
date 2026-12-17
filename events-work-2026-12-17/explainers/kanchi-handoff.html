@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanchi's events handoff</title>
+<meta name="claude:search" content="An explainer of a handed-over research project that chooses which 2027 security and drone industry events a company should attend. It shows the goal, how the data flows from research sources into one master dataset and per-event verdicts, a timeline of the work, the verdict counts, the events marked Go, the standing rules and what is still open. Light paper page with a flow diagram, bar rows and a month strip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#F5F4EE,#0F1712);--card:light-dark(#FFFFFF,#18241C);--ink:light-dark(#0E1A13,#E9EDE6);
+ --mut:light-dark(#5B665E,#A4AEA6);--line:light-dark(#C9C8BC,#33433A);--forest:light-dark(#1B2A20,#223428);
+ --lime:#A3E635;--limeT:light-dark(#3F6212,#BEF264);--limeS:light-dark(#DDF5B0,#2B3D1A);--grey:light-dark(#8A938C,#7D877F);
+ --red:light-dark(#9F2A1B,#F0907F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:500;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:500;letter-spacing:-.01em;margin:0 0 6px}
+h3{font-size:18px;font-weight:600;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;max-width:62ch}
+.mut{color:var(--mut)}
+a{color:inherit;text-decoration-color:var(--limeT);text-underline-offset:3px}
+.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;padding:6px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;padding:10px 12px;min-height:44px;text-decoration:none;font-size:15px;color:var(--mut)}
+nav a:hover,nav a:focus-visible{color:var(--ink);box-shadow:inset 0 -2px 0 var(--lime);outline:none}
+@media(max-width:900px){nav{position:static}}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.todo{background:var(--forest);color:#E9EDE6;padding:20px 22px;border-radius:6px;margin-top:18px}
+.todo h3{color:var(--lime)}
+.todo ol{margin:0;padding-left:20px}.todo li{margin:6px 0}
+figure{margin:0}
+figure svg{width:100%;height:auto;display:block;color:var(--ink)}
+figcaption{font-size:14px;color:var(--mut);margin-top:8px;max-width:70ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.kpis{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));margin:18px 0 26px}
+.kpi b{display:block;font-size:clamp(30px,4vw,42px);font-weight:500;line-height:1.1}
+.kpi span{color:var(--mut);font-size:15px}
+.dark{background:var(--forest);color:#E9EDE6}.dark .mut{color:#A4AEA6}
+.dark .card{background:#223428;border-color:#33433A;color:#E9EDE6}
+.bars{display:grid;gap:10px;margin:12px 0}
+.bar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3em;gap:12px;align-items:center}
+.bar i{display:block;height:22px;background:var(--line);border-radius:2px}
+.bar i.go{background:var(--lime)}
+.bar em{font-style:normal;text-align:right}
+@media(max-width:520px){.bar{grid-template-columns:minmax(0,1fr) 3em}.bar i{grid-column:1/-1;order:3}}
+.tl{list-style:none;margin:16px 0 0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 18px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
+.tl li.key::before{background:var(--lime);border-color:var(--limeT)}
+.tl .when{font-weight:600}
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:12px;margin-top:16px}
+.month h3{font-size:15px;color:var(--mut);font-weight:500;border-bottom:1px solid var(--line);padding-bottom:4px}
+.ev{padding:6px 0;border-bottom:1px dashed var(--line)}
+.ev b{font-weight:600;display:block;line-height:1.3}.ev small{color:var(--mut);font-size:14px}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:14px;border:1px solid var(--line)}
+.pill.g{background:var(--limeS);border-color:var(--limeT);color:var(--limeT)}
+.pill.s{color:var(--red);border-color:var(--red)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;padding:8px 10px;border-bottom:1px solid var(--ink)}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+ul.rules{margin:0;padding-left:20px}ul.rules li{margin:5px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+footer{font-size:14px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+ <div class="in hero">
+  <div>
+   <p class="mut">Handoff from Kanchi · 17 Dec 2026</p>
+   <h1>Kanchi is narrowing about 150 events in 2027 to the 5–10 where Secura meets the most dock users</h1>
+   <p class="lead">She collected who attends, speaks at or exhibits at every event, gave each event one reasoned verdict, and built views so that she, Nitin and Vaishali can choose together. The data is done and checked. The choosing hasn't started.</p>
+   <div class="todo">
+    <h3>What you need to do now</h3>
+    <ol>
+     <li>Know that the <b>master data</b> (att.json and the master Sheet) is the truth, not events.json or the old dashboard.</li>
+     <li>Wait for Kanchi to <b>vet the 147 verdicts</b>, then help the three of them pick.</li>
+     <li>Keep every change in the folder: inbox → INDEX → pipeline → STATE.</li>
+    </ol>
+   </div>
+  </div>
+  <figure>
+   <svg viewBox="0 0 640 470" role="img" aria-label="Research sources are merged into one master dataset, which feeds both the per-event verdicts and the views that the three decision makers use.">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+    <g font-family="Instrument Sans, sans-serif" font-size="13" fill="currentColor">
+     <text x="0" y="16" font-weight="600">Sources</text>
+     <g stroke="currentColor" fill="none" stroke-width="1.2">
+      <rect x="0" y="28" width="190" height="40" rx="4"/><rect x="0" y="78" width="190" height="40" rx="4"/>
+      <rect x="0" y="128" width="190" height="40" rx="4"/><rect x="0" y="178" width="190" height="40" rx="4"/>
+      <rect x="0" y="228" width="190" height="40" rx="4"/>
+      <rect x="0" y="298" width="190" height="40" rx="4" stroke-dasharray="4 4" opacity=".6"/>
+     </g>
+     <text x="12" y="53">Kanchi's Sheet: Matches,</text>
+     <text x="12" y="103">Deep sweeps (top 20)</text>
+     <text x="12" y="153">Exhibitor lists, gaps, extra</text>
+     <text x="12" y="203">Dock lists (app, inbound,</text>
+     <text x="12" y="253">org-facts, revenue, years</text>
+     <text x="12" y="323" opacity=".6">events.json (old model)</text>
+     <g stroke="currentColor" stroke-width="1.2" marker-end="url(#ar)" fill="none">
+      <path d="M190 48H232V170H252"/><path d="M190 98H232"/><path d="M190 148H232"/><path d="M190 198H232"/><path d="M190 248H232V170"/>
+      <path d="M190 318H232V200H252" stroke-dasharray="4 4" opacity=".6"/>
+     </g>
+     <rect x="254" y="130" width="150" height="80" rx="4" fill="#A3E635"/>
+     <text x="329" y="160" text-anchor="middle" fill="#0E1A13" font-weight="600">Master data</text>
+     <text x="329" y="178" text-anchor="middle" fill="#0E1A13">att.json · 1,997 rows</text>
+     <text x="329" y="196" text-anchor="middle" fill="#0E1A13">verify: 0 fails</text>
+     <text x="262" y="118" font-size="12" class="mut" fill="currentColor" opacity=".75">build_master.py</text>
+     <g stroke="currentColor" fill="none" stroke-width="1.2"><rect x="460" y="28" width="180" height="56" rx="4"/><rect x="460" y="142" width="180" height="56" rx="4"/><rect x="460" y="256" width="180" height="56" rx="4"/></g>
+     <text x="472" y="52" font-weight="600">Master Sheet</text><text x="472" y="70">rev 249, Corrections tab</text>
+     <text x="472" y="166" font-weight="600">Verdicts</text><text x="472" y="184">147 events, no scoring</text>
+     <text x="472" y="280" font-weight="600">Views (design canvas)</text><text x="472" y="298">calendar, Venn, map…</text>
+     <g stroke="currentColor" stroke-width="1.2" marker-end="url(#ar)" fill="none">
+      <path d="M404 150L458 64"/><path d="M404 170H458"/><path d="M404 192L458 272"/><path d="M550 198V254"/>
+     </g>
+     <text x="412" y="96" font-size="12" opacity=".75">master.xlsx</text>
+     <text x="412" y="232" font-size="12" opacity=".75">4 agents + BRIEF</text>
+     <rect x="420" y="372" width="220" height="70" rx="4" fill="#1B2A20"/>
+     <text x="530" y="400" text-anchor="middle" fill="#E9EDE6" font-weight="600">Kanchi, Nitin, Vaishali</text>
+     <text x="530" y="420" text-anchor="middle" fill="#E9EDE6">pick 5–10 events</text>
+     <path d="M550 312V370" stroke="currentColor" stroke-width="1.2" marker-end="url(#ar)" fill="none"/>
+     <text x="0" y="380" font-size="12" opacity=".75">Dashed: the old model still feeds</text>
+     <text x="0" y="396" font-size="12" opacity=".75">its leftover rows into the master,</text>
+     <text x="0" y="412" font-size="12" opacity=".75">but it is incomplete and stale.</text>
+    </g>
+   </svg>
+   <figcaption>Every source feeds one master dataset. Verdicts and views are built from it, and people decide from the views. The views never decide for them.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+ <a href="#goal">Goal</a><a href="#timeline">Timeline</a><a href="#how">How she worked</a><a href="#done">What is done</a><a href="#go">Go events</a><a href="#rules">Her rules</a><a href="#open">Open items</a><a href="#where">Where things live</a>
+</div></nav>
+
+<section class="band" id="goal"><div class="in">
+ <h2>Goal: put the events budget where verified dock users show up</h2>
+ <p class="mut">From the meeting with Nitin (15 Dec) and Kanchi's later asks.</p>
+ <div class="grid" style="margin-top:16px">
+  <div class="card"><h3>Why events</h3><p>Nitin's point: physical events matter most in this industry, so Secura should plan its own calendar of big global and regional events and stop reacting to calendars that others set. Partners, DJI included, should be part of that plan.</p></div>
+  <div class="card"><h3>The decision</h3><p>From roughly 150–170 security, public-safety and drone events in 2027, pick about <b>5 to 10</b> for Secura. Other events can go to a tech partner or a local partner.</p></div>
+  <div class="card"><h3>What counts as a lead</h3><p>A <b>verified dock user</b>, above all a DJI dock user. Next come ICP orgs without a dock: security companies over USD 500m, enterprise security leaders, police and public safety, and governments that could run docks. As a feel, about 5 ICP ≈ 1 dock user.</p></div>
+  <div class="card"><h3>Her later ask (16 Dec)</h3><p>Tell accounts with a clear drone or dock signal apart from big security companies at each event, so that every event's audience is clear at a glance.</p></div>
+ </div>
+</div></section>
+
+<section class="band dark" id="timeline"><div class="in">
+ <h2>Timeline: three days, from a scored dashboard to reasoned verdicts</h2>
+ <ol class="tl">
+  <li><span class="when">15 Dec</span>: Nitin meeting. Kanchi's list of 2027 events (her Sheet) became <b>events.json</b> and an interactive dashboard with a <b>scoring formula</b>.</li>
+  <li><span class="when">16 Dec, morning</span>: she pushed back that small events outranked GSX and ISC West, and asked to stop tuning the formula and <b>clean the data first</b>. A wider-net sweep found orgs beyond her four lists.</li>
+  <li><span class="when">16 Dec, midday</span>: parallel threads ran a deep buyer sweep of the top 20 events (306 orgs), exhibitor and sponsor lists, filled 39 empty events (288 rows), mapped every known dock user to existing events, and did a first go/no-go pass.</li>
+  <li class="key"><span class="when">16 Dec, afternoon</span>: all event data moved into <b>one master Sheet</b>, with one name per org, Kanchi's org types, revenue, edition years checked, and verify at 0 fails.</li>
+  <li class="key"><span class="when">16 Dec, 17:34Z</span>: Kanchi <b>rejected scoring</b> because thin data showed real events as 0 leads. Four agents then reasoned through every event from the master and gave each <b>one verdict</b>.</li>
+  <li><span class="when">16 Dec, evening</span>: views (accounts to shows, year by geography, calendar, Venn, map) and event pages were built on the design canvas from master data. Kanchi said to stop rebuilding dashboards and do it once, later.</li>
+  <li><span class="when">17 Dec</span>: she wrote the handoff and index and exported the files. The work moved to this folder.</li>
+ </ol>
+</div></section>
+
+<section class="band" id="how"><div class="in">
+ <h2>How she worked: five Claude threads in parallel, one shared folder</h2>
+ <p>Each thread owned a piece of the work and wrote into the shared <code>event-views/</code> folder. That speed is also why it got confusing: files were patched by several threads, with a backup taken before each change (15 copies of events.json).</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Thread</th><th>What it did</th></tr></thead>
+  <tbody>
+   <tr><td>Find important orgs at Jan–Mar 2027 events</td><td>Wider-net Sheet, top-20 deep buyer sweep, exhibitor lists for 11 events</td></tr>
+   <tr><td>Visualize event prioritization data</td><td>Original dashboard and events.json, champions, partners, segments, inbound docks</td></tr>
+   <tr><td>Build a fresh events dashboard</td><td>Became the data owner: master Sheet, org types and names, revenue, dock users, priority v2 verdicts</td></tr>
+   <tr><td>Research every event to GSX depth</td><td>First-pass verdicts, gap research, dock mapping, exhibitor lists for 10 events, Network Rail, Canada</td></tr>
+   <tr><td>Design the events dashboard UI</td><td>Design canvas: event page v2, ETS, Nordic, Views, ETS floor plan rows</td></tr>
+  </tbody>
+ </table></div>
+</div></section>
+
+<section class="band" id="done" style="background:var(--card)"><div class="in">
+ <h2>What is done: the master data is complete and every event has a verdict</h2>
+ <div class="kpis">
+  <div class="kpi"><b class="num">147</b><span>events kept (10 removed at Kanchi's request)</span></div>
+  <div class="kpi"><b class="num">1,997</b><span>rows: org × event × edition year</span></div>
+  <div class="kpi"><b class="num">536</b><span>rows confirmed for the 2027 edition</span></div>
+  <div class="kpi"><b class="num">84</b><span>orgs with DJI dock evidence (green)</span></div>
+ </div>
+ <div class="grid">
+  <div>
+   <h3>Verdicts for 147 events</h3>
+   <div class="bars" id="vbars"></div>
+   <p class="mut" style="font-size:14px">Kanchi still has to vet these. She edits them directly in the priority Sheet.</p>
+  </div>
+  <div>
+   <h3>Edition year of the 1,997 rows</h3>
+   <div class="bars" id="ybars"></div>
+   <p class="mut" style="font-size:14px">A year counts as 2027 only when a 2027 source says so. Most rows come from the last edition.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="go"><div class="in">
+ <h2>The 20 events marked Go, by month</h2>
+ <p>All nine front-runners Kanchi named are among them. 14 more are "Attend with tech partner" (for example Security &amp; Policing, ISC East and Milestone XPerience Days USA).</p>
+ <div class="months" id="months"></div>
+</div></section>
+
+<section class="band dark" id="rules"><div class="in">
+ <h2>Her rules, which stay in force</h2>
+ <div class="grid" style="margin-top:14px">
+  <div class="card"><h3>Data</h3><ul class="rules">
+   <li>Never edit her Sheet "Events Jan–Mar 2027: accounts and competitors" (it covers all of 2027).</li>
+   <li>One master Sheet. Its Corrections tab is hers and is never deleted.</li>
+   <li>Data is facts only. Display rules live in dashboard-rules.json.</li>
+   <li>Never guess an edition year.</li>
+   <li>Map dock users to existing events only.</li>
+   <li>One name per org. Types are her calls. Revenue is never estimated.</li>
+  </ul></div>
+  <div class="card"><h3>Priority</h3><ul class="rules">
+   <li>No scoring.</li>
+   <li>Five verdicts: Go, Attend with tech partner, Refer to local partner, Skip, No-go.</li>
+   <li><span class="pill g">Green</span> = any evidence of a DJI dock. Another brand or no brand = <span class="pill">grey</span>.</li>
+   <li>Signals confirm, never decide. Drone competitors present are a plus.</li>
+   <li>Champions: Taryn Evans, Simon Bachelor, Christiaan De Ridder.</li>
+  </ul></div>
+  <div class="card"><h3>Dashboards</h3><ul class="rules">
+   <li>They organise data so people decide. They never say where to go.</li>
+   <li>No keynote or speaking advice, ever.</li>
+   <li>Keep 2027 separate from past editions.</li>
+   <li>Data first. Rebuild the dashboards once, when she asks.</li>
+   <li>Small, finished steps and short replies.</li>
+  </ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="open"><div class="in">
+ <h2>Open items, most important first</h2>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Item</th><th>Who</th><th>Note</th></tr></thead>
+  <tbody>
+   <tr><td>Vet the 147 verdicts</td><td>Kanchi</td><td>In the priority Sheet, which she edits directly</td></tr>
+   <tr><td>Access to her Sheets</td><td>Kanchi</td><td>The master, priority and design canvas artifacts aren't shared with your account yet. Until they are, she uploads master.xlsx herself.</td></tr>
+   <tr><td>Are the Canadian agencies DJI?</td><td>Kanchi</td><td>RCMP, OPP, Toronto Police and others, plus Royal Thai and Sharjah Police, stay grey until she says so</td></tr>
+   <tr><td>Do FlytBase customers count as leads?</td><td>Kanchi</td><td>The verdict brief counts them</td></tr>
+   <tr><td>Org types from the ETS 2027 floor plan</td><td>Kanchi</td><td>Zetron, Dataminr, RapidSOS, Reveal Media, Excelerate, Ordnance Survey</td></tr>
+   <tr><td>One-time dashboard rebuild</td><td>On her go</td><td>New partner types, accent folding, a "Data as of" date, Corrections applied automatically</td></tr>
+   <tr><td>Re-check later</td><td>Us</td><td>BAPCO 2027 exhibitors (around Feb), SkySafe at GSX, DroneSense AI vs Versaterm, IDS 2027 (16 of 59 exhibitors)</td></tr>
+  </tbody>
+ </table></div>
+ <p class="mut" style="margin-top:14px"><span class="pill s">Stale</span> The original dashboard "Secura events 2027: where to show up" and events.json are the old model. Don't use them for decisions.</p>
+</div></section>
+
+<section class="band" id="where" style="background:var(--card)"><div class="in">
+ <h2>Where things live</h2>
+ <div class="grid">
+  <div><h3>Claude artifacts (Kanchi's)</h3><ul class="rules">
+   <li><a href="https://claude.ai/artifact/QjekNvgdd9JMt6bY8pFm7A">Secura events 2027: master data</a> (current)</li>
+   <li><a href="https://claude.ai/artifact/Mg2eGsYRDD8BK2weEHGoFr">Secura events 2027: priority draft</a> (current verdicts)</li>
+   <li><a href="https://claude.ai/artifact/P4xwhuHWV1h6HPtGAUcnv7">Event drawer redesign</a> (design canvas, views)</li>
+   <li><a href="https://claude.ai/artifact/RwaNDiu3KF5JF9cs7iyn7B">Events Jan–Mar 2027: accounts and competitors</a> (hers, read only)</li>
+   <li><a href="https://claude.ai/artifact/GFbs8NsFxQCrwVfMVJrMrr">Secura events 2027: where to show up</a> (stale)</li>
+  </ul></div>
+  <div><h3>Folder events-work-2026-12-17</h3><ul class="rules">
+   <li><b>STATE.md</b>: where we are now. Read it first.</li>
+   <li><b>CLAUDE.md</b>: the rules above, for Claude</li>
+   <li><b>memory/</b>: Kanchi's 12 topic notes, now the live ones</li>
+   <li><b>pipeline.sh</b>: rebuilds and checks the master</li>
+   <li><b>inbox/</b>: new files land here first</li>
+   <li><b>archive/</b>: backups and abandoned work, kept for history</li>
+  </ul></div>
+ </div>
+</div></section>
+
+<footer class="band mut"><div class="in">Built 17 Dec 2026 from HANDOFF.md, INDEX.md, the memory notes, att.json and verdicts.json in events-work-2026-12-17.</div></footer>
+
+<script>
+{
+const V=[["Go",20,"go"],["Attend with tech partner",14,""],["Refer to local partner",49,""],["Skip",24,""],["No-go",40,""]];
+const Y=[["Confirmed 2027",536,"go"],["Last edition",1104,""],["Older edition",263,""],["Noted, not counted",60,""],["Inferred",33,""],["Needs check",1,""]];
+const bars=(id,a)=>{const m=Math.max(...a.map(x=>x[1]));document.getElementById(id).innerHTML=a.map(([l,n,c])=>`<div class="bar"><span>${l}</span><i class="${c}" style="width:${Math.max(1,n/m*100)}%"></i><em class="num">${n.toLocaleString("en")}</em></div>`).join("")};
+bars("vbars",V);bars("ybars",Y);
+const G=[["Jan","Intersec Global","12–14 Jan · Dubai, UAE"],["Jan","Nordic Security Summit","27–28 Jan · Malmö, Sweden"],["Mar","ASIS Europe","3–5 Mar · Liverpool, UK"],["Mar","BAPCO","23–24 Mar · Liverpool, UK"],["Apr","ISC West","5–9 Apr · Las Vegas, US"],["Apr","FDIC","12–17 Apr · Indianapolis, US"],["Apr","European Police Congress","20–21 Apr · Berlin, Germany"],["Apr","The Security Event","27–29 Apr · Birmingham, UK"],["May","ISJ Leaders in Security, Dubai","5 May · Dubai, UAE"],["May","Critical Communications World","11–13 May · Amsterdam, Netherlands"],["Jun","NRF Protect","14–16 Jun · Tampa, US"],["Jun","SJUK Leaders in Security, Manchester","23 Jun · Manchester, UK"],["Jul","SJA Leaders in Security, Chicago","15 Jul · Chicago, US"],["Sep","GSX","20–22 Sep · Orlando, US"],["Oct","The Emergency Tech Show","6–7 Oct · Birmingham, UK"],["Oct","IACP Annual Conference","9–12 Oct · Philadelphia, US"],["Oct","ASTRID User Days","13–14 Oct · Leuven, Belgium"],["Nov","Milipol Paris","16–19 Nov · Paris, France"],["Nov","Security, Democracy & Cities","17–19 Nov · Lisbon, Portugal"],["Nov","International Security Expo","24–25 Nov · London, UK"]];
+const names={Jan:"January",Mar:"March",Apr:"April",May:"May",Jun:"June",Jul:"July",Sep:"September",Oct:"October",Nov:"November"};
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const by={};G.forEach(g=>(by[g[0]]=by[g[0]]||[]).push(g));
+document.getElementById("months").innerHTML=Object.keys(by).map(m=>`<div class="month"><h3>${names[m]} 2027</h3>${by[m].map(([,n,d])=>`<div class="ev"><b>${esc(n)}</b><small>${esc(d)}</small></div>`).join("")}</div>`).join("");
+}
+</script>
+</body>
+</html>

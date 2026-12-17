@@ -19,6 +19,7 @@ All work now happens in `events-work-2026-12-17/` in the secura-intelligence rep
 | `archive/event-views/` | Everything marked SUPERSEDED, ABANDONED, BACKUP or SCRIPT (one-off) below, moved on 17 Dec after checking that no live script reads it: the `events.before-*` backups, `verdicts/`, `priority/` v1 (priority.py, priority-draft.json, export_priority.py, priority-rules.json, event-agenda.json), build.py, research.py, lis.py, ets.py, seg.py, patch3-5.py, deep.py, exmerge.py, new-dash/, ui/, index.html, design-canvas/, the two early dock CSVs, and the duplicate Leaders in Security PDF. Don't read it unless asked. |
 | `private/` | The inbound-leads CSV with contacts (gitignored). Use `event-views/sweep/inbound-dock-status.json` instead. |
 | `uploads/hearth/` | Kanchi's other uploads, renamed with a short description and file extension |
+| `explainers/kanchi-handoff.html` | Source of the artifact "Kanchi's events handoff" (https://claude.ai/artifact/34rJXKNFuaPz4rqgGcvYrj): goal, timeline, what is done, Go events, rules, open items. CURRENT (17 Dec). |
 
 The live scripts now find their files relative to their own location (they used `/mnt/project-files/event-views/` on claude.ai). Their scratch outputs go to `master/audit-out/`, `ui-canvas/out/` and `priority/v2/out/`.
 
