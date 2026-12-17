@@ -10,7 +10,7 @@ type SP = Promise<Record<string, string | string[] | undefined>>;
 async function Body({ searchParams }: { searchParams: SP }) {
   const sp = await searchParams;
   const one = (k: string) => (typeof sp[k] === "string" ? (sp[k] as string) : undefined);
-  return <EventResearchHome sp={{ tab: one("tab"), object: one("object"), view: one("view"), q: one("q"), sort: one("sort"), dir: one("dir"), page: one("page"), rel: one("rel"), show: one("show") }} />;
+  return <EventResearchHome sp={{ tab: one("tab"), object: one("object"), view: one("view"), q: one("q"), sort: one("sort"), dir: one("dir"), page: one("page"), rel: one("rel"), show: one("show"), pri: one("pri"), dk: one("dk") }} />;
 }
 
 /** Event research: the 2027 events data on its own database (events-work-2026-12-17/db): Priority events, Calendar, Table. */

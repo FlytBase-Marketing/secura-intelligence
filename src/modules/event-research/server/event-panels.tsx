@@ -31,14 +31,18 @@ const text = (row: RecordRow, field: string): string | null => {
   return typeof v === "string" && v.trim() !== "" ? v : null;
 };
 
-type HomeParams = { tab?: string; object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string; show?: string };
+type HomeParams = { tab?: string; object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string; show?: string; pri?: string; dk?: string };
 type Show = "priority" | "all";
 
 /** The address of a view with its search and toggle, as the trail and the scroll memory key it. */
 function homeHref(sp: HomeParams, tab: "list" | "geo" | "venn" | "table"): string {
   const u = new URLSearchParams();
   if (tab === "venn") u.set("tab", "venn");
-  if (tab === "geo") u.set("tab", "geo");
+  if (tab === "geo") {
+    u.set("tab", "geo");
+    if (sp.pri === "1") u.set("pri", "1");
+    if (sp.dk) u.set("dk", sp.dk);
+  }
   if (tab === "table") {
     u.set("tab", "table");
     for (const k of ["object", "view", "sort", "dir", "page", "rel"] as const) if (sp[k]) u.set(k, sp[k] as string);
@@ -130,7 +134,13 @@ export async function EventResearchHome({ sp }: { sp: HomeParams }) {
           <EventResearchListPanel sp={sp} embedded />
         </ScrollMemory>
       ) : tab === "geo" ? (
-        <YearByGeography events={geoEvents(events, byEvent)} localPartners={await localPartnersByCountry()} scrollId={here} />
+        <YearByGeography
+          events={geoEvents(events, byEvent)}
+          localPartners={await localPartnersByCountry()}
+          scrollId={here}
+          initialPriorityOnly={sp.pri === "1"}
+          initialPicked={(sp.dk ?? "").split("|").filter(Boolean)}
+        />
       ) : tab === "venn" ? (
         <ScrollMemory id={here}>
           <SecurityDroneView events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
@@ -261,7 +271,8 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
           {
             id: e.id,
             name: e.name?.trim() || "No name",
-            decision: shownLevel(val(e, "priority") === true, text(e, "decision")) ?? "No level",
+            priority: val(e, "priority") === true,
+            level: shownLevel(val(e, "priority") === true, text(e, "decision")),
             security: split.security,
             accounts: split.accounts,
             tech: split.tech,
@@ -274,7 +285,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
         ]
       : [],
   );
-  const legend = ["L1", "L2", "L3", "Skip"];
+
   return (
     <Stack gap={4}>
       <SearchBar tab="venn" q={q} shown={rows.length} total={all.length} />
@@ -284,12 +295,16 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
           drone competitors, drone tech and counter-drone. Events in the middle put both worlds in one room. Under each event: its accounts, security tech and drone
           organisations, counted once each across every edition we have.
         </p>
-        <div className={s.legend}>
-          {legend.map((d) => (
-            <span key={d}>
-              <span className={s.sw} data-d={d} /> {d}
-            </span>
-          ))}
+        <div className={s.geoLegend}>
+          <span>
+            <span className={s.geoSample} data-look="priority">Event</span> Priority
+          </span>
+          <span>
+            <span className={s.geoSample} data-look="partner">Event</span> Not priority, but we go (L1–L3)
+          </span>
+          <span>
+            <span className={s.geoSample} data-look="skip">Event</span> Not priority: skip
+          </span>
         </div>
       </div>
       <IndustryBoard events={board} emptyCount={rows.length - board.length} />
