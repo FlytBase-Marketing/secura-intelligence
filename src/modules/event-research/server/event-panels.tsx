@@ -167,10 +167,13 @@ function ChipCell({ col, empty, keyColumn }: { col: ChipColumn; empty: { text: s
   );
 }
 
-const HEAD = (
+/** The table's header row; Event carries how many events the List view shows (Priority or All, after a search). */
+const head = (events: number) => (
   <div className={`${s.grid} ${s.head}`}>
     <span>Date</span>
-    <span>Event</span>
+    <span>
+      Event <span className={s.headCount}>{events}</span>
+    </span>
     <span className={s.headKey}>Accounts in 2027</span>
     <span>Security tech</span>
     <span>Partners going</span>
@@ -341,7 +344,7 @@ async function MainTable({ show, events, byEvent, q, here }: { show: Show; event
       <Stack gap={3}>
         {search}
         <ScrollMemory id={here} className={s.scroll}>
-          {HEAD}
+          {head(rows.length)}
           {pri.map(row)}
           {noMatch}
           {inTab.length === 0 ? (
@@ -367,7 +370,7 @@ async function MainTable({ show, events, byEvent, q, here }: { show: Show; event
     <Stack gap={3}>
       {search}
       <ScrollMemory id={here} className={s.scroll}>
-        {HEAD}
+        {head(rows.length)}
         {noMatch}
         {months.map((m) => {
           const accounts = m.rows.reduce((n, r) => n + r.cols.accounts27.total, 0);
