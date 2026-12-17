@@ -8,3 +8,7 @@ __pycache__/
 event-views/master/audit-out/
 event-views/ui-canvas/out/
 event-views/priority/v2/out/
+
+# events database secrets
+db/.env*
+db/backups/
