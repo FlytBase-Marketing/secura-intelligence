@@ -191,7 +191,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
             parts: splitWords(split),
             circle: place.circle,
             setByHand: place.setByHand,
-            attendeesSay: place.disagrees ? place.attendeesSay : null,
+            attendeesSay: place.attendeesSay,
           },
         ]
       : [],
@@ -393,15 +393,8 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
   );
   const place = placeEvent(split, text(e, "industry"));
   const orgCounts = splitWords(split);
-  const industryHint = !place.attendeesSay
-    ? place.setByHand
-      ? "Set by hand. No security or drone organisations recorded yet."
-      : "No security or drone organisations recorded yet."
-    : place.setByHand
-      ? place.disagrees
-        ? `Set by hand. The attendees say ${place.attendeesSay} (${orgCounts}).`
-        : `Set by hand. The attendees agree (${orgCounts}).`
-      : `The attendees say ${place.attendeesSay} (${orgCounts}).`;
+  // The default is what the attendees say; the hint gives the counts behind it.
+  const industryHint = place.attendeesSay ? `Default from attendees: ${orgCounts}.` : "No security or drone organisations recorded yet, so there is no default.";
   const sigKind = sp.sig === "For" || sp.sig === "Against" ? sp.sig : null;
   const signals = data.signals.filter((x) => !sigKind || val(x, "kind") === sigKind);
   const days = daysLabel(daysUntil(text(e, "start_date"), todayIso(new Date())));
@@ -426,7 +419,7 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
           </div>
           <div className={s.heroLine} role="group" aria-label="Level and industry">
             <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="event" suggestion={e._suggestions.decision} />
-            <IndustrySelect id={e.id} value={text(e, "industry")} hint={industryHint} />
+            <IndustrySelect id={e.id} value={text(e, "industry")} defaultIndustry={place.attendeesSay} hint={industryHint} />
           </div>
         </div>
       </header>

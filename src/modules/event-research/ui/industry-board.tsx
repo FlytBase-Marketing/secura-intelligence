@@ -20,7 +20,7 @@ export type BoardEvent = {
   parts: string;
   circle: BoardCircle;
   setByHand: boolean;
-  /** What the attendees say, when it differs from a hand-set Industry. */
+  /** What the attendees say: the default column. */
   attendeesSay: string | null;
 };
 
@@ -232,7 +232,7 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
                     onMove(null);
                   }}
                 >
-                  Back to default
+                  {e.attendeesSay ? `Back to default (${e.attendeesSay})` : "Back to default"}
                 </button>
               ) : null}
             </div>
