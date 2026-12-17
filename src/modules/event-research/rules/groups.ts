@@ -109,3 +109,51 @@ export function shownDecision(priority: boolean, decision: string | null | undef
   if (!decision) return priority ? NOT_DECIDED : "Skip";
   return mainPage && decision === "No-go" ? "Skip" : decision;
 }
+
+/**
+ * Search on Priority events and the Calendar (owner, 17 Dec 2026): every word must appear in the event's name, place,
+ * country, dates or the name of anyone listed at it (accounts, tech, partners, drone industry, past editions).
+ */
+export function matchesSearch(fields: Array<string | null | undefined>, people: SummaryRow[], q: string): boolean {
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  if (words.length === 0) return true;
+  const hay = [...fields, ...people.map((p) => p.name)].filter(Boolean).join(" \u0000 ").toLowerCase();
+  return words.every((w) => hay.includes(w));
+}
+
+// ───────── Security vs drone (Kanchi's Venn rule, 16 Dec 2026; the user's design "6. Views", 17 Dec 2026) ─────────
+
+/** Names that always count on the security side, whatever their type (Kanchi's list, dashboard-rules.json). */
+const SECURITY_SIDE_NAMES = ["astrid", "lugn security", "mss security", "titan protection", "belgian police", "fs systems", "solectric", "navigate", "emy"];
+
+/**
+ * Security industry = buyers (police, public safety, government, enterprise security, security companies, leads) plus
+ * security and public-safety tech. Drone industry = DJI and dealers, drone competitors, drone tech and counter-drone.
+ * Regional partners and integrators are on neither side.
+ */
+export function industrySide(row: Pick<SummaryRow, "name" | "type">): "security" | "drone" | null {
+  const name = row.name.toLowerCase();
+  if (SECURITY_SIDE_NAMES.some((n) => name === n || name.startsWith(`${n} `) || name.startsWith(`${n}(`))) return "security";
+  const g = groupOf(row.type);
+  if (g === "account" || g === "tech") return "security";
+  if (g === "drone") return "drone";
+  return null;
+}
+
+export type IndustrySplit = { security: number; drone: number; circle: "security" | "both" | "drone" | null };
+
+/** Distinct security and drone organisations at one event, and which part of the Venn the event falls in. */
+export function industrySplit(rows: readonly SummaryRow[]): IndustrySplit {
+  const sec = new Set<string>();
+  const dro = new Set<string>();
+  for (const r of rows) {
+    if (!r.in27 && !r.past) continue;
+    const side = industrySide(r);
+    if (side === "security") sec.add(r.org);
+    if (side === "drone") dro.add(r.org);
+  }
+  const security = sec.size;
+  const drone = dro.size;
+  const circle = security && drone ? "both" : security ? "security" : drone ? "drone" : null;
+  return { security, drone, circle };
+}
