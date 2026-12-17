@@ -157,3 +157,24 @@ export function industrySplit(rows: readonly SummaryRow[]): IndustrySplit {
   const circle = security && drone ? "both" : security ? "security" : drone ? "drone" : null;
   return { security, drone, circle };
 }
+
+export const INDUSTRIES = ["Security", "Both", "Drone"] as const;
+export type Industry = (typeof INDUSTRIES)[number];
+const CIRCLE_OF: Record<Industry, "security" | "both" | "drone"> = { Security: "security", Both: "both", Drone: "drone" };
+const INDUSTRY_OF: Record<"security" | "both" | "drone", Industry> = { security: "Security", both: "Both", drone: "Drone" };
+
+/**
+ * Where an event sits on the Security vs drone view. Industry set by a person wins; empty = worked out from who attends.
+ * `disagrees` is true when a person's setting and the attendees point to different places.
+ */
+export function placeEvent(split: IndustrySplit, industry: string | null | undefined): {
+  circle: "security" | "both" | "drone" | null;
+  setByHand: boolean;
+  disagrees: boolean;
+  attendeesSay: Industry | null;
+} {
+  const attendeesSay = split.circle ? INDUSTRY_OF[split.circle] : null;
+  const set = INDUSTRIES.find((i) => i === industry);
+  if (!set) return { circle: split.circle, setByHand: false, disagrees: false, attendeesSay };
+  return { circle: CIRCLE_OF[set], setByHand: true, disagrees: attendeesSay !== null && attendeesSay !== set, attendeesSay };
+}

@@ -67,18 +67,42 @@ a.chip:hover {
   gap: var(--s3);
   flex-wrap: wrap;
 }
-/* The table is its own viewport (owner, 17 Dec 2026): it scrolls inside the page and its dark header row stays on top. */
+/*
+ * The table's dark header row sticks under the app's top bar (user, 17 Dec 2026).
+ * Wide screens (the table fits): the page scrolls and the table grows with it. `overflow-x: clip` keeps the box from
+ * becoming a scroll container, so the header sticks to the page, right under the 64px top bar.
+ * Narrower screens (the table needs sideways scrolling): the table is its own scroll box, as tall as the screen below
+ * the top bar, and its header sticks to the top of that box.
+ */
 .scroll {
-  overflow: auto;
-  max-height: max(420px, calc(100dvh - 260px));
-  overscroll-behavior: contain;
+  overflow-x: clip;
   border: 1px solid var(--line-control);
   background: var(--surface);
 }
 .scroll > .head {
   position: sticky;
-  top: 0;
-  z-index: 2;
+  top: var(--topbar);
+  z-index: 3;
+}
+/* Keyboard focus is never hidden under the sticky top bar and header row. */
+.scroll a,
+.scroll button {
+  scroll-margin-top: calc(var(--topbar) + 56px);
+}
+@media (max-width: 1399px) {
+  .scroll {
+    overflow: auto;
+    height: calc(100dvh - var(--topbar) - 16px);
+    min-height: 420px;
+    overscroll-behavior: contain;
+  }
+  .scroll > .head {
+    top: 0;
+  }
+  .scroll a,
+  .scroll button {
+    scroll-margin-top: 56px;
+  }
 }
 .searchBar {
   display: flex;
@@ -938,11 +962,11 @@ a.chip:hover {
 }
 .vennRow {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--s2);
+  flex-direction: column;
+  gap: 2px;
   min-height: 36px;
-  padding: 6px 10px;
+  padding: 4px 4px 4px 10px;
+  cursor: grab;
   border: 1px solid var(--hairline);
   background: var(--surface);
   font-size: var(--fs-small);
@@ -974,3 +998,64 @@ a.chip:hover {
 .vennRow[data-d="No-go"] { background: var(--paper-300); border-color: var(--paper-300); }
 .vennRow[data-d="No-go"] a,
 .vennRow[data-d="No-go"] .vennNum { text-decoration: line-through; color: var(--muted); }
+
+.vennMain {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  min-width: 0;
+}
+.vennMain .vennName {
+  flex: 1;
+}
+.vennRow:active {
+  cursor: grabbing;
+}
+.vennCol[data-over="yes"] {
+  outline: 2px dashed var(--forest);
+  outline-offset: 2px;
+}
+.vennEmpty {
+  padding: 14px 10px;
+  border: 1px dashed var(--line-control);
+  color: var(--faint);
+  font-size: var(--fs-small);
+  text-align: center;
+}
+.vennNote {
+  font-size: 12px;
+  color: var(--ink-body);
+}
+.moveBtn {
+  flex: none;
+  min-width: 28px;
+  min-height: 28px;
+  border: 1px solid transparent;
+  background: none;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--ink-body);
+  cursor: pointer;
+}
+.moveBtn:hover,
+.moveBtn[aria-expanded="true"] {
+  border-color: var(--line-control);
+  background: var(--surface);
+}
+.moveBtn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.heroIndustry {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin-top: var(--s3);
+  text-align: right;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .vennRow {
+    transition: background-color 120ms ease;
+  }
+}

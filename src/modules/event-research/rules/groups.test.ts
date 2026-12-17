@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, priorityChange, shownDecision, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, priorityChange, shownDecision, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -150,5 +150,20 @@ describe("industrySide and industrySplit (Kanchi's Venn rule)", () => {
     [[r("A", "Police & public safety", { past: false })], { security: 0, drone: 0, circle: null }],
   ] as const)("split %#", (rows, expected) => {
     expect(industrySplit(rows)).toEqual(expected);
+  });
+});
+
+describe("placeEvent (Industry set by a person wins)", () => {
+  const both = { security: 42, drone: 10, circle: "both" as const };
+  const none = { security: 0, drone: 0, circle: null };
+  it.each([
+    [both, null, { circle: "both", setByHand: false, disagrees: false, attendeesSay: "Both" }],
+    [both, "Security", { circle: "security", setByHand: true, disagrees: true, attendeesSay: "Both" }],
+    [both, "Both", { circle: "both", setByHand: true, disagrees: false, attendeesSay: "Both" }],
+    [none, "Drone", { circle: "drone", setByHand: true, disagrees: false, attendeesSay: null }],
+    [none, null, { circle: null, setByHand: false, disagrees: false, attendeesSay: null }],
+    [both, "Something else", { circle: "both", setByHand: false, disagrees: false, attendeesSay: "Both" }],
+  ] as const)("%# industry %s", (split, industry, expected) => {
+    expect(placeEvent(split, industry)).toEqual(expected);
   });
 });

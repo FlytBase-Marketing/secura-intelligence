@@ -7,10 +7,11 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime, type FieldDef } from "../rules/fields";
-import { ACCOUNT_TYPES, DECISIONS, HOW_WE_GO, industrySplit, shownDecision, buildColumns, emptyIndustryText, groupOf, matchesSearch, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, DECISIONS, HOW_WE_GO, industrySplit, placeEvent, shownDecision, buildColumns, emptyIndustryText, groupOf, matchesSearch, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell, SuggestionLine } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
+import { IndustryBoard, type BoardEvent } from "../ui/industry-board";
 import { PriorityControls } from "../ui/priority-controls";
 import { eventsDbConfigured } from "./client";
 import { getEventOverview, getEventPageData, type AttendanceRow } from "./overview-queries";
@@ -168,34 +169,28 @@ function SearchBar({ tab, q, shown, total }: { tab: "priority" | "calendar" | "s
  * organisations from Attendance and their Type, and falls in Security only, Both or Drone only. Worked out live.
  */
 function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEvent: Map<string, SummaryRow[]>; q: string }) {
-  const all = events.map((e) => ({ e, split: industrySplit(byEvent.get(e.id) ?? []) }));
+  const all = events.map((e) => {
+    const split = industrySplit(byEvent.get(e.id) ?? []);
+    return { e, split, place: placeEvent(split, text(e, "industry")) };
+  });
   const rows = all.filter((r) => matchesSearch([r.e.name, text(r.e, "place"), text(r.e, "country"), text(r.e, "dates_2027")], byEvent.get(r.e.id) ?? [], q));
-  const bySize = (a: (typeof rows)[number], b: (typeof rows)[number]) =>
-    b.split.security + b.split.drone - (a.split.security + a.split.drone) || (a.e.name ?? "").localeCompare(b.e.name ?? "");
-  const col = (c: "security" | "both" | "drone") => rows.filter((r) => r.split.circle === c).sort(bySize);
-  const security = col("security");
-  const both = col("both");
-  const drone = col("drone");
-  const empty = rows.filter((r) => r.split.circle === null).length;
-  const legend = ["Secura", "Tech partner", "Local partner", "Skip", "No-go"];
-  const list = (items: typeof rows) => (
-    <ol className={s.vennList}>
-      {items.map(({ e, split }) => {
-        const d = shownDecision(val(e, "priority") === true, text(e, "decision"), false);
-        return (
-          <li key={e.id} className={s.vennRow} data-d={d}>
-            <Link href={`${BASE}/event/${e.id}`} className={s.vennName} title={`${e.name ?? ""}: ${d}`}>
-              {e.name?.trim() || "No name"}
-            </Link>
-            <span className={s.vennNum} aria-label={`${split.security} security, ${split.drone} drone`}>
-              {split.security} + {split.drone}
-            </span>
-          </li>
-        );
-      })}
-      {items.length === 0 ? <li className={s.none}>None</li> : null}
-    </ol>
+  const board: BoardEvent[] = rows.flatMap(({ e, split, place }) =>
+    place.circle
+      ? [
+          {
+            id: e.id,
+            name: e.name?.trim() || "No name",
+            decision: shownDecision(val(e, "priority") === true, text(e, "decision"), false),
+            security: split.security,
+            drone: split.drone,
+            circle: place.circle,
+            setByHand: place.setByHand,
+            attendeesSay: place.disagrees ? place.attendeesSay : null,
+          },
+        ]
+      : [],
   );
+  const legend = ["Secura", "Tech partner", "Local partner", "Skip", "No-go"];
   return (
     <Stack gap={4}>
       <SearchBar tab="security-drone" q={q} shown={rows.length} total={all.length} />
@@ -213,35 +208,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
           ))}
         </div>
       </div>
-      <figure className={s.venn}>
-        <svg viewBox="0 0 420 210" role="img" aria-label={`${security.length} events security only, ${both.length} both, ${drone.length} drone only`}>
-          <circle cx="150" cy="105" r="98" className={s.vennSec} />
-          <circle cx="270" cy="105" r="98" className={s.vennDrone} />
-          <text x="100" y="108" className={s.vennBig}>{security.length}</text>
-          <text x="100" y="132" className={s.vennSmall}>security only</text>
-          <text x="210" y="108" className={s.vennBig}>{both.length}</text>
-          <text x="210" y="132" className={s.vennSmall}>both</text>
-          <text x="320" y="108" className={s.vennBig}>{drone.length}</text>
-          <text x="320" y="132" className={s.vennSmall}>drone only</text>
-        </svg>
-        {empty ? <figcaption className={s.none}>{empty} {empty === 1 ? "event has" : "events have"} no security or drone organisations recorded yet.</figcaption> : null}
-      </figure>
-      <div className={s.vennCols}>
-        {(
-          [
-            ["Security industry only", security, "security"],
-            ["Both", both, "both"],
-            ["Drone industry only", drone, "drone"],
-          ] as const
-        ).map(([title, items, k]) => (
-          <section key={k} className={s.vennCol}>
-            <h2 className={s.vennHead} data-k={k}>
-              {title} <span>{items.length}</span>
-            </h2>
-            {list(items)}
-          </section>
-        ))}
-      </div>
+      <IndustryBoard events={board} emptyCount={rows.length - board.length} />
     </Stack>
   );
 }
@@ -441,6 +408,11 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
         <div>
           <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} options={DECISIONS} variant="event" />
           {e._suggestions.decision && fields.get("decision") ? <SuggestionLine field={fields.get("decision") as FieldDef} suggestion={e._suggestions.decision} /> : null}
+          <div className={s.heroIndustry}>
+            <span className={s.mono}>Industry</span>
+            {edit("industry", false)}
+            <Small>{text(e, "industry") ? "Set by hand. Clear it to work it out from attendees." : "Empty: worked out from attendees."}</Small>
+          </div>
         </div>
       </header>
 
