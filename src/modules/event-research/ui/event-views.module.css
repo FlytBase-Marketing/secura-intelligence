@@ -1169,3 +1169,47 @@ a.chip:hover {
   margin: 0;
   padding: 6px 10px;
 }
+
+/* An AI-suggested level: a lime outline, never a fill (a fill means chosen). Clicking it accepts the suggestion. */
+.switch button[data-ai="yes"] {
+  box-shadow: inset 0 0 0 2px var(--lime-strong);
+  color: var(--ink);
+  font-weight: 600;
+}
+.switch button[data-ai="yes"]:hover {
+  background: var(--tint-lime);
+}
+.aiMark {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--lime-strong);
+  vertical-align: -1px;
+}
+.aiWhy {
+  font-size: var(--fs-small);
+  color: var(--ink-body);
+}
+.aiWhy summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  cursor: pointer;
+}
+.aiWhy summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.aiWhy p {
+  margin: 4px 0 0;
+  max-width: 70ch;
+}
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

@@ -6,9 +6,9 @@ import { requireUser } from "@/shared/auth/session";
 import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs, TextLink } from "@/shared/kit";
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
-import { formatDateTime, type FieldDef } from "../rules/fields";
+import { formatDateTime } from "../rules/fields";
 import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, splitWords, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
-import { EditableCell, SuggestionLine } from "../ui/editable-cell";
+import { EditableCell } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
 import { IndustryBoard, type BoardEvent } from "../ui/industry-board";
@@ -82,6 +82,9 @@ function Legend() {
       <span>
         <span className={s.chip} data-mark="green">Chula Vista PD</span> verified dock user (account columns)
       </span>
+      <span>
+        <span className={s.aiMark} aria-hidden="true" /> outlined level = AI suggestion (click to accept)
+      </span>
     </div>
   );
 }
@@ -112,7 +115,7 @@ const HEAD = (
   </div>
 );
 
-function EventRow({ e, cols, today, decisionField }: { e: RecordRow; cols: EventColumns; today: string; decisionField: FieldDef | undefined }) {
+function EventRow({ e, cols, today }: { e: RecordRow; cols: EventColumns; today: string }) {
   const name = e.name?.trim() || "No name";
   const start = text(e, "start_date");
   const days = daysLabel(daysUntil(start, today));
@@ -133,8 +136,7 @@ function EventRow({ e, cols, today, decisionField }: { e: RecordRow; cols: Event
           <CountryFlag code={text(e, "country")} name={null} />
           {text(e, "place") ?? "Place not set"}
         </span>
-        <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="main" />
-        {suggestion && decisionField ? <SuggestionLine field={decisionField} suggestion={suggestion} /> : null}
+        <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="main" suggestion={suggestion} />
       </div>
       <ChipCell col={cols.accounts27} empty={none} keyColumn />
       <ChipCell col={cols.tech} empty={industry} />
@@ -219,7 +221,6 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
 
 async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calendar"; events: RecordRow[]; byEvent: Map<string, SummaryRow[]>; q: string }) {
   const today = todayIso(new Date());
-  const decisionField = (await describeEventsDb()).find((o) => o.name === "event")?.fields.find((f) => f.name === "decision");
   const sorted = [...events].sort((a, b) => {
     const x = text(a, "start_date");
     const y = text(b, "start_date");
@@ -237,7 +238,7 @@ async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calen
       </EmptyState>
     </div>
   ) : null;
-  const row = (r: (typeof rows)[number]) => <EventRow key={r.e.id} e={r.e} cols={r.cols} today={today} decisionField={decisionField} />;
+  const row = (r: (typeof rows)[number]) => <EventRow key={r.e.id} e={r.e} cols={r.cols} today={today} />;
 
   if (tab === "priority") {
     const pri = rows;
@@ -424,8 +425,7 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
             {days ? <span className={s.daysDark}>{days}</span> : null}
           </div>
           <div className={s.heroLine} role="group" aria-label="Level and industry">
-            <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="event" />
-            {e._suggestions.decision && fields.get("decision") ? <SuggestionLine field={fields.get("decision") as FieldDef} suggestion={e._suggestions.decision} why /> : null}
+            <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="event" suggestion={e._suggestions.decision} />
             <IndustrySelect id={e.id} value={text(e, "industry")} hint={industryHint} />
           </div>
         </div>
