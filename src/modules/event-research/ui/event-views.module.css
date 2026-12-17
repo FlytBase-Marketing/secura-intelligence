@@ -1387,16 +1387,12 @@ a.chip:hover {
 .geoCard[data-look="priority"] .geoTag { background: var(--ink); color: var(--lime); }
 .geoCard[data-look="priority"] .geoDock { color: var(--forest); }
 .geoCard[data-look="priority"] .geoPartner { border-color: color-mix(in srgb, var(--ink) 35%, transparent); background: color-mix(in srgb, var(--surface) 55%, transparent); }
-.geoCardLink { display: flex; flex-direction: column; gap: var(--s1); color: inherit; text-decoration: none; }
-.geoCardLink:hover .geoCardName { text-decoration: underline; }
-.geoCardLink:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-.geoCardTools { display: inline-flex; align-items: center; gap: var(--s1); flex: none; }
-.geoEdit { display: inline-grid; place-items: center; width: 22px; height: 22px; padding: 0; border: 1px solid transparent; background: transparent; color: inherit; cursor: pointer; opacity: 0.7; }
-.geoEdit:hover,
-.geoEdit[aria-pressed="true"] { opacity: 1; border-color: currentColor; }
-.geoEdit:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; opacity: 1; }
-.geoCardTop { display: flex; justify-content: space-between; align-items: center; gap: var(--s1); }
-.geoCardTop > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: var(--tracking-tag); text-transform: uppercase; opacity: 0.75; }
+.geoCard { cursor: pointer; }
+a.geoCardName { color: inherit; text-decoration: none; cursor: pointer; }
+a.geoCardName:hover { text-decoration: underline; text-underline-offset: 2px; }
+a.geoCardName:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.geoCardTop { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s1); }
+.geoCardTop > span:first-child { min-width: 0; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: var(--tracking-tag); text-transform: uppercase; opacity: 0.75; }
 .geoCardName { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; hyphens: auto; font-size: 12px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
 @media (prefers-reduced-motion: reduce) {
   .geoCard { transition: none; }
@@ -1465,3 +1461,7 @@ a.chip:hover {
 .heroLine .panelField > span[id^="level-"] {
   margin-left: var(--s3);
 }
+.heroTitle { display: inline-flex; align-items: flex-start; gap: var(--s2); }
+.officialLink { display: inline-grid; place-items: center; width: 32px; height: 32px; margin-top: 6px; color: var(--muted); border: 1px solid transparent; }
+.officialLink:hover { color: var(--ink); border-color: var(--line-control); }
+.officialLink:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; color: var(--ink); }
