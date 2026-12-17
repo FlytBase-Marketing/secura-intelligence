@@ -7,7 +7,7 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime } from "../rules/fields";
-import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, splitWords, accountOrder, cleanNote, revenueLine, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, techOrder, placeEvent, shownLevel, splitWords, accountOrder, cleanNote, revenueLine, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -461,7 +461,7 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
     return i < 0 ? 9 : i;
   };
   const groups = [
-    { label: "Security tech", rows: industry("tech").sort((a, b) => Number(b.kp) - Number(a.kp)) },
+    { label: "Security tech", rows: industry("tech").sort(techOrder) },
     { label: "Drone industry", rows: industry("drone").sort((a, b) => droneRank(a.name) - droneRank(b.name)) },
     { label: "Partners", rows: industry("partner") },
   ];
