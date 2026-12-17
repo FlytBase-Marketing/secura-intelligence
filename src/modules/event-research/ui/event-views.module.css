@@ -661,7 +661,7 @@ a.chip:hover {
 }
 .industry {
   padding: 22px 20px 20px;
-  border-top: 1px solid var(--line-control);
+  border-bottom: 1px solid var(--line-control);
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1459,3 +1459,4 @@ a.chip:hover {
 .vennSeg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .vennCols[aria-busy="true"] .vennSeg { opacity: 0.85; }
 .vennDivider { display: flex; justify-content: space-between; align-items: center; margin-top: var(--s2); padding: var(--s1) var(--s2); border-top: 1px dashed var(--muted); font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--muted); list-style: none; }
+.headCount { margin-left: var(--s1); padding: 0 5px; background: color-mix(in srgb, var(--paper) 14%, transparent); color: var(--paper); }

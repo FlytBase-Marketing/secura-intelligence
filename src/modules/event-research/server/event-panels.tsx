@@ -167,10 +167,13 @@ function ChipCell({ col, empty, keyColumn }: { col: ChipColumn; empty: { text: s
   );
 }
 
-const HEAD = (
+/** The table's header row; Event carries how many events the List view shows (Priority or All, after a search). */
+const head = (events: number) => (
   <div className={`${s.grid} ${s.head}`}>
     <span>Date</span>
-    <span>Event</span>
+    <span>
+      Event <span className={s.headCount}>{events}</span>
+    </span>
     <span className={s.headKey}>Accounts in 2027</span>
     <span>Security tech</span>
     <span>Partners going</span>
@@ -339,7 +342,7 @@ async function MainTable({ show, events, byEvent, q, here }: { show: Show; event
       <Stack gap={3}>
         {search}
         <ScrollMemory id={here} className={s.scroll}>
-          {HEAD}
+          {head(rows.length)}
           {pri.map(row)}
           {noMatch}
           {inTab.length === 0 ? (
@@ -365,7 +368,7 @@ async function MainTable({ show, events, byEvent, q, here }: { show: Show; event
     <Stack gap={3}>
       {search}
       <ScrollMemory id={here} className={s.scroll}>
-        {HEAD}
+        {head(rows.length)}
         {noMatch}
         {months.map((m) => {
           const accounts = m.rows.reduce((n, r) => n + r.cols.accounts27.total, 0);
@@ -558,6 +561,32 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
               ))}
             </nav>
             <div className={s.editionBody}>
+              {/* Industry above Accounts (owner, 17 Dec 2026). */}
+              <div className={s.industry}>
+                <h3>Industry {groups.reduce((n, g) => n + g.rows.length, 0)}</h3>
+                {groups.map((g) => (
+                  <div key={g.label} className={s.costRow}>
+                    <div className={s.groupHead}>
+                      <h4>{g.label}</h4>
+                      <Small>{g.rows.length}</Small>
+                    </div>
+                    <div className={s.chips}>
+                      {g.rows.map((r) => (
+                        <Link
+                          key={r.org}
+                          href={`${BASE}/org/${r.org}`}
+                          className={s.chip}
+                          data-mark={r.kp ? "green" : r.name.toLowerCase().startsWith("dji") ? "strong" : r.type === "Counter-drone" ? "dashed" : "plain"}
+                          title={[r.role, r.year, r.person].filter(Boolean).join(", ") || undefined}
+                        >
+                          {r.name}
+                        </Link>
+                      ))}
+                      {g.rows.length === 0 ? <span className={s.none}>None</span> : null}
+                    </div>
+                  </div>
+                ))}
+              </div>
               <div className={s.panelHead}>
                 <h3>Accounts {accAll.length}</h3>
                 <div className={s.filters}>
@@ -624,31 +653,6 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
                   })}
                 </div>
               )}
-              <div className={s.industry}>
-                <h3>Industry {groups.reduce((n, g) => n + g.rows.length, 0)}</h3>
-                {groups.map((g) => (
-                  <div key={g.label} className={s.costRow}>
-                    <div className={s.groupHead}>
-                      <h4>{g.label}</h4>
-                      <Small>{g.rows.length}</Small>
-                    </div>
-                    <div className={s.chips}>
-                      {g.rows.map((r) => (
-                        <Link
-                          key={r.org}
-                          href={`${BASE}/org/${r.org}`}
-                          className={s.chip}
-                          data-mark={r.kp ? "green" : r.name.toLowerCase().startsWith("dji") ? "strong" : r.type === "Counter-drone" ? "dashed" : "plain"}
-                          title={[r.role, r.year, r.person].filter(Boolean).join(", ") || undefined}
-                        >
-                          {r.name}
-                        </Link>
-                      ))}
-                      {g.rows.length === 0 ? <span className={s.none}>None</span> : null}
-                    </div>
-                  </div>
-                ))}
-              </div>
             </div>
           </section>
 
