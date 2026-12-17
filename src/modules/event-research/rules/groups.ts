@@ -81,33 +81,33 @@ export function emptyIndustryText(exhibitorList: string | null | undefined): { t
   return { text: "None found", flagged: false };
 }
 
-/** The words of "How we go" (Event › Decision). No-go is kept in the data and reads as Skip on the main page. */
-export const DECISIONS = ["Secura", "Local partner", "Tech partner", "Skip", "No-go"] as const;
-export const HOW_WE_GO = ["Secura", "Local partner", "Tech partner"] as const;
-export const NOT_DECIDED = "Not decided";
-
 /**
- * What to save when someone sets Priority or Not priority (the user's rule, 17 Dec 2026): Not priority is a Skip;
- * back to Priority clears a Skip or No-go so "How we go" is open again. Any other decision is kept.
+ * The level of an event (Event › Decision), the user's rule of 17 Dec 2026: L1, L2, L3 or Skip, set apart from
+ * Priority. Migration 006 moved the old words over: Secura → L1, Local partner → L2. Tech partner and No-go stay in
+ * the data as they were; No-go reads as Skip.
  */
-export function priorityChange(priority: boolean, currentDecision: string | null | undefined): { priority: boolean; decision?: string | null } {
-  if (!priority) return { priority: false, decision: "Skip" };
-  return currentDecision === "Skip" || currentDecision === "No-go" ? { priority: true, decision: null } : { priority: true };
+export const LEVELS = ["L1", "L2", "L3", "Skip"] as const;
+export type Level = (typeof LEVELS)[number];
+const OLD_WORDS: Record<string, Level> = { Secura: "L1", "Local partner": "L2", "No-go": "Skip" };
+
+/** Priority alone: setting Priority or Not priority never changes the level. */
+export function priorityChange(priority: boolean): { priority: boolean } {
+  return { priority };
+}
+
+/** The level alone: picking a level never changes Priority. */
+export function decisionChange(decision: Level): { decision: Level } {
+  return { decision };
 }
 
 /**
- * What to save when someone picks a decision: a way of going makes the event a priority, Skip or No-go makes it
- * not a priority, and "Not decided" (null) leaves Priority as it is.
+ * The level shown for an event: the saved level; with none saved, Skip for an event that is not a priority and
+ * nothing picked for a priority. A word that is not a level (Tech partner) shows nothing picked.
  */
-export function decisionChange(decision: string | null): { decision: string | null; priority?: boolean } {
-  if (decision === null) return { decision: null };
-  return { decision, priority: decision !== "Skip" && decision !== "No-go" };
-}
-
-/** The decision shown for an event: a not-priority event with no decision is a Skip; No-go reads as Skip on the main page. */
-export function shownDecision(priority: boolean, decision: string | null | undefined, mainPage: boolean): string {
-  if (!decision) return priority ? NOT_DECIDED : "Skip";
-  return mainPage && decision === "No-go" ? "Skip" : decision;
+export function shownLevel(priority: boolean, decision: string | null | undefined): Level | null {
+  if (!decision) return priority ? null : "Skip";
+  if ((LEVELS as readonly string[]).includes(decision)) return decision as Level;
+  return OLD_WORDS[decision] ?? null;
 }
 
 /**

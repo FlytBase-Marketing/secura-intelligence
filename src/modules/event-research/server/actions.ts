@@ -5,7 +5,7 @@ import { unstable_rethrow } from "next/navigation";
 import { z } from "zod";
 import { requireUser } from "@/shared/auth/session";
 import { FIELD_TYPES, OPTION_COLORS, fieldNameFromLabel } from "../rules/fields";
-import { DECISIONS, decisionChange, priorityChange } from "../rules/groups";
+import { LEVELS, decisionChange, priorityChange } from "../rules/groups";
 import { eventsDb, eventsDbConfigured } from "./client";
 import type { EventResearchResult } from "./types";
 
@@ -155,20 +155,16 @@ export async function setPriorityAction(input: { id: string; priority: boolean }
   const p = z.object({ id: uuid, priority: z.boolean() }).safeParse(input);
   if (!p.success) return { ok: false, error: "It was not found. Reload the page." };
   const name = await actor();
-  const res = await run(async () => {
-    const cur = await eventsDb().rpc("get_record", { p_object: "event", p_id: p.data.id });
-    if (cur.error) return cur;
-    const decision = z.object({ record: z.object({ decision: z.string().nullable() }) }).safeParse(cur.data);
-    const values = priorityChange(p.data.priority, decision.success ? decision.data.record.decision : null);
-    return eventsDb().rpc("update_record", { p_object: "event", p_id: p.data.id, p_values: values, p_source: "MANUAL", p_actor: name });
-  });
+  const res = await run(async () =>
+    eventsDb().rpc("update_record", { p_object: "event", p_id: p.data.id, p_values: priorityChange(p.data.priority), p_source: "MANUAL", p_actor: name }),
+  );
   return res.ok ? { ok: true } : res;
 }
 
-/** Pick how we go. A way of going makes the event a priority; Skip or No-go makes it not a priority. */
-export async function setDecisionAction(input: { id: string; decision: string | null }): Promise<EventResearchResult> {
-  const p = z.object({ id: uuid, decision: z.enum(DECISIONS).nullable() }).safeParse(input);
-  if (!p.success) return { ok: false, error: "Pick one of the listed decisions." };
+/** Pick the level: L1, L2, L3 or Skip. Priority is left as it is (the user's rule, 17 Dec 2026). */
+export async function setDecisionAction(input: { id: string; decision: string }): Promise<EventResearchResult> {
+  const p = z.object({ id: uuid, decision: z.enum(LEVELS) }).safeParse(input);
+  if (!p.success) return { ok: false, error: "Pick L1, L2, L3 or Skip." };
   const name = await actor();
   const res = await run(async () =>
     eventsDb().rpc("update_record", { p_object: "event", p_id: p.data.id, p_values: decisionChange(p.data.decision), p_source: "MANUAL", p_actor: name }),

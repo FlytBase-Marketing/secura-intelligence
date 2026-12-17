@@ -249,98 +249,12 @@ a.chip:hover {
   background: var(--forest);
   color: var(--paper);
 }
-.switch button:focus-visible,
-.pill:focus-visible,
-.menu button:focus-visible {
+.switch[data-busy="yes"] {
+  opacity: 0.7;
+}
+.switch button:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
-}
-.menuWrap {
-  position: relative;
-}
-.pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 40px;
-  padding: 9px 14px;
-  border: 1px solid transparent;
-  font-family: var(--font-mono);
-  font-size: var(--fs-button);
-  letter-spacing: var(--tracking-mono);
-  text-transform: uppercase;
-  cursor: pointer;
-  background: var(--paper);
-  color: var(--ink-body);
-}
-.pill:disabled {
-  cursor: not-allowed;
-  opacity: 0.85;
-}
-.pill[data-busy="yes"] {
-  opacity: 0.6;
-}
-.pill[data-d="Not decided"] { border: 1px dashed var(--muted); }
-.pill[data-d="Secura"] { background: var(--lime); color: var(--on-lime); }
-.pill[data-d="Local partner"] { background: var(--lime-200); color: var(--ink); }
-.pill[data-d="Tech partner"] { background: var(--surface); color: var(--ink); border: 1.5px solid var(--forest); }
-.pill[data-d="Skip"],
-.pill[data-d="No-go"] { background: var(--forest); color: var(--paper); }
-.sw {
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  flex-shrink: 0;
-  border: 1px solid var(--forest);
-}
-.sw[data-d="Not decided"] { border: 1.5px dashed var(--muted); }
-.sw[data-d="Secura"] { background: var(--lime); border-color: var(--lime-deep); }
-.sw[data-d="Local partner"] { background: var(--lime-200); border-color: var(--lime-strong); }
-.sw[data-d="Tech partner"] { background: var(--surface); border-width: 1.5px; }
-.sw[data-d="Skip"],
-.sw[data-d="No-go"] { background: var(--forest); }
-.pill .sw { border-color: currentColor; }
-.menu {
-  position: absolute;
-  z-index: 5;
-  top: 100%;
-  left: 0;
-  margin-top: 6px;
-  display: flex;
-  flex-direction: column;
-  min-width: 210px;
-  background: var(--surface);
-  border: 1px solid var(--line-control);
-  box-shadow: var(--shadow-pop);
-}
-.menu[data-align="right"] {
-  left: auto;
-  right: 0;
-}
-.menu button {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  border: 0;
-  border-top: 1px solid var(--hairline);
-  text-align: left;
-  padding: 10px 14px;
-  min-height: 42px;
-  font: inherit;
-  font-size: 14px;
-  background: var(--surface);
-  color: var(--ink);
-  cursor: pointer;
-}
-.menu button:first-child {
-  border-top: 0;
-}
-.menu button[aria-checked="true"] {
-  background: var(--paper);
-  font-weight: 600;
-}
-.menu button:hover {
-  background: var(--fill);
 }
 
 /* ───── event page ───── */

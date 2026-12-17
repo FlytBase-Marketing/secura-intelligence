@@ -27,7 +27,7 @@ Source: the user's brief of 17 Dec 2026 (events-work-2026-12-17/STATE.md) and th
 
 ## Main page and event page (the user's designs, 17 Dec 2026)
 
-8. **Priority events.** The events marked Priority, soonest first: date and "In N days", place with flag, the Priority / Not priority switch, "How we go" (Not decided, Secura, Local partner, Tech partner), any open AI suggestion with Accept / Dismiss, and five chip columns (Accounts in 2027, Security tech, Partners going, Drone industry, Past editions; five names, then "+N more").
+8. **Priority events.** The events marked Priority, soonest first: date and "In N days", place with flag, the Priority / Not priority switch, the Level switch (L1, L2, L3, Skip; set apart from Priority, Skip when not a priority and no level saved), any open AI suggestion with Accept / Dismiss, and five chip columns (Accounts in 2027, Security tech, Partners going, Drone industry, Past editions; five names, then "+N more").
 9. **Calendar: all events.** Every event by month ("N events · M accounts in 2027"); events with no date last. An event that is not a priority shows Skip and its menu is locked; Kanchi's own calls show her decision.
 10. **Not priority means Skip** (saved in one change). Priority again → Not decided.
 11. **Event page.** Decision (all words), Key signals (For / Against / Open question; add, remove, filter), 2027 edition / Past editions, Accounts with type chips and "Dock users only", Industry groups, figures, Costs (Booth price, Speaking slot type and price, Booth + slot), Floor plan link, Decks (upload, open, remove), Team notes, About the event with sources.
