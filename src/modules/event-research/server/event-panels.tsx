@@ -12,6 +12,7 @@ import { EditableCell, SuggestionLine } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
 import { IndustryBoard, type BoardEvent } from "../ui/industry-board";
+import { IndustrySelect } from "../ui/industry-select";
 import { PriorityControls } from "../ui/priority-controls";
 import { eventsDbConfigured } from "./client";
 import { getEventOverview, getEventPageData, type AttendanceRow } from "./overview-queries";
@@ -382,6 +383,21 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
   const dockUsers = new Set(data.attendance.filter((r) => r.dji).map((r) => r.org)).size;
   const figure = (v: unknown) => (typeof v === "number" ? v.toLocaleString("en-GB") : "Not found yet");
 
+  // Industry: what the attendees say (Kanchi's Venn rule), for the hint under the Industry dropdown
+  const split = industrySplit(
+    data.attendance.map((r) => ({ event: id, org: r.org, name: r.name, type: r.type, dji: r.dji, kp: r.kp, in27: r.status === "Confirmed 2027", past: r.status === "Last edition" || r.status === "Older edition" || r.status === "Inferred" })),
+  );
+  const place = placeEvent(split, text(e, "industry"));
+  const orgCounts = `${split.security} security + ${split.drone} drone organisations`;
+  const industryHint = !place.attendeesSay
+    ? place.setByHand
+      ? "Set by hand. No security or drone organisations recorded yet."
+      : "No security or drone organisations recorded yet."
+    : place.setByHand
+      ? place.disagrees
+        ? `Set by hand. The attendees say ${place.attendeesSay} (${orgCounts}).`
+        : `Set by hand. The attendees agree (${orgCounts}).`
+      : `The attendees say ${place.attendeesSay} (${orgCounts}).`;
   const sigKind = sp.sig === "For" || sp.sig === "Against" ? sp.sig : null;
   const signals = data.signals.filter((x) => !sigKind || val(x, "kind") === sigKind);
   const days = daysLabel(daysUntil(text(e, "start_date"), todayIso(new Date())));
@@ -405,15 +421,11 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
             {days ? <span className={s.daysDark}>{days}</span> : null}
           </div>
         </div>
-        <div>
+        <aside className={s.heroPanel} aria-label="Level and industry">
           <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="event" />
-          {e._suggestions.decision && fields.get("decision") ? <SuggestionLine field={fields.get("decision") as FieldDef} suggestion={e._suggestions.decision} /> : null}
-          <div className={s.heroIndustry}>
-            <span className={s.mono}>Industry</span>
-            {edit("industry", false)}
-            <Small>{text(e, "industry") ? "Set by hand. Clear it to work it out from attendees." : "Empty: worked out from attendees."}</Small>
-          </div>
-        </div>
+          {e._suggestions.decision && fields.get("decision") ? <SuggestionLine field={fields.get("decision") as FieldDef} suggestion={e._suggestions.decision} why /> : null}
+          <IndustrySelect id={e.id} value={text(e, "industry")} hint={industryHint} />
+        </aside>
       </header>
 
       <div className={s.body}>
