@@ -7,7 +7,7 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime, type FieldDef } from "../rules/fields";
-import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, splitWords, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell, SuggestionLine } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -183,7 +183,10 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
             name: e.name?.trim() || "No name",
             decision: shownLevel(val(e, "priority") === true, text(e, "decision")) ?? "No level",
             security: split.security,
+            accounts: split.accounts,
+            tech: split.tech,
             drone: split.drone,
+            parts: splitWords(split),
             circle: place.circle,
             setByHand: place.setByHand,
             attendeesSay: place.disagrees ? place.attendeesSay : null,
@@ -198,8 +201,8 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
       <div className={s.tabRow}>
         <p className={s.vennIntro}>
           Security industry means buyers (police, public safety, security companies, enterprise security, government) plus security and public-safety tech. Drone industry means DJI,
-          drone competitors, drone tech and counter-drone. Events in the middle put both worlds in one room. The numbers on each event are security + drone organisations, from every
-          edition we have.
+          drone competitors, drone tech and counter-drone. Events in the middle put both worlds in one room. Under each event: its accounts, security tech and drone
+          organisations, counted once each across every edition we have.
         </p>
         <div className={s.legend}>
           {legend.map((d) => (
@@ -388,7 +391,7 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
     data.attendance.map((r) => ({ event: id, org: r.org, name: r.name, type: r.type, dji: r.dji, kp: r.kp, in27: r.status === "Confirmed 2027", past: r.status === "Last edition" || r.status === "Older edition" || r.status === "Inferred" })),
   );
   const place = placeEvent(split, text(e, "industry"));
-  const orgCounts = `${split.security} security + ${split.drone} drone organisations`;
+  const orgCounts = splitWords(split);
   const industryHint = !place.attendeesSay
     ? place.setByHand
       ? "Set by hand. No security or drone organisations recorded yet."

@@ -140,22 +140,32 @@ export function industrySide(row: Pick<SummaryRow, "name" | "type">): "security"
   return null;
 }
 
-export type IndustrySplit = { security: number; drone: number; circle: "security" | "both" | "drone" | null };
+/** security = accounts + tech (Kanchi's Venn rule); the parts are kept so screens can show them. */
+export type IndustrySplit = { security: number; accounts: number; tech: number; drone: number; circle: "security" | "both" | "drone" | null };
 
 /** Distinct security and drone organisations at one event, and which part of the Venn the event falls in. */
 export function industrySplit(rows: readonly SummaryRow[]): IndustrySplit {
-  const sec = new Set<string>();
+  const acc = new Set<string>();
+  const tech = new Set<string>();
   const dro = new Set<string>();
   for (const r of rows) {
     if (!r.in27 && !r.past) continue;
     const side = industrySide(r);
-    if (side === "security") sec.add(r.org);
+    // Kanchi's named security-side list counts with the accounts unless its type is security tech
+    if (side === "security") (groupOf(r.type) === "tech" ? tech : acc).add(r.org);
     if (side === "drone") dro.add(r.org);
   }
-  const security = sec.size;
+  for (const o of acc) tech.delete(o);
+  const security = acc.size + tech.size;
   const drone = dro.size;
   const circle = security && drone ? "both" : security ? "security" : drone ? "drone" : null;
-  return { security, drone, circle };
+  return { security, accounts: acc.size, tech: tech.size, drone, circle };
+}
+
+/** "142 accounts · 3 tech · 4 drone"; zero parts left out; "" when there is nothing. */
+export function splitWords(split: Pick<IndustrySplit, "accounts" | "tech" | "drone">): string {
+  const part = (n: number, one: string, many: string) => (n ? `${n} ${n === 1 ? one : many}` : null);
+  return [part(split.accounts, "account", "accounts"), part(split.tech, "tech", "tech"), part(split.drone, "drone", "drone")].filter(Boolean).join(" · ");
 }
 
 export const INDUSTRIES = ["Security", "Both", "Drone"] as const;
