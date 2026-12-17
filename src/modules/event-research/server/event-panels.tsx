@@ -218,7 +218,22 @@ function EventRow({ e, cols, today }: { e: RecordRow; cols: EventColumns; today:
  * The search bar above a view: a plain GET form, so a search is a link that can be shared. On the List view the
  * Priority / All events toggle sits on its right.
  */
-function SearchBar({ tab, show, q, shown, total }: { tab: "list" | "venn"; show?: Show; q: string; shown: number; total: number }) {
+function SearchBar({
+  tab,
+  show,
+  q,
+  shown,
+  total,
+  aside,
+}: {
+  tab: "list" | "venn";
+  show?: Show;
+  q: string;
+  shown: number;
+  total: number;
+  /** Shown at the right of the search, e.g. the Venn diagram's legend. */
+  aside?: ReactNode;
+}) {
   const at = (next: { show?: Show; q?: string }) => {
     const u = new URLSearchParams();
     if (tab === "venn") u.set("tab", "venn");
@@ -244,6 +259,7 @@ function SearchBar({ tab, show, q, shown, total }: { tab: "list" | "venn"; show?
           </>
         ) : null}
       </form>
+      {aside}
       {tab === "list" ? (
         <nav aria-label="Which events" className={s.switch}>
           <Link href={at({ show: "priority" })} data-kind="yes" aria-current={show === "priority" ? "page" : undefined}>
@@ -291,25 +307,26 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
 
   return (
     <Stack gap={4}>
-      <SearchBar tab="venn" q={q} shown={rows.length} total={all.length} />
-      <div className={s.tabRow}>
-        <p className={s.vennIntro}>
-          Security industry means buyers (police, public safety, security companies, enterprise security, government) plus security and public-safety tech. Drone industry means DJI,
-          drone competitors, drone tech and counter-drone. Events in the middle put both worlds in one room. Under each event: its accounts, security tech and drone
-          organisations, counted once each across every edition we have.
-        </p>
-        <div className={s.geoLegend}>
-          <span>
-            <span className={s.geoSample} data-look="priority">Event</span> Priority
-          </span>
-          <span>
-            <span className={s.geoSample} data-look="partner">Event</span> Not priority, but we go (L1–L3)
-          </span>
-          <span>
-            <span className={s.geoSample} data-look="skip">Event</span> Not priority: skip
-          </span>
-        </div>
-      </div>
+      {/* Search and the card legend on one row; no explainer text (owner, 17 Dec 2026). */}
+      <SearchBar
+        tab="venn"
+        q={q}
+        shown={rows.length}
+        total={all.length}
+        aside={
+          <div className={s.geoLegend}>
+            <span>
+              <span className={s.geoSample} data-look="priority">Event</span> Priority
+            </span>
+            <span>
+              <span className={s.geoSample} data-look="partner">Event</span> Not priority, but we go (L1–L3)
+            </span>
+            <span>
+              <span className={s.geoSample} data-look="skip">Event</span> Not priority: skip
+            </span>
+          </div>
+        }
+      />
       <IndustryBoard events={board} emptyCount={rows.length - board.length} />
     </Stack>
   );
