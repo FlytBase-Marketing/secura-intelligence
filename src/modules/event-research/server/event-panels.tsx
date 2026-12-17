@@ -262,7 +262,8 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
           {
             id: e.id,
             name: e.name?.trim() || "No name",
-            decision: shownLevel(val(e, "priority") === true, text(e, "decision")) ?? "No level",
+            priority: val(e, "priority") === true,
+            level: shownLevel(val(e, "priority") === true, text(e, "decision")),
             security: split.security,
             accounts: split.accounts,
             tech: split.tech,
@@ -275,7 +276,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
         ]
       : [],
   );
-  const legend = ["L1", "L2", "L3", "Skip"];
+
   return (
     <Stack gap={4}>
       <SearchBar tab="venn" q={q} shown={rows.length} total={all.length} />
@@ -285,12 +286,16 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
           drone competitors, drone tech and counter-drone. Events in the middle put both worlds in one room. Under each event: its accounts, security tech and drone
           organisations, counted once each across every edition we have.
         </p>
-        <div className={s.legend}>
-          {legend.map((d) => (
-            <span key={d}>
-              <span className={s.sw} data-d={d} /> {d}
-            </span>
-          ))}
+        <div className={s.geoLegend}>
+          <span>
+            <span className={s.geoSample} data-look="priority">Event</span> Priority
+          </span>
+          <span>
+            <span className={s.geoSample} data-look="partner">Event</span> Not priority, but we go (L1–L3)
+          </span>
+          <span>
+            <span className={s.geoSample} data-look="skip">Event</span> Not priority: skip
+          </span>
         </div>
       </div>
       <IndustryBoard events={board} emptyCount={rows.length - board.length} />

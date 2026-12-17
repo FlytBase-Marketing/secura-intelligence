@@ -5,13 +5,16 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useToast } from "@/shared/kit";
 import { setIndustryAction } from "../server/actions";
+import { cardLook, type GeoLevel } from "../rules/geography";
 import s from "./event-views.module.css";
 
 export type BoardCircle = "security" | "both" | "drone";
 export type BoardEvent = {
   id: string;
   name: string;
-  decision: string;
+  /** Priority and level (L1, L2, L3, Skip; null = no level yet), set apart as everywhere in Event research. */
+  priority: boolean;
+  level: GeoLevel | null;
   security: number;
   accounts: number;
   tech: number;
@@ -156,7 +159,7 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
   return (
     <li
       className={s.vennRow}
-      data-d={e.decision}
+      data-look={cardLook(e.priority, e.level)}
       draggable
       onDragStart={(ev) => {
         ev.dataTransfer.setData("application/x-event-id", e.id);
@@ -239,7 +242,17 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
           ) : null}
         </div>
       </div>
-      {e.parts ? <span className={s.vennParts}>{e.parts}</span> : null}
+      <div className={s.vennFoot}>
+        {e.parts ? <span className={s.vennParts}>{e.parts}</span> : <span />}
+        <span className={s.vennStatus}>
+          <span className={s.vennPri} data-on={e.priority ? "yes" : undefined}>
+            {e.priority ? "Priority" : "Not priority"}
+          </span>
+          <span className={s.geoTag} data-none={e.level ? undefined : "yes"}>
+            {e.level ?? "No level"}
+          </span>
+        </span>
+      </div>
 
     </li>
   );

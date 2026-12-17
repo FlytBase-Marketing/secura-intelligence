@@ -1327,3 +1327,14 @@ a.chip:hover {
   .geoCard { transition: none; }
   .geoCard:hover { transform: none; }
 }
+
+/* Venn diagram cards: Priority and level on every card, the same looks as Year by geography (owner, 17 Dec 2026). */
+.vennRow[data-look="priority"] { background: var(--lime); border: 1px solid var(--lime-strong); }
+.vennRow[data-look="partner"] { background: var(--surface); border: 1px solid var(--forest); }
+.vennRow[data-look="skip"] { background: var(--paper-250); border: 1px dashed var(--line-control); }
+.vennFoot { display: flex; justify-content: space-between; align-items: center; gap: var(--s2); padding-right: var(--s1); }
+.vennStatus { display: inline-flex; flex: none; align-items: center; gap: var(--s1); }
+.vennPri { padding: 1px 5px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: var(--tracking-tag); text-transform: uppercase; border: 1px solid var(--line-control); color: var(--muted); background: var(--surface); }
+.vennPri[data-on="yes"] { border-color: var(--ink); background: var(--ink); color: var(--lime); }
+.geoTag[data-none="yes"] { background: transparent; color: var(--muted); border: 1px dashed var(--line-control); }
+.vennRow[data-look="priority"] .geoTag { background: var(--ink); color: var(--lime); }
