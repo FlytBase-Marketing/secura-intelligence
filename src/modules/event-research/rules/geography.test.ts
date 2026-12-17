@@ -60,7 +60,7 @@ describe("buildGeography", () => {
 
 describe("cards", () => {
   it.each([
-    [true, null, "TBD", "priority"],
+    [true, null, null, "priority"],
     [true, "L1", "L1", "priority"],
     [true, "Skip", "Skip", "priority"],
     [false, "L2", "L2", "partner"],

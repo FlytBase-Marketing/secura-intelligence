@@ -437,6 +437,8 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
     const t = qs.toString();
     return `${BASE}/event/${id}${t ? `?${t}` : ""}`;
   };
+  // The official site, linked from the title (owner, 17 Dec 2026). The field may hold markdown "[text](url)" or a bare URL.
+  const officialUrl = /https?:\/\/[^\s)\]]+/.exec(text(e, "official_link") ?? "")?.[0] ?? null;
   const edit = (field: string, full = true, emptyText?: string) => {
     const def = fields.get(field);
     return def ? <EditableCell object="event" id={e.id} field={def} value={val(e, field)} suggestion={e._suggestions[field]} full={full} emptyText={emptyText} /> : null;
@@ -497,7 +499,17 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
       <TrailCrumbs here={{ label: name, href: `${BASE}/event/${e.id}` }} kind="page" />
       <header className={s.hero}>
         <div className={s.heroText}>
-          <h1>{name}</h1>
+          <h1 className={s.heroTitle}>
+            {name}
+            {officialUrl ? (
+              <a href={officialUrl} target="_blank" rel="noopener noreferrer" className={s.officialLink} aria-label={`Official website of ${name} (opens in a new tab)`} title={officialUrl}>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M8 7h9v9" />
+                </svg>
+              </a>
+            ) : null}
+          </h1>
           <div className={s.heroMeta}>
             <span>{text(e, "dates_2027") ?? "Date not set"}</span>
             <span className={s.place}>
