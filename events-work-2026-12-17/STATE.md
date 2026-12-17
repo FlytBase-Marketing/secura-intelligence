@@ -40,6 +40,7 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 
 - 17 Dec (user): the data moves to its own database built like Twenty CRM; everything editable by hand, new fields and views at any time; the last write wins and every change is logged.
 - 17 Dec (user): Kanchi's workflow must not be hindered: her claude.ai project stays her workspace (this replaces "the claude.ai project is frozen").
+- 17 Dec (user): a country unit's dock does **not** make its group a dock user at events (Cargill Security Chile, Siemens Belgium, Securitas Belgium stay unlinked from Cargill, Siemens, Securitas).
 - 17 Dec (user): one Decision field with the words Secura, Local partner, Tech partner, Skip (No-go kept); Not priority means Skip, saved together; the starting priority list is the 20 events the AI suggests as Secura.
 - 17 Dec (user): AI verdicts are suggestions a person accepts or dismisses; an event is on the priority list only when a person ticks Priority.
 - 17 Dec (user): this folder holds the docs, scripts and database code. Git replaces the `events.before-*` backups.
@@ -62,6 +63,7 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 - **Priority:** the 20 events the AI suggests as Secura are Priority with "How we go" not decided. The other 127 are Not priority: 116 Skip, and Kanchi's 11 calls keep her decision (5 Local partner, 6 No-go). The 136 AI verdicts stay open suggestions.
 - **The last write wins** (user, 17 Dec): no value is locked; every change is logged with who and how.
 - **In the app** (`/event-research`, shown only when `EVENTS_DB_URL` / `EVENTS_DB_KEY` are set): **Priority events**, **Calendar: all events**, **Table**, and the **event page** (Key signals, editions, Accounts, Industry, Costs, Floor plan and decks, Team notes, About the event).
+- **For an agent connecting by MCP:** the `public` schema holds only the table `start_here` (9 steps) and the functions. The records are in schema `data`. Start with `select * from start_here order by step;` then `select describe();`.
 - Keys: database password in `db/.env.events-db` (not in git).
 
 ### Added after the load (17 Dec 2026)
@@ -73,7 +75,6 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 ## Open for the events database
 
 0. **Missing from Kanchi's update:** the CBC article link (Peel, Calgary) and the three Floor plan links (IACP, Security Canada Central, Emergency Tech Show). Not passed on; needed from her Sheet.
-0. **To decide:** link the country accounts (Cargill Security Chile, Siemens Belgium, Securitas Belgium) to the group organisations seen at events (Cargill, Siemens, Securitas)? Linking would show the group as a dock user at its events.
 1. **Owner sign-off** for the second database and the sidebar item (proposed owner decision 36; not yet in the root CLAUDE.md). Not deployed: the server needs the two env keys.
 2. **Kanchi's side, 15-minute test:** connect her claude.ai project to the database (Supabase connector), run `describe()`, a 3-row `upsert_records`, then `undo_batch`.
 3. Creating and editing saved views from the screen is not built yet.

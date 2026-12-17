@@ -15,6 +15,10 @@ A separate Supabase project (ref `kwjdkoojtbgloipjcteu`, Mumbai) for the 2027 ev
 - **Evidence rule:** an attendance or dock-user row needs where it came from (Found in / Source link / Evidence), or, for our own finding, Recorded by and a note.
 - **Suggestions** exist only when someone adds one with `suggest()` (the AI verdicts are open suggestions on an event's Decision).
 
+## Connecting with an MCP tool (Supabase connector)
+
+A table list of the `public` schema shows one table, `start_here`: the records are in the schema `data`. Read `select * from start_here order by step;`, or ask the tool to list tables in the schemas `data`, `meta` and `activity`.
+
 ## Use it (agents: start here)
 
 ```sql
@@ -33,7 +37,7 @@ Plain SQL writes work too and are logged; call `select set_actor('AGENT', 'name'
 
 ## Files
 
-- `migrations/001_core.sql`, `002_records.sql`, `003_starting_objects.sql`: apply in order with `db/psql.sh -1 -f <file>`.
+- `migrations/001_core.sql` … `005_start_here.sql`: apply in order with `db/psql.sh -1 -f <file>`.
 - `tests/core.sql`: behaviour tests, rolled back at the end (`db/psql.sh -q -f db/tests/core.sql`).
 - `load/load.py`: the one-time load from `event-views/master/master.xlsx` and the v2 verdicts. `load/parity.py` checks the database against the Sheet.
 - `.env.events-db` (not in git): the database password and project ref. `psql.sh` reads it.
