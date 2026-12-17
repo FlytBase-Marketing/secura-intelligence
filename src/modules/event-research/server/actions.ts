@@ -5,7 +5,7 @@ import { unstable_rethrow } from "next/navigation";
 import { z } from "zod";
 import { requireUser } from "@/shared/auth/session";
 import { FIELD_TYPES, OPTION_COLORS, fieldNameFromLabel } from "../rules/fields";
-import { DECISIONS, decisionChange, priorityChange } from "../rules/groups";
+import { DECISIONS, INDUSTRIES, decisionChange, priorityChange } from "../rules/groups";
 import { eventsDb, eventsDbConfigured } from "./client";
 import type { EventResearchResult } from "./types";
 
@@ -217,5 +217,16 @@ export async function uploadDeckAction(form: FormData): Promise<EventResearchRes
     if (up.error) return { data: null, error: { message: "The file could not be uploaded. Try again." } };
     return eventsDb().rpc("create_record", { p_object: "deck", p_values: { name: file.name.slice(0, 200), event: event.data, file_path: path, size: file.size }, p_source: "MANUAL", p_actor: name });
   });
+  return res.ok ? { ok: true } : res;
+}
+
+/** Set an event's Industry by hand (Security, Both or Drone), or clear it so it is worked out from who attends again. */
+export async function setIndustryAction(input: { id: string; industry: string | null }): Promise<EventResearchResult> {
+  const p = z.object({ id: uuid, industry: z.enum(INDUSTRIES).nullable() }).safeParse(input);
+  if (!p.success) return { ok: false, error: "Pick Security, Both or Drone." };
+  const name = await actor();
+  const res = await run(async () =>
+    eventsDb().rpc("update_record", { p_object: "event", p_id: p.data.id, p_values: { industry: p.data.industry }, p_source: "MANUAL", p_actor: name }),
+  );
   return res.ok ? { ok: true } : res;
 }

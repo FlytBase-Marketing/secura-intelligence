@@ -1,0 +1,204 @@
+"use client";
+
+import { useEffect, useRef, useState, useTransition } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useToast } from "@/shared/kit";
+import { setIndustryAction } from "../server/actions";
+import s from "./event-views.module.css";
+
+export type BoardCircle = "security" | "both" | "drone";
+export type BoardEvent = {
+  id: string;
+  name: string;
+  decision: string;
+  security: number;
+  drone: number;
+  circle: BoardCircle;
+  setByHand: boolean;
+  /** What the attendees say, when it differs from a hand-set Industry. */
+  attendeesSay: string | null;
+};
+
+const COLUMNS: Array<{ key: BoardCircle; title: string; industry: string }> = [
+  { key: "security", title: "Security industry only", industry: "Security" },
+  { key: "both", title: "Both", industry: "Both" },
+  { key: "drone", title: "Drone industry only", industry: "Drone" },
+];
+const CIRCLE_OF: Record<string, BoardCircle> = { Security: "security", Both: "both", Drone: "drone" };
+
+/**
+ * The three columns of the Security vs drone view. Drag an event to another column to set its Industry by hand; the
+ * "Move to" menu on each event does the same with one click or the keyboard (WCAG 2.2 dragging movements).
+ */
+export function IndustryBoard({ events, emptyCount }: { events: BoardEvent[]; emptyCount: number }) {
+  const [moved, setMoved] = useState<Record<string, string | null>>({});
+  const [over, setOver] = useState<BoardCircle | null>(null);
+  const [pending, start] = useTransition();
+  const toast = useToast();
+  const router = useRouter();
+
+  // While a move is saving, show the event where it was put.
+  const placed = events.map((e) => {
+    if (!(e.id in moved)) return e;
+    const to = moved[e.id];
+    return to ? { ...e, circle: CIRCLE_OF[to] ?? e.circle, setByHand: true } : e;
+  });
+
+  function move(id: string, industry: string | null) {
+    setMoved((m) => ({ ...m, [id]: industry }));
+    start(async () => {
+      const res = await setIndustryAction({ id, industry });
+      if (!res.ok) toast(res.error, "error");
+      router.refresh();
+      setMoved((m) => {
+        const next = { ...m };
+        delete next[id];
+        return next;
+      });
+    });
+  }
+
+  const columns = COLUMNS.map((c) => ({ ...c, items: placed.filter((e) => e.circle === c.key).sort(bySize) }));
+  const handSet = placed.filter((e) => e.setByHand).length;
+  return (
+    <>
+      <figure className={s.venn}>
+        <svg viewBox="0 0 420 210" role="img" aria-label={columns.map((c) => `${c.items.length} ${c.title}`).join(", ")}>
+          <circle cx="150" cy="105" r="98" className={s.vennSec} />
+          <circle cx="270" cy="105" r="98" className={s.vennDrone} />
+          {columns.map((c, i) => (
+            <g key={c.key}>
+              <text x={[100, 210, 320][i]} y="108" className={s.vennBig}>
+                {c.items.length}
+              </text>
+              <text x={[100, 210, 320][i]} y="132" className={s.vennSmall}>
+                {["security only", "both", "drone only"][i]}
+              </text>
+            </g>
+          ))}
+        </svg>
+        <figcaption className={s.none}>
+          {[
+            handSet ? `${handSet} ${handSet === 1 ? "event is" : "events are"} set by hand.` : null,
+            emptyCount ? `${emptyCount} ${emptyCount === 1 ? "event has" : "events have"} no security or drone organisations recorded yet.` : null,
+            "Drag an event to another column, or use its Move to menu, to set its industry by hand.",
+          ]
+            .filter(Boolean)
+            .join(" ")}
+        </figcaption>
+      </figure>
+      <div className={s.vennCols} aria-busy={pending || undefined}>
+        {columns.map((c) => (
+          <section
+            key={c.key}
+            className={s.vennCol}
+            data-over={over === c.key ? "yes" : undefined}
+            onDragOver={(ev) => {
+              if (!ev.dataTransfer.types.includes("application/x-event-id")) return;
+              ev.preventDefault();
+              ev.dataTransfer.dropEffect = "move";
+              if (over !== c.key) setOver(c.key);
+            }}
+            onDragLeave={(ev) => {
+              if (!ev.currentTarget.contains(ev.relatedTarget as Node | null)) setOver(null);
+            }}
+            onDrop={(ev) => {
+              ev.preventDefault();
+              setOver(null);
+              const id = ev.dataTransfer.getData("application/x-event-id");
+              const e = placed.find((x) => x.id === id);
+              if (e && e.circle !== c.key) move(id, c.industry);
+            }}
+          >
+            <h2 className={s.vennHead} data-k={c.key}>
+              {c.title} <span>{c.items.length}</span>
+            </h2>
+            <ol className={s.vennList}>
+              {c.items.map((e) => (
+                <BoardRow key={e.id} e={e} onMove={(industry) => move(e.id, industry)} />
+              ))}
+              {c.items.length === 0 ? <li className={s.vennEmpty}>Drop an event here</li> : null}
+            </ol>
+          </section>
+        ))}
+      </div>
+    </>
+  );
+}
+
+const bySize = (a: BoardEvent, b: BoardEvent) => b.security + b.drone - (a.security + a.drone) || a.name.localeCompare(b.name);
+
+function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | null) => void }) {
+  const [open, setOpen] = useState(false);
+  const wrap = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDoc = (ev: MouseEvent) => {
+      if (wrap.current && !wrap.current.contains(ev.target as Node)) setOpen(false);
+    };
+    const onKey = (ev: KeyboardEvent) => {
+      if (ev.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("mousedown", onDoc);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDoc);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+  const here = COLUMNS.find((c) => c.key === e.circle)?.industry;
+  return (
+    <li
+      className={s.vennRow}
+      data-d={e.decision}
+      draggable
+      onDragStart={(ev) => {
+        ev.dataTransfer.setData("application/x-event-id", e.id);
+        ev.dataTransfer.effectAllowed = "move";
+      }}
+    >
+      <div className={s.vennMain}>
+        <Link href={`/event-research/event/${e.id}`} className={s.vennName} title={`${e.name}: ${e.decision}`} draggable={false}>
+          {e.name}
+        </Link>
+        <span className={s.vennNum} aria-label={`${e.security} security, ${e.drone} drone`}>
+          {e.security} + {e.drone}
+        </span>
+        <div className={s.menuWrap} ref={wrap}>
+          <button type="button" className={s.moveBtn} aria-haspopup="menu" aria-expanded={open} aria-label={`Move ${e.name} to another column`} onClick={() => setOpen((o) => !o)}>
+            ⋯
+          </button>
+          {open ? (
+            <div role="menu" className={s.menu} data-align="right">
+              {COLUMNS.map((c) => (
+                <button
+                  key={c.key}
+                  type="button"
+                  role="menuitemradio"
+                  aria-checked={e.setByHand && here === c.industry}
+                  onClick={() => {
+                    setOpen(false);
+                    if (!(e.setByHand && here === c.industry)) onMove(c.industry);
+                  }}
+                >
+                  Move to {c.title}
+                </button>
+              ))}
+              {e.setByHand ? (
+                <button type="button" role="menuitem" onClick={() => (setOpen(false), onMove(null))}>
+                  Work it out from attendees
+                </button>
+              ) : null}
+            </div>
+          ) : null}
+        </div>
+      </div>
+      {e.setByHand ? (
+        <span className={s.vennNote}>
+          Set by hand{e.attendeesSay ? `. The attendees say ${e.attendeesSay} (${e.security} + ${e.drone})` : ""}
+        </span>
+      ) : null}
+    </li>
+  );
+}
