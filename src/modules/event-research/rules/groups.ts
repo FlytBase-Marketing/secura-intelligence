@@ -197,3 +197,25 @@ export function placeEvent(split: IndustrySplit, industry: string | null | undef
   if (!set) return { circle: split.circle, setByHand: false, disagrees: false, attendeesSay };
   return { circle: CIRCLE_OF[set], setByHand: true, disagrees: attendeesSay !== null && attendeesSay !== set, attendeesSay };
 }
+
+// ───────── Accounts list on the event page (user, 17 Dec 2026) ─────────
+
+/** DJI dock users first, then other dock facts (a dock not confirmed as DJI), then the rest; by name within each. */
+export function accountOrder<T extends { name: string; dji: boolean; dock?: boolean }>(a: T, b: T): number {
+  const rank = (r: T) => (r.dji ? 0 : r.dock ? 1 : 2);
+  return rank(a) - rank(b) || a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+}
+
+/** "USD 454.6 million · 2025" under the type; nothing when the revenue is empty or not published. */
+export function revenueLine(revenue: string | null | undefined, period: string | null | undefined): string | null {
+  const r = (revenue ?? "").trim();
+  if (!r || /^not published/i.test(r)) return null;
+  const p = (period ?? "").trim();
+  return p ? `${r} · ${p}` : r;
+}
+
+/** A dock or drone note that is only punctuation (e.g. a stray "'" from the Sheet) counts as no note. */
+export function cleanNote(note: string | null | undefined): string | null {
+  const n = (note ?? "").trim();
+  return /[\p{L}\p{N}]/u.test(n) ? n : null;
+}

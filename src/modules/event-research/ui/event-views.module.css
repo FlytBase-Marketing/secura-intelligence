@@ -1407,3 +1407,34 @@ a.chip:hover {
   width: auto;
   max-width: 420px;
 }
+
+/* Accounts list on the event page (user, 17 Dec 2026): DJI dock users on top with a lime row (plus the dot and the
+   words, so colour is never the only signal); a dock not confirmed as DJI has a grey dot and says so; revenue under
+   the type. */
+.accGrid[data-dock="dji"] {
+  background: var(--tint-lime);
+  box-shadow: inset 3px 0 0 var(--lime-strong);
+}
+.accGrid[data-dock="dji"] .accName a {
+  color: var(--ink);
+}
+.dot[data-dock="other"] {
+  background: var(--muted);
+  border-color: var(--muted);
+}
+.dockOther {
+  color: var(--ink-body);
+  font-weight: 600;
+}
+.typeCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.typeSub {
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}

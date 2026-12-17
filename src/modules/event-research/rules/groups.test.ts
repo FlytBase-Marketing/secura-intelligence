@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, splitWords, priorityChange, shownLevel, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, splitWords, accountOrder, revenueLine, cleanNote, priorityChange, shownLevel, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -190,5 +190,37 @@ describe("splitWords (the parts shown under an event's name)", () => {
     ];
     const s = industrySplit(rows);
     expect([s.accounts, s.tech, s.security, s.drone, splitWords(s)]).toEqual([142, 3, 145, 4, "142 accounts · 3 tech · 4 drone"]);
+  });
+});
+
+describe("Accounts list: order, revenue line, clean note", () => {
+  it("DJI dock users, then other dock facts, then the rest, by name", () => {
+    const rows = [
+      { name: "Zed Police", dji: false, dock: false },
+      { name: "Bravo Fire", dji: false, dock: true },
+      { name: "Alpha Police", dji: false, dock: false },
+      { name: "Network Rail", dji: true, dock: true },
+      { name: "Airbus", dji: true, dock: true },
+    ];
+    expect([...rows].sort(accountOrder).map((r) => r.name)).toEqual(["Airbus", "Network Rail", "Bravo Fire", "Alpha Police", "Zed Police"]);
+  });
+  it.each([
+    ["USD 454.6 million", "2025", "USD 454.6 million · 2025"],
+    ["about USD 3,460 million (SDM estimate)", "2025", "about USD 3,460 million (SDM estimate) · 2025"],
+    ["GBP 37.79 million", null, "GBP 37.79 million"],
+    ["Not published", null, null],
+    ["Not published (private)", "2024", null],
+    [null, "2025", null],
+    ["  ", null, null],
+  ] as const)("revenue %s, %s", (revenue, period, line) => {
+    expect(revenueLine(revenue, period)).toBe(line);
+  });
+  it.each([
+    ["'", null],
+    [" - ", null],
+    [null, null],
+    ["Verified DJI dock user", "Verified DJI dock user"],
+  ] as const)("note %j", (note, clean) => {
+    expect(cleanNote(note)).toBe(clean);
   });
 });
