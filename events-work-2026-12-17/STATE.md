@@ -72,6 +72,11 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 - `db/load/update_2026-12-17.sql`, Kanchi's update as summarised to us: Peel Regional Police and Calgary Police Service as DJI dock users (IACP 2024); Hamilton Police Service DJI confirmed by Kanchi; Versaterm (DroneSense) at Commercial UAV Expo (year not passed on, marked Needs check); a team note on IACP 2027 (no Canadian police service on the list; Canadian Police Knowledge Network noted only).
 - Same file, seven verified DJI dock accounts named by the user: Cargill Security Chile, Queensland Transport & Main Roads, Port of Martinique, Linear Tech Mexico, Securitas Belgium, Siemens Belgium, Sirisoft Thailand (in Dock users, recorded by the user, no public source yet, not linked to an organisation at events).
 
+### Sync from the main app (17 Dec 2026)
+- `db/sync/app_events.mts` (dry run by default, `--apply` to write; one SYNC batch, undoable): 118 events linked to an app event series (`db/sync/event-series-map.json` = 15 reviewed name differences; 29 events have no app series), 102 organisations linked by Account, 566 organisations added from the app, 1,141 attendance rows added (Found in = Secura Marketing Intelligence, source = the app's edition page).
+- Checked: no existing value changed (activity log: only the new fields Event series and Account were filled on existing records; existing attendance rows identical). Parity with the 16 Dec Sheet now differs on purpose (more rows).
+- Watch: Almedalen Week got 195 rows, mostly Swedish municipalities (Government). Undo the batch or delete rows if that is noise.
+
 ## Open for the events database
 
 0. **Missing from Kanchi's update:** the CBC article link (Peel, Calgary) and the three Floor plan links (IACP, Security Canada Central, Emergency Tech Show). Not passed on; needed from her Sheet.
