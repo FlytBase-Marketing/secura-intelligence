@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, splitWords, priorityChange, shownLevel, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, placeEvent, techOrder, splitWords, priorityChange, shownLevel, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -190,5 +190,17 @@ describe("splitWords (the parts shown under an event's name)", () => {
     ];
     const s = industrySplit(rows);
     expect([s.accounts, s.tech, s.security, s.drone, splitWords(s)]).toEqual([142, 3, 145, 4, "142 accounts · 3 tech · 4 drone"]);
+  });
+});
+
+describe("techOrder (event page Security tech)", () => {
+  it("known partners first, then Motorola, Axon, Axis, Advancis, Brivo, Hanwha Vision, then by name", () => {
+    const rows = ["Zeta Cams", "Hanwha Vision MEA FZE", "Genetec", "Brivo", "Axis Communications", "Abloy", "Motorola Solutions", "Advancis Software", "Axon"].map((name) => ({
+      name,
+      kp: name === "Genetec",
+    }));
+    expect([...rows].sort(techOrder).map((r) => r.name)).toEqual([
+      "Genetec", "Motorola Solutions", "Axon", "Axis Communications", "Advancis Software", "Brivo", "Hanwha Vision MEA FZE", "Abloy", "Zeta Cams",
+    ]);
   });
 });
