@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { SummaryRow } from "./groups";
-import { buildGeography, cardLook, cityOfPlace, fitPills, geoPeople, levelTag, monthDay, type GeoEvent } from "./geography";
+import { buildGeography, cardLook, cityOfPlace, fitPills, geoPeople, levelTag, monthDay, skipsLast, type GeoEvent } from "./geography";
 
 const s = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: false, ...o });
 const ev = (o: Partial<GeoEvent>): GeoEvent => ({
@@ -80,5 +80,17 @@ describe("fitPills", () => {
     expect(r.shown).toBeGreaterThan(0);
     expect(r.shown + r.more).toBe(20);
     expect(r.shown).toBeLessThan(6);
+  });
+});
+
+describe("skipsLast", () => {
+  it("skips go to the bottom; the rest keep their order", () => {
+    const list = [
+      { name: "a", priority: false, level: "Skip" as const },
+      { name: "b", priority: true, level: null },
+      { name: "c", priority: false, level: null },
+      { name: "d", priority: false, level: "L2" as const },
+    ];
+    expect([...list].sort(skipsLast).map((x) => x.name)).toEqual(["b", "d", "a", "c"]);
   });
 });

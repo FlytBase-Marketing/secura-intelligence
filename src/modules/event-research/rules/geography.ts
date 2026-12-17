@@ -110,6 +110,11 @@ export function cardLook(priority: boolean, level: GeoLevel | null): "priority" 
   return level && level !== "Skip" ? "partner" : "skip";
 }
 
+/** Skips go to the bottom of a list (Venn diagram columns, owner, 17 Dec 2026); the rest keep their order. */
+export function skipsLast(a: { priority: boolean; level: GeoLevel | null }, b: { priority: boolean; level: GeoLevel | null }): number {
+  return Number(cardLook(a.priority, a.level) === "skip") - Number(cardLook(b.priority, b.level) === "skip");
+}
+
 /**
  * Pill rule (LOGIC.md §6): show the pills that fit in `lines` rows of `width` px, then "+N". Widths are estimated
  * from the text: chars × font × 0.52 + 2 × padding + 2, with a 4px gap.

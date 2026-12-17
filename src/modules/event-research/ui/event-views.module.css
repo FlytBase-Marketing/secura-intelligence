@@ -1387,7 +1387,14 @@ a.chip:hover {
 .geoCard[data-look="priority"] .geoTag { background: var(--ink); color: var(--lime); }
 .geoCard[data-look="priority"] .geoDock { color: var(--forest); }
 .geoCard[data-look="priority"] .geoPartner { border-color: color-mix(in srgb, var(--ink) 35%, transparent); background: color-mix(in srgb, var(--surface) 55%, transparent); }
-.geoCard > button { display: flex; flex-direction: column; gap: var(--s1); width: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.geoCardLink { display: flex; flex-direction: column; gap: var(--s1); color: inherit; text-decoration: none; }
+.geoCardLink:hover .geoCardName { text-decoration: underline; }
+.geoCardLink:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.geoCardTools { display: inline-flex; align-items: center; gap: var(--s1); flex: none; }
+.geoEdit { display: inline-grid; place-items: center; width: 22px; height: 22px; padding: 0; border: 1px solid transparent; background: transparent; color: inherit; cursor: pointer; opacity: 0.7; }
+.geoEdit:hover,
+.geoEdit[aria-pressed="true"] { opacity: 1; border-color: currentColor; }
+.geoEdit:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; opacity: 1; }
 .geoCardTop { display: flex; justify-content: space-between; align-items: center; gap: var(--s1); }
 .geoCardTop > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: var(--tracking-tag); text-transform: uppercase; opacity: 0.75; }
 .geoCardName { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; hyphens: auto; font-size: 12px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
@@ -1438,3 +1445,17 @@ a.chip:hover {
   color: var(--muted);
   overflow-wrap: anywhere;
 }
+
+/* Venn diagram cards: Priority and level on every card, the same looks as Year by geography (owner, 17 Dec 2026). */
+.vennRow[data-look="priority"] { background: var(--lime); border: 1px solid var(--lime-strong); }
+.vennRow[data-look="partner"] { background: var(--surface); border: 1px solid var(--forest); }
+.vennRow[data-look="skip"] { background: var(--paper-250); border: 1px dashed var(--line-control); }
+.vennFoot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); padding: var(--s1) 0 2px; }
+.vennSeg { display: inline-flex; border: 1px solid var(--forest); }
+.vennSeg button { min-height: 26px; padding: 2px 7px; border: 0; border-left: 1px solid var(--line-control); background: var(--surface); color: var(--ink-body); font-family: var(--font-mono); font-size: 10px; letter-spacing: var(--tracking-tag); text-transform: uppercase; cursor: pointer; }
+.vennSeg button:first-child { border-left: 0; }
+.vennSeg button[aria-pressed="true"][data-kind="yes"] { background: var(--ink); color: var(--lime); font-weight: 700; }
+.vennSeg button[aria-pressed="true"][data-kind="no"] { background: var(--forest); color: var(--paper); }
+.vennSeg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.vennCols[aria-busy="true"] .vennSeg { opacity: 0.85; }
+.vennDivider { display: flex; justify-content: space-between; align-items: center; margin-top: var(--s2); padding: var(--s1) var(--s2); border-top: 1px dashed var(--muted); font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--muted); list-style: none; }
