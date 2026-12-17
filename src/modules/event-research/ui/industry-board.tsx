@@ -232,7 +232,7 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
                     onMove(null);
                   }}
                 >
-                  Work it out from attendees
+                  Back to default
                 </button>
               ) : null}
             </div>

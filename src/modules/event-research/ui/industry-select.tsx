@@ -8,7 +8,7 @@ import { setIndustryAction } from "../server/actions";
 import s from "./event-views.module.css";
 
 /**
- * Industry on the event page: a labelled dropdown. "Worked out from attendees" (empty) or Security / Both / Drone set
+ * Industry on the event page: a labelled dropdown. "Default" (empty = worked out from attendees) or Security / Both / Drone set
  * by hand. The hint under it says what the attendees say, and is tied to the dropdown for screen readers.
  */
 export function IndustrySelect({ id, value, hint }: { id: string; value: string | null; hint: string }) {
@@ -43,7 +43,7 @@ export function IndustrySelect({ id, value, hint }: { id: string; value: string 
           });
         }}
       >
-        <option value="">Worked out from attendees</option>
+        <option value="">Default</option>
         {INDUSTRIES.map((i) => (
           <option key={i} value={i}>
             {i}
