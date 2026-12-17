@@ -276,7 +276,7 @@ function RelationEditor({ target, label, onSave, onCancel, canClear }: { target:
 }
 
 /** An open AI suggestion for this field: Accept writes it as your change, Dismiss keeps the value. Both are logged. */
-export function SuggestionLine({ field, suggestion, full }: { field: CellField; suggestion: CellSuggestion; full?: boolean }) {
+export function SuggestionLine({ field, suggestion, full, why }: { field: CellField; suggestion: CellSuggestion; full?: boolean; why?: boolean }) {
   const [pending, start] = useTransition();
   const toast = useToast();
   const router = useRouter();
@@ -289,14 +289,21 @@ export function SuggestionLine({ field, suggestion, full }: { field: CellField; 
       router.refresh();
     });
   }
-  // In a table cell: one line, the reason on hover. On the record page: the reason in full.
+  // In a table cell: one line, the reason on hover. On the record page: the reason in full. "why": behind a toggle.
   return (
-    <div className={s.suggestion} title={full ? undefined : [suggestion.reason, from].filter(Boolean).join(" · ")}>
+    <div className={s.suggestion} title={full || why ? undefined : [suggestion.reason, from].filter(Boolean).join(" · ")}>
       <span>
         <AiMark /> AI suggestion: <strong>{proposed}</strong>
       </span>
       {full && suggestion.reason ? <span className={s.reason}>{suggestion.reason}</span> : null}
       {full && from ? <span className={s.reason}>{from}</span> : null}
+      {why && (suggestion.reason || from) ? (
+        <details className={s.why}>
+          <summary>Why</summary>
+          {suggestion.reason ? <p className={s.reason}>{suggestion.reason}</p> : null}
+          {from ? <p className={s.reason}>{from}</p> : null}
+        </details>
+      ) : null}
       <span className={s.suggestionActions}>
         <Button variant="text" className={s.small} disabled={pending} onClick={() => review("accept")}>
           Accept

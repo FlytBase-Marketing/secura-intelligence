@@ -132,22 +132,24 @@ const bySize = (a: BoardEvent, b: BoardEvent) => b.security + b.drone - (a.secur
 function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | null) => void }) {
   const [open, setOpen] = useState(false);
   const wrap = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const menu = useRef<HTMLDivElement>(null);
+  const items = () => Array.from(menu.current?.querySelectorAll<HTMLButtonElement>("button") ?? []);
+  const close = (refocus: boolean) => {
+    setOpen(false);
+    if (refocus) trigger.current?.focus();
+  };
   useEffect(() => {
     if (!open) return;
+    items()[0]?.focus();
     const onDoc = (ev: MouseEvent) => {
       if (wrap.current && !wrap.current.contains(ev.target as Node)) setOpen(false);
     };
-    const onKey = (ev: KeyboardEvent) => {
-      if (ev.key === "Escape") setOpen(false);
-    };
     document.addEventListener("mousedown", onDoc);
-    document.addEventListener("keydown", onKey);
-    return () => {
-      document.removeEventListener("mousedown", onDoc);
-      document.removeEventListener("keydown", onKey);
-    };
+    return () => document.removeEventListener("mousedown", onDoc);
   }, [open]);
-  const here = COLUMNS.find((c) => c.key === e.circle)?.industry;
+  const here = COLUMNS.find((c) => c.key === e.circle);
+  const targets = COLUMNS.filter((c) => c.key !== e.circle);
   return (
     <li
       className={s.vennRow}
@@ -159,34 +161,77 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
       }}
     >
       <div className={s.vennMain}>
-        <Link href={`/event-research/event/${e.id}`} className={s.vennName} title={`${e.name}: ${e.decision}`} draggable={false}>
+        <Link href={`/event-research/event/${e.id}`} className={s.vennName} title={e.name} draggable={false}>
           {e.name}
         </Link>
         <span className={s.vennNum} aria-label={`${e.security} security, ${e.drone} drone`}>
           {e.security} + {e.drone}
         </span>
-        <div className={s.menuWrap} ref={wrap}>
-          <button type="button" className={s.moveBtn} aria-haspopup="menu" aria-expanded={open} aria-label={`Move ${e.name} to another column`} onClick={() => setOpen((o) => !o)}>
-            ⋯
+        <div className={s.moveWrap} ref={wrap}>
+          <button
+            ref={trigger}
+            type="button"
+            className={s.moveBtn}
+            aria-haspopup="menu"
+            aria-expanded={open}
+            aria-label={`Move ${e.name} to another column`}
+            onClick={() => setOpen((o) => !o)}
+          >
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <circle cx="3" cy="8" r="1.5" fill="currentColor" />
+              <circle cx="8" cy="8" r="1.5" fill="currentColor" />
+              <circle cx="13" cy="8" r="1.5" fill="currentColor" />
+            </svg>
           </button>
           {open ? (
-            <div role="menu" className={s.menu} data-align="right">
-              {COLUMNS.map((c) => (
+            <div
+              ref={menu}
+              role="menu"
+              aria-label={`Move ${e.name}`}
+              className={s.moveMenu}
+              onKeyDown={(ev) => {
+                const list = items();
+                const i = list.indexOf(document.activeElement as HTMLButtonElement);
+                if (ev.key === "Escape") {
+                  ev.preventDefault();
+                  close(true);
+                } else if (ev.key === "ArrowDown") {
+                  ev.preventDefault();
+                  list[(i + 1) % list.length]?.focus();
+                } else if (ev.key === "ArrowUp") {
+                  ev.preventDefault();
+                  list[(i - 1 + list.length) % list.length]?.focus();
+                } else if (ev.key === "Tab") {
+                  close(false);
+                }
+              }}
+            >
+              <span className={s.moveMenuHead}>Move to</span>
+              {targets.map((c) => (
                 <button
                   key={c.key}
                   type="button"
-                  role="menuitemradio"
-                  aria-checked={e.setByHand && here === c.industry}
+                  role="menuitem"
+                  className={s.moveItem}
                   onClick={() => {
-                    setOpen(false);
-                    if (!(e.setByHand && here === c.industry)) onMove(c.industry);
+                    close(true);
+                    onMove(c.industry);
                   }}
                 >
-                  Move to {c.title}
+                  {c.title}
                 </button>
               ))}
               {e.setByHand ? (
-                <button type="button" role="menuitem" onClick={() => (setOpen(false), onMove(null))}>
+                <button
+                  type="button"
+                  role="menuitem"
+                  className={s.moveItem}
+                  data-sep="yes"
+                  onClick={() => {
+                    close(true);
+                    onMove(null);
+                  }}
+                >
                   Work it out from attendees
                 </button>
               ) : null}
@@ -196,7 +241,8 @@ function BoardRow({ e, onMove }: { e: BoardEvent; onMove: (industry: string | nu
       </div>
       {e.setByHand ? (
         <span className={s.vennNote}>
-          Set by hand{e.attendeesSay ? `. The attendees say ${e.attendeesSay} (${e.security} + ${e.drone})` : ""}
+          Set by hand as {here?.industry ?? ""}
+          {e.attendeesSay ? `. The attendees say ${e.attendeesSay} (${e.security} + ${e.drone}).` : "."}
         </span>
       ) : null}
     </li>

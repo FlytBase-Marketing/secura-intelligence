@@ -52,7 +52,7 @@ export function PriorityControls({
   };
 
   return (
-    <div className={main ? s.controls : s.heroDecision}>
+    <div className={main ? s.controls : s.panelField}>
       {main ? (
         <>
           <span className={s.mono}>Priority?</span>
@@ -66,7 +66,9 @@ export function PriorityControls({
           </div>
         </>
       ) : null}
-      <span className={s.mono}>Level</span>
+      <span className={s.mono} id={`level-${id}`}>
+        Level
+      </span>
       <div role="group" aria-label={`Level for ${name}`} className={s.switch} data-busy={pending ? "yes" : undefined}>
         {LEVELS.map((l) => (
           <button key={l} type="button" data-kind={l === "Skip" ? "no" : "yes"} aria-pressed={level === l} disabled={pending} onClick={() => pick(l)}>

@@ -289,7 +289,7 @@ a.chip:hover {
 .hero {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: var(--s5);
   flex-wrap: wrap;
   padding-bottom: 20px;
@@ -942,12 +942,14 @@ a.chip:hover {
 }
 .moveBtn {
   flex: none;
-  min-width: 28px;
-  min-height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
   border: 1px solid transparent;
   background: none;
-  font-size: 16px;
-  line-height: 1;
   color: var(--ink-body);
   cursor: pointer;
 }
@@ -995,4 +997,127 @@ a.chip:hover {
 .heroIndustry > div {
   min-width: 160px;
   text-align: left;
+}
+
+/* The event page's Level and Industry panel (top right): one left-aligned column, a label over each control,
+   the hint under its field. */
+.heroPanel {
+  width: min(100%, 340px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  padding: var(--s4);
+  border: 1px solid var(--line-control);
+  background: var(--surface);
+}
+.panelField {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  min-width: 0;
+}
+.panelField > .switch {
+  align-self: flex-start;
+}
+.heroPanel > [class*="suggestion"] {
+  margin-top: calc(-1 * var(--s3));
+}
+.panelSelect {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 36px 8px 12px;
+  border: 1px solid var(--line-control);
+  border-radius: 0;
+  background-color: var(--surface);
+  font: inherit;
+  font-size: var(--fs-body);
+  color: var(--ink);
+  white-space: nowrap;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) 50%,
+    calc(100% - 13px) 50%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+.panelSelect:hover {
+  border-color: var(--ink);
+}
+.panelSelect:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.panelSelect:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.panelHint {
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--ink-body);
+}
+
+/* The Move to menu on a Security vs drone row: a floating card under its button, never inside the row's flow. */
+.moveWrap {
+  position: relative;
+  flex: none;
+}
+.moveMenu {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  right: 0;
+  width: max-content;
+  min-width: 230px;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+  background: var(--surface);
+  border: 1px solid var(--line-control);
+  box-shadow: var(--shadow-pop);
+  cursor: default;
+}
+.moveMenuHead {
+  padding: 6px 10px 4px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.moveItem {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--fs-small);
+  color: var(--ink);
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.moveItem:hover {
+  background: var(--fill);
+}
+.moveItem:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+  background: var(--fill);
+}
+.moveItem[data-sep="yes"] {
+  margin-top: 4px;
+  border-top: 1px solid var(--hairline);
+  color: var(--ink-body);
 }
