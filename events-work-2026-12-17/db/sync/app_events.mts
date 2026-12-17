@@ -28,7 +28,7 @@ const ACTOR = "Sync from Secura Marketing Intelligence";
 const apply = process.argv.includes("--apply");
 
 const app = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false } });
-const q = <T>(sql: string): T => JSON.parse(execFileSync(join(ROOT, "db", "psql.sh"), ["-Atc", sql], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }) || "null") as T;
+const q = <T,>(sql: string): T => JSON.parse(execFileSync(join(ROOT, "db", "psql.sh"), ["-Atc", sql], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }) || "null") as T;
 
 /** Name key: accents, case, "&" and punctuation folded. `loose` also drops anything in brackets. */
 const fold = (s: string, loose = false) => {
@@ -262,7 +262,7 @@ writeFileSync(join(ROOT, ".work", `app-sync-${apply ? "apply" : "dry-run"}.txt`)
 if (apply) {
   const J = (o: unknown) => { const s = JSON.stringify(o); if (s.includes("$J$")) throw new Error("bad text"); return `$J$${s}$J$::jsonb`; };
   const sql: string[] = ["\\set ON_ERROR_STOP on", `select start_batch('Sync from Secura Marketing Intelligence, ${new Date().toISOString().slice(0, 16)}Z', 'SYNC', '${ACTOR}') as b \\gset s_`];
-  const chunk = <T>(xs: T[], n = 250) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
+  const chunk = <T,>(xs: T[], n = 250) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
   for (const c of chunk(newEventLinks)) sql.push(`select upsert_records('event', ${J(c)}, 'SYNC', '${ACTOR}', :'s_b') \\g /dev/null`);
   for (const c of chunk(linkOrgs)) sql.push(`select upsert_records('org', ${J(c)}, 'SYNC', '${ACTOR}', :'s_b') \\g /dev/null`);
   for (const c of chunk(newOrgs)) sql.push(`select upsert_records('org', ${J(c)}, 'SYNC', '${ACTOR}', :'s_b') \\g /dev/null`);
