@@ -21,9 +21,22 @@ type Pending = Record<string, { priority?: boolean; level?: GeoLevel }>;
  * viewport, with the month header and region headers pinned. Click a card to set Priority and the level; click dock
  * users to see only their events. Priority and level are saved apart, as everywhere in Event research.
  */
-export function YearByGeography({ events, localPartners, scrollId }: { events: GeoEvent[]; localPartners: Record<string, string[]>; scrollId: string }) {
-  const [priorityOnly, setPriorityOnly] = useState(false);
-  const [picked, setPicked] = useState<string[]>([]);
+export function YearByGeography({
+  events,
+  localPartners,
+  scrollId,
+  initialPriorityOnly,
+  initialPicked,
+}: {
+  events: GeoEvent[];
+  localPartners: Record<string, string[]>;
+  scrollId: string;
+  /** From the address (?pri=1, ?dk=a|b), so the way back from an event keeps the filters. */
+  initialPriorityOnly: boolean;
+  initialPicked: string[];
+}) {
+  const [priorityOnly, setPriorityOnlyState] = useState(initialPriorityOnly);
+  const [picked, setPickedState] = useState<string[]>(initialPicked);
   const [open, setOpen] = useState<Record<string, boolean>>({});
   const [selected, setSelected] = useState<string | null>(null);
   const [region, setRegion] = useState<string | null>(null);
@@ -36,8 +49,23 @@ export function YearByGeography({ events, localPartners, scrollId }: { events: G
   const geo = useMemo(() => buildGeography(live, { priorityOnly, dockUsers: picked, localPartners }), [live, priorityOnly, picked, localPartners]);
   const sel = selected ? live.find((e) => e.id === selected) : undefined;
 
+  // Filters live in the address too, so the breadcrumb back to this view (and its scroll memory) keeps them.
+  const remember = (pri: boolean, dk: string[]) => {
+    const u = new URLSearchParams({ tab: "geo" });
+    if (pri) u.set("pri", "1");
+    if (dk.length) u.set("dk", dk.join("|"));
+    router.replace(`/event-research?${u.toString()}`, { scroll: false });
+  };
+  const setPriorityOnly = (v: boolean) => {
+    setPriorityOnlyState(v);
+    remember(v, picked);
+  };
+  const setPicked = (next: string[]) => {
+    setPickedState(next);
+    remember(priorityOnly, next);
+  };
   const toggle = (key: string) => setOpen((o) => ({ ...o, [key]: !o[key] }));
-  const pick = (n: string) => setPicked((p) => (p.includes(n) ? p.filter((x) => x !== n) : [...p, n]));
+  const pick = (n: string) => setPicked(picked.includes(n) ? picked.filter((x) => x !== n) : [...picked, n]);
   const save = (id: string, next: { priority?: boolean; level?: GeoLevel }, run: () => Promise<{ ok: true } | { ok: false; error: string }>) => {
     setLocal((l) => ({ ...l, [id]: { ...l[id], ...next } }));
     start(async () => {
@@ -59,7 +87,7 @@ export function YearByGeography({ events, localPartners, scrollId }: { events: G
   return (
     <section className={s.geo}>
       <div className={s.geoTop}>
-        <p className={s.geoIntro}>Only countries with events. Click an event to set Priority and the level. Click dock users to see only the events they go to; pick as many as you like.</p>
+        <p className={s.geoIntro}>Only countries with events. Click an event to open it; use its pen to set Priority and the level. Click dock users to see only the events they go to; pick as many as you like.</p>
         <div className={s.geoFilters}>
           {picked.length ? (
             <button type="button" className={s.geoClear} onClick={() => setPicked([])}>
@@ -67,7 +95,7 @@ export function YearByGeography({ events, localPartners, scrollId }: { events: G
               <span className={s.visuallyHidden}>, clear</span>
             </button>
           ) : null}
-          <button type="button" className={s.geoToggle} aria-pressed={priorityOnly} onClick={() => setPriorityOnly((v) => !v)}>
+          <button type="button" className={s.geoToggle} aria-pressed={priorityOnly} onClick={() => setPriorityOnly(!priorityOnly)}>
             Priority only
           </button>
         </div>
@@ -230,16 +258,25 @@ function GeoCard({ e, selected, open, onToggle, onPick }: { e: GeoEvent; selecte
     .join("\n");
   return (
     <div className={s.geoCard} data-look={cardLook(e.priority, e.level)} data-selected={selected ? "yes" : undefined}>
-      <button type="button" title={tip} aria-pressed={selected} onClick={onPick}>
-        <span className={s.geoCardTop}>
-          <span>{e.month ? (e.dates ?? "Date TBC") : "Date TBC"}</span>
+      <span className={s.geoCardTop}>
+        <span>{e.month ? (e.dates ?? "Date TBC") : "Date TBC"}</span>
+        <span className={s.geoCardTools}>
           {tag ? <span className={s.geoTag}>{tag}</span> : null}
+          <button type="button" className={s.geoEdit} aria-pressed={selected} aria-label={`Set Priority and level for ${e.name}`} title="Set Priority and level" onClick={onPick}>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 20h4L19 9l-4-4L4 16v4z" />
+              <path d="M13.5 6.5l4 4" />
+            </svg>
+          </button>
         </span>
+      </span>
+      {/* The card opens the event page; the breadcrumb brings you back here, scrolled where you were. */}
+      <Link href={`/event-research/event/${e.id}`} className={s.geoCardLink} title={tip}>
         <span className={s.geoCardName} lang="en">
           {e.name}
         </span>
         {e.dockUsers.length ? <span className={s.geoDock}>● {e.dockUsers.length} DJI dock</span> : null}
-      </button>
+      </Link>
       {e.partners27.length ? (
         <span className={s.geoPills}>
           {partners.map((p) => (

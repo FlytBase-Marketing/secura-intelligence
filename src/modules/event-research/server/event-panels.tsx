@@ -31,14 +31,18 @@ const text = (row: RecordRow, field: string): string | null => {
   return typeof v === "string" && v.trim() !== "" ? v : null;
 };
 
-type HomeParams = { tab?: string; object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string; show?: string };
+type HomeParams = { tab?: string; object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string; show?: string; pri?: string; dk?: string };
 type Show = "priority" | "all";
 
 /** The address of a view with its search and toggle, as the trail and the scroll memory key it. */
 function homeHref(sp: HomeParams, tab: "list" | "geo" | "venn" | "table"): string {
   const u = new URLSearchParams();
   if (tab === "venn") u.set("tab", "venn");
-  if (tab === "geo") u.set("tab", "geo");
+  if (tab === "geo") {
+    u.set("tab", "geo");
+    if (sp.pri === "1") u.set("pri", "1");
+    if (sp.dk) u.set("dk", sp.dk);
+  }
   if (tab === "table") {
     u.set("tab", "table");
     for (const k of ["object", "view", "sort", "dir", "page", "rel"] as const) if (sp[k]) u.set(k, sp[k] as string);
@@ -130,7 +134,13 @@ export async function EventResearchHome({ sp }: { sp: HomeParams }) {
           <EventResearchListPanel sp={sp} embedded />
         </ScrollMemory>
       ) : tab === "geo" ? (
-        <YearByGeography events={geoEvents(events, byEvent)} localPartners={await localPartnersByCountry()} scrollId={here} />
+        <YearByGeography
+          events={geoEvents(events, byEvent)}
+          localPartners={await localPartnersByCountry()}
+          scrollId={here}
+          initialPriorityOnly={sp.pri === "1"}
+          initialPicked={(sp.dk ?? "").split("|").filter(Boolean)}
+        />
       ) : tab === "venn" ? (
         <ScrollMemory id={here}>
           <SecurityDroneView events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
