@@ -25,11 +25,28 @@ export const groupOf = (type: string | null | undefined): Group | null => (type 
 export const ACCOUNT_TYPES = Object.keys(GROUP_OF).filter((t) => GROUP_OF[t] === "account");
 
 /** Kanchi's order for the drone column (16 Dec 2026): these names first, then the rest. */
+/**
+ * Security tech on the event page (owner, 17 Dec 2026): known partners first, then these names in this order, then
+ * the rest by name. Matched on the start of the name ("Hanwha Vision MEA FZE" is Hanwha Vision).
+ */
+export const TECH_FIRST = ["motorola", "axon", "axis", "advancis", "brivo", "hanwha vision"];
+export function techOrder(a: { name: string; kp: boolean }, b: { name: string; kp: boolean }): number {
+  const rank = (n: string) => {
+    const i = TECH_FIRST.findIndex((p) => n.toLowerCase().startsWith(p));
+    return i < 0 ? TECH_FIRST.length : i;
+  };
+  return Number(b.kp) - Number(a.kp) || rank(a.name) - rank(b.name) || a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+}
 const DRONE_FIRST = ["dji", "skydio", "flock", "brinc", "hextronics"];
 const droneRank = (name: string): number => {
   const i = DRONE_FIRST.findIndex((p) => name.toLowerCase().startsWith(p));
   return i < 0 ? DRONE_FIRST.length : i;
 };
+
+/** Drone industry on the event page (owner, 17 Dec 2026): known partners first, then DJI, Skydio, Flock, Brinc, Hextronics, then by name. */
+export function droneOrder(a: { name: string; kp: boolean }, b: { name: string; kp: boolean }): number {
+  return Number(b.kp) - Number(a.kp) || droneRank(a.name) - droneRank(b.name) || a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+}
 
 /** green = verified DJI dock user (accounts) or known partner; dashed = counter-drone. */
 export type ChipMark = "green" | "dashed" | null;

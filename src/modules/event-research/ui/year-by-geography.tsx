@@ -87,7 +87,7 @@ export function YearByGeography({
   return (
     <section className={s.geo}>
       <div className={s.geoTop}>
-        <p className={s.geoIntro}>Only countries with events. Click an event to open it; use its pen to set Priority and the level. Click dock users to see only the events they go to; pick as many as you like.</p>
+        <p className={s.geoIntro}>Only countries with events. Click an event to set Priority and the level; click its name to open it. Click dock users to see only the events they go to; pick as many as you like.</p>
         <div className={s.geoFilters}>
           {picked.length ? (
             <button type="button" className={s.geoClear} onClick={() => setPicked([])}>
@@ -257,26 +257,27 @@ function GeoCard({ e, selected, open, onToggle, onPick }: { e: GeoEvent; selecte
     .filter(Boolean)
     .join("\n");
   return (
-    <div className={s.geoCard} data-look={cardLook(e.priority, e.level)} data-selected={selected ? "yes" : undefined}>
+    // Click anywhere on the card for Priority and level; only the name opens the event page.
+    <div
+      className={s.geoCard}
+      data-look={cardLook(e.priority, e.level)}
+      data-selected={selected ? "yes" : undefined}
+      onClick={(ev) => {
+        if (!(ev.target as HTMLElement).closest("a, button")) onPick();
+      }}
+    >
+      <button type="button" className={s.visuallyHidden} aria-pressed={selected} onClick={onPick}>
+        Set Priority and level for {e.name}
+      </button>
       <span className={s.geoCardTop}>
         <span>{e.month ? (e.dates ?? "Date TBC") : "Date TBC"}</span>
-        <span className={s.geoCardTools}>
-          {tag ? <span className={s.geoTag}>{tag}</span> : null}
-          <button type="button" className={s.geoEdit} aria-pressed={selected} aria-label={`Set Priority and level for ${e.name}`} title="Set Priority and level" onClick={onPick}>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M4 20h4L19 9l-4-4L4 16v4z" />
-              <path d="M13.5 6.5l4 4" />
-            </svg>
-          </button>
-        </span>
+        {tag ? <span className={s.geoTag}>{tag}</span> : null}
       </span>
-      {/* The card opens the event page; the breadcrumb brings you back here, scrolled where you were. */}
-      <Link href={`/event-research/event/${e.id}`} className={s.geoCardLink} title={tip}>
-        <span className={s.geoCardName} lang="en">
-          {e.name}
-        </span>
-        {e.dockUsers.length ? <span className={s.geoDock}>● {e.dockUsers.length} DJI dock</span> : null}
+      {/* The name opens the event page; the breadcrumb brings you back here, scrolled where you were. */}
+      <Link href={`/event-research/event/${e.id}`} className={s.geoCardName} title={tip} lang="en">
+        {e.name}
       </Link>
+      {e.dockUsers.length ? <span className={s.geoDock}>● {e.dockUsers.length} DJI dock</span> : null}
       {e.partners27.length ? (
         <span className={s.geoPills}>
           {partners.map((p) => (

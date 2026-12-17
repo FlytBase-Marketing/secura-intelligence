@@ -7,7 +7,7 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime } from "../rules/fields";
-import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, splitWords, accountOrder, cleanNote, revenueLine, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, techOrder, droneOrder, placeEvent, shownLevel, splitWords, accountOrder, cleanNote, revenueLine, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -435,9 +435,11 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
     const t = qs.toString();
     return `${BASE}/event/${id}${t ? `?${t}` : ""}`;
   };
-  const edit = (field: string, full = true) => {
+  // The official site, linked from the title (owner, 17 Dec 2026). The field may hold markdown "[text](url)" or a bare URL.
+  const officialUrl = /https?:\/\/[^\s)\]]+/.exec(text(e, "official_link") ?? "")?.[0] ?? null;
+  const edit = (field: string, full = true, emptyText?: string) => {
     const def = fields.get(field);
-    return def ? <EditableCell object="event" id={e.id} field={def} value={val(e, field)} suggestion={e._suggestions[field]} full={full} /> : null;
+    return def ? <EditableCell object="event" id={e.id} field={def} value={val(e, field)} suggestion={e._suggestions[field]} full={full} emptyText={emptyText} /> : null;
   };
 
   // editions
@@ -456,13 +458,9 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
 
   // industry of this edition
   const industry = (group: "tech" | "drone" | "partner") => latestPerOrg(edRows.filter((r) => groupOf(r.type) === group));
-  const droneRank = (n: string) => {
-    const i = ["dji", "skydio", "flock", "brinc", "hextronics"].findIndex((p) => n.toLowerCase().startsWith(p));
-    return i < 0 ? 9 : i;
-  };
   const groups = [
-    { label: "Security tech", rows: industry("tech").sort((a, b) => Number(b.kp) - Number(a.kp)) },
-    { label: "Drone industry", rows: industry("drone").sort((a, b) => droneRank(a.name) - droneRank(b.name)) },
+    { label: "Security tech", rows: industry("tech").sort(techOrder) },
+    { label: "Drone industry", rows: industry("drone").sort(droneOrder) },
     { label: "Partners", rows: industry("partner") },
   ];
 
@@ -492,7 +490,17 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
       <TrailCrumbs here={{ label: name, href: `${BASE}/event/${e.id}` }} kind="page" />
       <header className={s.hero}>
         <div className={s.heroText}>
-          <h1>{name}</h1>
+          <h1 className={s.heroTitle}>
+            {name}
+            {officialUrl ? (
+              <a href={officialUrl} target="_blank" rel="noopener noreferrer" className={s.officialLink} aria-label={`Official website of ${name} (opens in a new tab)`} title={officialUrl}>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M8 7h9v9" />
+                </svg>
+              </a>
+            ) : null}
+          </h1>
           <div className={s.heroMeta}>
             <span>{text(e, "dates_2027") ?? "Date not set"}</span>
             <span className={s.place}>
@@ -749,10 +757,19 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
               <span className={s.mono}>Read so far</span>
               {edit("coverage")}
             </div>
-            <div className={s.costRow}>
-              <span className={s.mono}>Still to check</span>
-              {edit("still_to_research")}
-            </div>
+            {/* Whether the 2027 lists are out (migration 010), not what our research has covered. Empty = nobody checked. */}
+            {fields.has("exhibitors_2027") ? (
+              <div className={s.costRow}>
+                <span className={s.mono}>2027 exhibitor list</span>
+                {edit("exhibitors_2027", true, "Not checked yet")}
+              </div>
+            ) : null}
+            {fields.has("speakers_2027") ? (
+              <div className={s.costRow}>
+                <span className={s.mono}>2027 speaker list</span>
+                {edit("speakers_2027", true, "Not checked yet")}
+              </div>
+            ) : null}
             <div className={s.costRow}>
               <span className={s.mono}>Official link</span>
               {edit("official_link")}

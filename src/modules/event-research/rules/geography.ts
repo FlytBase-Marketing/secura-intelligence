@@ -99,8 +99,9 @@ export function buildGeography(
 
 /** The tag on a card: its level (L1–L3), TBD for a priority with no level, Skip for a priority set to Skip. */
 export function levelTag(priority: boolean, level: GeoLevel | null): string | null {
+  // Only a level that is set shows; no "TBD" placeholder (owner, 17 Dec 2026).
   if (level && level !== "Skip") return level;
-  if (priority) return level === "Skip" ? "Skip" : "TBD";
+  if (priority && level === "Skip") return "Skip";
   return null;
 }
 

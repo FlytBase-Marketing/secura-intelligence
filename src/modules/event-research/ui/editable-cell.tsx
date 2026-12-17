@@ -23,6 +23,7 @@ export function EditableCell({
   relationLabel,
   suggestion,
   full,
+  emptyText = "Empty",
 }: {
   object: string;
   id: string;
@@ -32,6 +33,8 @@ export function EditableCell({
   suggestion?: CellSuggestion | null;
   /** The record page shows the whole value; a table cell shows two lines. */
   full?: boolean;
+  /** What an empty value says (default "Empty"), e.g. "Not checked yet". */
+  emptyText?: string;
 }) {
   const [editing, setEditing] = useState(false);
   const [pending, start] = useTransition();
@@ -62,7 +65,7 @@ export function EditableCell({
   }
 
   const text = displayValue(field.type, shown, field.type === "RELATION" && shown !== value ? "Saving…" : relationLabel);
-  const label = `${field.label}: ${text || "empty"}. Edit`;
+  const label = `${field.label}: ${text || emptyText.toLowerCase()}. Edit`;
   let body: React.ReactNode;
 
   if (field.type === "BOOLEAN") {
@@ -88,7 +91,7 @@ export function EditableCell({
               ))}
             </span>
           ) : (
-            <span className={full ? s.full : s.clamp}>{text || "Empty"}</span>
+            <span className={full ? s.full : s.clamp}>{text || emptyText}</span>
           )}
         </button>
         {field.type === "LINK" && text ? (
