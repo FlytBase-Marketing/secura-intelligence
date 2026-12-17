@@ -1,0 +1,82 @@
+{
+ "about": "Kanchi's own calls on single events (16 Dec 2026). Data about events, read by priority.py. Her words, not inferred.",
+ "calls": [
+  {
+   "id": 3,
+   "event": "Perimeter Protection",
+   "call": "Refer to local partner",
+   "said": "small or regional event, refer to local partner"
+  },
+  {
+   "id": 38,
+   "event": "LAAD Defence & Security",
+   "call": "Refer to local partner",
+   "said": "refer to local partner: Oka Drones or Federico from Martin Fablet"
+  },
+  {
+   "id": 32,
+   "event": "Dronitaly",
+   "call": "Refer to local partner",
+   "said": "small or regional event, refer to local partner"
+  },
+  {
+   "id": 24,
+   "event": "XPONENTIAL Europe",
+   "call": "Not for Secura (agenda)",
+   "said": "drone-only or cross-industry agenda; may be fine for FlytBase, not Secura"
+  },
+  {
+   "id": 91,
+   "event": "SADEX",
+   "call": "Not for Secura (agenda)",
+   "said": "only a drone event, not really meant for Secura; last held 2025"
+  },
+  {
+   "id": 88,
+   "event": "InCabin.Sensing Europe",
+   "call": "No-go",
+   "said": "hard no-go (vehicle safety rules, Euro NCAP)"
+  },
+  {
+   "id": 76,
+   "event": "World Maritime Rescue Congress",
+   "call": "No-go",
+   "said": "hard no-go, not relevant"
+  },
+  {
+   "id": 132,
+   "event": "Total Defence Fair",
+   "call": "No-go",
+   "said": "No-go"
+  },
+  {
+   "id": 21,
+   "event": "Milipol India",
+   "call": "No-go",
+   "said": "audience is India's MHA, won't adopt docks soon"
+  },
+  {
+   "id": 128,
+   "event": "Security Canada Central",
+   "call": "Refer to local partner",
+   "said": "won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published (16 Dec)"
+  },
+  {
+   "id": 50,
+   "event": "Security Canada East",
+   "call": "Refer to local partner",
+   "said": "won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published (16 Dec)"
+  }
+ ],
+ "front_runners_she_named": [
+  84,
+  176,
+  30,
+  56,
+  48,
+  142,
+  105,
+  36,
+  42
+ ]
+}

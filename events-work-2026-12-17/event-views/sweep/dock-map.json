@@ -1,0 +1,4716 @@
+[
+ {
+  "account": "Tatra Volunteer Mountain Rescue",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3, DJI Dock 4 · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    126,
+    "ICAR Congress",
+    "Tatra Mountain Rescue (TOPR)",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Tatra Mountain Rescue (TOPR)"
+  ]
+ },
+ {
+  "account": "Bodzanowice Volunteer Fire Brigade",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Procurement (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Croatian Mountain Rescue Service",
+  "native": "",
+  "country": "HR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 4 · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    126,
+    "ICAR Congress",
+    "Croatian Mountain Rescue Service",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    157,
+    "Croatian Firefighters' Autumn Conference",
+    "Croatian Mountain Rescue Service",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "State Fire Service Headquarters",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    14,
+    "Civil Defence Congress",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    49,
+    "Defence24 Days",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    61,
+    "Security of Poland Congress",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    67,
+    "PROTEGA",
+    "Polish State Fire Service HQ",
+    "n",
+    "Secura Intelligence"
+   ],
+   [
+    83,
+    "Kielce IFRE-EXPO",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Komenda Główna PSP (Polish State Fire Service HQ)",
+   "Polish State Fire Service HQ"
+  ]
+ },
+ {
+  "account": "Hamburg Police",
+  "native": "",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    42,
+    "European Police Congress",
+    "Hamburg Police",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Police General Headquarters",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    14,
+    "Civil Defence Congress",
+    "Polish Police General HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    49,
+    "Defence24 Days",
+    "Polish Police General HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    56,
+    "Critical Communications World",
+    "Polish Police General HQ",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Polish Police General HQ",
+   "Polish Police"
+  ]
+ },
+ {
+  "account": "Midt-Norge 110 Emergency Centre",
+  "native": "",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Intent (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Sant Josep de sa Talaia Town Council",
+  "native": "",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Bohemian Switzerland National Park Administration",
+  "native": "",
+  "country": "CZ",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Intent (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Dublin Fire Brigade",
+  "native": "",
+  "country": "IE",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Police Department under the Ministry of the Interior",
+  "native": "",
+  "country": "LT",
+  "source": "Secura Intelligence",
+  "dock": "DBOX · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DBOX",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Essen Fire Department (Berufsfeuerwehr)",
+  "native": "",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    58,
+    "RETTmobil",
+    "Essen Fire Department",
+    "n",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Essen Fire Department"
+  ]
+ },
+ {
+  "account": "Police Commissioner for Northeast Iceland",
+  "native": "",
+  "country": "IS",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Intent (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Police Commissioner for Northeast Iceland",
+    "n",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Rijkswaterstaat (Directorate-General for Public Works and Water Management)",
+  "native": "",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2, DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    135,
+    "Dutch Fire Service Event",
+    "Rijkswaterstaat",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Rijkswaterstaat"
+  ]
+ },
+ {
+  "account": "Calabria Region",
+  "native": "",
+  "country": "IT",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    121,
+    "REAS",
+    "Calabria Region",
+    "o",
+    "Secura Intelligence"
+   ],
+   [
+    172,
+    "States General of Civil Protection",
+    "Calabria Region",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Central Netherlands Emergency Control Room",
+  "native": "",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Pilot (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    56,
+    "Critical Communications World",
+    "Central Netherlands Control Room",
+    "n",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Central Netherlands Control Room"
+  ]
+ },
+ {
+  "account": "Durham Regional Police Service",
+  "native": "",
+  "country": "CA",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Durham Regional Police",
+   "DRPS"
+  ]
+ },
+ {
+  "account": "Lipowa Municipality",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Procurement (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Krichim Municipality",
+  "native": "",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Procurement (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Perushtitsa Municipality",
+  "native": "",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Procurement (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Plovdiv Municipality",
+  "native": "",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Procurement (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "National Police",
+  "native": "",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Spanish National Police",
+    "c",
+    "Secura Intelligence"
+   ],
+   [
+    34,
+    "SEDEXPO",
+    "Spanish National Police",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    42,
+    "European Police Congress",
+    "Spanish National Police",
+    "o",
+    "Secura Intelligence"
+   ],
+   [
+    140,
+    "Milipol Paris",
+    "Spanish National Police",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Spanish National Police"
+  ]
+ },
+ {
+  "account": "Białystok Regional State Fire Service HQ",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Hulpverleningszone Zuid-West Limburg",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Zone de secours Dinaphi",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Hampshire Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Thames Valley Police and Hampshire & Isle of Wight Constabulary",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Hampshire & Isle of Wight Constabulary",
+   "Thames Valley Police and Hampshire & Isle of Wight Constabulary"
+  ]
+ },
+ {
+  "account": "Wiesbaden Fire Department (Berufsfeuerwehr)",
+  "native": "",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Hellenic Fire Service",
+  "native": "",
+  "country": "GR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Expanded (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Oslo Police District",
+  "native": "",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Oslo Police District / Norwegian Police",
+    "n",
+    "Secura Intelligence"
+   ],
+   [
+    8,
+    "Unmanned Nordic Conference",
+    "Oslo Police District / Norwegian Police",
+    "c",
+    "Secura Intelligence"
+   ],
+   [
+    78,
+    "Luftambulansedagene",
+    "Oslo Police District / Norwegian Police",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    106,
+    "Counter UAS Homeland Security Europe",
+    "Oslo Police District / Norwegian Police",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Oslo Police District / Norwegian Police"
+  ]
+ },
+ {
+  "account": "Brandweerzone Vlaams-Brabant West",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown, run by Citymesh · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Hulpverleningszone Brandweer zone Kempen",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Zone de Secours Hainaut Centre",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Gdańsk Regional State Fire Service HQ",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Dendermonde (5443)",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    124,
+    "ASTRID User Days",
+    "Lokale Politie Dendermonde",
+    "i",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Lokale Politie Dendermonde"
+  ]
+ },
+ {
+  "account": "Fire and Rescue Corps",
+  "native": "",
+  "country": "SK",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · drone stage Expanded (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    22,
+    "Red Rooster (Červený kohout)",
+    "Slovak Fire and Rescue Corps",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Slovak Fire and Rescue Corps"
+  ]
+ },
+ {
+  "account": "Kristiansandsregionen brann og redning IKS",
+  "native": "",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2, DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "NSW Police Force",
+  "native": "",
+  "country": "AU",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    96,
+    "Security Exhibition & Conference",
+    "NSW Police Force",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Burgas Regional Directorate of Fire Safety and Civil Protection",
+  "native": "",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "İstanbul Provincial Police Directorate",
+  "native": "",
+  "country": "TR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Rhône and Lyon Metropolis Fire and Rescue Service",
+  "native": "",
+  "country": "FR",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Intent (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Brandweer Fluvia",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown, run by Citymesh · Expanded (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Brussel HOOFDSTAD Elsene (5339)",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown, run by Citymesh · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    124,
+    "ASTRID User Days",
+    "Politiezone Brussel-Hoofdstad/Elsene",
+    "i",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Politiezone Brussel-Hoofdstad/Elsene"
+  ]
+ },
+ {
+  "account": "Department of Civil Protection and Emergency Management",
+  "native": "",
+  "country": "IS",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Dubai Police",
+  "native": "",
+  "country": "AE",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 4 · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    2,
+    "Intersec Global",
+    "Dubai Police",
+    "i",
+    "Secura Intelligence"
+   ],
+   [
+    122,
+    "IACP Annual Conference",
+    "Dubai Police",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI Dock 4 (Secura Intelligence, deployed, fact of 15 Dec); also an Airobotics drone-box network since 2021",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Southeast Finland Police Department",
+  "native": "",
+  "country": "FI",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Intent (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Brandweer Vlaamse Ardennen",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown, run by Citymesh · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Police University College",
+  "native": "",
+  "country": "FI",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    39,
+    "National Fire Officers' Days",
+    "Finnish Police University College",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Finnish Police University College"
+  ]
+ },
+ {
+  "account": "Region of Central Macedonia",
+  "native": "",
+  "country": "GR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Intent (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Municipality of Breda",
+  "native": "",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · drone stage Pilot (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    134,
+    "Smart City Expo World Congress",
+    "Municipality of Breda",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Brandweerzone Midwest",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown, run by Citymesh · drone stage Pilot (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Komenda Miejska Państwowej Straży Pożarnej w Krakowie",
+  "native": "",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Brandweerzone Oost-Limburg",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown, run by Citymesh · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Hilfeleistungszone der DG",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Rio Grande do Sul Military Police",
+  "native": "",
+  "country": "BR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Tenerife Island Fire and Rescue Consortium",
+  "native": "",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Procurement (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Paris Fire Brigade",
+  "native": "",
+  "country": "FR",
+  "source": "Secura Intelligence",
+  "dock": "Skeyetech · Pilot (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "Skeyetech (Azur Drones)",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Province of Noord-Holland",
+  "native": "",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · drone stage Pilot (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Burgas Municipality",
+  "native": "",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Santa Eulària des Riu Town Council",
+  "native": "",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Wavre (5271)",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Sant Antoni de Portmany Town Council",
+  "native": "",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Brasschaat (5352)",
+  "native": "",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Intent (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Cascadia Global Security",
+  "native": "",
+  "country": "US",
+  "source": "Secura Intelligence",
+  "dock": "Unknown · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Port of Dunkirk",
+  "native": "",
+  "country": "FR",
+  "source": "Secura Intelligence",
+  "dock": "Skeyetech · Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "Skeyetech (Azur Drones)",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Municipality of San Miguel",
+  "native": "",
+  "country": "AR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Royal Netherlands Sea Rescue Institution (KNRM)",
+  "native": "",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "General Directorate of Security (Turkish National Police)",
+  "native": "",
+  "country": "TR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    111,
+    "ISAF International",
+    "Turkish National Police",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": [
+   "Turkish National Police"
+  ]
+ },
+ {
+  "account": "Autonomous Community of the Canary Islands",
+  "native": "",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Canton of Valais",
+  "native": "",
+  "country": "CH",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    18,
+    "SPIK (Swiss Police IT Congress)",
+    "Canton of Valais",
+    "n",
+    "Secura Intelligence"
+   ],
+   [
+    33,
+    "EENA Conference",
+    "Canton of Valais",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Americana Municipal Guard (GAMA)",
+  "native": "",
+  "country": "BR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Atsuma Town",
+  "native": "",
+  "country": "JP",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Balneário Camboriú Municipal Guard",
+  "native": "",
+  "country": "BR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Brazilian Air Force",
+  "native": "",
+  "country": "BR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Busan Metropolitan City",
+  "native": "",
+  "country": "KR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Celaya Public Security Department",
+  "native": "",
+  "country": "MX",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Chapecó Municipal Guard",
+  "native": "",
+  "country": "BR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Delta Police Department",
+  "native": "",
+  "country": "CA",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Gustavo A. Madero Borough",
+  "native": "",
+  "country": "MX",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Hamilton Police Service",
+  "native": "",
+  "country": "CA",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [
+   [
+    137,
+    "APCO Canada",
+    "Hamilton Police Service",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Ichinomiya Town",
+  "native": "",
+  "country": "JP",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Kameoka City",
+  "native": "",
+  "country": "JP",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Komatsu Fire HQ",
+  "native": "",
+  "country": "JP",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Mandela Bay Development Agency",
+  "native": "",
+  "country": "ZA",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Mirabel Police Department",
+  "native": "",
+  "country": "CA",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Municipality of Colina",
+  "native": "",
+  "country": "CL",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Municipality of Tulancingo de Bravo",
+  "native": "",
+  "country": "MX",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Neuquén Provincial Police",
+  "native": "",
+  "country": "AR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "NSW National Parks and Wildlife Service (NPWS)",
+  "native": "",
+  "country": "AU",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "RAK Police",
+  "native": "",
+  "country": "AE",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "San Miguel de Allende Municipal Police",
+  "native": "",
+  "country": "MX",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Sandton Central Management District",
+  "native": "",
+  "country": "ZA",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "São Bernardo do Campo Municipal Civil Guard",
+  "native": "",
+  "country": "BR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Sapiranga City Hall",
+  "native": "",
+  "country": "BR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Shima City",
+  "native": "",
+  "country": "JP",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Tonosho Town",
+  "native": "",
+  "country": "JP",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Uljin County",
+  "native": "",
+  "country": "KR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Uwajima City",
+  "native": "",
+  "country": "JP",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2, DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "WA Police Force",
+  "native": "",
+  "country": "AU",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Wiikwemkoong Unceded Territory",
+  "native": "",
+  "country": "CA",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Yangju City Hall",
+  "native": "",
+  "country": "KR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 2 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Yeongdeok County Government",
+  "native": "",
+  "country": "KR",
+  "source": "Secura Intelligence",
+  "dock": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts",
+  "aliases": []
+ },
+ {
+  "account": "Royal Thai Police",
+  "native": "",
+  "country": "TH",
+  "source": "Kanchi",
+  "dock": "Dock user (Kanchi, 16 Dec)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Sharjah Police",
+  "native": "",
+  "country": "AE",
+  "source": "Kanchi",
+  "dock": "Dock user (Kanchi, 16 Dec)",
+  "events": [
+   [
+    122,
+    "IACP Annual Conference",
+    "Sharjah Police",
+    "i",
+    "Kanchi"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Network Rail",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec): UK approval for BVLOS DJI Dock operations",
+  "events": [
+   [
+    109,
+    "DroneX",
+    "Network Rail",
+    "l",
+    "Kanchi"
+   ],
+   [
+    142,
+    "International Security Expo",
+    "Network Rail",
+    "i",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://www.dronewatch.eu/network-rail-obtains-uk-approval-for-bvlos-dji-dock-operations/",
+  "aliases": []
+ },
+ {
+  "account": "Spanish Ministry of Interior",
+  "native": "",
+  "country": "ES",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); its National Police used DJI Dock 3 at San Fermín 2026",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Spanish Ministry of Interior",
+    "c",
+    "Kanchi"
+   ],
+   [
+    106,
+    "Counter UAS Homeland Security Europe",
+    "Spanish Ministry of the Interior: SIRDEE / R&D and C-UAS Department",
+    "i",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://shop.coptrz.com/blogs/news/dji-dock-3-police-san-fermin-spain",
+  "aliases": [
+   "Spanish Ministry of the Interior",
+   "Spanish Ministry of the Interior: SIRDEE / R&D and C-UAS Department",
+   "Ministerio del Interior (Spain)"
+  ]
+ },
+ {
+  "account": "Greater Manchester Fire and Rescue Service",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec)",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Greater Manchester Fire and Rescue",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://www.facebook.com/manchesterfire/posts/we-are-delighted-to-host-the-uk-emergency-robotics-responders-organisation-ukerr/1288576383369645/",
+  "aliases": [
+   "Greater Manchester Fire and Rescue",
+   "GMFRS"
+  ]
+ },
+ {
+  "account": "Avon and Somerset Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    109,
+    "DroneX",
+    "Avon and Somerset Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Bedfordshire Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Bedfordshire Police",
+    "i",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Cambridgeshire Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Cheshire Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "City of London Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    48,
+    "The Security Event",
+    "City of London Police (National Disruptive Effects Unit)",
+    "i",
+    "Kanchi"
+   ],
+   [
+    142,
+    "International Security Expo",
+    "City of London Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Cleveland Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); the COPTRZ page lists it under \"dock technology already in use\"",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Cleveland Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Derbyshire Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Dorset Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Gloucestershire Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Gloucestershire Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "Gloucestershire Police"
+  ]
+ },
+ {
+  "account": "Greater Manchester Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); the COPTRZ page lists it under \"dock technology already in use\"",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Greater Manchester Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "GMP"
+  ]
+ },
+ {
+  "account": "Hampshire & Isle of Wight Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    2,
+    "Intersec Global",
+    "Hampshire Constabulary",
+    "o",
+    "Kanchi"
+   ],
+   [
+    23,
+    "Security & Policing",
+    "Hampshire Constabulary",
+    "o",
+    "Kanchi"
+   ],
+   [
+    27,
+    "BAPCO",
+    "Hampshire & Isle of Wight Constabulary",
+    "l",
+    "Kanchi"
+   ],
+   [
+    120,
+    "The Emergency Tech Show",
+    "Hampshire Constabulary",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "Hampshire Constabulary",
+   "Hampshire and Isle of Wight Constabulary"
+  ]
+ },
+ {
+  "account": "Hertfordshire Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Hertfordshire Constabulary",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Humberside Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    89,
+    "Almedalen Week",
+    "Humberside Police (UK)",
+    "l",
+    "Kanchi"
+   ],
+   [
+    120,
+    "The Emergency Tech Show",
+    "Humberside Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Lancashire Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Lancashire Constabulary",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Leicestershire Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Leicestershire Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Merseyside Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); the COPTRZ page lists it under \"dock technology already in use\"",
+  "events": [
+   [
+    27,
+    "BAPCO",
+    "Merseyside Police",
+    "l",
+    "Kanchi"
+   ],
+   [
+    120,
+    "The Emergency Tech Show",
+    "Merseyside Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Metropolitan Police Service",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); the COPTRZ page lists it under \"dock technology already in use\"",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Metropolitan Police Service (CUAS unit)",
+    "l",
+    "Kanchi"
+   ],
+   [
+    120,
+    "The Emergency Tech Show",
+    "Metropolitan Police",
+    "l",
+    "Kanchi"
+   ],
+   [
+    142,
+    "International Security Expo",
+    "Metropolitan Police Service",
+    "i",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "Metropolitan Police"
+  ]
+ },
+ {
+  "account": "North Yorkshire Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "North Yorkshire Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "South Wales Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "South Wales Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Staffordshire Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Suffolk Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Surrey Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Sussex Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Warwickshire Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    27,
+    "BAPCO",
+    "Warwickshire Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "West Mercia Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "West Midlands Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); the COPTRZ page lists it under \"dock technology already in use\"",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "West Midlands Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "West Yorkshire Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Police Scotland",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Police Scotland",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": []
+ },
+ {
+  "account": "Police Service of Northern Ireland (PSNI)",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "PSNI",
+   "Police Service of Northern Ireland"
+  ]
+ },
+ {
+  "account": "British Transport Police",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    109,
+    "DroneX",
+    "British Transport Police",
+    "l",
+    "Kanchi"
+   ],
+   [
+    120,
+    "The Emergency Tech Show",
+    "British Transport Police",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "BTP"
+  ]
+ },
+ {
+  "account": "British Border Force",
+  "native": "",
+  "country": "GB",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [
+   [
+    142,
+    "International Security Expo",
+    "UK Border Force",
+    "l",
+    "Kanchi"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "UK Border Force",
+   "Border Force"
+  ]
+ },
+ {
+  "account": "Isle of Man Constabulary",
+  "native": "",
+  "country": "IM",
+  "source": "Kanchi",
+  "dock": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://coptrz.com/drone-as-first-responder-for-public-safety/",
+  "aliases": [
+   "Isle of Man",
+   "Isle of Man Police"
+  ]
+ },
+ {
+  "account": "Royal Canadian Mounted Police (RCMP)",
+  "native": "",
+  "country": "CA",
+  "source": "Kanchi",
+  "dock": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic policing page; brand not named",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://remoterobotic.com/public-safety",
+  "aliases": [
+   "RCMP (Royal Canadian Mounted Police)",
+   "RCMP",
+   "Royal Canadian Mounted Police",
+   "GRC"
+  ]
+ },
+ {
+  "account": "Ontario Provincial Police (OPP)",
+  "native": "",
+  "country": "CA",
+  "source": "Kanchi",
+  "dock": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic policing page; brand not named",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://remoterobotic.com/public-safety",
+  "aliases": [
+   "Ontario Provincial Police",
+   "OPP"
+  ]
+ },
+ {
+  "account": "Toronto Police Service",
+  "native": "",
+  "country": "CA",
+  "source": "Kanchi",
+  "dock": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic policing page; brand not named",
+  "events": [
+   [
+    122,
+    "IACP Annual Conference",
+    "Toronto Police Service",
+    "i",
+    "Kanchi"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://remoterobotic.com/public-safety",
+  "aliases": [
+   "Toronto Police",
+   "TPS"
+  ]
+ },
+ {
+  "account": "York Regional Police",
+  "native": "",
+  "country": "CA",
+  "source": "Kanchi",
+  "dock": "Verified dock user (Kanchi, 16 Dec); not seen on the Remote Robotic pages checked on 16 Dec; added on Kanchi's word; brand not named",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://remoterobotic.com/public-safety",
+  "aliases": [
+   "York Regional Police Service",
+   "YRP"
+  ]
+ },
+ {
+  "account": "Toronto Fire Services",
+  "native": "",
+  "country": "CA",
+  "source": "Kanchi",
+  "dock": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic fire-rescue page; brand not named",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://remoterobotic.com/public-safety/fire-rescue",
+  "aliases": [
+   "Toronto Fire",
+   "TFS"
+  ]
+ },
+ {
+  "account": "Hamilton Fire Department",
+  "native": "",
+  "country": "CA",
+  "source": "Kanchi",
+  "dock": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic fire-rescue page; brand not named",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://remoterobotic.com/public-safety/fire-rescue",
+  "aliases": [
+   "Hamilton Fire"
+  ]
+ },
+ {
+  "account": "St. Clair Township Fire Department",
+  "native": "",
+  "country": "CA",
+  "source": "Kanchi",
+  "dock": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic fire-rescue page, as \"St. Clair Fire Department\"; brand not named",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://remoterobotic.com/public-safety/fire-rescue",
+  "aliases": [
+   "St. Clair Fire Department",
+   "St Clair Township Fire Department"
+  ]
+ },
+ {
+  "account": "Tatra Volunteer Mountain Rescue",
+  "native": "Tatrzańskie Ochotnicze Pogotowie Ratunkowe",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    126,
+    "ICAR Congress",
+    "Tatra Mountain Rescue (TOPR)",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/776573d0-5155-4204-bc27-3cac4c66c718",
+  "aliases": [
+   "Tatra Mountain Rescue (TOPR)"
+  ]
+ },
+ {
+  "account": "Bodzanowice Volunteer Fire Brigade",
+  "native": "Ochotnicza Straż Pożarna w Bodzanowicach",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/b86e62bc-21df-4188-9388-9cfc6064661d",
+  "aliases": []
+ },
+ {
+  "account": "Croatian Mountain Rescue Service",
+  "native": "Hrvatska gorska služba spašavanja",
+  "country": "HR",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    126,
+    "ICAR Congress",
+    "Croatian Mountain Rescue Service",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    157,
+    "Croatian Firefighters' Autumn Conference",
+    "Croatian Mountain Rescue Service",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/6fdc4029-228c-4852-b8f3-cfd343777a25",
+  "aliases": []
+ },
+ {
+  "account": "State Fire Service Headquarters",
+  "native": "Komenda Główna Państwowej Straży Pożarnej",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    14,
+    "Civil Defence Congress",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    49,
+    "Defence24 Days",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    61,
+    "Security of Poland Congress",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    67,
+    "PROTEGA",
+    "Polish State Fire Service HQ",
+    "n",
+    "Secura Intelligence"
+   ],
+   [
+    83,
+    "Kielce IFRE-EXPO",
+    "Polish State Fire Service HQ",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/5511e7b1-3490-4fe4-b6ea-517a2cd60fb0",
+  "aliases": [
+   "Komenda Główna PSP (Polish State Fire Service HQ)",
+   "Polish State Fire Service HQ"
+  ]
+ },
+ {
+  "account": "Hamburg Police",
+  "native": "Polizei Hamburg",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    42,
+    "European Police Congress",
+    "Hamburg Police",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/bf522324-6b18-46c2-92c4-20bdefe8f634",
+  "aliases": []
+ },
+ {
+  "account": "Police General Headquarters",
+  "native": "Komenda Główna Policji",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    14,
+    "Civil Defence Congress",
+    "Polish Police General HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    49,
+    "Defence24 Days",
+    "Polish Police General HQ",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    56,
+    "Critical Communications World",
+    "Polish Police General HQ",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/a1b4f1d1-bf72-4351-8049-e8d77c9fb41c",
+  "aliases": [
+   "Polish Police General HQ",
+   "Polish Police"
+  ]
+ },
+ {
+  "account": "Midt-Norge 110 Emergency Centre",
+  "native": "Midt-Norge 110-sentral IKS",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/cbe70c1b-a92f-4bf1-af0c-b3a29cbf461f",
+  "aliases": []
+ },
+ {
+  "account": "Sant Josep de sa Talaia Town Council",
+  "native": "Ajuntament de Sant Josep de sa Talaia",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/1f459ca1-af78-46b0-be49-d4e0537dc370",
+  "aliases": []
+ },
+ {
+  "account": "Bohemian Switzerland National Park Administration",
+  "native": "Správa Národního parku České Švýcarsko",
+  "country": "CZ",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/27a5081b-f16e-41bf-a8f4-f9a172e2f824",
+  "aliases": []
+ },
+ {
+  "account": "Dublin Fire Brigade",
+  "native": "Dublin Fire Brigade",
+  "country": "IE",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/7a74eee5-daf4-4e48-a1c7-908333056c94",
+  "aliases": []
+ },
+ {
+  "account": "Police Commissioner for Northeast Iceland",
+  "native": "Lögreglustjórinn á Norðurlandi eystra",
+  "country": "IS",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Police Commissioner for Northeast Iceland",
+    "n",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/7c0e994c-2987-4182-9bba-6d9a5729c97a",
+  "aliases": []
+ },
+ {
+  "account": "Rijkswaterstaat (Directorate-General for Public Works and Water Management)",
+  "native": "Rijkswaterstaat",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    135,
+    "Dutch Fire Service Event",
+    "Rijkswaterstaat",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/bedc4cd5-60cd-4093-9e32-febffc186773",
+  "aliases": [
+   "Rijkswaterstaat"
+  ]
+ },
+ {
+  "account": "Calabria Region",
+  "native": "Regione Calabria",
+  "country": "IT",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    121,
+    "REAS",
+    "Calabria Region",
+    "o",
+    "Secura Intelligence"
+   ],
+   [
+    172,
+    "States General of Civil Protection",
+    "Calabria Region",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/266d73ed-df4b-44c9-a805-486831b41644",
+  "aliases": []
+ },
+ {
+  "account": "Lipowa Municipality",
+  "native": "Gmina Lipowa",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/b4051ce6-d0e1-4fdd-94d0-de9be8252d3d",
+  "aliases": []
+ },
+ {
+  "account": "Krichim Municipality",
+  "native": "Община Кричим",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/574a2b07-4350-40b1-a0f9-c436fe16e468",
+  "aliases": []
+ },
+ {
+  "account": "Perushtitsa Municipality",
+  "native": "Община Перущица",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/d27e44bb-5e6d-43bd-8822-99d140d8a7cf",
+  "aliases": []
+ },
+ {
+  "account": "Plovdiv Municipality",
+  "native": "Община Пловдив",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/bc54d6cf-a786-42ec-b826-e1912a3d219e",
+  "aliases": []
+ },
+ {
+  "account": "National Police",
+  "native": "Policía Nacional",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Spanish National Police",
+    "c",
+    "Secura Intelligence"
+   ],
+   [
+    34,
+    "SEDEXPO",
+    "Spanish National Police",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    42,
+    "European Police Congress",
+    "Spanish National Police",
+    "o",
+    "Secura Intelligence"
+   ],
+   [
+    140,
+    "Milipol Paris",
+    "Spanish National Police",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/b49b7bc8-26dc-4087-a06b-04695f325228",
+  "aliases": [
+   "Spanish National Police"
+  ]
+ },
+ {
+  "account": "Białystok Regional State Fire Service HQ",
+  "native": "Komenda Wojewódzka Państwowej Straży Pożarnej w Białymstoku",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/5286e85c-316b-4d70-bf03-8f733988499e",
+  "aliases": []
+ },
+ {
+  "account": "Hellenic Fire Service",
+  "native": "Πυροσβεστικό Σώμα",
+  "country": "GR",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/96ed38d6-2dcd-4e59-874d-b8a56f5e9270",
+  "aliases": []
+ },
+ {
+  "account": "Gdańsk Regional State Fire Service HQ",
+  "native": "Komenda Wojewódzka Państwowej Straży Pożarnej w Gdańsku",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/8821cb74-9635-4312-ad8a-35ede10c5e55",
+  "aliases": []
+ },
+ {
+  "account": "Fire and Rescue Corps",
+  "native": "Hasičský a záchranný zbor",
+  "country": "SK",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    22,
+    "Red Rooster (Červený kohout)",
+    "Slovak Fire and Rescue Corps",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/c9556d5a-89ad-4281-a43f-7e21afb9e1b8",
+  "aliases": [
+   "Slovak Fire and Rescue Corps"
+  ]
+ },
+ {
+  "account": "Kristiansandsregionen brann og redning IKS",
+  "native": "Kristiansandsregionen brann og redning IKS",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/3913a5ba-2642-4aa9-9215-33601fdb78df",
+  "aliases": []
+ },
+ {
+  "account": "Burgas Regional Directorate of Fire Safety and Civil Protection",
+  "native": "Регионална дирекция „Пожарна безопасност и защита на населението“ - Бургас",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/c0aeb108-6a1b-4cb9-8604-f74e749449c6",
+  "aliases": []
+ },
+ {
+  "account": "İstanbul Provincial Police Directorate",
+  "native": "İstanbul İl Emniyet Müdürlüğü",
+  "country": "TR",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/6a20b2ee-60e7-4327-a773-63d91fe657c7",
+  "aliases": []
+ },
+ {
+  "account": "Region of Central Macedonia",
+  "native": "Περιφέρεια Κεντρικής Μακεδονίας",
+  "country": "GR",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/6b646035-51cb-419d-8558-c735d2700ec0",
+  "aliases": []
+ },
+ {
+  "account": "Municipality of Breda",
+  "native": "Gemeente Breda",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [
+   [
+    134,
+    "Smart City Expo World Congress",
+    "Municipality of Breda",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/a7419a4f-ed3d-4c0c-8c6d-7642bc81a0a8",
+  "aliases": []
+ },
+ {
+  "account": "Komenda Miejska Państwowej Straży Pożarnej w Krakowie",
+  "native": "Komenda Miejska Państwowej Straży Pożarnej w Krakowie",
+  "country": "PL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/4a88b2ff-870a-482e-a717-4ffb4fa4501b",
+  "aliases": []
+ },
+ {
+  "account": "Tenerife Island Fire and Rescue Consortium",
+  "native": "Consorcio de Prevención, Extinción de Incendios y Salvamento de la Isla de Tenerife",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/c1faaa75-dd91-46d5-ad45-71f691d99b45",
+  "aliases": []
+ },
+ {
+  "account": "Province of Noord-Holland",
+  "native": "Provincie Noord-Holland",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/ee052410-d734-4401-a498-3c7c3aa0f3e4",
+  "aliases": []
+ },
+ {
+  "account": "Burgas Municipality",
+  "native": "Община Бургас",
+  "country": "BG",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/3037bacf-78ee-407e-9b1a-80293dc1983e",
+  "aliases": []
+ },
+ {
+  "account": "Santa Eulària des Riu Town Council",
+  "native": "Ajuntament de Santa Eulària des Riu",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/e35d0e20-475e-4521-905a-530fa6e60462",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Wavre (5271)",
+  "native": "Police Locale Wavre",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/44368533-6110-410a-b81a-541dce70218e",
+  "aliases": []
+ },
+ {
+  "account": "Sant Antoni de Portmany Town Council",
+  "native": "Ajuntament de Sant Antoni de Portmany",
+  "country": "ES",
+  "source": "Secura Intelligence",
+  "dock": "Verified DJI dock",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/1609577c-1d33-4a10-865d-0aff2ebee565",
+  "aliases": []
+ },
+ {
+  "account": "Police Department under the Ministry of the Interior",
+  "native": "Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos",
+  "country": "LT",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/55b21db7-cb7e-41b6-8476-f6c8b4a1d036",
+  "aliases": []
+ },
+ {
+  "account": "Essen Fire Department (Berufsfeuerwehr)",
+  "native": "Berufsfeuerwehr Essen",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [
+   [
+    58,
+    "RETTmobil",
+    "Essen Fire Department",
+    "n",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/719cb834-7be4-47a6-b4c6-ed3466e5b6d5",
+  "aliases": [
+   "Essen Fire Department"
+  ]
+ },
+ {
+  "account": "Netherlands Police",
+  "native": "Politie",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Dutch National Police",
+    "c",
+    "Secura Intelligence"
+   ],
+   [
+    122,
+    "IACP Annual Conference",
+    "Netherlands Police (Politie)",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/456168c5-ea3a-41c2-ace4-cc98d636246a",
+  "aliases": [
+   "Netherlands Police (Politie)",
+   "Dutch National Police"
+  ]
+ },
+ {
+  "account": "Home Office",
+  "native": "Home Office",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [
+   [
+    2,
+    "Intersec Global",
+    "UK Home Office, JSaRC",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    27,
+    "BAPCO",
+    "ESMCP (Home Office)",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    106,
+    "Counter UAS Homeland Security Europe",
+    "Home Office: Borders and Aviation Security Unit / Counter-Drones Unit",
+    "i",
+    "Secura Intelligence"
+   ],
+   [
+    120,
+    "The Emergency Tech Show",
+    "Home Office, Emergency Services Mobile Communications Programme",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    142,
+    "International Security Expo",
+    "UK Home Office (Homeland Security Group)",
+    "i",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/efde6074-273a-4dff-b9ad-5286d1ee014e",
+  "aliases": [
+   "UK Home Office, JSaRC",
+   "ESMCP (Home Office)",
+   "Home Office: Borders and Aviation Security Unit / Counter-Drones Unit",
+   "Home Office, Emergency Services Mobile Communications Programme",
+   "UK Home Office (Homeland Security Group)"
+  ]
+ },
+ {
+  "account": "Hulpverleningszone Zuid-West Limburg",
+  "native": "Hulpverleningszone Zuid-West Limburg",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/9389123a-b0e2-4a09-9de2-0f51b5b8ee5f",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Antwerpen (5345)",
+  "native": "Politiezone Antwerpen",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/bc7906f6-a273-444a-a541-cca289d42cc5",
+  "aliases": []
+ },
+ {
+  "account": "Hampshire Constabulary",
+  "native": "Hampshire Constabulary",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [
+   [
+    120,
+    "The Emergency Tech Show",
+    "Thames Valley Police and Hampshire & Isle of Wight Constabulary",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/67c3f665-e9c4-40d7-80ea-b97c89df4797",
+  "aliases": [
+   "Hampshire & Isle of Wight Constabulary",
+   "Thames Valley Police and Hampshire & Isle of Wight Constabulary"
+  ]
+ },
+ {
+  "account": "Oslo Police District",
+  "native": "Oslo politidistrikt",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Oslo Police District / Norwegian Police",
+    "n",
+    "Secura Intelligence"
+   ],
+   [
+    8,
+    "Unmanned Nordic Conference",
+    "Oslo Police District / Norwegian Police",
+    "c",
+    "Secura Intelligence"
+   ],
+   [
+    78,
+    "Luftambulansedagene",
+    "Oslo Police District / Norwegian Police",
+    "l",
+    "Secura Intelligence"
+   ],
+   [
+    106,
+    "Counter UAS Homeland Security Europe",
+    "Oslo Police District / Norwegian Police",
+    "o",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/041ab88b-98da-4a95-8efe-6b75f3875416",
+  "aliases": [
+   "Oslo Police District / Norwegian Police"
+  ]
+ },
+ {
+  "account": "Zone de Secours Hainaut Centre",
+  "native": "Zone de Secours Hainaut Centre",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/b704ce26-3a86-4f1e-a8be-457700a78248",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Dendermonde (5443)",
+  "native": "Lokale Politie Dendermonde",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [
+   [
+    124,
+    "ASTRID User Days",
+    "Lokale Politie Dendermonde",
+    "i",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/c9868fd5-4de6-4483-8f98-886f0999d5a2",
+  "aliases": [
+   "Lokale Politie Dendermonde"
+  ]
+ },
+ {
+  "account": "Norwegian Defence Materiel Agency",
+  "native": "Forsvarsmateriell",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/57b42c51-30f0-470b-be1c-b888a1c0b52e",
+  "aliases": []
+ },
+ {
+  "account": "Köln Fire Department (Berufsfeuerwehr)",
+  "native": "Berufsfeuerwehr Köln",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/aef7042f-9774-4f7b-93d5-941782217405",
+  "aliases": []
+ },
+ {
+  "account": "Brandweer Fluvia",
+  "native": "Brandweer Fluvia",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (expanded, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/6cdaf0c4-76ce-45fb-b015-dc33e1211237",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Brussel HOOFDSTAD Elsene (5339)",
+  "native": "Politiezone Brussel HOOFDSTAD Elsene",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [
+   [
+    124,
+    "ASTRID User Days",
+    "Politiezone Brussel-Hoofdstad/Elsene",
+    "i",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/276a55e5-07c6-49d5-bc58-1d4f20eac77d",
+  "aliases": [
+   "Politiezone Brussel-Hoofdstad/Elsene"
+  ]
+ },
+ {
+  "account": "Police University College",
+  "native": "Poliisiammattikorkeakoulu",
+  "country": "FI",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [
+   [
+    39,
+    "National Fire Officers' Days",
+    "Finnish Police University College",
+    "l",
+    "Secura Intelligence"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/a09a5561-2a94-433a-824e-97fbd3fed340",
+  "aliases": [
+   "Finnish Police University College"
+  ]
+ },
+ {
+  "account": "Safety Region Noord- en Oost-Gelderland",
+  "native": "Veiligheidsregio Noord- en Oost-Gelderland",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/274f3db2-0e1c-4046-abe1-cd4daf45731d",
+  "aliases": []
+ },
+ {
+  "account": "Brandweerzone Oost-Limburg",
+  "native": "Brandweerzone Oost-Limburg",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/a16e7755-103b-4d8d-9ede-5c1fa577119a",
+  "aliases": []
+ },
+ {
+  "account": "Cheshire Constabulary",
+  "native": "Cheshire Constabulary",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/fd3e7f46-9e8b-4526-9a30-30bb4c2e5085",
+  "aliases": []
+ },
+ {
+  "account": "Gladbeck Fire Department",
+  "native": "Feuerwehr Gladbeck",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/63f8fc21-03a5-4bed-8b26-48ac3267104e",
+  "aliases": []
+ },
+ {
+  "account": "Netherlands Institute for Public Safety (NIPV)",
+  "native": "Nederlands Instituut Publieke Veiligheid",
+  "country": "NL",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/9293759e-457d-4684-be75-0fb10e4d3896",
+  "aliases": []
+ },
+ {
+  "account": "Vest Police District",
+  "native": "Vest politidistrikt",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/826e12ff-08f3-472a-a2e7-897eb8ace79f",
+  "aliases": []
+ },
+ {
+  "account": "Øst Police District",
+  "native": "Øst politidistrikt",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/1fab0a77-a97b-4b03-9fb7-44821f583020",
+  "aliases": []
+ },
+ {
+  "account": "Norwegian Police Security Service (PST)",
+  "native": "Politiets sikkerhetstjeneste",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/399a4bad-be73-44fa-962d-018bd31b9799",
+  "aliases": []
+ },
+ {
+  "account": "Norwegian Police Shared Services (PFT)",
+  "native": "Politiets fellestjenester",
+  "country": "NO",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/0e749c29-e59e-47cc-9b13-2f5af5586b03",
+  "aliases": []
+ },
+ {
+  "account": "Paris Fire Brigade",
+  "native": "Brigade de sapeurs-pompiers de Paris",
+  "country": "FR",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/c2e1f223-9831-4b85-9671-a382750b0d76",
+  "aliases": []
+ },
+ {
+  "account": "Police zone Sint-Truiden - Gingelom - Nieuwerkerken (5376)",
+  "native": "Lokale Politie Sint-Truiden - Gingelom - Nieuwerkerken",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/e5bfdaa9-cd27-4f49-a239-8908ddf046d6",
+  "aliases": []
+ },
+ {
+  "account": "FPS Public Health, Food Chain Safety and Environment",
+  "native": "FOD Volksgezondheid, Veiligheid van de Voedselketen en Leefmilieu",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/a769b1e9-519b-46de-88db-80ca0902b6b9",
+  "aliases": []
+ },
+ {
+  "account": "Lincolnshire Police",
+  "native": "Lincolnshire Police",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/49633f17-a88c-4543-8bc8-80cd9f8f8006",
+  "aliases": []
+ },
+ {
+  "account": "München District",
+  "native": "Landkreis München",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/ad670383-3e5c-4ece-8382-b68966730a22",
+  "aliases": []
+ },
+ {
+  "account": "Michelhausen Volunteer Fire Brigade",
+  "native": "Freiwillige Feuerwehr Michelhausen",
+  "country": "AT",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/cd4eaa36-d680-46ee-b052-8cc2854982b9",
+  "aliases": []
+ },
+ {
+  "account": "Federal Public Service Justice",
+  "native": "SPF Justice",
+  "country": "BE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/92382aca-e786-4fa5-bc7b-224a4de89a6f",
+  "aliases": []
+ },
+ {
+  "account": "Zollernalbkreis District",
+  "native": "Zollernalbkreis",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/f040902f-b855-4e18-a012-d81bc6047e53",
+  "aliases": []
+ },
+ {
+  "account": "Natural Resources Wales",
+  "native": "Natural Resources Wales",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/3a0bfc1d-8b7f-4763-906f-d984b7e77fa6",
+  "aliases": []
+ },
+ {
+  "account": "Natural England",
+  "native": "Natural England",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/01b806d8-f08a-438a-a904-fad7cd635a14",
+  "aliases": []
+ },
+ {
+  "account": "Port of Koper",
+  "native": "Luka Koper, d.d.",
+  "country": "SI",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/293347b2-e62e-4937-86f8-1adf4ca0322d",
+  "aliases": []
+ },
+ {
+  "account": "Braunschweig-Wolfsburg Airport operator",
+  "native": "Flughafen Braunschweig-Wolfsburg GmbH",
+  "country": "DE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/ca84f626-95b7-4ea8-b616-a4544b9e8663",
+  "aliases": []
+ },
+ {
+  "account": "Stockholm Municipality",
+  "native": "Stockholms stad",
+  "country": "SE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/3dc46bcc-9463-4edf-b50e-2e7c436dd11c",
+  "aliases": []
+ },
+ {
+  "account": "Region Västerbotten",
+  "native": "Region Västerbotten",
+  "country": "SE",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/78c27d94-2530-4505-b620-a3243a36e067",
+  "aliases": []
+ },
+ {
+  "account": "Municipality of Vila do Bispo",
+  "native": "Município de Vila do Bispo",
+  "country": "PT",
+  "source": "Secura Intelligence",
+  "dock": "Dock (procurement, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/71b9acce-91a2-4709-8dc9-95eaa88ba8b4",
+  "aliases": []
+ },
+ {
+  "account": "Durham County Council",
+  "native": "Durham County Council",
+  "country": "GB",
+  "source": "Secura Intelligence",
+  "dock": "Dock (pilot / trial, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/062f6e9c-2746-47c1-b1af-68fddbe6538a",
+  "aliases": []
+ },
+ {
+  "account": "Port of Dunkirk",
+  "native": "Grand port maritime de Dunkerque",
+  "country": "FR",
+  "source": "Secura Intelligence",
+  "dock": "Dock (deployed, not a verified DJI dock)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "https://secura-intelligence.vercel.app/accounts/6f0090af-c1f5-4c5c-87da-87566162c9cc",
+  "aliases": []
+ },
+ {
+  "account": "CBG Nederland / Drone Solutions",
+  "native": "",
+  "country": "Netherlands",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Email, 13 Dec: one dock deployed, two or three more planned for January)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Fbenevides Tecnologia",
+  "native": "",
+  "country": "Brazil",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns a DJI Matrice 30T with Dock 1, flying at its client on FlightHub 2)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Junior Security doo",
+  "native": "",
+  "country": "Serbia",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns a DJI Dock 2, in production)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Ternium",
+  "native": "",
+  "country": "Mexico",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns a DJI Dock 3)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "SysControl",
+  "native": "",
+  "country": "South Africa",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns a DJI Dock 2)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Look Up Pro",
+  "native": "",
+  "country": "South Africa",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Emails, 10 Nov: DJI Dock 2 installed and working)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Blue Security",
+  "native": "",
+  "country": "South Africa",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns a DJI Dock 3)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Drone Solutions",
+  "native": "",
+  "country": "Zimbabwe",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Email, 26 Oct: its client already has a DJI Dock 3 with a Matrice 4TD)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Golf Lomas de La Dehesa (residents' community)",
+  "native": "",
+  "country": "Chile",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Existing customer, owns a DJI Dock 2)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Helper Tecnologia",
+  "native": "",
+  "country": "Brazil",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns the hardware, naming DJI Dock 3 and GDU K02)",
+  "events": [
+   [
+    38,
+    "LAAD Defence & Security",
+    "Helper Tecnologia",
+    "l",
+    "Inbound lead"
+   ]
+  ],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "ATS",
+  "native": "",
+  "country": "Peru",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns the hardware, naming DJI Dock 3 and OceanAlpha vessels)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Soradis SIA s.r.l.",
+  "native": "",
+  "country": "Italy",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: owns a DJI Dock 3, on FlightHub 2)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "UNB Group",
+  "native": "",
+  "country": "Uzbekistan",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Emails, Dec: two DJI docks in Bukhara, being connected to FlytBase)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Chula Vista PD",
+  "native": "",
+  "country": "United States",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Emails, Sept 2025: dock at police headquarters, used in its FlytBase trial)",
+  "events": [
+   [
+    122,
+    "IACP Annual Conference",
+    "Chula Vista Police Department",
+    "l",
+    "Inbound lead"
+   ]
+  ],
+  "brand": "DJI (dock used in a FlytBase trial)",
+  "dji": true,
+  "evidence": "",
+  "aliases": [
+   "Chula Vista Police Department"
+  ]
+ },
+ {
+  "account": "Drone-lions",
+  "native": "",
+  "country": "Switzerland",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: monitors with drone docks. Also deploying two docks at Memmingen Airport)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "The Church of Jesus Christ of Latter-day Saints",
+  "native": "",
+  "country": "United States",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Email, Sept: operating two DJI Dock 3 units with Matrice 4TD)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Ministerio del Interior, Uruguay",
+  "native": "",
+  "country": "Uruguay",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Existing customer with several docks running)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Mineral Ridge Gold",
+  "native": "",
+  "country": "United States",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: monitors with drone docks. Renewal under way)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Sarawak Energy",
+  "native": "",
+  "country": "Malaysia",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Call, 3 Dec: one dock today, four expected next year)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Prodrones",
+  "native": "",
+  "country": "France",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Form: monitors with drone docks, and wants FlytBase on DJI Dock 3)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Ambos Security GmbH",
+  "native": "",
+  "country": "Germany",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Deal note: has one dock for demos)",
+  "events": [],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Atlas Aerospace SIA",
+  "native": "",
+  "country": "Latvia",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Makes its own docking stations)",
+  "events": [
+   [
+    83,
+    "Kielce IFRE-EXPO",
+    "Atlas Aerospace",
+    "l",
+    "Inbound lead"
+   ],
+   [
+    140,
+    "Milipol Paris",
+    "Atlas Aerospace",
+    "l",
+    "Inbound lead"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": [
+   "Atlas Aerospace"
+  ]
+ },
+ {
+  "account": "Eye Watch Security",
+  "native": "",
+  "country": "South Africa",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Its message: deploying DJI Dock 3 with Matrice 4TD, on FlightHub 2)",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "",
+  "aliases": []
+ },
+ {
+  "account": "Skeye",
+  "native": "",
+  "country": "Netherlands",
+  "source": "Inbound lead",
+  "dock": "Has a dock (inbound: Emails, Oct to Nov: runs docks from its own flight room and is buying Dock 4. Fo)",
+  "events": [
+   [
+    162,
+    "DroneHorizon",
+    "Skeye",
+    "l",
+    "Inbound lead"
+   ]
+  ],
+  "brand": "unknown",
+  "dji": false,
+  "evidence": "",
+  "aliases": [
+   "Skeye"
+  ]
+ },
+ {
+  "account": "MOI Qatar",
+  "native": "",
+  "country": "QA",
+  "source": "FlytBase customer",
+  "dock": "Live customer; 2 won deals via Fusion Integrated Solutions",
+  "events": [
+   [
+    6,
+    "Web Summit Qatar",
+    "Qatar Ministry of Interior",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    140,
+    "Milipol Paris",
+    "Qatar Ministry of Interior",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": [
+   "Qatar Ministry of Interior"
+  ]
+ },
+ {
+  "account": "NPCC",
+  "native": "",
+  "country": "GB",
+  "source": "FlytBase customer",
+  "dock": "Live customer; won renewal",
+  "events": [
+   [
+    27,
+    "BAPCO",
+    "NPCC drones team",
+    "i",
+    "FlytBase customer"
+   ],
+   [
+    106,
+    "Counter UAS Homeland Security Europe",
+    "Metropolitan Police / NPCC BVLOS programme",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    120,
+    "The Emergency Tech Show",
+    "National Police Chiefs’ Council (NPCC) drones programme",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": [
+   "NPCC drones team",
+   "Metropolitan Police / NPCC BVLOS programme",
+   "NPCC (UK Police Drone Lead)",
+   "National Police Chiefs’ Council (NPCC) drones programme",
+   "NPCC (technology)",
+   "National Police Chiefs' Council: Less Lethal Weapons & Counter Drones"
+  ]
+ },
+ {
+  "account": "Norfolk Constabulary",
+  "native": "",
+  "country": "GB",
+  "source": "FlytBase customer",
+  "dock": "Live customer; non-dock drone upsell won",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Ministry of Interior Uruguay",
+  "native": "",
+  "country": "UY",
+  "source": "FlytBase customer",
+  "dock": "Won via Martin Fablet; DJI Dock 2",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Border Customs Netherlands",
+  "native": "",
+  "country": "NL",
+  "source": "FlytBase customer",
+  "dock": "Won 4 FlytBase Enterprise licences via DroneStars",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Government of the Netherlands (special unit)",
+  "native": "",
+  "country": "NL",
+  "source": "FlytBase customer",
+  "dock": "Won on-prem deal via DroneStars",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "DV&O Minjus (Dutch Ministry of Justice)",
+  "native": "",
+  "country": "NL",
+  "source": "FlytBase customer",
+  "dock": "Won renewal via DroneLand",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "French Military",
+  "native": "",
+  "country": "FR",
+  "source": "FlytBase customer",
+  "dock": "Won via Groupe Protec",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Irapuato / Torreón / CPN",
+  "native": "",
+  "country": "MX",
+  "source": "FlytBase customer",
+  "dock": "DJI Dock 3 renewals via Walross Tech",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Vojenské lesy a majetky SR",
+  "native": "",
+  "country": "SK",
+  "source": "FlytBase customer",
+  "dock": "Won; DJI Dock 2 via UAVONIC",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Statnett",
+  "native": "",
+  "country": "NO",
+  "source": "FlytBase customer",
+  "dock": "Won: additional docks",
+  "events": [
+   [
+    174,
+    "Nordic Security Summit",
+    "Statnett",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    8,
+    "Unmanned Nordic Conference",
+    "Statnett",
+    "c",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "LUGN Security",
+  "native": "",
+  "country": "SE",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+  "events": [
+   [
+    3,
+    "Perimeter Protection",
+    "LUGN Security (Nimo)",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    12,
+    "ASIS Europe",
+    "LUGN Security (Nimo)",
+    "o",
+    "FlytBase customer"
+   ],
+   [
+    110,
+    "FireSafety & Security Congress",
+    "LUGN Security (Nimo)",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": [
+   "LUGN Security (Nimo)"
+  ]
+ },
+ {
+  "account": "Titan Protection",
+  "native": "",
+  "country": "US",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+  "events": [
+   [
+    60,
+    "XPONENTIAL",
+    "Titan Protection",
+    "o",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Trigion",
+  "native": "",
+  "country": "NL",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer via DroneStars",
+  "events": [
+   [
+    110,
+    "FireSafety & Security Congress",
+    "Drone Flight Academy and Trigion",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": [
+   "Drone Flight Academy and Trigion"
+  ]
+ },
+ {
+  "account": "GardaWorld",
+  "native": "",
+  "country": "CA",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+  "events": [
+   [
+    12,
+    "ASIS Europe",
+    "GardaWorld",
+    "o",
+    "FlytBase customer"
+   ],
+   [
+    30,
+    "ISC West",
+    "GardaWorld",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    50,
+    "Security Canada East",
+    "GardaWorld",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    82,
+    "Security Canada West",
+    "GardaWorld",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    84,
+    "NRF Protect",
+    "GardaWorld",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    105,
+    "GSX",
+    "GardaWorld",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    122,
+    "IACP Annual Conference",
+    "GardaWorld",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    128,
+    "Security Canada Central",
+    "GardaWorld",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    142,
+    "International Security Expo",
+    "GardaWorld",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Airbus",
+  "native": "",
+  "country": "GB",
+  "source": "FlytBase customer",
+  "dock": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+  "events": [
+   [
+    10,
+    "GOVSATCOM",
+    "Airbus",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    12,
+    "ASIS Europe",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    18,
+    "SPIK (Swiss Police IT Congress)",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    23,
+    "Security & Policing",
+    "Airbus",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    24,
+    "XPONENTIAL Europe",
+    "Airbus",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    34,
+    "SEDEXPO",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    35,
+    "BEDEX",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    38,
+    "LAAD Defence & Security",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    42,
+    "European Police Congress",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    43,
+    "LIMA",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    49,
+    "Defence24 Days",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    56,
+    "Critical Communications World",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    60,
+    "XPONENTIAL",
+    "Airbus",
+    "o",
+    "FlytBase customer"
+   ],
+   [
+    74,
+    "IDET",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    89,
+    "Almedalen Week",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    108,
+    "APS",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    122,
+    "IACP Annual Conference",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    125,
+    "French Firefighters' Congress",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    126,
+    "ICAR Congress",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    140,
+    "Milipol Paris",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    168,
+    "PMRExpo",
+    "Airbus",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Prosegur",
+  "native": "",
+  "country": "AR",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer via Runco (NQN Petrol)",
+  "events": [
+   [
+    30,
+    "ISC West",
+    "Prosegur",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    34,
+    "SEDEXPO",
+    "Prosegur",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    84,
+    "NRF Protect",
+    "Prosegur",
+    "o",
+    "FlytBase customer"
+   ],
+   [
+    105,
+    "GSX",
+    "Prosegur",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Securiton",
+  "native": "",
+  "country": "DE",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+  "events": [
+   [
+    2,
+    "Intersec Global",
+    "Securiton",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    3,
+    "Perimeter Protection",
+    "Securiton",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    11,
+    "Enforce Tac",
+    "Securiton",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    18,
+    "SPIK (Swiss Police IT Congress)",
+    "Securiton",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    24,
+    "XPONENTIAL Europe",
+    "Securiton",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    41,
+    "GPEC digital",
+    "Securiton",
+    "c",
+    "FlytBase customer"
+   ],
+   [
+    42,
+    "European Police Congress",
+    "Securiton",
+    "o",
+    "FlytBase customer"
+   ],
+   [
+    69,
+    "DroneVation & Defence",
+    "Securiton",
+    "l",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Port of Amsterdam",
+  "native": "",
+  "country": "NL",
+  "source": "FlytBase customer",
+  "dock": "FlytBase customer via DroneStars",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "BRW Glanerbrug",
+  "native": "",
+  "country": "NL",
+  "source": "FlytBase customer",
+  "dock": "Won: DJI Dock 2 via DroneLand",
+  "events": [],
+  "brand": "DJI",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Italian Railway",
+  "native": "",
+  "country": "IT",
+  "source": "FlytBase customer",
+  "dock": "FlytBase customer via AI View Group",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "ASPI (Autostrade per l'Italia)",
+  "native": "",
+  "country": "IT",
+  "source": "FlytBase customer",
+  "dock": "FlytBase customer via AI View Group",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Transport for NSW",
+  "native": "",
+  "country": "AU",
+  "source": "FlytBase customer",
+  "dock": "FlytBase customer",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "LA Metro",
+  "native": "",
+  "country": "US",
+  "source": "FlytBase customer",
+  "dock": "FlytBase customer via Advexure",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "CSX",
+  "native": "",
+  "country": "US",
+  "source": "FlytBase customer",
+  "dock": "FlytBase customer",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Ambos Security",
+  "native": "",
+  "country": "DE",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer (won deal)",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Groupe Protec",
+  "native": "",
+  "country": "FR",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer; won deals incl. French military deployment",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "MSS Security",
+  "native": "",
+  "country": "AU",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer; won renewal",
+  "events": [
+   [
+    96,
+    "Security Exhibition & Conference",
+    "MSS Security",
+    "l",
+    "FlytBase customer"
+   ],
+   [
+    101,
+    "TEFMA Conference",
+    "MSS Security",
+    "o",
+    "FlytBase customer"
+   ]
+  ],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ },
+ {
+  "account": "Morgan Protection",
+  "native": "",
+  "country": "US",
+  "source": "FlytBase customer",
+  "dock": "Verified dock SSP (Kanchi). FlytBase customer via DSLR Pros",
+  "events": [],
+  "brand": "DJI (FlytBase customer; Kanchi counts as verified dock)",
+  "dji": true,
+  "evidence": "FlytForce closed-won deals",
+  "aliases": []
+ }
+]

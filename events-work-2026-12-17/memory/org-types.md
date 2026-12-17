@@ -1,0 +1,21 @@
+---
+name: Organisation types (Kanchi's calls)
+description: Which type each org gets (partner split, security tech, etc.) and where it is stored
+---
+- Types are stored in event-views/org-facts.json. They are data, not rules.
+  - Codes: sectech Security tech, ent Enterprise security, ps Police & public safety, gov Government, secco Security company, stpartner Security industry tech partner, dtpartner Drone industry tech partner, partner Regional partner, comp Drone competitor, dronetech Drone industry tech, cuas Counter-drone.
+  - build_master.py, export_sheet.py, verify.py and data-checks.json map these codes to the labels.
+- Partner split (Kanchi, 16 Dec):
+  - Security industry tech partners: Avigilon, SoundThinking, Milestone, Genetec and Hexagon.
+  - Drone industry tech partners: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone. Dedrone was Counter-drone before this. SafeSky has no rows yet.
+  - Every other partner is a Regional partner: 56 orgs on 16 Dec.
+- Customers, not partners (Kanchi, 16 Dec): Belgian Police is police and public safety. Airbus, including the Airbus Helicopters rows, is enterprise security.
+- Advancis (Kanchi, 16 Dec) is security tech, not a partner. It was removed from highlight_known_partners in dashboard-rules.json.
+- Her other calls:
+  - Security tech: Axon (16 Dec 17:44Z: "security or public safety tech", not a drone competitor; org-facts entry overrides her Competitors tab; master rev 240), Unitree, Boston Dynamics, Johnson Controls, Alarm.com, Trackforce, RightCrowd and Hanwha Vision.
+  - Enterprise security: Texas Instruments.
+  - Drone industry tech: D-Flight.
+  - Counter-drone: SkySafe.
+  - Deleted: Cobalt AI, Police Digital Service, Royal Commission for AlUla and XRC Robotics.
+  - Sunflower Labs stays a Drone competitor, from her Competitors tab.
+- The new dashboard does NOT yet handle stpartner or dtpartner. Its build.py and page.py only know sectech, comp, dronetech, cuas and partner, so Dedrone and the other drone tech partners would drop out of its drone column. Fix this in the one-time rebuild (see events-dashboard-rules.md).

@@ -1,0 +1,1036 @@
+{
+ "about": "Facts about organisations that hold at every event (data, not display rules). type uses the clean.py codes: sectech = Security tech, ent = Enterprise security, ps = Police & public safety, gov = Government, secco = Security company, stpartner = Security industry tech partner, dtpartner = Drone industry tech partner, partner = Regional partner (Kanchi, 16 Dec 2026: every partner not named as a technology partner), comp = Drone competitor, dronetech = Drone industry tech, cuas = Counter-drone. \"replaces\" lists wrong labels renamed to this org wherever they appear. \"delete\": true takes the org out of the master data and both dashboards. Read by master/build_master.py and clean.py. same_as lists other spellings of the same organisation (all merged into \"org\"). not_same lists name pairs checked and found to be different organisations, so the duplicate check stops flagging them.",
+ "orgs": [
+  {
+   "org": "Unitree",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: category is security industry tech"
+  },
+  {
+   "org": "Boston Dynamics",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: category is security industry tech",
+   "replaces": [
+    "Texas Instruments and Boston Dynamics"
+   ],
+   "replaces_why": "Kanchi, 16 Dec 2026: there is no such organisation; Boston Dynamics is just Boston Dynamics. The label came from the Account column of her Matches tab (IACP 2026, IACP 2027, XPONENTIAL 2025), where the name at the event is Boston Dynamics."
+  },
+  {
+   "org": "Airbus",
+   "type": "ent",
+   "said": "Kanchi, 16 Dec 2026: enterprise security with a verified dock; not a partner or security tech"
+  },
+  {
+   "org": "Texas Instruments",
+   "type": "ent",
+   "said": "Kanchi, 16 Dec 2026: an enterprise company; at any event it counts as enterprise security. Checked 16 Dec: not on the ISC West 2026, IACP 2025, XPONENTIAL 2025, XPONENTIAL 2027 or GSX 2027 exhibitor lists, and not found at any listed event."
+  },
+  {
+   "org": "Johnson Controls",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues)"
+  },
+  {
+   "org": "Alarm.com",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues)"
+  },
+  {
+   "org": "D-Flight",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues): drone industry tech. Covers 'D-Flight (ENAV group)'."
+  },
+  {
+   "org": "Dedrone",
+   "type": "dtpartner",
+   "said": "Kanchi, 16 Dec 2026: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone are drone industry technology partners (earlier: Kanchi, 16 Dec 2026 (answering Data issues): counter-drone (C-UAS).)"
+  },
+  {
+   "org": "European Commission Joint Research Centre",
+   "type": "gov",
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues). Covers '(Ispra)'."
+  },
+  {
+   "org": "National Crime Agency",
+   "type": "ps",
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues): police and public safety. Covers '(UK)'."
+  },
+  {
+   "org": "uAvionix",
+   "type": "dtpartner",
+   "said": "Kanchi, 16 Dec 2026: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone are drone industry technology partners (earlier: Kanchi, 16 Dec 2026 (answering Data issues))"
+  },
+  {
+   "org": "UK Civil Aviation Authority",
+   "type": "gov",
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues)"
+  },
+  {
+   "org": "Quantum Systems Zimbabwe",
+   "type": "ent",
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues): 'Quantum Systems (Zimbabwe)' is enterprise security. It is Kanchi's lead in Zimbabwe and has no event rows of its own."
+  },
+  {
+   "org": "Quantum Systems",
+   "type": "dronetech",
+   "said": "The German drone maker (Quantum-Systems). Kanchi's Matches tab labels its Security & Policing and European Police Congress rows 'Quantum Systems (Zimbabwe)', but the sheet's own notes say those are the drone maker, so they are renamed here. Type is a guess pending Kanchi's answer (16 Dec).",
+   "replaces": [
+    "Quantum Systems (Zimbabwe)",
+    "Quantum-Systems"
+   ]
+  },
+  {
+   "org": "Cobalt AI",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues): delete for now."
+  },
+  {
+   "org": "Police Digital Service",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues): delete from the database."
+  },
+  {
+   "org": "Royal Commission for AlUla",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues): delete."
+  },
+  {
+   "org": "XRC Robotics",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026 (answering Data issues): delete."
+  },
+  {
+   "org": "Hirth Engines",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "UAV engine maker"
+  },
+  {
+   "org": "AZ Aerials",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "Saudi drone services operator"
+  },
+  {
+   "org": "FalconViz",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "Saudi drone services firm"
+  },
+  {
+   "org": "Firnas Aero",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "Saudi drone operator"
+  },
+  {
+   "org": "GALEELEO",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "Italian drone operator offering security services"
+  },
+  {
+   "org": "ResilienX",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "drone airspace safety software (UTM)"
+  },
+  {
+   "org": "Unisphere",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "German flight management software for drones"
+  },
+  {
+   "org": "UAS Denmark Test Center",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "drone test centre at HCA Airport, Odense"
+  },
+  {
+   "org": "Thunderstrike",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "drone maker with a production site at HCA Airport, Denmark"
+  },
+  {
+   "org": "AirPlate",
+   "type": "cuas",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "portable unit that detects drones over critical infrastructure"
+  },
+  {
+   "org": "BlueShadow",
+   "type": "cuas",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "Danish interceptor drones against attack drones"
+  },
+  {
+   "org": "Monava",
+   "type": "cuas",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "acoustic drone detection (NATO DIANA 2027 cohort)"
+  },
+  {
+   "org": "Carmenta",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "geospatial command-and-control software for defence and public safety"
+  },
+  {
+   "org": "BRNKL",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "remote security monitoring for boats"
+  },
+  {
+   "org": "DOK-ING",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "robotic firefighting vehicles"
+  },
+  {
+   "org": "NAFFCO",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "fire and security systems maker, GCC"
+  },
+  {
+   "org": "ICEYE",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "satellite radar surveillance"
+  },
+  {
+   "org": "Airbox Systems",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "mapping and command software used by UK police air and drone units"
+  },
+  {
+   "org": "SeaCross / SOAL",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "maritime surveillance systems"
+  },
+  {
+   "org": "NHS Grampian (NHSG)",
+   "type": "gov",
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "what": "NHS health board (drone medical-logistics trials)"
+  },
+  {
+   "org": "ASIS International",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "EMS Europe (European Association of EMS)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Swedish Resuscitation Council",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "International Maritime Rescue Federation (IMRF)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Efus (European Forum for Urban Security)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "DIGITALEUROPE",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "CFPA-Europe",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "vfdb",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "SPBI (Association of Fire and Safety Engineering)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "BVMW (Der Mittelstand)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Romexpo",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Romanian Association for Smart City (ARSC)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "RX México",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Centurian Media (Security Journal Americas)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Deutsche Messe",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Business Tampere",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Odense Robotics",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Hamburg Aviation (northern German drone pavilion)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "FinnSecurity",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Suomen Palokalustoliikkeiden Yhdistys",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Asian Professional Security Association India",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Thai Security Association",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Säkerhetsföretagen (Swedish security companies' association)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Stöldskyddsföreningen / SäkerhetsArenan",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Polisförbundet (Swedish Police Union)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "Miksei Oy",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "association, organiser or trade fair"
+  },
+  {
+   "org": "RISE Research Institutes of Sweden",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "WARA Public Safety (WASP Research Arena)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "Fraunhofer INT",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "TalTech",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "Xamk",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "VŠB – Technical University of Ostrava",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "ČVUT UCEEB",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "Fachhochschule Wels",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "Seibersdorf Labor",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "PAVUS",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "university or research institute"
+  },
+  {
+   "org": "Volvo Penta",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Yanmar (Vector)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "TRANS AUTO",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "SKYDEX",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Cruden",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "BMW AG",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "ATLAS GmbH",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Endress Elektrogerätebau",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Enoso",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Hänsch Warnsysteme",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "LHD Group Deutschland",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "MSA Deutschland",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "S-GARD",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Setolite",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Texport",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Weber-Hydraulik",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Weber Rescue Systems",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Empl Fahrzeugwerk",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Wintersteiger (Dry Protect)",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "LANCO / Rumpold",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Interspiro",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "AVA Prevent",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Electrolux Professional",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Kolektor",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Cold Cut Systems",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Analog Devices",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Basler",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Kollmorgen",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Celltech",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Chem4Batteries",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Clip-Lok SimPak Scandinavia",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "BEWI Denmark",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "AM Printservice",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Agtech Sweden",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "DNV",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Sopra Steria",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Hellenic Aerospace Industry",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Hellenic Defence Systems",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "DOVZHIK Defense Training Center",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Grafren",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Ö-Borgen",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "supplier outside our categories (vehicles, fire kit, components, consulting, defence)"
+  },
+  {
+   "org": "Brumbaal",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "AnyRF",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "Air Gapped Technologies",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "AWILCO",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "Northcom",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "Radelgo",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "UADUT",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "T2 Data",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "MAF Finland",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "Hyvil Oy",
+   "delete": true,
+   "said": "Kanchi, 16 Dec 2026: research the 'Other' orgs; categorise them or delete them",
+   "why": "could not identify what it does"
+  },
+  {
+   "org": "Advancis",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: Advancis is not a partner, it is just a security tech company",
+   "same_as": [
+    "Advancis Middle East GmbH",
+    "Advancis Software & Services"
+   ]
+  },
+  {
+   "org": "Genetec",
+   "type": "stpartner",
+   "said": "Kanchi, 16 Dec 2026: Avigilon, SoundThinking, Milestone, Genetec and Hexagon are security industry technology partners (earlier: Kanchi, 16 Dec 2026: Milestone, Genetec and Hexagon are technology partners; everybody else we have as a partner is a regional partner)"
+  },
+  {
+   "org": "Milestone Systems",
+   "type": "stpartner",
+   "said": "Kanchi, 16 Dec 2026: Avigilon, SoundThinking, Milestone, Genetec and Hexagon are security industry technology partners (earlier: Kanchi, 16 Dec 2026: Milestone, Genetec and Hexagon are technology partners; everybody else we have as a partner is a regional partner)"
+  },
+  {
+   "org": "Hexagon",
+   "type": "stpartner",
+   "said": "Kanchi, 16 Dec 2026: Avigilon, SoundThinking, Milestone, Genetec and Hexagon are security industry technology partners (earlier: Kanchi, 16 Dec 2026: Milestone, Genetec and Hexagon are technology partners; everybody else we have as a partner is a regional partner)"
+  },
+  {
+   "org": "Avigilon",
+   "type": "stpartner",
+   "said": "Kanchi, 16 Dec 2026: Avigilon, SoundThinking, Milestone, Genetec and Hexagon are security industry technology partners"
+  },
+  {
+   "org": "SoundThinking",
+   "type": "stpartner",
+   "said": "Kanchi, 16 Dec 2026: Avigilon, SoundThinking, Milestone, Genetec and Hexagon are security industry technology partners"
+  },
+  {
+   "org": "SafeSky",
+   "type": "dtpartner",
+   "said": "Kanchi, 16 Dec 2026: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone are drone industry technology partners"
+  },
+  {
+   "org": "Senhive",
+   "type": "dtpartner",
+   "said": "Kanchi, 16 Dec 2026: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone are drone industry technology partners"
+  },
+  {
+   "org": "Involi",
+   "type": "dtpartner",
+   "said": "Kanchi, 16 Dec 2026: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone are drone industry technology partners"
+  },
+  {
+   "org": "Aloft",
+   "type": "dtpartner",
+   "said": "Kanchi, 16 Dec 2026: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone are drone industry technology partners"
+  },
+  {
+   "org": "Skeydrone",
+   "type": "dtpartner",
+   "said": "Kanchi, 16 Dec 2026: SafeSky, Senhive, uAvionix, Involi, Dedrone, Aloft and Skeydrone are drone industry technology partners"
+  },
+  {
+   "org": "Belgian Police",
+   "type": "ps",
+   "said": "Kanchi, 16 Dec 2026: a customer, not a partner; police and public safety"
+  },
+  {
+   "org": "Airbus Helicopters",
+   "type": "ent",
+   "said": "Kanchi, 16 Dec 2026: Airbus is a customer, not a partner; enterprise security"
+  },
+  {
+   "org": "AACE (Association of Ambulance Chief Executives)",
+   "same_as": [
+    "Association of Ambulance Chief Executives",
+    "Association of Ambulance Chief Executives (AACE, UK)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check",
+   "type": "ps",
+   "what": "Association of the UK ambulance services; typed like every other ambulance service in the data (Police & public safety). Its two sources had said Government and Police & public safety."
+  },
+  {
+   "org": "Unmanned Vehicle Technologies",
+   "same_as": [
+    "UVT"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+   "same_as": [
+    "BBK (Federal Office of Civil Protection)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Swedish Armed Forces",
+   "same_as": [
+    "Försvarsmakten (Swedish Armed Forces)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Swedish Coast Guard",
+   "same_as": [
+    "Kustbevakningen (Swedish Coast Guard)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Myndigheten för civilt försvar (MCF, formerly MSB)",
+   "same_as": [
+    "MCF (Swedish Civil Contingencies Agency)",
+    "Swedish Civil Defence and Resilience Agency (MSB)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "NPCC (National Police Chiefs’ Council)",
+   "same_as": [
+    "UK police drone lead (NPCC)",
+    "National Police Chiefs’ Council (NPCC) drones programme",
+    "NPCC Drones Programme lead (Met Police)",
+    "NPCC drones strategic lead",
+    "NPCC drones team",
+    "Metropolitan Police / NPCC BVLOS programme",
+    "National Police Chiefs' Council: Less Lethal Weapons & Counter Drones",
+    "NPCC BVLOS / drones lead (Met Police)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Norwegian National Security Authority (NSM)",
+   "same_as": [
+    "NSM (National Security Authority)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Norwegian Public Roads Administration",
+   "same_as": [
+    "Statens vegvesen (Norwegian Public Roads Administration)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Netherlands Police (Politie)",
+   "same_as": [
+    "Politie (Eenheid Noord-Nederland, Eenheid Limburg, Realtime Intelligence Centers)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Swedish Police Authority",
+   "same_as": [
+    "Swedish Police (Västra Götaland, Gothenburg)"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Metropolitan Police Service",
+   "same_as": [
+    "Metropolitan Police"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "UK Home Office",
+   "same_as": [
+    "UK Home Office, JSaRC",
+    "Home Office: Police Procurement Reform",
+    "Home Office: Borders and Aviation Security Unit / Counter-Drones Unit",
+    "Home Office, Emergency Services Mobile Communications Programme",
+    "Homeland Security Group",
+    "ESMCP (Home Office)",
+    "Home Office"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Versaterm (DroneSense)",
+   "same_as": [
+    "DroneSense"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "DeTect",
+   "same_as": [
+    "DeTect Global"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: the same organisation must appear once (AACE example, Attendance rows 1679 and 1689); merged after a name check"
+  },
+  {
+   "org": "Hampshire & Isle of Wight Constabulary",
+   "same_as": [
+    "Hampshire Constabulary",
+    "Hampshire and Isle of Wight Constabulary"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: one name per organisation; Hampshire Constabulary was renamed Hampshire & Isle of Wight Constabulary"
+  },
+  {
+   "org": "Spanish Ministry of Interior",
+   "same_as": [
+    "Spanish Ministry of the Interior",
+    "Spanish Ministry of the Interior: SIRDEE / R&D and C-UAS Department"
+   ],
+   "same_as_why": "One name per organisation (Kanchi, 16 Dec 2026); SIRDEE and the R&D and C-UAS Department are parts of the ministry"
+  },
+  {
+   "org": "Trenderia",
+   "type": "DJI and dealers",
+   "said": "Kanchi, 16 Dec 2026: Trenderia is a DJI reseller, drone industry category (SPIK exhibitor)",
+   "same_as": [
+    "Trenderia GmbH"
+   ]
+  },
+  {
+   "org": "Nokia",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: Nokia goes in the drone industry category (SPIK exhibitor)",
+   "same_as": [
+    "Nokia Solutions and Networks Schweiz AG"
+   ]
+  },
+  {
+   "org": "TSK Group",
+   "delete": true,
+   "why": "Kanchi, 16 Dec 2026: delete TSK Group. The only UK TSK Group found (The TSK Group Limited, 03097719) is a workplace design and fit-out company, not a security company"
+  },
+  {
+   "org": "British Transport Police",
+   "same_as": [
+    "Head of Drones Programme, British Transport Police"
+   ],
+   "same_as_why": "16 Dec 2026: the second name is Simon Bachelor's job title (Key people source), not a separate organisation; one org per name (Kanchi's dedup rule)"
+  },
+  {
+   "org": "Royal Canadian Mounted Police (RCMP)",
+   "same_as": [
+    "RCMP (Royal Canadian Mounted Police)",
+    "RCMP",
+    "Royal Canadian Mounted Police"
+   ],
+   "same_as_why": "Kanchi, 16 Dec 2026: RCMP is a verified dock user; one name so its dock links to every row"
+  },
+  {
+   "org": "Axon",
+   "type": "sectech",
+   "said": "Kanchi, 16 Dec 2026: \"axon will be in security or public safety tech\" (not a drone competitor; Dedrone is a separate org)"
+  },
+  {
+   "org": "Hextronics",
+   "type": "dronetech",
+   "said": "Kanchi, 16 Dec 2026: \"it's not a regional partner, it's a drone industry person, like they are a dock manufacturer essentially\""
+  }
+ ],
+ "not_same": [
+  [
+   "Nedap Security Management",
+   "NSM (National Security Authority)",
+   "different organisations (acronym clash)"
+  ],
+  [
+   "Austrian Federal Ministry of the Interior (DSN, critical infrastructure protection)",
+   "German Federal Ministry of the Interior",
+   "different countries"
+  ],
+  [
+   "Jordanian security authorities (official delegation)",
+   "Romanian security authorities (official delegation)",
+   "different countries"
+  ],
+  [
+   "Securitas Technology (Securitas AB)",
+   "Securitas AB",
+   "Securitas Technology is the electronic-security business; Securitas AB rows are the guarding group"
+  ],
+  [
+   "Foreign government delegations (ES, DE, SE, PL, IT, FR, CH, NATO, UN)",
+   "NATO",
+   "a lumped delegation row, not NATO itself"
+  ],
+  [
+   "Large companies attending (Amazon, Apple, BASF, DHL, Nestlé…)",
+   "Amazon",
+   "a lumped row, not the company"
+  ],
+  [
+   "Large companies attending (Amazon, Apple, BASF, DHL, Nestlé…)",
+   "Apple",
+   "a lumped row, not the company"
+  ]
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "dock_check": [
+  {
+   "org": "112 Iceland (Neyðarlínan)",
+   "country": "Iceland"
+  },
+  {
+   "org": "Abu Dhabi Civil Defence Authority",
+   "country": "UAE"
+  },
+  {
+   "org": "Bedfordshire Police",
+   "country": "UK"
+  },
+  {
+   "org": "Berlin Police (Polizei Berlin)",
+   "country": "Germany"
+  },
+  {
+   "org": "Cambridgeshire Fire and Rescue Service",
+   "country": "UK"
+  },
+  {
+   "org": "City of London Police",
+   "country": "UK"
+  },
+  {
+   "org": "City of London Police (National Disruptive Effects Unit)",
+   "country": "UK"
+  },
+  {
+   "org": "Cologne Police HQ",
+   "country": "Germany"
+  },
+  {
+   "org": "Counter Terrorism Policing HQ (NPCC C-UAS)",
+   "country": "UK"
+  },
+  {
+   "org": "Cumbria Constabulary",
+   "country": "UK"
+  },
+  {
+   "org": "Dubai Corporation for Ambulance Services",
+   "country": "UAE"
+  },
+  {
+   "org": "Durham Constabulary / Durham PCC",
+   "country": "UK"
+  },
+  {
+   "org": "Düsseldorf Police",
+   "country": "Germany"
+  },
+  {
+   "org": "East of England Ambulance Service NHS Trust",
+   "country": "UK"
+  },
+  {
+   "org": "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+   "country": "Germany"
+  },
+  {
+   "org": "Ghana Police Service",
+   "country": "Ghana"
+  },
+  {
+   "org": "Guardia di Finanza (R.O.AN. Como)",
+   "country": "Italy"
+  },
+  {
+   "org": "Gwent Police",
+   "country": "UK"
+  },
+  {
+   "org": "Göttingen District (public safety)",
+   "country": "Germany"
+  },
+  {
+   "org": "HM Coastguard (MCA)",
+   "country": "UK"
+  },
+  {
+   "org": "HM Prison & Probation Service",
+   "country": "UK"
+  },
+  {
+   "org": "HM Prison and Probation Service (HMPPS)",
+   "country": "UK"
+  },
+  {
+   "org": "Hamm Police",
+   "country": "Germany"
+  },
+  {
+   "org": "Hessen Police (Planning and Coordination Staff)",
+   "country": "Germany"
+  },
+  {
+   "org": "Hong Kong Volunteer Rescue Association",
+   "country": "Hong Kong"
+  },
+  {
+   "org": "INTERPORTPOLICE",
+   "country": "International"
+  },
+  {
+   "org": "Institute of the Fire Service NRW (IdF NRW)",
+   "country": "Germany"
+  },
+  {
+   "org": "Leicestershire Fire and Rescue Service",
+   "country": "UK"
+  },
+  {
+   "org": "Lower Saxony Central Police Directorate (ZPD) / Innovation Hub",
+   "country": "Germany"
+  },
+  {
+   "org": "Merseyside Police",
+   "country": "UK"
+  },
+  {
+   "org": "Midlands Air Ambulance Charity",
+   "country": "UK"
+  },
+  {
+   "org": "Myndigheten för civilt försvar (MCF, formerly MSB)",
+   "country": "Sweden"
+  },
+  {
+   "org": "Münster Police",
+   "country": "Germany"
+  },
+  {
+   "org": "NO FIREZONE ODV",
+   "country": "Italy"
+  },
+  {
+   "org": "North Wales Police",
+   "country": "UK"
+  },
+  {
+   "org": "North West Ambulance Service NHS Trust",
+   "country": "UK"
+  },
+  {
+   "org": "Police NRW Innovation Lab",
+   "country": "Germany"
+  },
+  {
+   "org": "Protezione Civile - Provincia Autonoma di Trento",
+   "country": "Italy"
+  },
+  {
+   "org": "Préfecture de Police de Paris",
+   "country": "France"
+  },
+  {
+   "org": "Rete UAS dei Centri di Competenza della Protezione Civile",
+   "country": "Italy"
+  },
+  {
+   "org": "SOS Alarm",
+   "country": "Sweden"
+  },
+  {
+   "org": "Saxony-Anhalt State Riot Police",
+   "country": "Germany"
+  },
+  {
+   "org": "Scottish Ambulance Service",
+   "country": "UK"
+  },
+  {
+   "org": "Scottish Fire and Rescue Service",
+   "country": "UK"
+  },
+  {
+   "org": "South Central Ambulance Service / AACE CIO Group",
+   "country": "UK"
+  },
+  {
+   "org": "Statens naturoppsyn (Norwegian Nature Inspectorate)",
+   "country": "Norway"
+  },
+  {
+   "org": "Toronto Police Service",
+   "country": "Canada"
+  },
+  {
+   "org": "Trinidad and Tobago Police Service",
+   "country": "Trinidad and Tobago"
+  },
+  {
+   "org": "West Midlands Fire Service",
+   "country": "UK"
+  },
+  {
+   "org": "Yorkshire and Humber Regional Organised Crime Unit",
+   "country": "UK"
+  },
+  {
+   "org": "Allen Police Department",
+   "country": "US"
+  },
+  {
+   "org": "CAL FIRE",
+   "country": "US"
+  },
+  {
+   "org": "Cobb County 911 (Department of Emergency Communications)",
+   "country": "USA"
+  },
+  {
+   "org": "Columbus Division of Police",
+   "country": "US"
+  },
+  {
+   "org": "Fairfax County Police Department",
+   "country": "US"
+  },
+  {
+   "org": "Florida Highway Patrol",
+   "country": "US"
+  },
+  {
+   "org": "Madison Police Department",
+   "country": "USA"
+  },
+  {
+   "org": "Menlo Park Fire Protection District",
+   "country": "US"
+  },
+  {
+   "org": "Modesto Police Department",
+   "country": "US"
+  },
+  {
+   "org": "North Texas Emergency Communications Center",
+   "country": "USA"
+  },
+  {
+   "org": "Orleans Parish Communication District",
+   "country": "USA"
+  },
+  {
+   "org": "Philadelphia Police Department",
+   "country": "US"
+  },
+  {
+   "org": "Sacramento Metropolitan Fire District",
+   "country": "US"
+  },
+  {
+   "org": "San Bernardino County Fire Protection District",
+   "country": "USA"
+  },
+  {
+   "org": "South Brunswick Township Police Department",
+   "country": "USA"
+  },
+  {
+   "org": "U.S. Customs and Border Protection (DHS)",
+   "country": "USA"
+  }
+ ],
+ "revenue_check": [
+  "AT-RISK International",
+  "Becklar",
+  "Global Guardian",
+  "Guidepost Solutions",
+  "New Rise Technologies",
+  "PSA Security Network",
+  "Protos Security",
+  "Redline Assured Security",
+  "SAGE Integration",
+  "Stealth Monitoring",
+  "TSK Group",
+  "UXE Security Solutions",
+  "WE ONE Security"
+ ]
+}

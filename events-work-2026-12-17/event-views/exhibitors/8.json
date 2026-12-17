@@ -1,0 +1,191 @@
+[
+{
+"org": "Kelluu",
+"kind": "drone",
+"status": "c",
+"role": "Partner at Unmanned Nordic Conference 2027: Finnish hydrogen airship drone operator; partner logo (no tier)",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Cyberhawk",
+"kind": "drone",
+"status": "c",
+"role": "Partner at Unmanned Nordic Conference 2027: drone inspection services; partner logo (no tier)",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "D-Flight",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: Italian U-space/USSP",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Droneakademiet",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: drone training",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Remote Aero",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: Swedish remote/BVLOS drone operations",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Teledyne FLIR",
+"kind": "sectech",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: thermal imaging",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Biodrone",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Fjord7",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Scopito",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: drone inspection data software",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Field Geospatial",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Explicit",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: drone emissions monitoring",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Robot Aviation",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: Norwegian UAS maker",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "sees.ai",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: remote autonomous drone ops (BVLOS); adjacent to FlytBase",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "KTV Group",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: Norwegian drone maker (Working Drone)",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Airpelago",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: Nordic drone services",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Nordic Unmanned",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: drone operator/manufacturer",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Flyby Guys",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: drone consultancy/training",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "Dronetag",
+"kind": "cuas",
+"status": "c",
+"role": "Speaker-company at Unmanned Nordic Conference 2027: Remote ID / drone detection (tagged C-UAS as in events.json)",
+"src": "https://events.uasnorway.no/events/unc-2027"
+},
+{
+"org": "AILiveSim",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026: simulation for autonomous systems",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "AirHub",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026: drone operations/fleet software platform",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "Kleon Solutions",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "Tilt",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026: drone filming (Troll 2)",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "AirDodge",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026: drone airspace/UTM",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "Hanly",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026: drone safety",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "FLIK FX",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026: drone filming",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "ANOX",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026",
+"src": "https://www.uasnorway.no/unc2026/"
+},
+{
+"org": "Tiepoint",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Unmanned Nordic Conference 2026: drone surveying",
+"src": "https://www.uasnorway.no/unc2026/"
+}
+]

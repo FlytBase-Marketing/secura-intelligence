@@ -1,0 +1,10 @@
+# contacts: never in git
+private/
+# local Python env and pipeline scratch
+.venv/
+.work/
+__pycache__/
+# scratch outputs of the builders
+event-views/master/audit-out/
+event-views/ui-canvas/out/
+event-views/priority/v2/out/

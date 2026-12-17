@@ -1,0 +1,15 @@
+# Secura Events
+- START HERE: `../STATE.md` (where we are now). Rules: `../CLAUDE.md`. Since 17 Dec this folder (events-work-2026-12-17 in the secura-intelligence repo) is the only place the work happens.
+- Project for Kanchi's work on the Secura events app (tracking security-industry events and exhibitors).
+- Goal (from Nitin meeting): rank the many industry events by relevance so budget goes where target accounts show up; aim for 5-10 solid Secura events, partners' events otherwise. Kanchi's list "Events Jan–Mar 2027: accounts and competitors" must not be modified.
+- [events-prioritisation.md](events-prioritisation.md): links to the events Sheets and the wider-net finds.
+- [event-data-cleanup.md](event-data-cleanup.md): plan to dedupe and restructure the per-event account data in the dashboard.
+- [events-dashboard-rules.md](events-dashboard-rules.md): standing rules, e.g. no keynote or speaking advice or scoring.
+- [event-verdicts.md](event-verdicts.md): go/no-go research sheet for every event and who covers which events.
+- [dashboard-data-merges.md](dashboard-data-merges.md): which thread edits which dashboard file, and the latest merges into events.json.
+- [dock-users-at-events.md](dock-users-at-events.md): KEY priority input. Which dock users attend which events: sources, e.dk field, CSVs.
+- [master-data.md](master-data.md): READ FIRST for data work. The one master Sheet for all event data, how it refreshes, and the Corrections tab.
+- [org-types.md](org-types.md): Kanchi's org type calls (technology vs regional partners, security tech, etc.) and where types are stored.
+- [org-names.md](org-names.md): one name per organisation: how duplicate names are merged and checked on every build.
+- [event-priority-logic.md](event-priority-logic.md): Kanchi's rules for the 2027 priority order (dock users first, then ICP, signals, verdict buckets).
+- [project-files-index.md](project-files-index.md): pointer to INDEX.md (every file and artifact, what supersedes what, merge status) and HANDOFF.md.

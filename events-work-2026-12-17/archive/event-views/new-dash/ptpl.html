@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Event page: IACP</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1B2A20}a:hover{color:#0B110D}
+button,textarea{font-family:inherit}
+button{cursor:pointer}
+</style>
+</helmet>
+<div style="box-sizing: border-box; min-height: 100vh; padding: 32px 48px 64px; background-color: #F5F4EE; background-image: linear-gradient(#E6E4DA 1px, transparent 1px), linear-gradient(90deg, #E6E4DA 1px, transparent 1px); background-size: 56px 56px; font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; color: #0E1A13">
+<div style="max-width: 1344px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+
+  <a href="#" style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: #4E5951; padding: 8px 0">← All events</a>
+
+  <header style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <h1 style="margin: 0; font-size: 52px; line-height: 1.03; font-weight: 500; letter-spacing: -0.035em">{{e.n}}</h1>
+      <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 18px; color: #4E5951">
+        <span>{{e.d}}</span><span>·</span><span>{{e.flag}} {{e.city}}, {{e.co}}</span>
+        <span style="padding: 5px 9px; background: #E6E4DA; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase">In {{e.days}} days</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-end">
+      <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Decision</span>
+      <button onClick="{{toggle}}" aria-expanded="{{open}}" style="{{pill}}"><span style="{{sw}}"></span>{{cur}} <span aria-hidden="true">▾</span></button>
+      <sc-if value="{{open}}" hint-placeholder-val="{{ false }}">
+        <div role="menu" style="display: flex; flex-direction: column; min-width: 200px; background: #FFFFFF; border: 1px solid #C9C8BC; box-shadow: 0 8px 20px rgba(11,17,13,.14)">
+          <sc-for list="{{opts}}" as="o" hint-placeholder-count="5"><button role="menuitemradio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.sw}}"></span>{{o.label}}</button></sc-for>
+        </div>
+      </sc-if>
+    </div>
+  </header>
+
+  <section style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid #C9C8BC; background: #FFFFFF">
+    <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #C9C8BC"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Attendees (2025)</span><b style="font-size: 38px; font-weight: 500; letter-spacing: -0.03em">{{e.att}}</b></div>
+    <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #C9C8BC"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Vendors (2025)</span><b style="font-size: 38px; font-weight: 500; letter-spacing: -0.03em">{{e.exh}}</b></div>
+    <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #C9C8BC"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Drone sessions (2026)</span><b style="font-size: 38px; font-weight: 500; letter-spacing: -0.03em">{{e.ses}}</b></div>
+    <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; background: #DDF5B0"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: #2F5D0A">Dock users seen here</span><b style="font-size: 38px; font-weight: 500; letter-spacing: -0.03em">{{e.nDock}}</b></div>
+  </section>
+
+  <section style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 22px; font-weight: 500">About the event</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.55">{{e.size}}</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4E5951">Drone content: {{e.sesNote}}. {{e.nt}}</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 22px; font-weight: 500">Team notes</h2>
+      <sc-for list="{{notes}}" as="t" hint-placeholder-count="3">
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 600">{{t.who}}
+          <textarea placeholder="Why in or out…" rows="2" style="font-size: 15px; font-weight: 400; padding: 10px 12px; border: 1px solid #C9C8BC; background: #FFFFFF; resize: vertical; color: #0E1A13"></textarea>
+        </label>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="display: flex; flex-direction: column; border: 1px solid #C9C8BC; background: #FFFFFF">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; padding: 16px 20px; background: #1B2A20; color: #EEF2EA">
+      <h2 style="margin: 0; font-size: 22px; font-weight: 500">Accounts</h2>
+      <span style="font-size: 14px; color: #C5CEC3">Buyers: police, public safety, security companies, enterprise, government</span>
+    </div>
+    <div style="padding: 16px 20px; display: flex; flex-direction: column; gap: 8px; border-bottom: 1px solid #C9C8BC">
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Confirmed for 2027 <span style="color: #5B665E; font-weight: 500">{{n27}}</span></h3>
+      <sc-if value="{{no27}}" hint-placeholder-val="{{ true }}"><p style="margin: 0; padding: 12px 14px; border: 1px dashed #C9C8BC; color: #4E5951; font-size: 15px">No police, security company or enterprise account is confirmed for 2027 yet. The 2027 exhibitor list is out and is shown under Industry below, but it is all vendors. The 2027 speaker programme isn't out.</p></sc-if>
+    </div>
+    <div style="padding: 16px 20px 6px; display: flex; justify-content: space-between; align-items: baseline">
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Seen at past editions <span style="color: #5B665E; font-weight: 500">{{nPast}}</span></h3>
+      <span style="font-size: 13px; color: #5B665E">Dock users first</span>
+    </div>
+    <div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 2fr); padding: 8px 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E; border-bottom: 1px solid #E6E4DA">
+      <span>Organisation</span><span>Type</span><span>Role</span><span>Person</span><span>Drone or dock</span>
+    </div>
+    <sc-for list="{{past}}" as="a" hint-placeholder-count="6">
+      <div style="{{a.rowStyle}}">
+        <span style="font-weight: 600; font-size: 15px">{{a.o}}</span>
+        <span style="font-size: 14px; color: #4E5951">{{a.cat}}</span>
+        <span style="font-size: 14px; color: #4E5951">{{a.roleYr}}</span>
+        <span style="font-size: 14px; color: #4E5951">{{a.p}}</span>
+        <span style="{{a.dkStyle}}">{{a.dt}}<sc-if value="{{a.l}}" hint-placeholder-val="{{ false }}"> <a href="{{a.l}}" target="_blank" rel="noopener" style="font-size: 12.5px">source</a></sc-if></span>
+      </div>
+    </sc-for>
+  </section>
+
+  <section style="display: flex; flex-direction: column; gap: 14px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px">
+      <h2 style="margin: 0; font-size: 22px; font-weight: 500">Industry at the event</h2>
+      <div style="display: flex; gap: 14px; font-size: 13px; color: #4E5951; flex-wrap: wrap; align-items: center">
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="padding: 1px 6px; background: #A3E635; font-family: 'JetBrains Mono', monospace; font-size: 10.5px">2027</span> confirmed for 2027</span>
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="padding: 1px 8px; background: #DDF5B0; color: #2F5D0A; font-weight: 600">Genetec</span> known partner</span>
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="padding: 1px 8px; border: 1px dashed #8E8C7E">Echodyne</span> counter-drone</span>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start">
+      <sc-for list="{{eco}}" as="g" hint-placeholder-count="3">
+        <div style="border: 1px solid #C9C8BC; background: #FFFFFF; display: flex; flex-direction: column">
+          <div style="padding: 14px 16px; border-bottom: 1px solid #E6E4DA; display: flex; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 17px; font-weight: 600">{{g.label}}</h3><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5B665E">{{g.count}}</span></div>
+          <sc-for list="{{g.items}}" as="x" hint-placeholder-count="5">
+            <div style="padding: 9px 16px; border-bottom: 1px solid #F0EFE8; display: flex; justify-content: space-between; align-items: center; gap: 10px">
+              <span style="{{x.style}}">{{x.o}}</span>
+              <span style="{{x.yrStyle}}">{{x.yr}}</span>
+            </div>
+          </sc-for>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="border-top: 1px solid #C9C8BC; padding-top: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #4E5951">
+    <h2 style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E; font-weight: 500">Sources and coverage</h2>
+    <p style="margin: 0"><b style="color: #0E1A13">Read so far:</b> {{e.cov}} <b style="color: #0E1A13">Still to check:</b> {{e.todo}}</p>
+    <div style="display: flex; gap: 8px 16px; flex-wrap: wrap">
+      <sc-for list="{{srcs}}" as="s" hint-placeholder-count="3"><a href="{{s.u}}" target="_blank" rel="noopener">{{s.t}}</a></sc-for>
+    </div>
+  </section>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+const D = __DATA__;
+const SW = 'display:inline-block;width:10px;height:10px;flex-shrink:0;';
+const OPTS = [['','Not decided','background:#F5F4EE;color:#4E5951;border:1px dashed #8E8C7E',SW+'border:1.5px dashed #8E8C7E'],['secura','Secura','background:#A3E635;color:#0E1A13;border:none',SW+'background:#A3E635;border:1px solid #4D7C0F'],['local','Local partner','background:#DDF5B0;color:#0E1A13;border:none',SW+'background:#DDF5B0;border:1px solid #8FBF4A'],['tech','Tech partner','background:#FFFFFF;color:#0E1A13;border:1.5px solid #1B2A20',SW+'background:#FFFFFF;border:1.5px solid #1B2A20'],['skip','Skip','background:#1B2A20;color:#EEF2EA;border:none',SW+'background:#1B2A20']];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { pick: '', open: false }; }
+  renderVals() {
+    const s = this.state, cur = OPTS.find(o => o[0] == s.pick) || OPTS[0];
+    const chip = 'display:inline-flex;padding:3px 8px;font-size:14px;line-height:1.3;';
+    const itemStyle = x => x.kp ? chip+'background:#DDF5B0;color:#2F5D0A;font-weight:600' : x.k == 'dji' ? chip+'background:#FFFFFF;border:1px solid #1B2A20;font-weight:700' : x.k == 'cuas' ? chip+'border:1px dashed #8E8C7E' : chip;
+    const yrStyle = x => 'flex-shrink:0;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.06em;padding:2px 7px;' + (x.hit ? 'background:#A3E635;color:#0E1A13' : 'background:#F3F2EC;color:#5B665E');
+    const grp = (label, L) => ({ label, count: L.length, items: L.map(x => ({ ...x, style: itemStyle(x), yrStyle: yrStyle(x) })) });
+    return {
+      e: D, no27: D.acc27.length == 0, n27: D.acc27.length, nPast: D.accPast.length, srcs: D.srcs.map(x => ({ t: x[0], u: x[1] })),
+      cur: cur[1], sw: cur[3], open: s.open,
+      pill: 'display:inline-flex;align-items:center;gap:8px;padding:11px 16px;min-height:44px;font-family:"JetBrains Mono",monospace;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;' + cur[2],
+      toggle: () => this.setState({ open: !s.open }),
+      opts: OPTS.map(([k, label, st, sw]) => ({ label, sw, on: s.pick == k, pick: () => this.setState({ pick: k, open: false }),
+        style: 'display:flex;align-items:center;gap:10px;border:none;border-top:1px solid #ECEAE1;text-align:left;padding:10px 12px;min-height:40px;font-size:14px;' + (s.pick == k ? 'background:#F3F2EC;font-weight:600' : 'background:#FFFFFF') })),
+      notes: [{ who: 'Kanchi' }, { who: 'Nitin' }, { who: 'Vaishali' }],
+      past: D.accPast.map(a => ({ ...a, roleYr: a.role + (a.yr ? ' · ' + a.yr : '') + (a.inf ? ' (inferred)' : ''),
+        rowStyle: 'display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.6fr) minmax(0,2fr);gap:0 12px;padding:11px 20px;border-bottom:1px solid #F0EFE8;align-items:start;' + (a.dk == 'g' ? 'background:#DDF5B0' : ''),
+        dkStyle: a.dk == 'g' ? 'font-size:14px;font-weight:600;color:#2F5D0A' : 'font-size:13.5px;color:#6E7A72' })),
+      eco: [grp('Security tech', D.tech), grp('Drone industry', D.drone), grp('Partners', D.part)]
+    };
+  }
+}
+</script>
+</body>
+</html>

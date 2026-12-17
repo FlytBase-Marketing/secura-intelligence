@@ -1,0 +1,56 @@
+[
+ {
+  "org": "Region Stockholm prehospital emergency care",
+  "type": "Police & public safety",
+  "year": 2025,
+  "status": "Last edition",
+  "role": "host, speaker",
+  "person": "Patrik Söderberg, CMO",
+  "source": "https://ambulancezorg.nl/static/upload/raw/5d6006cf-bd7b-4292-bf3b-ff1ea3fe4a1e/European+EMS+Congress+2025+-+Release.pdf"
+ },
+ {
+  "org": "EMS Europe (European Association of EMS)",
+  "type": "Other",
+  "year": 2025,
+  "status": "Last edition",
+  "role": "organiser",
+  "person": "",
+  "source": "https://ambulancezorg.nl/static/upload/raw/5d6006cf-bd7b-4292-bf3b-ff1ea3fe4a1e/European+EMS+Congress+2025+-+Release.pdf"
+ },
+ {
+  "org": "Swedish Resuscitation Council",
+  "type": "Other",
+  "year": 2025,
+  "status": "Last edition",
+  "role": "co-host",
+  "person": "",
+  "source": "https://ambulancezorg.nl/static/upload/raw/5d6006cf-bd7b-4292-bf3b-ff1ea3fe4a1e/European+EMS+Congress+2025+-+Release.pdf"
+ },
+ {
+  "org": "Ambulancezorg Nederland",
+  "type": "Police & public safety",
+  "year": 2025,
+  "status": "Last edition",
+  "role": "partner (published release)",
+  "person": "",
+  "source": "https://ambulancezorg.nl/static/upload/raw/5d6006cf-bd7b-4292-bf3b-ff1ea3fe4a1e/European+EMS+Congress+2025+-+Release.pdf"
+ },
+ {
+  "org": "Association of Ambulance Chief Executives (AACE, UK)",
+  "type": "Police & public safety",
+  "year": 2025,
+  "status": "Noted, not counted",
+  "role": "event listed in AACE calendar",
+  "person": "",
+  "source": "https://aace.org.uk/event/ems-europe-2025-stockholm/"
+ },
+ {
+  "org": "ESO",
+  "type": "Security tech",
+  "year": 2025,
+  "status": "Last edition",
+  "role": "exhibitor (EMS software)",
+  "person": "",
+  "source": "https://www.eso.com/events/ems-2025"
+ }
+]

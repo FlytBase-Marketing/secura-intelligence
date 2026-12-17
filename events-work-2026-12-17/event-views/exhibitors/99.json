@@ -1,0 +1,58 @@
+[
+{
+"org": "DJI",
+"kind": "dji",
+"status": "l",
+"role": "DJI Enterprise, booth 903 at Commercial UAV Expo 2026",
+"src": "https://dronexl.co/2026/09/01/dji-booth-903-fcc-covered-list-panel-uav-expo/"
+},
+{
+"org": "BRINC",
+"kind": "drone",
+"status": "l",
+"role": "Booth 845 (2026)",
+"src": "https://dronelife.com/2026/08/28/commercial-uav-expo-2026-keynotes-friends-partners/"
+},
+{
+"org": "Inspired Flight",
+"kind": "drone",
+"status": "l",
+"role": "Booth 447 (2026)",
+"src": "https://dronelife.com/2026/08/28/commercial-uav-expo-2026-keynotes-friends-partners/"
+},
+{
+"org": "Flyability",
+"kind": "drone",
+"status": "l",
+"role": "Booth 1837 (2026)",
+"src": "https://dronelife.com/2026/08/28/commercial-uav-expo-2026-keynotes-friends-partners/"
+},
+{
+"org": "A2Z Drone Delivery",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor 2026 (AirDock)",
+"src": "https://www.commercialuavnews.com/commercial-uav-expo-2026-exhibitor-announcements"
+},
+{
+"org": "Drone Nerds",
+"kind": "partner",
+"status": "l",
+"role": "DJI dealer, booth 831 (2026)",
+"src": "https://dronelife.com/2026/08/28/commercial-uav-expo-2026-keynotes-friends-partners/"
+},
+{
+"org": "DeTect",
+"kind": "cuas",
+"status": "l",
+"role": "Booth 1925 (2026), radar and airspace awareness",
+"src": "https://dronelife.com/2026/08/28/commercial-uav-expo-2026-keynotes-friends-partners/"
+},
+{
+"org": "UAS Sentry",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor 2026, Remote ID detection",
+"src": "https://www.commercialuavnews.com/commercial-uav-expo-2026-exhibitor-announcements"
+}
+]

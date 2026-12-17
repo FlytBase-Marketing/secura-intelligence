@@ -1,0 +1,597 @@
+{
+ "about": "Annual revenue of each org typed Security company (Kanchi, 16 Dec 2026). Facts only, as published. status: reported (company or filing), stated (company's own rounded figure, e.g. 'over $20bn'), parent-only (only a parent figure is published), not published. Never estimated by us.",
+ "orgs": [
+  {
+   "org": "Securitas AB",
+   "revenue": "SEK 155,113 million",
+   "year": "2025 (Jan–Dec)",
+   "status": "reported",
+   "source": "https://news.cision.com/securitas/r/securitas-ab-full-year-report-q4-2025---january-december,c4302134",
+   "note": "Group total sales; 2024 was SEK 161,921 million"
+  },
+  {
+   "org": "Prosegur",
+   "revenue": "EUR 4,930 million",
+   "year": "2025 (Jan–Dec)",
+   "status": "reported",
+   "source": "https://www.prosegur.com/en/media/article/press/prosegur-eleva-beneficio-neto-consolidado-2025-hasta-119-millones-superando-metas-y-consolidando-senda-crecimiento",
+   "note": "Group consolidated sales"
+  },
+  {
+   "org": "ADT",
+   "revenue": "USD 5,129 million",
+   "year": "2025 (Jan–Dec)",
+   "status": "reported",
+   "source": "https://www.sec.gov/Archives/edgar/data/1703056/000170305626000013/q42025adtearningsrelease-e.htm",
+   "note": "Total revenue"
+  },
+  {
+   "org": "Mitie",
+   "revenue": "GBP 5,618.6 million",
+   "year": "FY26 (year to 31 Mar 2026)",
+   "status": "reported",
+   "source": "https://www.ticker.app/lse/MTO/rns/2026-06-04/Full-year-results-for-the-year-ended-31-March-2026/9101G",
+   "note": "Statutory group revenue"
+  },
+  {
+   "org": "Mitie Security",
+   "revenue": "GBP 1,077 million",
+   "year": "FY26 (year to 31 Mar 2026)",
+   "status": "reported",
+   "source": "https://www.ticker.app/lse/MTO/rns/2026-06-04/Full-year-results-for-the-year-ended-31-March-2026/9101G",
+   "note": "Security line in Mitie Business Services; Mitie Group total GBP 5,618.6 million"
+  },
+  {
+   "org": "Allied Universal",
+   "revenue": "about USD 23 billion",
+   "year": "2025 (company statement, Nov 2025)",
+   "status": "stated",
+   "source": "https://rss.globenewswire.com/news-release/2025/11/18/3190001/0/en/Allied-Universal-Details-Recent-Merger-and-Acquisition-Activities-Targeting-Strategic-Growth.html",
+   "note": "Private; company boilerplate: Annual revenue is approximately $23 billion"
+  },
+  {
+   "org": "Securitas Technology (Securitas AB)",
+   "revenue": "about USD 3,460 million (SDM estimate)",
+   "year": "2025",
+   "status": "industry estimate",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 lists USD 3,459,840,000 marked e (estimated by SDM). Securitas does not publish a separate Securitas Technology figure in its full-year report. Parent Securitas AB: SEK 155,113 million"
+  },
+  {
+   "org": "Pye-Barker",
+   "revenue": "USD 2,000 million",
+   "year": "2025",
+   "status": "reported to SDM",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 total annual gross revenue"
+  },
+  {
+   "org": "Everon",
+   "revenue": "USD 1,618.7 million",
+   "year": "2025",
+   "status": "reported to SDM",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 total annual gross revenue USD 1,618,725,121"
+  },
+  {
+   "org": "Vector Security",
+   "revenue": "USD 454.6 million",
+   "year": "2025",
+   "status": "reported to SDM",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 total annual gross revenue USD 454,590,000"
+  },
+  {
+   "org": "Pavion",
+   "revenue": "USD 905.0 million",
+   "year": "2025",
+   "status": "reported to SDM",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 total annual gross revenue USD 904,972,750"
+  },
+  {
+   "org": "Bay Alarm",
+   "revenue": "USD 263.8 million",
+   "year": "2025",
+   "status": "reported to SDM",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 total annual gross revenue USD 263,766,868"
+  },
+  {
+   "org": "Kastle Systems",
+   "revenue": "USD 282 million",
+   "year": "2025",
+   "status": "reported to SDM",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 total annual gross revenue"
+  },
+  {
+   "org": "Security 101",
+   "revenue": "USD 300.8 million",
+   "year": "2025",
+   "status": "reported to SDM",
+   "source": "https://www.sdmmag.com/ext/resources/Issues/2026/05-May/SDM_100-Report_2026.0417-26.pdf",
+   "note": "SDM 100 2026 total annual gross revenue USD 300,765,253"
+  },
+  {
+   "org": "Verisure",
+   "revenue": "EUR 3,745.4 million",
+   "year": "2025 (Jan–Dec)",
+   "status": "reported",
+   "source": "https://news.cision.com/verisure/r/verisure-reports-q4-and-full-year-2025-results,c4306422",
+   "note": "Total revenue"
+  },
+  {
+   "org": "SECOM",
+   "revenue": "JPY 1.257 trillion",
+   "year": "FY to 31 Mar 2026",
+   "status": "reported",
+   "source": "https://www.rttnews.com/3650468/secom-co-ltd-profit-climbs-in-full-year.aspx",
+   "note": "Consolidated revenue, reported May 2026; prior year JPY 1.200 trillion"
+  },
+  {
+   "org": "Chubb Fire & Security (APi Group)",
+   "revenue": "Not reported separately (APi Group: USD 7,911 million)",
+   "year": "2025 (Jan–Dec)",
+   "status": "parent only",
+   "source": "https://www.businesswire.com/news/home/20260225198443/en/APi-Group-Reports-Record-Fourth-Quarter-and-Full-Year-2025-Financial-Results",
+   "note": "Chubb sits inside APi Safety Services; APi does not publish a Chubb figure"
+  },
+  {
+   "org": "NRG Energy (Vivint)",
+   "revenue": "USD 2,144 million (Vivint Smart Home segment)",
+   "year": "2025 (Jan–Dec)",
+   "status": "reported",
+   "source": "https://www.businesswire.com/news/home/20260223415324/en/NRG-Energy-Inc.-Reports-Full-Year-2025-Financial-Results",
+   "note": "Segment revenue; NRG Energy total revenue USD 30,713 million"
+  },
+  {
+   "org": "ICTS International",
+   "revenue": "USD 534.4 million",
+   "year": "2025 (Jan–Dec)",
+   "status": "reported",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001010134/000117891326002313/zk2635115.htm",
+   "note": "Form 20-F, revenue USD 534,376 thousand; 2024 USD 483,310 thousand"
+  },
+  {
+   "org": "GardaWorld",
+   "revenue": "CAD 6,732 million",
+   "year": "FY to 31 Jan 2025",
+   "status": "reported",
+   "source": "https://www.newswire.ca/news-releases/gardaworld-announces-financial-guidance-for-the-fiscal-year-ending-january-31-2026-850873245.html",
+   "note": "Last full-year figure published. Guidance for FY to 31 Jan 2026: CAD 7,400 to 7,450 million (not an actual)"
+  },
+  {
+   "org": "Crisis24",
+   "revenue": "Not reported separately (GardaWorld: CAD 6,732 million)",
+   "year": "FY to 31 Jan 2025",
+   "status": "parent only",
+   "source": "https://www.newswire.ca/news-releases/gardaworld-announces-financial-guidance-for-the-fiscal-year-ending-january-31-2026-850873245.html",
+   "note": "Crisis24 is a GardaWorld company"
+  },
+  {
+   "org": "Transguard Group",
+   "revenue": "AED 3,860.8 million",
+   "year": "FY to 31 Mar 2026",
+   "status": "reported",
+   "source": "https://transguardgroup.com/wp-content/uploads/2026/06/Transguard-Group-Annual-Report-FY25-26.pdf",
+   "note": "Annual report FY25-26, revenue AED 3,860,833 thousand; Transguard is part of the Emirates Group"
+  },
+  {
+   "org": "Robotic Assistance Devices (RAD / AITX)",
+   "revenue": "USD 7.75 million",
+   "year": "FY to 28 Feb 2026",
+   "status": "reported",
+   "source": "https://www.newsfilecorp.com/release/300671/AITX-Confirms-Audited-Fiscal-Year-2026-Results-and-Files-Form-10K-Reinforcing-Revenue-Growth-Gross-Margin-Expansion-and-Its-ThreePillar-Operating-Strategy",
+   "note": "Parent AITX audited revenue USD 7,745,336"
+  },
+  {
+   "org": "Convergint",
+   "revenue": "USD 2.7 billion",
+   "year": "2024",
+   "status": "stated",
+   "source": "https://www.businesswire.com/news/home/20251009883145/en/Global-Leader-in-Technology-Enabled-Security-and-Safety-Solutions-Convergint-Opens-New-U.S.-Headquarters-Marking-Growth-Milestone",
+   "note": "Private; company press release (Oct 2025): In 2024, Convergint achieved 10% revenue growth to $2.7B. For 2025, SDM Top Systems Integrators 2026 lists North American systems integration revenue of USD 2,407 million (https://www.sdmmag.com/ext/resources/Issues/2026/07-July/SDM_TSI_Report_PDF_2026_070126.pdf)"
+  },
+  {
+   "org": "CIS Security",
+   "revenue": "GBP 133.55 million",
+   "year": "Year to 31 Jul 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/01555444-cis-security-ltd",
+   "note": "CIS Security Ltd (Companies House 01555444) turnover, via Endole"
+  },
+  {
+   "org": "Corps Security",
+   "revenue": "GBP 120.06 million",
+   "year": "Year to 31 Mar 2025",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/03473589-corps-security-uk-limited",
+   "note": "Corps Security (UK) Limited (03473589) turnover, via Endole"
+  },
+  {
+   "org": "Wilson James",
+   "revenue": "GBP 355.13 million",
+   "year": "Year to 31 Jul 2025",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/02269560-wilson-james-limited",
+   "note": "Wilson James Limited (02269560) turnover, via Endole"
+  },
+  {
+   "org": "Securitas UK",
+   "revenue": "GBP 330.55 million",
+   "year": "Year to 31 Dec 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/01146486-securitas-security-services-uk-limited",
+   "note": "Securitas Security Services (UK) Limited (01146486) turnover, via Endole; parent Securitas AB"
+  },
+  {
+   "org": "FGH Security",
+   "revenue": "GBP 21.2 million",
+   "year": "Year to 31 Mar 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/04713843-fghsecurity-ltd",
+   "note": "FGHSecurity Ltd (04713843) turnover, via Endole"
+  },
+  {
+   "org": "Sibylline",
+   "revenue": "GBP 37.79 million",
+   "year": "Year to 31 Dec 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/07302591-sibylline-limited",
+   "note": "Sibylline Limited (07302591) group accounts turnover, via Endole"
+  },
+  {
+   "org": "Lodge Service International",
+   "revenue": "GBP 40.73 million",
+   "year": "Year to 31 Jul 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/00700719-lodge-service-international-limited",
+   "note": "Lodge Service International Limited (00700719) group accounts turnover, via Endole"
+  },
+  {
+   "org": "Dardan Security",
+   "revenue": "GBP 15.7 million",
+   "year": "Year to 31 Mar 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/04384007-gsl-dardan-limited",
+   "note": "GSL Dardan Limited (04384007) turnover, via Endole. Dardan (Security) Limited is dormant and the holding company does not report turnover"
+  },
+  {
+   "org": "Hinson Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/12088038-hinson-security-services-limited",
+   "note": "Hinson Security Services Limited (12088038) files micro-entity accounts, which do not show turnover"
+  },
+  {
+   "org": "Island Site Protective",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/13754683-island-site-protective-ltd",
+   "note": "Island Site Protective Ltd (13754683) files abridged accounts without turnover"
+  },
+  {
+   "org": "K4 Security Services (K4 Group)",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/11337952-k4-security-services-limited",
+   "note": "K4 Security Services Limited (11337952) files total-exemption accounts without turnover"
+  },
+  {
+   "org": "Professional Security Ltd",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/06947443-professional-security-limited",
+   "note": "Professional Security Limited (06947443, Chester) files total-exemption accounts without turnover. Matched by name only"
+  },
+  {
+   "org": "Select Security and Stewarding",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/04124747-select-security-stewarding-limited",
+   "note": "Select Security & Stewarding Limited (04124747) files abridged accounts without turnover"
+  },
+  {
+   "org": "Vespasian Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/05713594-vespasian-security-limited",
+   "note": "Vespasian Security Limited (05713594) files total-exemption accounts without turnover"
+  },
+  {
+   "org": "Protekta Security",
+   "revenue": "Not published (turnover band under GBP 1 million)",
+   "year": "Year to 31 May 2024",
+   "status": "not published",
+   "source": "https://corpsignals.uk/companies/uk/protekta-security-systems-ltd-14893572.html",
+   "note": "Protekta Security Systems Ltd (14893572) files micro-company accounts; the site shows only a 0-1m band. Matched by name only"
+  },
+  {
+   "org": "Orbis Protect",
+   "revenue": "GBP 92.33 million",
+   "year": "Year to 31 Mar 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/02476859-orbis-protect-limited",
+   "note": "Orbis Protect Limited (02476859) turnover, via Endole; accounts to 31 Mar 2025 are filed but Endole shows no turnover for them yet"
+  },
+  {
+   "org": "Redline Assured Security",
+   "revenue": "GBP 7.38 million",
+   "year": "Year to 31 Dec 2024",
+   "status": "reported",
+   "source": "https://open.endole.co.uk/insight/company/05915087-redline-assured-security-limited",
+   "note": "Redline Assured Security Limited (05915087) turnover, via Endole"
+  },
+  {
+   "org": "Rapid Säkerhet",
+   "revenue": "SEK 419.1 million",
+   "year": "2025 (Jan–Dec)",
+   "status": "reported",
+   "source": "https://www.allabolag.se/5565653002",
+   "note": "Rapid Säkerhet AB (556565-3002) company accounts, net revenue SEK 419,141 thousand, via Allabolag"
+  },
+  {
+   "org": "City Group Security (OCS)",
+   "revenue": "Not reported separately (OCS Group: GBP 2,658.6 million)",
+   "year": "2025 (Jan–Dec)",
+   "status": "parent only",
+   "source": "https://ocs.com/ocs_group_topco_fs_31-12-25/",
+   "note": "City Group Security is part of OCS; OCS Group Topco revenue from continuing operations. OCS does not publish a security-only figure"
+  },
+  {
+   "org": "Sicuro Group",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/07968266-sicuro-uk-ltd",
+   "note": "Sicuro (UK) Ltd (07968266) files small-company accounts without turnover"
+  },
+  {
+   "org": "Control Risks",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://open.endole.co.uk/insight/company/01548306-control-risks-group-holdings-limited",
+   "note": "Private. Control Risks Group Holdings Limited (01548306) files group accounts to 31 Mar 2025, and Endole shows no turnover for them; corpsignals.uk puts it only in the over GBP 36 million size band. Its sustainability and modern slavery reports give no revenue"
+  },
+  {
+   "org": "Manguard Plus",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://pay.company-information.service.gov.uk/company/14065240",
+   "note": "Manguard Plus Security UK Ltd (14065240), incorporated 2022; no turnover figure found"
+  },
+  {
+   "org": "Optimal Risk Group",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "https://www.dataindex.online/company/number/04499863",
+   "note": "Optimal Risk Group Limited (04499863) files total-exemption accounts without turnover"
+  },
+  {
+   "org": "Fichet",
+   "revenue": "Not found",
+   "year": "",
+   "status": "not published",
+   "source": "https://expoplaza-sicurezza.fieramilano.it/it/espositore/fichet-security-solutions-france/storie/11119-about-fichet-group-english",
+   "note": "Fichet Group (France, private) publishes no revenue figure that could be found; French registry sites could not be read"
+  },
+  {
+   "org": "ABM UK",
+   "revenue": "Not reported separately (ABM Industries: USD 8,745.9 million)",
+   "year": "FY to 31 Oct 2025",
+   "status": "parent only",
+   "source": "https://abm.gcs-web.com/news-releases/news-release-details/abm-reports-fourth-quarter-and-full-fiscal-2025-results-and",
+   "note": "ABM UK is part of ABM Industries (US). ABM Group UK Limited (02078208) shows no turnover on Endole"
+  },
+  {
+   "org": "Nokas",
+   "revenue": "Group figure not found (Nokas Verdihåndtering AS: NOK 327.3 million)",
+   "year": "2025",
+   "status": "partial",
+   "source": "https://21st.ai/en/companies/260176/no/oslo/-/org-number-983493904-nokas-verdihaandtering-as/summary",
+   "note": "Only one Norwegian subsidiary's figure was found (cash handling, NOK 327,318 thousand). The Nokas group total is larger and not published in a form that could be read"
+  },
+  {
+   "org": "Sunstates Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Global Guardian",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Protos Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Becklar",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "LiveView Technologies (LVT)",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Arrow Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "CBX Solutions",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Guidepost Solutions",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "SiteStream Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Stealth Monitoring",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Andy Frain Services",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "AT-RISK International",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "LandSkyAI",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "SAGE Integration",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Constellis",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "Lares Risk Management International",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "PSA Security Network",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private; no revenue figure published by the company or in a public filing could be found. Only data-broker estimates exist (ZoomInfo, Growjo and similar), which are not used."
+  },
+  {
+   "org": "SOS Alarmtech (Zimbabwe)",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private (Zimbabwe); no published revenue figure could be found"
+  },
+  {
+   "org": "UXE Security Solutions",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private (UAE); no published revenue figure could be found"
+  },
+  {
+   "org": "WE ONE Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private (Saudi Arabia); no published revenue figure could be found"
+  },
+  {
+   "org": "New Rise Technologies",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private (Saudi Arabia); no published revenue figure could be found"
+  },
+  {
+   "org": "Cyberdife S.R.L.",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private (Italy); no published revenue figure could be found"
+  },
+  {
+   "org": "E-Trace Digital Security",
+   "revenue": "Not published",
+   "year": "",
+   "status": "not published",
+   "source": "",
+   "note": "Private (Italy); no published revenue figure could be found"
+  },
+  {
+   "org": "M.C. Dean",
+   "revenue": "more than USD 3 billion (press report)",
+   "year": "no year given (article Aug 2026)",
+   "status": "press report",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-william-h-bill-dean/",
+   "note": "Virginia Business: the company reportedly earns more than $3 billion in annual revenue. SDM Top Systems Integrators 2026 lists 2025 North American systems integration revenue of USD 574.5 million (https://www.sdmmag.com/ext/resources/Issues/2026/07-July/SDM_TSI_Report_PDF_2026_070126.pdf)"
+  }
+ ]
+}

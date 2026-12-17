@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secura events 2027: where to show up</title>
+<meta name="claude:search" content="An interactive event prioritisation board for 2027 security and public-safety trade shows. Tune weights to rank events, see them on an opportunity quadrant, a year calendar by region, a buyers versus industry Venn, an account-by-event matrix, and an effort-tier planner with budget and region balance. Like a scoring model plus a conference planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#f7f7f8,#1d1f22);--ink:light-dark(#111,#eceef1);--mut:light-dark(#5d6168,#9aa0a8);--line:light-dark(#cfd2d6,#30333a);--acc:#ff4f00;--soft:light-dark(#dcdee2,#26292e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
+.scroll{overflow-x:auto}
+a{color:inherit}
+header{padding:28px 20px 0;max-width:1240px;margin:auto}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 10px;font-weight:600;letter-spacing:-.02em}
+.lede{color:var(--mut);max-width:70ch;margin:0 0 18px}
+.kpis{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 18px}
+.kpi b{display:block;font-size:28px;font-weight:600;line-height:1.1}.kpi span{color:var(--mut);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{display:flex;gap:4px;max-width:1240px;margin:auto;padding:0 12px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:12px 12px;font-weight:500;color:var(--mut);border-bottom:3px solid transparent;min-height:44px}
+nav a.on{color:var(--ink);border-color:var(--acc)}
+main{max-width:1240px;margin:auto;padding:18px 16px 60px}
+section{display:none}section.on{display:block}
+h2{font-size:24px;line-height:1.15;margin:4px 0 6px;font-weight:600}
+.sub{color:var(--mut);margin:0 0 16px;max-width:75ch}
+.grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.ctl{margin:0 0 12px}.ctl label{display:flex;justify-content:space-between;font-size:14px;gap:8px}.ctl label output{color:var(--mut)}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px}
+.ctl small{display:block;color:var(--mut);font-size:13px;line-height:1.35}
+.tog{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:8px 0;cursor:pointer}.tog input{width:18px;height:18px;accent-color:var(--acc);margin-top:2px;flex:none}
+h3{font-size:15px;margin:16px 0 8px;font-weight:600}
+button,select,input[type=number]{font:inherit;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:40px}
+button{cursor:pointer}button.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rk{display:grid;grid-template-columns:28px minmax(0,1.3fr) minmax(0,2fr) 44px;gap:10px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--line);cursor:pointer}
+.rk:hover{background:var(--soft)}
+.rk .n{color:var(--mut);font-variant-numeric:tabular-nums;text-align:right}
+.rk.top .n{color:var(--acc);font-weight:700}
+.rk .t{font-weight:500;line-height:1.25}.rk .t small{display:block;color:var(--mut);font-weight:400;font-size:13px}
+.bar{display:flex;height:14px;border-radius:3px;overflow:hidden;background:var(--soft)}
+.bar i{display:block;height:100%}
+.sc{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);margin:6px 0 10px}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.pill{display:inline-block;font-size:12px;padding:1px 7px;border-radius:99px;background:var(--soft);color:var(--mut);margin:2px 4px 2px 0;white-space:nowrap}
+.pill.acc{background:var(--acc);color:#fff}
+.strip{display:flex;height:26px;border-radius:6px;overflow:hidden;margin:6px 0}
+.strip i{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-style:normal;white-space:nowrap;overflow:hidden}
+svg text{fill:var(--ink);font-family:Geist,system-ui,sans-serif}
+.cal{display:grid;grid-template-columns:110px repeat(12,minmax(56px,1fr));min-width:860px;border-top:1px solid var(--line)}
+.cal>div{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:4px;min-height:44px}
+.cal .h{font-size:13px;color:var(--mut);font-weight:600;padding:6px 4px}
+.cal .rg{font-size:13px;font-weight:600}
+.chip{display:block;font-size:12px;line-height:1.2;padding:3px 5px;border-radius:4px;margin:0 0 3px;cursor:pointer;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip.sel{outline:2px solid var(--ink);outline-offset:1px}
+.venn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:700px){.venn{grid-template-columns:minmax(0,1fr)}}
+.vl h4{margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid;font-size:15px}
+.vl div{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px;cursor:pointer}.vl div span{color:var(--mut);white-space:nowrap}
+.mx{border-collapse:collapse;font-size:12px}
+.mx th{font-weight:500;color:var(--mut);vertical-align:bottom;padding:2px}
+.mx th.ev{height:150px;white-space:nowrap}.mx th.ev div{transform:rotate(-55deg);transform-origin:left bottom;width:18px;translate:10px -4px;cursor:pointer}
+.mx td{width:20px;height:20px;border:1px solid var(--bg);padding:0}
+.mx td.lab{width:auto;white-space:nowrap;padding:0 8px 0 0;font-size:13px;max-width:240px;overflow:hidden;text-overflow:ellipsis}
+.mx tr:hover td.lab{color:var(--acc)}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:120px}
+.tc h4{margin:0 0 2px;font-size:15px}.tc p{margin:0 0 8px;color:var(--mut);font-size:13px}
+.ti{display:flex;justify-content:space-between;gap:6px;align-items:center;background:var(--bg);border-radius:6px;padding:6px 8px;margin:0 0 6px;font-size:13px}
+.ti span{cursor:pointer;line-height:1.25}.ti select{font-size:13px;min-height:32px;padding:2px 4px;max-width:92px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0}
+.cards .panel b{font-size:26px;display:block;line-height:1.1}.cards .panel span{color:var(--mut);font-size:13px}
+#dr{position:fixed;inset:0 0 0 auto;width:min(620px,100%);background:var(--card);border-left:1px solid var(--line);z-index:20;transform:translateX(105%);transition:transform .2s;overflow-y:auto;padding:20px;box-shadow:-10px 0 30px #0003}
+#dr.on{transform:none}
+#dr .kp4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}
+#dr .kp4 div{border:1px solid var(--line);border-radius:8px;padding:8px 10px;display:flex;flex-direction:column}
+#dr .kp4 b{font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}#dr .kp4 span{font-size:12px;color:var(--mut)}
+#dr .kp4 .hk{background:var(--ink);border-color:var(--ink)}#dr .kp4 .hk b{color:var(--card)}#dr .kp4 .hk span{color:var(--soft)}
+#dr .hl{border:2px solid var(--ink);border-radius:10px;overflow:hidden;margin:14px 0}
+#dr .hl>header{background:var(--ink);color:var(--card);padding:10px 14px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+#dr .hl>header h3{margin:0;font-size:16px}#dr .hl>header span{font-size:12px;opacity:.8}
+#dr .hl>.bd{padding:2px 14px 12px}
+#dr .sg{background:var(--soft);border-radius:10px;padding:12px 14px;margin:14px 0}
+#dr .sg>header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}#dr .sg>header h3{margin:0;font-size:16px}#dr .sg>header span{font-size:12px;color:var(--mut)}
+#dr h4{margin:12px 0 4px;font-size:13.5px;display:flex;align-items:center;gap:7px}#dr h4 small{color:var(--mut);font-weight:500}
+#dr ul.ol{list-style:none;padding:0;margin:0}#dr ul.ol li{border-top:1px solid var(--line);padding:7px 0;display:flex;gap:10px;justify-content:space-between;align-items:flex-start;font-size:13.5px}
+#dr ul.ol li>div{display:flex;flex-direction:column;gap:1px;min-width:0}
+#dr .cd{display:inline-block;width:9px;height:9px;border-radius:2px;flex:none}
+#dr .l2{color:var(--mut);font-size:12.5px}
+#dr .dk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600}#dr .dk i{width:8px;height:8px;border-radius:50%;flex:none;box-sizing:border-box}
+#dr .dk.ok{color:light-dark(#0E6B4A,#4ade80)}#dr .dk.ok i{background:#16A34A}
+#dr .dk.no,#dr .dk.q{color:var(--mut);font-weight:500}#dr .dk.no i{border:1.5px solid var(--mut)}#dr .dk.q i{border:1.5px dashed #B08A2E}
+#dr .tg{flex:none;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:4px;white-space:nowrap}
+#dr .tg.c{background:#0E6B4A;color:#fff}#dr .tg.b{border:1px solid var(--line);color:var(--mut)}#dr .tg.p{border:1px solid var(--line);color:var(--mut);background:var(--card)}#dr .tg.i{border:1px dashed #B08A2E;color:var(--mut);background:var(--card)}
+#dr .ch{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:10px 0 4px}
+#dr .ch div{background:var(--card);border:1px solid #0E6B4A;border-radius:8px;padding:8px 10px;display:flex;flex-direction:column;font-size:13px}
+#dr .ch small{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:light-dark(#0E6B4A,#4ade80)}
+#dr .more{background:none;border:none;padding:6px 0;color:var(--acc);font-weight:600;font-size:13px;min-height:32px}
+#dr details{margin:14px 0;border-top:1px solid var(--line);padding-top:10px}#dr summary{cursor:pointer;font-weight:600;font-size:14px}
+#dr .empty{border:1px dashed var(--line);border-radius:8px;padding:10px 12px;color:var(--mut);font-size:13.5px;margin:10px 0 0}
+
+#dr h2{padding-right:50px}
+#dr .x{position:absolute;right:14px;top:14px}
+#dr dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 12px;font-size:14px;margin:12px 0}
+#dr dt{color:var(--mut)}#dr dd{margin:0}
+#dr ul{padding-left:18px;margin:4px 0 10px;font-size:14px}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;z-index:30;max-width:260px;display:none}
+.note{font-size:13px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){#dr{transition:none}}
+</style></head><body>
+<header>
+<h1>Where Secura should show up in 2027</h1>
+<p class="lede">158 events, scored on how big they are and who attends: police and public safety chiefs, enterprise security heads, security company buyers, partners, leads, and drone focus. Move the weights and the ranking, map, calendar and plan all follow.</p>
+<div class="kpis" id="kpis"></div>
+</header>
+<nav><div id="nav">
+<a href="#rank">Ranking</a><a href="#map">Opportunity map</a><a href="#calendar">Year by region</a><a href="#venn">Security vs drone</a><a href="#who">Who's where</a><a href="#plan">Effort plan</a>
+</div></nav>
+<main>
+<section id="v-rank">
+<h2 id="rankTitle">Ranking</h2>
+<p class="sub">Each bar shows what the score is made of. The orange numbers are the shortlist: top events with at most a set number per country, so one market can't swallow the budget.</p>
+<div class="grid">
+<div class="panel" id="ctls">
+<h3 style="margin-top:0">Who matters</h3>
+<div id="wts"></div>
+<h3>Where</h3>
+<div id="rwts"></div>
+<h3>Rules from the Nitin meeting</h3>
+<label class="tog"><input type="checkbox" id="tDef" checked><span>Halve defence-led shows (not the main persona)</span></label>
+<label class="tog"><input type="checkbox" id="tNeg" checked><span>Partner warning: cut Perimeter Protection (irrelevant exhibitors)</span></label>
+<label class="tog"><input type="checkbox" id="tAcc" checked><span>Shortlist only events where at least one of your own accounts (police, security companies, partners, leads) is listed</span></label>
+<label class="tog"><input type="checkbox" id="tWn" checked><span>Count the wider-net orgs (INTERPOL, CSOs, ministries), at most 5 per type per event, so a long speaker list can't win on its own</span></label>
+<h3>Shortlist</h3>
+<div class="ctl"><label>Events on the shortlist <output id="oN"></output></label><input type="range" id="sN" min="3" max="15" value="8"></div>
+<div class="ctl"><label>Max per country <output id="oC"></output></label><input type="range" id="sC" min="1" max="4" value="2"></div>
+<div class="seg" id="mode"><button data-m="score" class="on">Best score</button><button data-m="cover">Most distinct accounts</button></div>
+<small class="note" style="display:block;margin-top:6px">"Most distinct accounts" picks events one at a time so each new pick reaches people the earlier ones don't.</small>
+<button style="margin-top:12px;width:100%" id="reset">Reset weights</button>
+</div>
+<div>
+<div class="panel" style="margin-bottom:14px"><b id="cov"></b><div class="strip" id="rstrip"></div><div class="leg" id="rleg"></div></div>
+<div class="leg" id="cleg"></div>
+<div id="list"></div>
+</div></div>
+</section>
+
+<section id="v-map">
+<h2>Opportunity map: audience vs drone appetite</h2>
+<p class="sub">Right means more of your target accounts attend. Up means more drone content and drone competitors. Bubble size is the score, colour is the region. The four corners suggest how much effort each event deserves.</p>
+<div class="leg" id="mleg"></div>
+<div class="panel" style="padding:8px"><svg id="qsvg" width="100%" height="560" role="img" aria-label="Scatter of events by audience and drone focus"></svg></div>
+</section>
+
+<section id="v-calendar">
+<h2>The year by region</h2>
+<p class="sub">Darker chips score higher. Outlined chips are on the shortlist. Look for gaps and clusters: three strong events in one month in one country is a sign to pick one.</p>
+<div class="seg" id="calf" style="margin-bottom:10px"><button data-f="all" class="on">All events</button><button data-f="30">Top 30</button><button data-f="short">Shortlist only</button></div>
+<div class="scroll panel" style="padding:0"><div class="cal" id="cal"></div></div>
+</section>
+
+<section id="v-venn">
+<h2>Security industry vs drone industry</h2>
+<p class="sub">Security industry is your buyers (police, public safety, security companies, leads, wider-net orgs) plus security and public-safety tech (PSIM, CAD, VMS, radio: Genetec, Milestone, Hexagon, Motorola and so on). Drone industry is drone competitors, counter-drone, DJI and dealers, and drone partners. Events in the middle put both worlds in one room.</p>
+<label class="tog"><input type="checkbox" id="vx"><span>Leave out Milestone, Genetec, Airbus and Hexagon, the four most common names</span></label>
+<div style="display:flex;justify-content:center"><svg id="vsvg" width="440" height="270" viewBox="0 0 440 270" role="img" aria-label="Venn of events"></svg></div>
+<div class="venn" id="vlists"></div>
+<p class="note">Numbers are security + drone. Each company counts once per event.</p>
+</section>
+
+<section id="v-who">
+<h2>Who's where</h2>
+<p class="sub">Your accounts down the side, the top events across. Read a row to find where to meet one account; read a column to see who an event delivers. Filled is confirmed for 2027, mid is last edition, faint is inferred.</p>
+<div class="seg" id="wf" style="margin-bottom:8px"></div>
+<div class="seg" id="wc" style="margin-bottom:10px"><button data-c="top" class="on">Top 24 events</button><button data-c="short">Shortlist</button></div>
+<div class="scroll panel"><table class="mx" id="mx"></table></div>
+</section>
+
+<section id="v-plan">
+<h2>Effort plan</h2>
+<p class="sub">Each candidate gets an effort tier. The suggestion comes from its corner on the opportunity map; change any of them. The plan is kept in this browser only. Costs per tier are placeholders to replace with real quotes.</p>
+<div class="cards" id="pk"></div>
+<div class="panel" style="margin-bottom:14px"><b>Region mix of the plan</b><div class="strip" id="pstrip"></div><div class="leg" id="pleg"></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px" id="costs"></div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><button id="psug" class="pri">Fill from shortlist</button><button id="pclr">Clear plan</button><button id="pcp">Copy plan as a table</button><span class="note" id="pmsg"></span></div>
+<div class="tiers" id="tiers"></div>
+</section>
+<p class="note">Data: "Events Jan–Mar 2027: accounts and competitors" (all of 2027) and "wider net of key orgs", read 15 Dec 2026. Blank is not a no: many 2027 lists are not out, and visitors don't appear on public lists.</p>
+</main>
+<aside id="dr" aria-live="polite"><button class="x" id="drx" aria-label="Close">Close</button><div id="drc"></div></aside>
+<div class="tip" id="tip"></div>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RC={'Europe':'#ff4f00','Middle East':'#7a3cff','North America':'#1f6feb','Asia Pacific':'#13a37a','Latin America':'#c2185b','Africa':'#8d6e63'};
+const REGS=Object.keys(RC);
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const SW={c:1,l:.7,i:.4},AX=12,DY=1.6,CAP=5;
+const W0={champ:4,scale:5,dm:3,sec:1.5,ent:1.5,pl:1.5,drone:2,rep:1,comp:.5};
+const WL={champ:['Key drone champions speaking','Taryn Evans (NPCC), Simon Bachelor (British Transport Police) and Christiaan De Ridder (Politie Westkust, FlytBase champion), per person'],scale:['Event size','Attendees and exhibitors, on a log scale. Unresearched events count as about 1,000 people'],dm:['Police, public safety, government','CSOs, chiefs and agencies that buy or set rules'],sec:['Security companies','Guarding and integrator buyers over €50m'],ent:['Enterprise security chiefs','Wider-net CSOs: energy, airports, venues'],pl:['Partners, customers and leads','Partner validation and warm pipeline'],drone:['Drone focus','How much of the programme is about drones'],rep:['Repeat attendance','Accounts seen there in more than one edition'],comp:['Drone competitors present','Proof buyers come; also where you get compared']};
+const R0={'Europe':1.1,'Middle East':1.1,'North America':.95,'Asia Pacific':.8,'Latin America':.7,'Africa':.7};
+let W={...W0},RW={...R0},mode='score',EV=[],SHORT=[],calF='all',wF='all',wC='top';
+const TIERS=[['booth','Full booth','Stand, demo, team of 3+'],['attend','Attend','One person walks the floor, books meetings'],['partner','Via partner','On a partner’s stand or invite'],['skip','Skip','Not this year']];
+let COST={booth:60000,attend:4000,partner:2000,skip:0};
+let PLAN={};
+try{PLAN=JSON.parse(localStorage.getItem('secPlan')||'{}');const c=JSON.parse(localStorage.getItem('secCost')||'null');if(c){delete c.speak;COST={...COST,...c}}}catch(e){}
+for(const k in PLAN)if(PLAN[k]=='speak')delete PLAN[k];
+const save=()=>{try{localStorage.setItem('secPlan',JSON.stringify(PLAN));localStorage.setItem('secCost',JSON.stringify(COST))}catch(e){}};
+
+function prep(){
+ for(const e of EV){
+  e.cnt={police:0,secco:0,partner:0,lead:0,secura:0};const by={};
+  for(const [n,t,s,h,k] of e.a){if(k)e.cnt[t]++;(by[n]=by[n]||new Set()).add(s)}
+  e.rep=Object.values(by).filter(s=>['c','l','o'].filter(x=>s.has(x)).length>1).length;
+  e.dc=e.x.filter(x=>x[1]=='drone'&&x[3]).length;
+  e.ind=new Set(e.x.filter(x=>x[3]).map(x=>x[0]).concat(e.a.filter(a=>a[1]=='secura'&&a[4]).map(a=>a[0])));
+  e.buy=new Set(e.a.filter(a=>a[1]!='secura'&&a[4]&&!e.ind.has(a[0])).map(a=>a[0]).concat(e.wn.filter(w=>SW[w[2]]).map(w=>w[0])));
+  const wv=t=>e.wn.filter(w=>w[1]==t||(t=='gov'&&w[1]=='police')).reduce((s,w)=>s+(SW[w[2]]||0),0);
+  e.wDm=Math.min(wv('gov'),CAP);e.wEnt=Math.min(e.wn.filter(w=>w[1]=='enterprise'||w[1]=='secco').reduce((s,w)=>s+(SW[w[2]]||0),0),CAP);e.sc=e.att?Math.max(Math.log10(e.att/100),0):1;e.ch=(e.ks||[]).reduce((s,k)=>s+(k[3]=='c'?1:.4),0);e.cdm=e.pp?e.sc*e.pp[0]*4:0;e.cent=e.pp?e.sc*e.pp[1]*4:0;
+  e.wPl=e.wn.filter(w=>w[1]=='partner').reduce((s,w)=>s+(SW[w[2]]||0),0);
+ }
+}
+function score(){
+ const wn=$('#tWn').checked,df=$('#tDef').checked,ng=$('#tNeg').checked;
+ for(const e of EV){
+  const p={
+   champ:W.champ*e.ch,
+   scale:W.scale*e.sc,
+   dm:W.dm*(e.cnt.police+(wn?e.wDm:0)+e.cdm),
+   sec:W.sec*e.cnt.secco,
+   ent:W.ent*((wn?e.wEnt:0)+e.cent),
+   pl:W.pl*(e.cnt.partner+e.cnt.lead+(wn?e.wPl:0)),
+   drone:W.drone*e.dl*1.5,
+   rep:W.rep*e.rep,
+   comp:W.comp*Math.min(e.dc,6)};
+  let m=RW[e.r]??1;if(df&&e.df)m*=.5;if(ng&&e.neg)m*=.3;
+  for(const k in p)p[k]*=m;
+  e.p=p;e.s=Object.values(p).reduce((a,b)=>a+b,0);
+  e.aud=e.cnt.police*3+e.cnt.secco*1.5+e.cnt.partner*2+e.cnt.lead+(wn?e.wDm*3+e.wEnt*1.5+e.wPl:0)+e.sc*3+e.cdm*3+e.cent*1.5;
+  e.dr=e.dl+Math.min(e.dc,6)/3;
+ }
+ EV.sort((a,b)=>b.s-a.s);
+ const N=+$('#sN').value,C=+$('#sC').value,per={},ac=$('#tAcc').checked,own=e=>e.cnt.police+e.cnt.secco+e.cnt.partner+e.cnt.lead>0;
+ SHORT=[];
+ if(mode=='score'){
+  for(const e of EV){if(SHORT.length>=N)break;if((per[e.co]||0)>=C||e.s<=0||(ac&&!own(e)))continue;per[e.co]=(per[e.co]||0)+1;SHORT.push(e)}
+ }else{
+  const got=new Set();
+  while(SHORT.length<N){let best=null,bv=0;
+   for(const e of EV){if(SHORT.includes(e)||(per[e.co]||0)>=C||(ac&&!own(e)))continue;let v=0;for(const b of e.buy)if(!got.has(b))v++;v=v*(RW[e.r]??1)*(df&&e.df?.5:1)*(ng&&e.neg?.3:1)+e.s/1000;if(v>bv){bv=v;best=e}}
+   if(!best||bv<.01)break;SHORT.push(best);per[best.co]=(per[best.co]||0)+1;for(const b of best.buy)got.add(b)}
+ }
+}
+const reach=list=>{const s=new Set();for(const e of list)for(const b of e.buy)s.add(b);return s.size};
+const allBuyers=()=>{const s=new Set();for(const e of EV)for(const b of e.buy)s.add(b);return s.size};
+const COMP=[['champ','#e11d48','Key drone champions'],['scale','#c9a227','Event size'],['dm','#1240e0','Police, public safety, gov'],['sec','#5b8def','Security companies'],['ent','#8fb3ff','Enterprise CSOs'],['pl','#13a37a','Partners & leads'],['drone','#ff4f00','Drone focus'],['rep','#7a3cff','Repeat attendance'],['comp','#9aa0a8','Drone competitors']];
+
+function stripHTML(list,el,leg){
+ const c={};for(const e of list)c[e.r]=(c[e.r]||0)+1;const n=list.length||1;
+ el.innerHTML=REGS.filter(r=>c[r]).map(r=>`<i style="width:${c[r]/n*100}%;background:${RC[r]}">${c[r]}</i>`).join('')||'<i style="width:100%;background:var(--soft);color:var(--mut)">nothing yet</i>';
+ leg.innerHTML=REGS.filter(r=>c[r]).map(r=>`<span><i style="background:${RC[r]}"></i>${r} ${c[r]}</span>`).join('');
+}
+function rRank(){
+ const mx=Math.max(...EV.map(e=>e.s),1);
+ const sh=new Set(SHORT);let idx=0;const rank=new Map(SHORT.map((e,i)=>[e,i+1]));
+ $('#cleg').innerHTML=COMP.map(c=>`<span><i style="background:${c[1]}"></i>${c[2]}</span>`).join('');
+ $('#list').innerHTML=EV.slice(0,40).map((e,i)=>`<div class="rk${sh.has(e)?' top':''}" data-id="${e.id}"><span class="n">${sh.has(e)?rank.get(e):i+1}</span><span class="t">${esc(e.n)}${e.ch?' <span class="pill" style="background:#e11d48;color:#fff">'+(e.ks.map(k=>k[0].split(' ')[0]).join(' + '))+'</span>':''}<small>${esc(e.d)} · ${esc(e.c)}</small></span><span class="bar">${COMP.map(c=>e.p[c[0]]>0?`<i style="width:${e.p[c[0]]/mx*100}%;background:${c[1]}" title="${c[2]}: ${e.p[c[0]].toFixed(1)}"></i>`:'').join('')}</span><span class="sc">${e.s.toFixed(0)}</span></div>`).join('')+'<p class="note">Showing the top 40. Click any event for the full detail.</p>';
+ const r=reach(SHORT),t=allBuyers();
+ $('#cov').textContent=`The shortlist of ${SHORT.length} reaches ${r} of ${t} known buyer accounts (${Math.round(r/t*100)}%)`;
+ stripHTML(SHORT,$('#rstrip'),$('#rleg'));
+ $('#rankTitle').textContent=`Top pick: ${SHORT[0]?.n||'none'}`;
+}
+function kpis(){
+ const eu=SHORT.filter(e=>e.r=='Europe'||e.r=='Middle East').length;
+ $('#kpis').innerHTML=[[EV.length,'events tracked'],[SHORT.length,'on the shortlist'],[`${eu} of ${SHORT.length}`,'in Europe or Middle East'],[reach(SHORT),'buyer accounts reached'],[EV.filter(e=>e.dl==3).length,'drone-only events']].map(k=>`<div class="kpi"><b>${esc(k[0])}</b><span>${k[1]}</span></div>`).join('');
+}
+// quadrant
+const qsvg=$('#qsvg');
+function rMap(){
+ const w=qsvg.clientWidth||900,h=560,pl=44,pr=16,pt=30,pb=44;
+ const xs=v=>pl+Math.sqrt(v)/Math.sqrt(Math.max(...EV.map(e=>e.aud),1))*(w-pl-pr);
+ const ys=v=>h-pb-v/5*(h-pt-pb);
+ const mx=Math.max(...EV.map(e=>e.s),1),sh=new Set(SHORT);
+ const xm=xs(AX),ym=ys(DY);
+ let s=`<rect x="${xm}" y="${pt}" width="${w-pr-xm}" height="${ym-pt}" fill="#ff4f00" opacity=".07"/>`;
+ s+=`<line x1="${xm}" x2="${xm}" y1="${pt}" y2="${h-pb}" stroke="currentColor" opacity=".25" stroke-dasharray="4 4"/><line x1="${pl}" x2="${w-pr}" y1="${ym}" y2="${ym}" stroke="currentColor" opacity=".25" stroke-dasharray="4 4"/>`;
+ const q=[[w-pr-6,pt+14,'end','Flagship: booth or headline sponsor'],[pl+6,pt+14,'start','Drone crowd, few buyers: send one person'],[w-pr-6,h-pb-8,'end','Buyers, little drone talk'],[pl+6,h-pb-8,'start','Skip or via partner']];
+ s+=q.map(([x,y,a,t])=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="13" font-weight="600" opacity=".7">${t}</text>`).join('');
+ s+=`<text x="${(w)/2}" y="${h-10}" text-anchor="middle" font-size="13" opacity=".7">Target accounts and decision makers attending →</text><text transform="translate(14 ${h/2}) rotate(-90)" text-anchor="middle" font-size="13" opacity=".7">Drone appetite →</text>`;
+ const pts=EV.map((e,i)=>({e,x:xs(e.aud),y:ys(e.dr)+((e.id*37)%11-5),r:4+Math.sqrt(Math.max(e.s,0)/mx)*16}));
+ s+=pts.slice().reverse().map(p=>`<circle data-id="${p.e.id}" cx="${p.x}" cy="${p.y}" r="${p.r}" fill="${RC[p.e.r]}" fill-opacity="${sh.has(p.e)?.9:.45}" stroke="${sh.has(p.e)?'currentColor':'none'}" stroke-width="2" style="cursor:pointer"/>`).join('');
+ const lab=[];for(const p of pts.slice(0,22)){const ly=p.y-p.r-4;if(lab.some(l=>Math.abs(l.x-p.x)<110&&Math.abs(l.y-ly)<14))continue;const lx=Math.min(Math.max(p.x,pl+70),w-pr-70);lab.push({x:p.x,y:ly});s+=`<text x="${lx}" y="${ly}" text-anchor="middle" font-size="12" font-weight="${sh.has(p.e)?600:400}" pointer-events="none">${esc(p.e.n.replace(/ \(.*\)/,'').slice(0,26))}</text>`}
+ qsvg.innerHTML=s;
+ $('#mleg').innerHTML=REGS.map(r=>`<span><i style="background:${RC[r]}"></i>${r}</span>`).join('')+'<span>Outlined: on the shortlist</span>';
+}
+const ro=new ResizeObserver(()=>{if($('#v-map').classList.contains('on'))rMap()});ro.observe(qsvg);
+// calendar
+function rCal(){
+ const sh=new Set(SHORT),mx=Math.max(...EV.map(e=>e.s),1);
+ let list=EV;if(calF=='30')list=EV.slice(0,30);if(calF=='short')list=SHORT;
+ let h='<div class="h"></div>'+MON.map(m=>`<div class="h">${m}</div>`).join('');
+ for(const r of REGS){const rl=list.filter(e=>e.r==r);if(!rl.length&&calF!='all')continue;
+  h+=`<div class="rg" style="color:${RC[r]}">${r}</div>`;
+  for(let m=1;m<=12;m++)h+=`<div>${rl.filter(e=>e.m==m).sort((a,b)=>b.s-a.s).map(e=>`<span class="chip${sh.has(e)?' sel':''}" data-id="${e.id}" style="background:${RC[r]};opacity:${(.3+.7*Math.max(e.s,0)/mx).toFixed(2)}" title="${esc(e.n)} · ${esc(e.d)}">${esc(e.n)}</span>`).join('')}</div>`;
+ }
+ const nd=list.filter(e=>!e.m);
+ if(nd.length)h+=`<div class="rg">Date not set</div><div style="grid-column:span 12">${nd.map(e=>`<span class="chip" data-id="${e.id}" style="display:inline-block;margin-right:4px;background:${RC[e.r]};opacity:.6">${esc(e.n)}</span>`).join('')}</div>`;
+ $('#cal').innerHTML=h;
+}
+
+const ACG=[['dock','Dock signal','#e11d48','Verified DJI dock, a dock in trial or use, or on your police-with-docks list'],['drone','Drones in use or being bought','#ff4f00','Clear drone programme, no dock yet'],['plan','Drone plans only','#ffa36b','Intent, nothing bought'],['dsec','Drone security operators',"#7a3cff",''],['secco','Big security companies','#1240e0','Guarding and integrator majors to tap into'],['ent','Enterprise security heads','#5b8def','CSOs and security leads at large operators'],['ps','Police and public safety, no drone signal on file','#8fb3ff',''],['gov','Government and agencies','#9aa0a8',''],['partner','Partners','#13a37a',''],['lead','Leads','#c9a227','']];
+function acHTML(e){if(!e.ac||!e.ac.length)return'';const by={};for(const x of e.ac)(by[x[0]]=by[x[0]]||[]).push(x);
+ const bar=ACG.filter(g=>by[g[0]]).map(g=>`<i title="${g[1]}" style="flex:${by[g[0]].length};background:${g[2]}"></i>`).join('');
+ return `<h3>Accounts by type (${e.ac.length})</h3><div style="display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0 10px">${bar}</div>`+ACG.filter(g=>by[g[0]]).map(g=>`<p style="margin:8px 0 2px"><b><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${g[2]};margin-right:6px"></span>${g[1]} (${by[g[0]].length})</b>${g[3]?` <span class="note">${g[3]}</span>`:''}</p><ul style="margin:0 0 4px">${by[g[0]].map(x=>`<li>${x[3]?`<a href="${esc(x[3])}" target="_blank" rel="noopener">${esc(x[1])}</a>`:esc(x[1])}${x[2]?` <span class="note">(${esc(x[2])})</span>`:''}</li>`).join('')}</ul>`).join('')}
+// venn
+const BIG=['Milestone Systems','Genetec','Airbus','Hexagon'];
+const SECP=new Set(['Genetec','Milestone Systems','Hexagon','Advancis','Airbus','Avigilon','Securiton','ASTRID','LUGN Security','LUGN Security (Nimo)','MSS Security','Titan Protection','Belgian Police','Sirius Insights','FS Systems','Solectric','DataFromSky','IoT squared','Navigate','EMY','AI View Group']);
+function vsets(e){const S=new Set(),D=new Set();
+ for(const a of e.a){if(!a[4])continue;if(a[1]=='partner'||a[1]=='secura'){(SECP.has(a[0])?S:D).add(a[0])}else S.add(a[0])}
+ for(const w of e.wn){if(!SW[w[2]])continue;if(w[1]=='partner')D.add(w[0]);else S.add(w[0])}
+ for(const x of e.x){if(!x[3])continue;(x[1]=='sectech'?S:D).add(x[0])}
+ return [S,D]}
+function rVenn(){
+ const ex=$('#vx').checked,f=s=>[...s].filter(n=>!(ex&&BIG.includes(n))).length;
+ const g={b:[],both:[],i:[]};
+ for(const e of EV){const [vs,vd]=vsets(e),b=f(vs),i=f(vd);if(!b&&!i)continue;(b&&i?g.both:b?g.b:g.i).push([e,b,i])}
+ for(const k in g)g[k].sort((x,y)=>(y[1]+y[2])-(x[1]+x[2]));
+ $('#vsvg').innerHTML=`<circle cx="160" cy="135" r="118" fill="#1240e0" fill-opacity=".18" stroke="#1240e0"/><circle cx="280" cy="135" r="118" fill="#ff4f00" fill-opacity=".18" stroke="#ff4f00"/>
+ <text x="110" y="135" text-anchor="middle" font-size="38" font-weight="600">${g.b.length}</text><text x="110" y="160" text-anchor="middle" font-size="13">security only</text>
+ <text x="220" y="135" text-anchor="middle" font-size="38" font-weight="600">${g.both.length}</text><text x="220" y="160" text-anchor="middle" font-size="13">both</text>
+ <text x="330" y="135" text-anchor="middle" font-size="38" font-weight="600">${g.i.length}</text><text x="330" y="160" text-anchor="middle" font-size="13">drone only</text>`;
+ const col=(t,c,a)=>`<div class="vl"><h4 style="border-color:${c}">${t}</h4>${a.map(([e,b,i])=>`<div data-id="${e.id}"><b style="font-weight:500">${esc(e.n)}</b><span>${b} + ${i}</span></div>`).join('')}</div>`;
+ $('#vlists').innerHTML=col('Security industry only','#1240e0',g.b)+col('Both','var(--ink)',g.both)+col('Drone industry only','#ff4f00',g.i);
+}
+// matrix
+const WT=[['all','Everyone'],['police','Police & public safety'],['gov','Government'],['enterprise','Enterprise CSOs'],['secco','Security companies'],['partner','Partners & customers'],['lead','Leads']];
+function rWho(){
+ $('#wf').innerHTML=WT.map(([k,l])=>`<button data-w="${k}" class="${wF==k?'on':''}">${l}</button>`).join('');
+ const cols=wC=='short'?SHORT:EV.slice(0,24);
+ const acc=new Map();
+ for(const e of cols){
+  for(const [n,t,s,h,k] of e.a){if(t=='secura'||!k)continue;const o=acc.get(n)||{t,ev:{}};o.ev[e.id]=o.ev[e.id]=='c'?'c':s;acc.set(n,o)}
+  for(const [n,t,s] of e.wn){if(!SW[s])continue;const o=acc.get(n)||{t,ev:{}};o.ev[e.id]=s;acc.set(n,o)}
+ }
+ let rows=[...acc].filter(([n,o])=>wF=='all'||o.t==wF||(wF=='police'&&o.t=='police'));
+ rows.sort((a,b)=>Object.keys(b[1].ev).length-Object.keys(a[1].ev).length||a[0].localeCompare(b[0]));
+ rows=rows.slice(0,80);
+ const tc={police:'#1240e0',gov:'#3f5fd6',enterprise:'#8fb3ff',secco:'#5b8def',partner:'#13a37a',lead:'#7a3cff'};
+ const op={c:1,l:.55,i:.25,o:.15};
+ let h=`<tr><th></th>${cols.map(e=>`<th class="ev"><div data-id="${e.id}" title="${esc(e.n)}">${esc(e.n.replace(/ \(.*\)/,'').slice(0,24))}</div></th>`).join('')}<th></th></tr>`;
+ h+=rows.map(([n,o])=>`<tr><td class="lab" title="${esc(n)}">${esc(n)}</td>${cols.map(e=>{const s=o.ev[e.id];return `<td style="background:${s?tc[o.t]||'#888':'var(--soft)'};opacity:${s?op[s]||.3:1}" ${s?`title="${esc(n)} at ${esc(e.n)}: ${s=='c'?'confirmed 2027':s=='l'?'last edition':'inferred'}"`:''}></td>`}).join('')}<td class="note" style="padding-left:6px">${Object.keys(o.ev).length}</td></tr>`).join('');
+ $('#mx').innerHTML=h+(rows.length?'':'<tr><td class="lab">No accounts of this type at these events.</td></tr>');
+}
+// plan
+function sugTier(e){if(e.aud>=AX&&e.dr>=DY)return 'booth';if(e.aud>=AX||e.dr>=DY)return 'attend';return 'partner'}
+function rPlan(){
+ const ids=new Set([...Object.keys(PLAN).map(Number)]);
+ const cand=[...new Set([...EV.slice(0,30),...EV.filter(e=>ids.has(e.id))])];
+ const tierOf=e=>PLAN[e.id]||'unset';
+ $('#tiers').innerHTML=TIERS.map(([k,l,d])=>`<div class="tc"><h4>${l}</h4><p>${d}</p>${cand.filter(e=>tierOf(e)==k).map(e=>item(e)).join('')||'<p>None</p>'}</div>`).join('')+
+  `<div class="tc" style="grid-column:1/-1"><h4>Not placed yet</h4><p>The 30 highest scoring events not yet in a tier, with a suggested tier.</p><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 8px">${cand.filter(e=>tierOf(e)=='unset').map(e=>item(e,true)).join('')}</div></div>`;
+ const act=EV.filter(e=>['booth','attend'].includes(PLAN[e.id]));
+ const all=EV.filter(e=>PLAN[e.id]&&PLAN[e.id]!='skip');
+ const cost=all.reduce((s,e)=>s+(COST[PLAN[e.id]]||0),0);
+ const tgt=act.length>=5&&act.length<=10?'within the 5–10 target':act.length<5?'below the 5–10 target':'above the 5–10 target';
+ $('#pk').innerHTML=[[act.length,`Secura events (${tgt})`],[all.length-act.length,'via partners'],['€'+Math.round(cost/1000)+'k','placeholder budget'],[reach(all),'buyer accounts reached'],[act.filter(e=>e.r=='North America').length,'in the US or Canada']].map(k=>`<div class="panel"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('');
+ stripHTML(all,$('#pstrip'),$('#pleg'));
+ $('#costs').innerHTML='<span class="note">Cost per event:</span>'+TIERS.slice(0,3).map(([k,l])=>`<label style="font-size:13px">${l} € <input type="number" data-c="${k}" value="${COST[k]}" step="1000" min="0" style="width:96px"></label>`).join('');
+}
+function item(e,sug){const t=PLAN[e.id]||'';return `<div class="ti"><span data-id="${e.id}">${esc(e.n)}<br><small class="note">${esc(e.d)} · ${esc(e.co)}${sug?' · suggest '+TIERS.find(x=>x[0]==sugTier(e))[1].toLowerCase():''}</small></span><select data-p="${e.id}" aria-label="Tier for ${esc(e.n)}"><option value="">Tier…</option>${TIERS.map(([k,l])=>`<option value="${k}"${t==k?' selected':''}>${l}</option>`).join('')}</select></div>`}
+
+// drawer accounts: 2027 hitlist vs signals from past editions (one row per organisation)
+const CB=[['ps','Police and public safety','#1F4FC9'],['secco','Security majors','#7C5A10'],['ent','Enterprise security leaders','#86A6EE'],['gov','Government and agencies','#8E949C'],['lead','Your leads','#C9A227'],['integ','Integrators and drone providers','#0891B2'],['partner','Partners','#6B3FC0'],['sectech','Security tech','#B9A5E6'],['comp','Drone competitors','#C8481F'],['cuas','Counter-drone','#EFA07C']];
+const CBM=Object.fromEntries(CB.map(c=>[c[0],c]));
+const SKG=[['spk','Past speakers'],['exh','Past exhibitors and sponsors'],['att','Past attendees and organiser lists'],['inf','Inferred, not confirmed by name']];
+let ROWS={};const OPEN=new Set();const PER=6;
+function dk(r){return r.bd?`<span class="dk ${r.bd[1]}"><i></i>${esc(r.bd[0])}</span>`:''}
+function orgName(r){return `${r.l?`<a href="${esc(r.l)}" target="_blank" rel="noopener"><b>${esc(r.o)}</b></a>`:`<b>${esc(r.o)}</b>`}${r.s?` <span class="note">${esc(r.s)}</span>`:''}`}
+function grpHTML(key,label,list,rowFn,dot){if(!list.length)return'';const op=OPEN.has(key),L=op?list:list.slice(0,PER);
+ return `<h4>${dot?`<span class="cd" style="background:${dot}"></span>`:''}${esc(label)} <small>${list.length}</small></h4><ul class="ol">${L.map(rowFn).join('')}</ul>${list.length>PER?`<button class="more" data-more="${key}">${op?'Show fewer':'Show all '+list.length}</button>`:''}`}
+function accHTML(e){
+ const R=(ROWS[e.id]||{}).rows||[],H=R.filter(r=>r.h),S=R.filter(r=>!r.h),ks=e.ks||[];
+ const nOk=R.filter(r=>r.bd&&r.bd[1]=='ok').length,nCh=ks.length;
+ const hrow=r=>`<li><div><span>${orgName(r)}</span>${dk(r)}${[r.p,r.d,r.src].filter(Boolean).length?`<span class="l2">${esc([r.p,r.d,r.src].filter(Boolean).join(' · '))}</span>`:''}</div><span style="display:flex;gap:5px;flex:none">${r.bk?`<span class="tg b">Back from ${esc(r.bk)}</span>`:''}<span class="tg c">2027 ${esc(r.h)}</span></span></li>`;
+ const srow=r=>{const c=CBM[r.b]||CB[0],l2=[r.p,r.d].filter(Boolean).join(' · ')||r.src||'';
+  return `<li><div><span style="display:flex;gap:7px;align-items:center"><span class="cd" style="background:${c[2]}"></span><span>${orgName(r)} <span class="note">${esc(c[1])}</span></span></span><span style="padding-left:16px">${dk(r)}</span>${l2?`<span class="l2" style="padding-left:16px">${esc(l2)}</span>`:''}</div><span class="tg ${r.k=='inf'?'i':'p'}">${r.k=='inf'?'Inferred':esc((r.pr||'')+' '+(r.y||''))}</span></li>`};
+ return `<div class="kp4"><div class="hk"><b>${H.length}</b><span>on the 2027 hitlist</span></div><div><b>${S.length}</b><span>signals from past editions</span></div><div><b style="color:light-dark(#0E6B4A,#4ade80)">${nOk}</b><span>confirmed dock users</span></div><div><b>${nCh}</b><span>champions spoke before</span></div></div>
+ <section class="hl"><header><h3>2027 hitlist <span style="opacity:.7;font-weight:500">${H.length}</span></h3><span>Confirmed for the 2027 edition.</span></header><div class="bd">
+ ${H.length?CB.map(c=>grpHTML(e.id+'h'+c[0],c[1],H.filter(r=>r.b==c[0]),hrow,c[2])).join(''):'<p class="empty">No 2027 names yet from your accounts. Use the signals below, and check back when the 2027 programme or exhibitor list is out.</p>'}
+ </div></section>
+ <section class="sg"><header><h3>Signals from past editions <span class="note" style="font-weight:500">${S.length}</span></h3><span>Who came before. Not confirmed for 2027.</span></header>
+ ${ks.length?`<div class="ch">${ks.map(k=>`<div><small>${k[3]=='c'?'Champion speaking, '+esc(k[2]):'Champion likely, '+esc(k[2])}</small><b>${esc(k[0])}</b><span class="note">${esc(k[1])}</span>${k[4]?`<a href="${esc(k[4])}" target="_blank" rel="noopener" style="font-size:12px">source</a>`:''}</div>`).join('')}</div>`:''}
+ ${SKG.map(([k,l])=>grpHTML(e.id+'s'+k,l,S.filter(r=>r.k==k),srow)).join('')}
+ ${!R.length?'<p class="empty">No matches found on public lists yet. That is not a no.</p>':''}
+ </section>
+ ${(ROWS[e.id]||{}).lines?`<p class="note" style="font-size:12.5px">${ROWS[e.id].lines} list lines merged into ${ROWS[e.id].orgs} organisations. An organisation on the 2027 list shows only in the hitlist, with past years as a tag.</p>`:''}`;
+}
+// drawer
+let CUR=null;
+function open(id){
+ const e=EV.find(x=>x.id==id);if(!e)return;const same=CUR==e.id;CUR=e.id;if(!same)OPEN.clear();const sc=$('#dr').scrollTop;
+ const st={c:'confirmed 2027',l:'last edition',o:'older edition',n:'noted, not counted',i:'inferred',x:'not found'};
+ const tl={police:'Police & public safety',secco:'Security companies',partner:'Partners & customers',lead:'Leads',secura:'Other Secura partners',drone:'Drone competitor',cuas:'Counter-drone',sectech:'Security tech',dji:'DJI and dealers'};
+ const grp=(arr,ti,fn)=>{const g={};for(const a of arr)(g[a[ti]]=g[a[ti]]||[]).push(a);return Object.entries(g).map(([k,v])=>`<h3>${esc(tl[k]||k)} (${v.length})</h3><ul>${v.map(fn).join('')}</ul>`).join('')};
+ const rank=EV.indexOf(e)+1;
+ $('#drc').innerHTML=`<h2>${esc(e.n)}</h2><div>${SHORT.includes(e)?'<span class="pill acc">On the shortlist</span>':''}<span class="pill">Rank ${rank} of ${EV.length}</span><span class="pill">${e.deep?'Researched in depth':'Your lists only'}</span><span class="pill" style="background:${RC[e.r]};color:#fff">${esc(e.r)}</span>${e.df?'<span class="pill">Defence-led</span>':''}${e.neg?'<span class="pill">Partner warning</span>':''}</div>
+ <p class="note" style="margin:6px 0 0">${esc(e.d)} · ${esc(e.c)}</p>${e.ds?`<p style="margin:6px 0 0;font-size:13.5px"><b>Drone sessions:</b> ${esc(e.ds)}</p>`:''}
+ ${accHTML(e)}
+ <details><summary>About this event and its score</summary><dl><dt>Size</dt><dd>${e.sz?esc(e.sz):'Not researched yet, so it is scored as a mid-size event of about 1,000 people.'}</dd>${e.pp?`<dt>Audience mix</dt><dd>About ${Math.round(e.pp[0]*100)}% police and public safety, ${Math.round(e.pp[1]*100)}% enterprise security buyers (my estimate from the organiser’s profile). Big rooms of the right people now count, not only named organisations.</dd>`:''}<dt>Your accounts</dt><dd>${e.cnt.police+e.cnt.secco+e.cnt.partner+e.cnt.lead||'None'}${e.cnt.police+e.cnt.secco+e.cnt.partner+e.cnt.lead?'':' from your lists, so it stays off the shortlist while that rule is on'}</dd><dt>Why this score</dt><dd>${COMP.filter(c=>e.p[c[0]]>.05).sort((a,b)=>e.p[b[0]]-e.p[a[0]]).map(c=>esc(c[2])+' '+e.p[c[0]].toFixed(1)).join(', ')} = ${e.s.toFixed(0)}</dd><dt>When</dt><dd>${esc(e.d)}</dd><dt>Where</dt><dd>${esc(e.c)}</dd><dt>What it is</dt><dd>${esc(e.what)}</dd><dt>Drone sessions</dt><dd>${esc(e.ds)}</dd>${e.kp?`<dt>Key people</dt><dd>${esc(e.kp)}</dd>`:''}${e.nt?`<dt>Notes</dt><dd>${esc(e.nt)}</dd>`:''}<dt>Coverage</dt><dd>${esc(e.cpl)}</dd>${e.todo?`<dt>Still to check</dt><dd>${esc(e.todo)}</dd>`:''}<dt>Suggested tier</dt><dd>${TIERS.find(x=>x[0]==sugTier(e))[1]}</dd></dl>
+${e.src&&/^https?:/.test(e.src)?`<p><a href="${esc(e.src)}" target="_blank" rel="noopener">Event page</a></p>`:''}${(e.rs||[]).map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener" class="pill">Size source ${i+1}</a>`).join('')}</details>`;
+ $('#dr').classList.add('on');if(same)$('#dr').scrollTop=sc;else{$('#dr').scrollTop=0;$('#drx').focus()}
+}
+// routing & events
+const views=['rank','map','calendar','venn','who','plan'];
+function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'rank';
+ $$('section').forEach(s=>s.classList.toggle('on',s.id=='v-'+v));$$('#nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+v));draw(v)}
+function draw(v){v=v||(($$('section.on')[0]||{}).id||'').slice(2);kpis();({rank:rRank,map:rMap,calendar:rCal,venn:rVenn,who:rWho,plan:rPlan}[v]||rRank)()}
+function all(){score();draw()}
+function sliders(){
+ $('#wts').innerHTML=Object.keys(W0).map(k=>`<div class="ctl"><label for="w-${k}">${WL[k][0]} <output id="o-${k}">${W[k]}</output></label><input type="range" id="w-${k}" data-w="${k}" min="0" max="5" step=".5" value="${W[k]}"><small>${WL[k][1]}</small></div>`).join('');
+ $('#rwts').innerHTML=REGS.map(r=>`<div class="ctl"><label for="r-${r}">${r} <output>×${RW[r]}</output></label><input type="range" id="r-${r}" data-r="${r}" min="0" max="2" step=".1" value="${RW[r]}"></div>`).join('');
+ $('#oN').textContent=$('#sN').value;$('#oC').textContent=$('#sC').value;
+}
+document.addEventListener('input',ev=>{const t=ev.target;
+ if(t.dataset.w){W[t.dataset.w]=+t.value;t.previousElementSibling.querySelector('output').textContent=t.value;all()}
+ else if(t.dataset.r){RW[t.dataset.r]=+t.value;t.previousElementSibling.querySelector('output').textContent='×'+t.value;all()}
+ else if(t.id=='sN'||t.id=='sC'){$('#oN').textContent=$('#sN').value;$('#oC').textContent=$('#sC').value;all()}
+ else if(t.dataset.c){COST[t.dataset.c]=+t.value||0;save();const a=document.activeElement?.dataset?.c;rPlan();kpis();if(a)$(`input[data-c="${a}"]`)?.focus()}
+});
+document.addEventListener('change',ev=>{const t=ev.target;
+ if(['tDef','tNeg','tWn','tAcc','vx'].includes(t.id))all();
+ if(t.dataset.p){if(t.value)PLAN[t.dataset.p]=t.value;else delete PLAN[t.dataset.p];save();rPlan()}
+});
+document.addEventListener('click',ev=>{const t=ev.target;
+ const b=t.closest('button');
+ if(b?.parentElement?.id=='mode'){mode=b.dataset.m;$$('#mode button').forEach(x=>x.classList.toggle('on',x==b));all();return}
+ if(b?.parentElement?.id=='calf'){calF=b.dataset.f;$$('#calf button').forEach(x=>x.classList.toggle('on',x==b));rCal();return}
+ if(b?.parentElement?.id=='wf'){wF=b.dataset.w;rWho();return}
+ if(b?.parentElement?.id=='wc'){wC=b.dataset.c;$$('#wc button').forEach(x=>x.classList.toggle('on',x==b));rWho();return}
+ if(b?.id=='reset'){W={...W0};RW={...R0};sliders();all();return}
+ if(b?.dataset?.more){const k=b.dataset.more;OPEN.has(k)?OPEN.delete(k):OPEN.add(k);open(CUR);return}
+ if(b?.id=='drx'){$('#dr').classList.remove('on');return}
+ if(b?.id=='psug'){for(const e of SHORT)if(!PLAN[e.id])PLAN[e.id]=sugTier(e);save();rPlan();kpis();$('#pmsg').textContent='Added the shortlist with suggested tiers.';return}
+ if(b?.id=='pclr'){PLAN={};save();rPlan();$('#pmsg').textContent='Plan cleared.';return}
+ if(b?.id=='pcp'){const rows=[['Event','Dates','City','Region','Tier','Score']].concat(EV.filter(e=>PLAN[e.id]).map(e=>[e.n,e.d,e.c,e.r,TIERS.find(x=>x[0]==PLAN[e.id])[1],e.s.toFixed(0)]));
+  navigator.clipboard.writeText(rows.map(r=>r.join('\t')).join('\n')).then(()=>$('#pmsg').textContent='Copied. Paste into a sheet.',()=>$('#pmsg').textContent='Copy was blocked by the browser.');return}
+ const d=t.closest('[data-id]');if(d&&!t.closest('select')){open(d.dataset.id)}
+});
+document.addEventListener('keydown',ev=>{if(ev.key=='Escape')$('#dr').classList.remove('on')});
+const tip=$('#tip');
+qsvg.addEventListener('mousemove',ev=>{const c=ev.target.closest('circle');if(!c){tip.style.display='none';return}const e=EV.find(x=>x.id==c.dataset.id);
+ tip.textContent=`${e.n} · ${e.d} · ${e.c} · score ${e.s.toFixed(0)}`;tip.style.display='block';tip.style.left=Math.min(ev.clientX+12,innerWidth-270)+'px';tip.style.top=ev.clientY+12+'px'});
+qsvg.addEventListener('mouseleave',()=>tip.style.display='none');
+addEventListener('hashchange',route);
+fetch('drawer-rows.json').then(r=>r.json()).then(d=>{ROWS=d}).catch(()=>{});
+fetch('events.json').then(r=>r.json()).then(d=>{EV=d;prep();sliders();score();if(!Object.keys(PLAN).length){for(const e of SHORT)PLAN[e.id]=sugTier(e)}route()}).catch(()=>{$('#list').textContent='The event data did not load. Reload the page.'});
+}
+</script>
+</body></html>

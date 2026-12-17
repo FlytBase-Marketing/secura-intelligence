@@ -1,0 +1,198 @@
+[
+{
+"org": "Aaronia",
+"kind": "cuas",
+"status": "c",
+"role": "Partner at Nordic Security Summit 2027: partner logo, no tier",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Centinus.AI",
+"kind": "cuas",
+"status": "c",
+"role": "Partner at Nordic Security Summit 2027: AI C-UAS detection; partner logo, also speaker",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "L3Harris",
+"kind": "sectech",
+"status": "c",
+"role": "Partner at Nordic Security Summit 2027: defence/critical comms; partner logo, also speaker",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Kelluu",
+"kind": "drone",
+"status": "c",
+"role": "Partner at Nordic Security Summit 2027: partner logo",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Axon",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027: Axon owns Dedrone (C-UAS; Dedrone is a FlytBase partner)",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Blue Lights Digital",
+"kind": "cuas",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027: C-UAS/drone threat consultancy",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "DroneSec",
+"kind": "cuas",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027: drone threat intelligence",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Dronetag",
+"kind": "cuas",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027: Remote ID / drone detection",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "MyDefence",
+"kind": "cuas",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Robin Radar Systems",
+"kind": "cuas",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Robot Aviation",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "S.E.A. Datentechnik GmbH",
+"kind": "cuas",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027: drone forensics/C-UAS",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "7lab",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027: listed speaker org; nature unverified",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Melrose Networks",
+"kind": "drone",
+"status": "c",
+"role": "Speaker-company at Nordic Security Summit 2027: listed speaker org; nature unverified (likely RF/cellular for drones)",
+"src": "https://events.uasnorway.no/events/security-summit-2027"
+},
+{
+"org": "Sentrycs",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: keynote + educational + briefing",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "Axon",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: keynote + briefing; Axon owns Dedrone",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "Blue Lights Digital",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "AirHub",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: drone ops software / U-space",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "Frequentis",
+"kind": "sectech",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: ATM and public-safety comms",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "D-Fend Solutions",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "HENSOLDT",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: radar/C-UAS",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "Openworks Engineering",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: SkyWall net capture",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "Visgrid",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: listed in C-UAS educational session; nature unverified",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "GPSPatron",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: GNSS interference detection",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "MyDefence",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "Quadsat",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: drone-based antenna/C-UAS testing",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "Aaronia",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026",
+"src": "https://www.uasnorway.no/cuas2026/"
+},
+{
+"org": "dWIZE",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Nordic Security Summit 2026: listed in C-UAS briefing; nature unverified",
+"src": "https://www.uasnorway.no/cuas2026/"
+}
+]

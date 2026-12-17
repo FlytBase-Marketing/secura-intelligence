@@ -1,0 +1,663 @@
+[
+ {
+  "id": 1,
+  "event": "ACA Winter Conference",
+  "verdict": "Attend with tech partner",
+  "reason": "Prison and jail leaders are public-safety ICP, and the 2026 floor had Securitas Technology (grey dock user, over USD 500m) and Allied Universal (over USD 500m, via its offender-tagging division). Genetec is confirmed for 2027 at booth 1312, so Secura can join its stand. The drone talk here is all counter-drone and the size is unknown, so it does not justify our own booth.",
+  "dock_users": [
+   "Securitas Technology (Securitas AB) (grey, last edition 2026)"
+  ],
+  "icp": [
+   "Allied Universal (security company, over USD 500m, exhibitor last edition 2026, also 2024 and 2025; offender-tagging division)"
+  ],
+  "signals": "Security tech: Genetec (2027), Hexagon. Counter-drone: AirSight, DroneShield; Dedrone (2024). Competitor Skydio as 2026 gold sponsor (plus). No champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitor list not out; the single 2027 Genetec row comes from Kanchi's partner sheet, so the 2026 list still counts. No corrections departments or sheriffs are named in our rows, though they are the core audience. Attendance size unknown.",
+  "confidence": "medium"
+ },
+ {
+  "id": 17,
+  "event": "PDAC Convention",
+  "verdict": "No-go",
+  "reason": "PDAC is a mineral exploration convention, and its drone talks are about geological surveys, not security. The only org we have is ExoDrone, on a partner's stand in 2025. It may suit FlytBase's mining work, but not Secura.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "No security tech or Secura accounts found. Drone content is mining surveys only. Regional partner ExoDrone (2025).",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "older editions",
+  "data_gaps": "The 2026 exhibitor PDF could not be read. Earlier research puts it at over 25,000 people, so some mine-site security people may come, but nothing in our rows shows it.",
+  "confidence": "high"
+ },
+ {
+  "id": 20,
+  "event": "DRONERESPONDERS National Conference",
+  "verdict": "Skip",
+  "reason": "This is the main US conference for police and fire drone programmes, so the audience is right on paper. But our rows hold only vendors (Axon, BRINC and Versaterm (DroneSense) as 2027 platinum sponsors, plus D-Fend Solutions and Echodyne) and one FAA speaker, with no named agency or dock user. The same network runs a public-safety summit inside Commercial UAV Expo. Revisit if the 2027 speaker list shows dock-running agencies.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Competitors Axon, BRINC and Versaterm (DroneSense) as 2027 platinum sponsors (strong plus). Counter-drone: D-Fend Solutions, Echodyne. No security tech. No champions found.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "No 2027 speakers, no attending agencies, no 2026 sponsor list and no size. This is a data gap, not proof of no leads: the competitor sponsors suggest police and fire buyers do come. The FAA row is not a dock fit.",
+  "confidence": "low"
+ },
+ {
+  "id": 29,
+  "event": "NACCU Annual Conference",
+  "verdict": "No-go",
+  "reason": "NACCU is for campus ID card and access control teams, about 500 to 600 people, with no drone content. The only org in our rows is Genetec, on its own 2027 events list and a 2024 speaker. Campus card offices are not dock buyers.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Security tech: Genetec only. No drone tech, competitors or champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Exhibitors are only listed in the event app.",
+  "confidence": "high"
+ },
+ {
+  "id": 30,
+  "event": "ISC West",
+  "verdict": "Go",
+  "reason": "The biggest US security show, with over 29,000 people, and the 2027 exhibitor list is out. It already has two DJI dock users who are FlytBase customers, GardaWorld and Prosegur, plus Securitas Technology (grey dock) and four security companies over USD 500m: Allied Universal, Convergint, Everon and M.C. Dean. Milestone Systems and Genetec exhibit, and Asylon, Axon and Skydio are on the 2027 floor.",
+  "dock_users": [
+   "GardaWorld (DJI, confirmed 2027, FlytBase customer via ExoDrone)",
+   "Prosegur (DJI, confirmed 2027, FlytBase customer via Runco)",
+   "Securitas Technology (Securitas AB) (grey, confirmed 2027)"
+  ],
+  "icp": [
+   "Allied Universal (security company, over USD 500m, confirmed 2027)",
+   "Convergint (security company, over USD 500m, confirmed 2027)",
+   "Everon (security company, over USD 500m, confirmed 2027)",
+   "M.C. Dean (security company, over USD 500m, confirmed 2027)",
+   "Pavion (security company, over USD 500m, last edition 2026)",
+   "Salesforce (enterprise security, CSO keynote, last edition 2026)",
+   "Trinity River Authority of Texas (enterprise security, speaker, last edition 2026)"
+  ],
+  "signals": "Security tech very high (Honeywell, Johnson Controls, Motorola Solutions, Everbridge, Hexagon and more). Competitors Asylon, Axon, Skydio (2027) and Flock Safety, Flying Lion (2026). Counter-drone: DroneShield, Echodyne, Robin Radar. No champions.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "2027 session list not out; only one drone session (Flock Safety on drones as first responders) found in 2026.",
+  "confidence": "high"
+ },
+ {
+  "id": 36,
+  "event": "FDIC",
+  "verdict": "Go",
+  "reason": "FDIC is the biggest US fire service show, with 785 exhibitors on the 2027 list, so the whole audience is public-safety ICP. Toronto Fire Services, a verified dock user (grey), has a district chief on the FDIC advisory board who was due to be honoured at the 2026 opening ceremony. DJI exhibited in 2026 and BRINC, Skydio and Versaterm (DroneSense) are confirmed for 2027, which shows drone vendors see buyers here. Named fire departments in our rows are few and there were no drone sessions in 2026, so confidence is medium.",
+  "dock_users": [
+   "Toronto Fire Services (TFS) (grey, last edition 2026 and older edition 2025)"
+  ],
+  "icp": [],
+  "signals": "Competitors BRINC, Skydio, Versaterm (DroneSense) in 2027 and Flock Safety, Paladin in 2026 (strong plus). DJI (2026) and dealers Frontier Precision, Seiler, Ohio Drone Repair. Security tech: Honeywell, Motorola Solutions, Tyler Technologies, Johnson Controls (fire brands). No champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "front-runner: data thin. Only one named agency (Toronto Fire Services, grey) is in our rows; there is no attendee list and no drone session among 705 in 2026. 2027 sessions not out. No Milestone, Genetec or Hikvision on the lists.",
+  "confidence": "medium"
+ },
+ {
+  "id": 38,
+  "event": "LAAD Defence & Security",
+  "verdict": "Refer to local partner",
+  "reason": "Kanchi's call: \"refer to local partner: Oka Drones or Federico from Martin Fablet\". The 2025 floor had two DJI dock users, Airbus (FlytBase customer) and Helper Tecnologia (an inbound lead at proposal stage), plus Hikvision. Martin Fablet is confirmed attending in 2027, so the partner can meet them there.",
+  "dock_users": [
+   "Airbus (DJI, last edition 2025, FlytBase customer)",
+   "Helper Tecnologia (DJI, last edition 2025, inbound lead)"
+  ],
+  "icp": [],
+  "signals": "Security tech: Hikvision, Hexagon, Motorola Solutions. Competitor Axon (probably the police tech company). Counter-drone: DroneShield. Defence-heavy show.",
+  "tech_partners": [
+   "Hikvision"
+  ],
+  "local_partner": "Oka Drones or Federico (Martin Fablet)",
+  "evidence_basis": "last edition",
+  "data_gaps": "Runs every two years; 2027 exhibitors and programme not out, drone agenda not checked. Earlier research says Brazilian state police visit, but none are named in our rows.",
+  "confidence": "high"
+ },
+ {
+  "id": 50,
+  "event": "Security Canada East",
+  "verdict": "Refer to local partner",
+  "reason": "Kanchi's call: \"won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published\". GardaWorld (DJI dock, FlytBase customer) is a 2027 Diamond sponsor and Securitas Technology (grey dock) exhibited in 2026, so ExoDrone can meet them there. Genetec and Milestone Systems also exhibited in 2026.",
+  "dock_users": [
+   "GardaWorld (DJI, confirmed 2027 Diamond sponsor, FlytBase customer via ExoDrone)",
+   "Securitas Technology (Securitas AB) (grey, last edition 2026)"
+  ],
+  "icp": [],
+  "signals": "Security tech high (Johnson Controls, Axis Communications, Hanwha Vision, Motorola Solutions and others). No drone tech, competitors or champions; no drone content.",
+  "tech_partners": [
+   "Genetec",
+   "Milestone Systems"
+  ],
+  "local_partner": "ExoDrone (Canada)",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitor list due about 60 days before the show. Buyers are not published.",
+  "confidence": "high"
+ },
+ {
+  "id": 51,
+  "event": "IACP Technology Conference",
+  "verdict": "Skip",
+  "reason": "This is the police chiefs' technology conference, with drone-as-first-responder sessions most years, so the audience fits. But it is a small show and our rows hold only its 2026 sponsors, Flock Safety, Skydio and Motorola Solutions, with no named agency or dock user. The IACP Annual Conference reaches the same police leaders at far bigger scale.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Competitors Flock Safety and Skydio as sponsors (plus). Security tech: Motorola Solutions. No tech partners or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2026 exhibitors only partly readable; 2027 programme and exhibitors not out; size unknown. A data gap, not proof of no leads.",
+  "confidence": "medium"
+ },
+ {
+  "id": 54,
+  "event": "RILA Retail Asset Protection Conference",
+  "verdict": "Attend with tech partner",
+  "reason": "A US retail theft prevention conference, so retail security leaders are the audience, but there are no dock users in our rows. Everon (over USD 500m) and Genetec are confirmed exhibitors for 2027, and Axon and Flock Safety were platinum sponsors in 2026. Earlier research found heads of security from big US retailers in the 2026 sessions, but none are in our rows yet. Join Genetec's stand; NRF Protect covers the same buyers with stronger evidence.",
+  "dock_users": [],
+  "icp": [
+   "Everon (security company, over USD 500m, confirmed 2027)"
+  ],
+  "signals": "Competitors Axon and Flock Safety as 2026 platinum sponsors (plus). Security tech: Genetec. No drone sessions in 2026, no champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "2027 list only partly read (35 so far). Retail security leaders from the 2026 sessions are not captured as rows. Vector Security is under USD 500m and CIS Security here is a different company, so neither counts.",
+  "confidence": "medium"
+ },
+ {
+  "id": 59,
+  "event": "AAAE Annual Conference",
+  "verdict": "Skip",
+  "reason": "A US airport managers' conference whose only drone session in 2026 was on stopping drones. M.C. Dean (over USD 500m) sponsored in 2026 and Genetec is confirmed for 2027, but there are no dock users or named airports in our rows. Both are better met at ISC West or GSX.",
+  "dock_users": [],
+  "icp": [
+   "M.C. Dean (security company, over USD 500m, sponsor last edition 2026)"
+  ],
+  "signals": "Security tech: Genetec, Hexagon (2025). Counter-drone: D-Fend Solutions (2026); Dedrone (2024, 2025). No drone competitors or champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Only the first 2027 exhibitors read. Airport perimeter is a possible dock use, but the interest found so far is counter-drone.",
+  "confidence": "medium"
+ },
+ {
+  "id": 60,
+  "event": "XPONENTIAL",
+  "verdict": "No-go",
+  "reason": "XPONENTIAL is the main US show for drones and robots, a cross-industry drone event that may suit FlytBase but not Secura. Our dock users there are older: Airbus and Titan Protection (both DJI dock, FlytBase customers) exhibited in 2025, and Titan is not on the 2026 or 2027 lists. The police presence is DRONERESPONDERS plus two inferred Michigan departments, Dearborn and Sterling Heights.",
+  "dock_users": [
+   "Airbus (DJI, older edition 2025, FlytBase customer)",
+   "Titan Protection (DJI, older edition 2025, FlytBase customer)"
+  ],
+  "icp": [
+   "DRONERESPONDERS (police and public safety network, organiser/partner, last edition 2026)",
+   "Dearborn Police Department (police, inferred)",
+   "Sterling Heights Police Department (police, inferred)"
+  ],
+  "signals": "Drone tech very high (uAvionix, Aloft, Hextronics and others). Many competitors (Censys Technologies, Ondas, Skyfish, Sunflower Labs, Versaterm (DroneSense), Canadian UAVs; BRINC in 2025). Counter-drone: Dronetag, Echodyne, Robin Radar, DroneShield. Security tech thin: Hexagon, Boston Dynamics (2025).",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "More 2027 exhibitors to come. State of Michigan spoke in 2026 but is not a dock fit.",
+  "confidence": "high"
+ },
+ {
+  "id": 77,
+  "event": "ITS Canada",
+  "verdict": "No-go",
+  "reason": "A traffic and transport technology conference with no security or drone content. The only org in our rows is a Siemens unit that is not our Siemens Belgium lead, noted but not counted. A Secura team note plans a joint booth with GardaWorld here, but GardaWorld is on none of the past lists.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "No security tech, drone tech, competitors or champions found.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitors not out. Check with the Secura team whether the GardaWorld joint booth plan still stands, as it would be the only reason to go.",
+  "confidence": "medium"
+ },
+ {
+  "id": 80,
+  "event": "IPMI Conference & Expo",
+  "verdict": "No-go",
+  "reason": "A parking industry show, and its one 2026 drone talk was on parking data. Genetec exhibits every year and Flock Safety came in 2025, but there are no dock users or ICP accounts in our rows.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Security tech: Genetec only. Competitor Flock Safety (2025). No champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Only the first 2027 exhibitors read.",
+  "confidence": "high"
+ },
+ {
+  "id": 82,
+  "event": "Security Canada West",
+  "verdict": "Refer to local partner",
+  "reason": "A one-day regional show for Western Canadian installers, the same kind of dealer show Kanchi referred for Security Canada Central and East. GardaWorld (DJI dock, FlytBase customer) sponsored and exhibited in 2026, and Chubb Fire & Security (APi Group, over USD 500m) came in 2025. ExoDrone can cover it, with Genetec also there.",
+  "dock_users": [
+   "GardaWorld (DJI, last edition 2026, FlytBase customer via ExoDrone)"
+  ],
+  "icp": [
+   "Chubb Fire & Security (APi Group) (security company, over USD 500m, older edition 2025)"
+  ],
+  "signals": "Security tech: Genetec, Johnson Controls. No drone tech, competitors or champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "ExoDrone (Canada)",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitors not out; size unknown.",
+  "confidence": "high"
+ },
+ {
+  "id": 84,
+  "event": "NRF Protect",
+  "verdict": "Go",
+  "reason": "The main US retail loss prevention show, and the 2027 list already has GardaWorld (DJI dock, FlytBase customer) and Securitas Technology (grey dock). Everon and Pavion (both over USD 500m) are confirmed too, and Prosegur (DJI dock, FlytBase customer) exhibited in 2025. Skydio is confirmed for 2027 and Axon and Flock Safety came in 2026, a sign retail is a drone target, and Genetec exhibits.",
+  "dock_users": [
+   "GardaWorld (DJI, confirmed 2027, FlytBase customer via ExoDrone)",
+   "Securitas Technology (Securitas AB) (grey, confirmed 2027)",
+   "Prosegur (DJI, older edition 2025, FlytBase customer via Runco)"
+  ],
+  "icp": [
+   "Everon (security company, over USD 500m, confirmed 2027)",
+   "Pavion (security company, over USD 500m, confirmed 2027)"
+  ],
+  "signals": "Security tech: Genetec, Motorola Solutions, Verkada (2027), Johnson Controls (2025). Competitors Skydio (2027), Axon and Flock Safety (2026). No drone sessions in 2026, no champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "2027 list incomplete: letters A, C, P and S show only their first 10 names. Speakers not out, so the retail loss prevention heads are not yet in our rows.",
+  "confidence": "high"
+ },
+ {
+  "id": 85,
+  "event": "Milestone XPerience Days USA",
+  "verdict": "Attend with tech partner",
+  "reason": "This is Milestone Systems' own event for its partners and customers, so Secura would go as Milestone's guest rather than take a stand. We have no names beyond Milestone itself, which hosts 2027 and organised 2026. Use it to work the Milestone partnership and meet its US integrators.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Security tech: Milestone Systems as host. Drone agenda not published.",
+  "tech_partners": [
+   "Milestone Systems"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "News coverage only; no partner or attendee list and no size.",
+  "confidence": "low"
+ },
+ {
+  "id": 86,
+  "event": "Expo Seguridad México",
+  "verdict": "Refer to local partner",
+  "reason": "Mexico's main security show, with over 400 exhibitors in 2026, is a national show in a local market. Our rows hold only vendors: Milestone Systems, Johnson Controls and Motorola Solutions exhibited in 2026 and DJI listed it on its events page. Walross Tech, the Mexican Secura partner, should cover it and can lean on Milestone's stand.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Security tech: Milestone Systems, Johnson Controls, Motorola Solutions; SoundThinking and Genetec (2025). DJI attending (2026). No competitors or champions found.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "Walross Tech (Mexico)",
+  "evidence_basis": "last edition",
+  "data_gaps": "Only 237 of 400+ 2026 exhibitors checked; drone agenda not readable; no Mexican security companies or city buyers named in our rows.",
+  "confidence": "medium"
+ },
+ {
+  "id": 87,
+  "event": "National Sports Safety and Security Conference",
+  "verdict": "Attend with tech partner",
+  "reason": "A conference of about 600 US stadium and event security leaders, which is enterprise security ICP, but small. Our only row is Genetec, on its own 2027 events list, and exhibitors are not published. Go through Genetec if it has a stand; on our data it does not justify a Secura booth.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Security tech: Genetec. Drone content only on drone threats at events (2024). No competitors or champions found.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Exhibitors not published; no stadium, league or venue security leaders named in our rows (earlier research says they attend). Genetec is listed as attending, so confirm it has a stand.",
+  "confidence": "low"
+ },
+ {
+  "id": 90,
+  "event": "ESX (Electronic Security Expo)",
+  "verdict": "Skip",
+  "reason": "An installer show where leaders of four big US alarm companies spoke in 2026: ADT, Everon, Pavion and Pye-Barker, all over USD 500m. They are channel partners for remote monitoring more than dock buyers, there is no drone content, and no Milestone, Genetec or Hikvision is in our rows. Everon and Pavion are also at ISC West and NRF Protect.",
+  "dock_users": [],
+  "icp": [
+   "ADT (security company, over USD 500m, speaker last edition 2026)",
+   "Everon (security company, over USD 500m, speaker last edition 2026)",
+   "Pavion (security company, over USD 500m, speaker last edition 2026)",
+   "Pye-Barker (security company, over USD 500m, speaker last edition 2026)"
+  ],
+  "signals": "No security tech partners, drone tech, competitors or champions in our rows.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "First 2027 exhibitors read with none of our accounts on them; more to come. Size unknown.",
+  "confidence": "medium"
+ },
+ {
+  "id": 177,
+  "event": "SJA Leaders in Security, Chicago",
+  "verdict": "Go",
+  "reason": "An invitation-only day for security leaders across the Americas, run by Security Journal Americas, with 211 people in 2026 and most at director level or above. The 2026 speakers and chair came from McDonald's, PepsiCo, L'Oréal and Kroll, and the organiser's deck lists senior leaders from FedEx, Netflix, Colgate-Palmolive, Canada Goose, NXP Semiconductors and Twilio. There are no dock users, but this is the enterprise security cluster that makes SJUK rank high, and a stand is only £10,000.",
+  "dock_users": [],
+  "icp": [
+   "McDonald's (enterprise security, speaker last edition 2026)",
+   "PepsiCo (enterprise security, speaker last edition 2026)",
+   "L'Oréal (enterprise security, speaker last edition 2026)",
+   "Kroll (enterprise security, chair last edition 2026)",
+   "FedEx (enterprise security, attending, year not stated)",
+   "Netflix (enterprise security, attending, year not stated)",
+   "Colgate-Palmolive (enterprise security, attending, year not stated)",
+   "Canada Goose (enterprise security, attending, year not stated)",
+   "NXP Semiconductors (enterprise security, attending, year not stated)",
+   "Twilio (enterprise security, attending, year not stated)"
+  ],
+  "signals": "Security tech: Advancis (partner 2026). Counter-drone: Echodyne (partner 2026). No drone sessions in 2026, no competitors or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "Six enterprise names come from the organiser's deck with no year. 2027 speakers and partners not out. No dock users found, and the room is small (150 to 211).",
+  "confidence": "medium"
+ },
+ {
+  "id": 92,
+  "event": "APCO International",
+  "verdict": "Skip",
+  "reason": "The main US show for 911 call centres, with about 275 exhibitors. 911 centres launch first-responder drones, but they are dispatchers rather than drone buyers. Our only rows are Axon, Skydio and Motorola Solutions from an undated floor plan, noted but not counted.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Competitors Axon and Skydio and security tech Motorola Solutions, but from an undated floor plan. No tech partners or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "older editions",
+  "data_gaps": "Exhibitor list and programme not readable for either year, so this is a data gap. Revisit once the 2027 list is out.",
+  "confidence": "low"
+ },
+ {
+  "id": 93,
+  "event": "Fire-Rescue International",
+  "verdict": "Skip",
+  "reason": "The US fire chiefs' conference, with about 316 exhibitors in 2026, so the right sort of public-safety audience. But we could read only one 2025 exhibitor page, with one regional partner (Unmanned Vehicle Technologies), and there has been only one drone session since 2024. FDIC reaches the US fire service at bigger scale, with a dock user and competitors already known.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Regional partner Unmanned Vehicle Technologies (2025). Nothing else found.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "older editions",
+  "data_gaps": "Exhibitor lists for 2026 and 2027 not readable. A data gap, not proof of no leads; fire chiefs are decision makers.",
+  "confidence": "low"
+ },
+ {
+  "id": 99,
+  "event": "Commercial UAV Expo",
+  "verdict": "No-go",
+  "reason": "The main US commercial drone show, a cross-industry drone event that fits FlytBase better than Secura. It does have a strong public-safety track: Las Vegas Metropolitan Police, Alameda County Sheriff's Office and Elk Grove Police (grey dock users) spoke in 2026, with Phoenix Police, FDNY, Texas DPS and several fire departments at the DRONERESPONDERS summit. None of our security accounts exhibit, so FlytBase should cover it and pass the public-safety leads on.",
+  "dock_users": [
+   "Las Vegas Metropolitan Police Department (grey, last edition 2026)",
+   "Alameda County Sheriff's Office (grey, last edition 2026)",
+   "Elk Grove Police Department (grey, last edition 2026)"
+  ],
+  "icp": [
+   "Phoenix Police Department (police, speaker last edition 2026)",
+   "Phoenix Fire Department (fire, speaker last edition 2026)",
+   "FDNY (fire, speaker last edition 2026)",
+   "Texas Department of Public Safety (police, speaker last edition 2026)",
+   "Florida Highway Patrol (police, speaker last edition 2026)",
+   "Frederick Police Department (MD) (police, speaker last edition 2026)",
+   "CAL FIRE (fire, speaker last edition 2026)",
+   "Menlo Park Fire Protection District (fire, speaker last edition 2026)",
+   "Sacramento Metropolitan Fire District (fire, speaker last edition 2026)",
+   "Crown Castle, PG&E, Southern California Edison, Southern Company, Xcel Energy (enterprise, speakers last edition 2026)"
+  ],
+  "signals": "Drone tech very high: DJI (2024 to 2026) and dealers Drone Nerds, Frontier Precision, Seiler. Many competitors (BRINC, Flyability, Hoverfly, Inspired Flight, A2Z Drone Delivery). Counter-drone: DeTect, Echodyne, Robin Radar, UAS Sentry. Security tech thin: Hexagon, Motorola Solutions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Judgement call: the public-safety summit is a real police and fire cluster (3 grey dock users, 9 more agencies) and earlier research rated it Go. The 2027 list has only 39 exhibitors so far. The utility speakers are likely drone programme leads, not security heads.",
+  "confidence": "medium"
+ },
+ {
+  "id": 105,
+  "event": "GSX",
+  "verdict": "Go",
+  "reason": "ASIS's global security show, with over 16,500 people, and on Kanchi's rule of 2027 exhibitors plus last year's speakers it clearly qualifies. GardaWorld (DJI dock, FlytBase customer, also a 2026 speaker) and Securitas Technology (grey dock) are confirmed for 2027, with Allied Universal, Convergint and Everon (all over USD 500m). The 2026 sessions and CSO Center had security leaders from Accenture, Airbnb, Boeing, Diebold Nixdorf and Ecolab, and Milestone Systems and Genetec exhibit. Asylon, Flock Safety, Skydio and Sunflower Labs are on the 2027 floor.",
+  "dock_users": [
+   "GardaWorld (DJI, confirmed 2027, FlytBase customer via ExoDrone; speaker 2026)",
+   "Securitas Technology (Securitas AB) (grey, confirmed 2027)",
+   "Prosegur (DJI, last edition 2026 exhibitor, FlytBase customer via Runco; not yet on the 2027 list)",
+   "Atlanta Police Department (grey, last edition 2026, role not stated)"
+  ],
+  "icp": [
+   "Allied Universal (security company, over USD 500m, confirmed 2027; speaker 2026)",
+   "Convergint (security company, over USD 500m, confirmed 2027)",
+   "Everon (security company, over USD 500m, confirmed 2027)",
+   "Accenture (enterprise security, speaker last edition 2026)",
+   "Airbnb (enterprise security, CSO Center speaker last edition 2026)",
+   "Boeing (enterprise security, CSO Center speaker last edition 2026)",
+   "Diebold Nixdorf (enterprise security, CSO Center speaker last edition 2026)",
+   "Ecolab (enterprise security, CSO Center last edition 2026)",
+   "Amazon, Apple, Google, Microsoft, Tesla (enterprise security, last edition 2026, role not stated)",
+   "US Secret Service (government, dock fit maybe, last edition 2026)"
+  ],
+  "signals": "Security tech very high (ASSA ABLOY, Axis Communications, Honeywell, Johnson Controls, Motorola Solutions, Hexagon and many more). Competitors Asylon, Flock Safety, Skydio, Sunflower Labs (2027) and Axon (2026). Counter-drone: AirSight, Echodyne, Rohde & Schwarz, SkySafe, Spotter Global. Five drone sessions in 2026. No champions.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "The 2027 list has 345 names against 522 in 2026, so more may come (Prosegur not yet on it). Amazon, Apple, Google, Microsoft, Tesla and Atlanta Police rows have no role, so they are not counted as speakers. 2027 sessions not out. Our booth form is filled in but not sent.",
+  "confidence": "high"
+ },
+ {
+  "id": 117,
+  "event": "Expo Seguridad Monterrey",
+  "verdict": "Refer to local partner",
+  "reason": "A new regional edition of Mexico's security show with about 100 exhibitors planned, so a local show. Our only row is its 2027 backer, the Nuevo León economy ministry, which is not a dock fit. Walross Tech can cover it, and Monterrey's industrial sites may suit site security.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "None found; launch news only.",
+  "tech_partners": [],
+  "local_partner": "Walross Tech (Mexico)",
+  "evidence_basis": "mixed",
+  "data_gaps": "Launch news only; no exhibitor list yet.",
+  "confidence": "medium"
+ },
+ {
+  "id": 122,
+  "event": "IACP Annual Conference",
+  "verdict": "Go",
+  "reason": "The world's biggest police chiefs' conference, with over 16,000 people and seven drone sessions in 2026. It has four DJI dock users: Chula Vista Police (inbound lead, dock used in its FlytBase trial) and Dubai Police spoke in 2026, and Airbus and GardaWorld (both FlytBase customers) exhibited. Grey dock users Orlando Police, Jefferson Parish Sheriff's Office, St. Charles County Police, Denver Police, Netherlands Police and Toronto Police Service add to that, plus many other agencies. Milestone Systems and Genetec are confirmed for 2027, alongside Axon, BRINC, Flock Safety, Skydio and other police drone competitors.",
+  "dock_users": [
+   "Chula Vista Police Department (DJI, last edition 2026, inbound lead; dock used in its FlytBase trial)",
+   "Dubai Police (DJI, last edition 2026)",
+   "Airbus (DJI, last edition 2026, FlytBase customer)",
+   "GardaWorld (DJI, last edition 2026, FlytBase customer via ExoDrone)",
+   "Orlando Police Department (grey, last edition 2026)",
+   "Jefferson Parish Sheriff's Office (grey, last edition 2026)",
+   "St. Charles County Police Department (grey, last edition 2026)",
+   "Denver Police Department (grey, last edition 2026)",
+   "Netherlands Police (Politie) (grey, last edition 2026)",
+   "Toronto Police Service (grey, older edition 2025, also inferred)",
+   "Sharjah Police (grey, inferred)"
+  ],
+  "icp": [
+   "Philadelphia Police Department (police, speaker last edition 2026; 2027 host city)",
+   "Cincinnati Police Department (police, speaker last edition 2026)",
+   "Texas Department of Public Safety (police, attendee last edition 2026)",
+   "Allen Police Department (police, speaker last edition 2026)",
+   "Columbus Division of Police (police, speaker last edition 2026)",
+   "Fairfax County Police Department (police, speaker last edition 2026)",
+   "Modesto Police Department (police, speaker last edition 2026)",
+   "Ghana Police Service (police, delegation last edition 2026)",
+   "Trinidad and Tobago Police Service (police, delegation last edition 2026)"
+  ],
+  "signals": "Competitors very high: Axon, BRINC, Flock Safety, Paladin, Skydio, Versaterm (DroneSense) and more confirmed for 2027. Counter-drone: D-Fend Solutions, DroneShield, Echodyne, MyDefence, SkySafe. Security tech high (Motorola Solutions, Axis Communications, Hexagon, Verkada and others). DJI in 2025. No champions found.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "The dock users come from 2026 speakers, exhibitors and delegations, not yet confirmed for 2027; the 2027 programme is not out. Dubai Police spoke on wellbeing, not drones. Not on Kanchi's front-runner list and earlier research rated it Maybe as US public safety was seen as low priority, but the data supports Go.",
+  "confidence": "high"
+ },
+ {
+  "id": 128,
+  "event": "Security Canada Central",
+  "verdict": "Refer to local partner",
+  "reason": "Kanchi's call: \"won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published\". GardaWorld (DJI dock, FlytBase customer) is a 2027 Diamond sponsor, and a Secura team note says a joint speaking slot with it should be easy to get. ExoDrone can take that slot and meet Securitas Technology (grey dock) and Ericsson, both 2026 exhibitors.",
+  "dock_users": [
+   "GardaWorld (DJI, confirmed 2027 Diamond sponsor, FlytBase customer via ExoDrone)",
+   "Securitas Technology (Securitas AB) (grey, last edition 2026)"
+  ],
+  "icp": [
+   "Ericsson (enterprise security, exhibitor last edition 2026)"
+  ],
+  "signals": "Security tech high (Johnson Controls, Axis Communications, FLIR, Hanwha Vision, Motorola Solutions and more). One 2025 talk touched on drone intrusions. No competitors or champions.",
+  "tech_partners": [
+   "Genetec",
+   "Milestone Systems"
+  ],
+  "local_partner": "ExoDrone (Canada)",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitor list due about 60 days before the show. Buyers are not published.",
+  "confidence": "high"
+ },
+ {
+  "id": 130,
+  "event": "Securing New Ground",
+  "verdict": "Attend with tech partner",
+  "reason": "The Security Industry Association's two-day meeting of US security company chiefs. In 2026 senior people from Allied Universal, Convergint and M.C. Dean spoke, and Everon's chief executive spoke in 2025, all over USD 500m. There are no dock users and no drone content, and all four also exhibit at ISC West in 2027. Genetec sponsored in 2024, 2025 and 2026 and Milestone Systems in 2024 and 2025, so go as their guest rather than pay our own way.",
+  "dock_users": [],
+  "icp": [
+   "Allied Universal (security company, over USD 500m, speaker last edition 2026)",
+   "Convergint (security company, over USD 500m, speaker last edition 2026)",
+   "M.C. Dean (security company, over USD 500m, speaker last edition 2026)",
+   "Everon (security company, over USD 500m, speaker older edition 2025)"
+  ],
+  "signals": "Security tech: Genetec, Milestone Systems, Johnson Controls, Motorola Solutions. Competitor Flock Safety spoke in 2026 (plus). No drone sessions or champions.",
+  "tech_partners": [
+   "Genetec",
+   "Milestone Systems"
+  ],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 speakers and sponsors not out; size unknown. Kastle Systems is under USD 500m, and the Siemens speaker is a different unit from our Siemens Belgium lead.",
+  "confidence": "medium"
+ },
+ {
+  "id": 133,
+  "event": "ISC East",
+  "verdict": "Attend with tech partner",
+  "reason": "The east coast edition of ISC, with about 200 exhibitors, so a real security audience but much smaller than ISC West. Our rows hold no dock users and one ICP account, Convergint (over USD 500m) in 2025. Milestone Systems and Genetec exhibited in 2026 and Skydio came for the first time, so joining a partner stand is the right level.",
+  "dock_users": [],
+  "icp": [
+   "Convergint (security company, over USD 500m, older edition 2025)"
+  ],
+  "signals": "Security tech: Genetec, Milestone Systems, Johnson Controls. Competitor Skydio, first year in 2026 (plus). No counter-drone or champions found.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2026 list read from saved pages only; 2027 exhibitors not out; drone agenda not readable; attendance unknown.",
+  "confidence": "medium"
+ },
+ {
+  "id": 137,
+  "event": "APCO Canada",
+  "verdict": "Refer to local partner",
+  "reason": "A national Canadian 911 and emergency communications conference with no drone sessions in 2026. Hamilton Police Service, a DJI Dock 3 user, spoke in 2026, and Genetec exhibited, with Axon and Motorola Solutions also speaking. That is one good lead in a local market, best handled by ExoDrone, our Canadian partner.",
+  "dock_users": [
+   "Hamilton Police Service (DJI, last edition 2026)"
+  ],
+  "icp": [],
+  "signals": "Competitor Axon gave two talks (plus). Security tech: Genetec, Motorola Solutions. No champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "ExoDrone (Canada)",
+  "evidence_basis": "last edition",
+  "data_gaps": "Sponsors are logos only; 2027 programme not out; size unknown. Earlier research named no partner for this event; ExoDrone is the one named for the Security Canada shows.",
+  "confidence": "medium"
+ },
+ {
+  "id": 138,
+  "event": "AfricaCom",
+  "verdict": "No-go",
+  "reason": "An African telecoms event with no security or drone buyers. The only org we have is FS Systems, a regional partner that exhibited in 2024.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "None found.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "older editions",
+  "data_gaps": "Drone agenda not checked; only 2026 sponsors read.",
+  "confidence": "high"
+ },
+ {
+  "id": 139,
+  "event": "CITE Annual Conference",
+  "verdict": "No-go",
+  "reason": "A technology conference for Californian school IT teams, with no drone content. Everon and Convergint (both over USD 500m), Genetec and Milestone Systems exhibit, but as vendors selling to schools, not as buyers. They are better met at ISC West or GSX.",
+  "dock_users": [],
+  "icp": [
+   "Everon (security company, over USD 500m, exhibitor last edition 2026)",
+   "Convergint (security company, over USD 500m, exhibitor older edition 2025)"
+  ],
+  "signals": "Security tech: Genetec, Milestone Systems. No drone tech, competitors or champions.",
+  "tech_partners": [
+   "Genetec",
+   "Milestone Systems"
+  ],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "None major; 2027 list not checked.",
+  "confidence": "high"
+ },
+ {
+  "id": 173,
+  "event": "TMA Annual Meeting",
+  "verdict": "Skip",
+  "reason": "The Monitoring Association's meeting of US alarm monitoring leaders, with no drone focus. ADT and Everon spoke in 2026 and NRG Energy (Vivint) in 2025, all over USD 500m, but there are no dock users and no Milestone, Genetec or Hikvision in our rows. Three ICP accounts do not justify the effort, and the 2027 date is not set.",
+  "dock_users": [],
+  "icp": [
+   "ADT (security company, over USD 500m, sponsor and speaker last edition 2026)",
+   "Everon (security company, over USD 500m, speaker last edition 2026)",
+   "NRG Energy (Vivint) (security company, over USD 500m, speaker older edition 2025)"
+  ],
+  "signals": "Security tech: Johnson Controls (2025 sponsor). No drone tech, competitors or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 date and sponsors not set; 2026 drone content only partly readable; size unknown. Bay Alarm is under USD 500m.",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,562 @@
+[
+{
+"org": "Airbus",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: Airbus Flexrotor VTOL UAS; also Airbus Helicopters",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Alpine Eagle",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: airborne C-UAS",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Arete",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: C-UAS sensing",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "DeTect",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone detection radar",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "LZ Tech",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: low-altitude C-UAS",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "TUALCOM",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: anti-jam GNSS/EW",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "AEROBITS",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: ADS-B transponders",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "BlueBird Aero Systems",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: tactical UAS",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Cube Pilot",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: autopilots",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Doodle Labs",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: mesh radios for drones",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Embention",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: flight controllers",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Gremsy",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: gimbals",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Hirth Global Sales",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: UAV engines",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "HOBBYWING",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone propulsion",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "RIEGL",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone LiDAR",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Sabrobotix",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: helicopter UAV",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Sense Aeronautics",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: AI drone video analytics",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "T-MOTOR",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone motors",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Taisync Technology",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone datalinks",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "UAV Navigation-Grupo Oes\u00eda",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone GNC",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Volz Servos",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: UAV servos",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Agilica",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: GNSS-denied positioning for UAVs",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Velox by Nanomotion",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: EO/IR payloads",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Sky Power",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: UAV engines",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Vector Technics",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: UAV propulsion",
+"src": "https://www.unmannedsystemstechnology.com/2026/03/who-to-see-at-xponential-europe-2026/"
+},
+{
+"org": "Securiton",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: perimeter/security tech (also in events.json)",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Germandrones",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone-in-a-box",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Honeywell Aerospace",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: tagged sectech in events.json",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Quantum-Systems",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone maker; BVLOS flights over Rhine",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Shield AI",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: autonomy/UAS",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Amazon Prime Air",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone delivery",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Dronetag",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: Czech joint stand; Remote ID/detection",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "AirView",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: Czech joint stand",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "EAGLE.ONE",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: Czech joint stand",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Rheinmetall",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: largest exhibitor; Skyranger C-UAS",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Droniq",
+"kind": "partner",
+"status": "l",
+"role": "Partner at XPONENTIAL Europe 2026: U-space service provider for live demo flights; also conference speaker",
+"src": "https://globalairspaceradar.com/news/strength-through-innovation-around-360-exhibitors-present-autonomous-systems-and-robotics-at-xponential-europe/"
+},
+{
+"org": "Airial UAS",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone applications for critical infrastructure (drone-in-a-box)",
+"src": "https://www.messe-duesseldorf.com/en/News_Stories/Newsroom/Resounding_success_of_XPONENTIAL_Europe_2026_High-calibre_summit_for_autonomous_systems_draws_key_players_from_industry,_politics_and_science_to_D%C3%BCsseldorf"
+},
+{
+"org": "Airteam",
+"kind": "drone",
+"status": "l",
+"role": "Partner at XPONENTIAL Europe 2026: BVLOS Rhine flights partner",
+"src": "https://www.messe-duesseldorf.com/en/News_Stories/Newsroom/Resounding_success_of_XPONENTIAL_Europe_2026_High-calibre_summit_for_autonomous_systems_draws_key_players_from_industry,_politics_and_science_to_D%C3%BCsseldorf"
+},
+{
+"org": "DroneMasters",
+"kind": "drone",
+"status": "l",
+"role": "Partner at XPONENTIAL Europe 2026: BVLOS Rhine flights partner",
+"src": "https://www.messe-duesseldorf.com/en/News_Stories/Newsroom/Resounding_success_of_XPONENTIAL_Europe_2026_High-calibre_summit_for_autonomous_systems_draws_key_players_from_industry,_politics_and_science_to_D%C3%BCsseldorf"
+},
+{
+"org": "Auterion",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: drone OS/software; first time in D\u00fcsseldorf",
+"src": "https://euro-sd.com/2026/11/news/exclusive-news/54617/defence-xponential/"
+},
+{
+"org": "b.r.m. IT & Aerospace",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: U-space/USSP",
+"src": "https://brm.de/en/b-r-m-it-aerospace-auf-der-xponential-europe-2026-in-duesseldorf/"
+},
+{
+"org": "Ainstein",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at XPONENTIAL Europe 2026: radar for drones",
+"src": "https://ainstein.ai/reflecting-on-xponential-europe-2026/"
+},
+{
+"org": "Airial UAS",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone-in-a-box / critical infrastructure ops",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Exabotix",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone-in-a-box maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Skycharge",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone charging pads and docks",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "HHLA Sky",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone fleet control-centre software (competitor)",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Upteko",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: Danish drone-in-a-box maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Beyond Vision",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: Portuguese drone and docking-station maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Germandrones",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone-in-a-box",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "High Lander Aviation",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: UTM / fleet management software",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Autel Robotics",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker (DJI rival)",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Delair",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "DeltaQuad",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: VTOL drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "C-ASTRAL",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "EagleNXT",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker (ex AgEagle)",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "AIRVOLUTE",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "AIR6 Systems",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "JetDrones",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Seahawk Robotics",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Wing Aviation",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone delivery (Alphabet)",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Amazon Prime Air",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone delivery",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "ADLC - A Drone Logistics Company",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: Antwerp drone logistics",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Copting",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Dronivo",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone services",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Drone Rescue Systems",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone parachutes",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Dronetag",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: Remote ID and airspace awareness",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "UTM Leitstand",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: UTM control centre",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Embention",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: flight controllers",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "UAV Navigation-Grupo Oesia",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone GNC",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Nextvision",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone gimbal cameras",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Doodle Labs",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone mesh radios",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "UAV DACH",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone association, co-organiser",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "HENSOLDT",
+"kind": "cuas",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: radar and C-UAS",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Rheinmetall",
+"kind": "cuas",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: Skyranger C-UAS",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "DeTect Global",
+"kind": "cuas",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: drone detection radar",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "MICROFLOWN AVISA",
+"kind": "cuas",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: acoustic drone detection",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Walaris",
+"kind": "cuas",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: AI C-UAS software",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Ainstein",
+"kind": "cuas",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: radar",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "L3Harris Technologies",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: defence and public-safety comms",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+},
+{
+"org": "Airbus Helicopters",
+"kind": "partner",
+"status": "c",
+"role": "Exhibitor at XPONENTIAL Europe 2027: Airbus group (Airbus is on your partner list)",
+"src": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+}
+]

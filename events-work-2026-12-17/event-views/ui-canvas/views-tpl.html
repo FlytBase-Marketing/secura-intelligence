@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Event views: accounts, geography, calendar, Venn, map</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1B2A20}a:hover{color:#0B110D}
+button,input{font-family:inherit}
+button{cursor:pointer}
+button:focus-visible{outline:2px solid #4D7C0F;outline-offset:2px}
+.ch:hover{filter:brightness(.95)}
+.dot:hover{transform:translate(-50%,-50%) scale(1.25)}
+</style>
+</helmet>
+<div style="box-sizing: border-box; min-height: 100vh; padding: 28px 40px 64px; background-color: #F5F4EE; background-image: linear-gradient(#E6E4DA 1px, transparent 1px), linear-gradient(90deg, #E6E4DA 1px, transparent 1px); background-size: 56px 56px; font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; color: #0E1A13">
+<div style="max-width: 1440px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px">
+
+  <header style="display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #5B665E">Secura events 2027 · {{nEv}} events</span>
+      <h1 style="margin: 0; font-size: 44px; line-height: 1.05; font-weight: 500; letter-spacing: -0.035em">Where our accounts go</h1>
+    </div>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center; font-size: 13px; color: #4E5951">
+      <sc-for list="{{legend}}" as="l" hint-placeholder-count="5"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="{{l.sw}}"></span>{{l.label}}</span></sc-for>
+    </div>
+  </header>
+
+  <!-- PICKS BAR -->
+  <section style="position: sticky; top: 0; z-index: 4; background: #1B2A20; color: #EEF2EA; padding: 14px 18px; display: flex; flex-direction: column; gap: 10px">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
+      <div style="display: flex; gap: 22px; flex-wrap: wrap; align-items: baseline">
+        <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #A3E635">Your picks · {{nPick}}</span>
+        <span style="font-size: 15px"><b style="font-size: 22px; font-weight: 500; color: #A3E635">{{cov.g}}</b> of {{tot.g}} DJI dock users</span>
+        <span style="font-size: 15px"><b style="font-size: 22px; font-weight: 500">{{cov.s}}</b> of {{tot.s}} other dock users</span>
+        <span style="font-size: 15px"><b style="font-size: 22px; font-weight: 500">{{cov.i}}</b> of {{tot.i}} ICP accounts on 2+ shows</span>
+      </div>
+      <button onClick="{{clearPicks}}" style="min-height: 36px; padding: 6px 12px; border: 1px solid #4D6B3A; background: transparent; color: #C5CEC3; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase">Clear picks</button>
+    </div>
+    <sc-if value="{{noPicks}}" hint-placeholder-val="{{ true }}"><span style="font-size: 14px; color: #C5CEC3">Click any event, anywhere on this page, to pick it. The counts show how many accounts your picks reach.</span></sc-if>
+    <div style="display: flex; gap: 6px; flex-wrap: wrap">
+      <sc-for list="{{picks}}" as="p" hint-placeholder-count="0"><button onClick="{{p.un}}" aria-label="Remove {{p.n}}" style="display: inline-flex; gap: 8px; align-items: center; min-height: 32px; padding: 4px 10px; border: none; background: #A3E635; color: #0E1A13; font-size: 13.5px; font-weight: 600">{{p.n}} <span aria-hidden="true" style="font-weight: 400">×</span></button></sc-for>
+    </div>
+  </section>
+
+  <!-- VIEW TABS -->
+  <nav role="tablist" aria-label="Views" style="display: flex; gap: 0; flex-wrap: wrap; border-bottom: 1px solid #C9C8BC">
+    <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" aria-selected="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for>
+  </nav>
+
+  <!-- 1. ACCOUNTS -->
+  <sc-if value="{{v.acc}}" hint-placeholder-val="{{ true }}">
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center">
+        <p style="margin: 0; font-size: 15px; color: #4E5951; max-width: 720px">Each account and the shows it goes to. An account on one show is only reachable there. Accounts already reached by your picks get a tick.</p>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap">
+          <sc-for list="{{accF}}" as="f" hint-placeholder-count="4"><button onClick="{{f.pick}}" aria-pressed="{{f.on}}" style="{{f.style}}">{{f.label}} <span style="opacity: .65">{{f.n}}</span></button></sc-for>
+        </div>
+      </div>
+      <div style="background: #FFFFFF; border: 1px solid #C9C8BC">
+        <div style="display: grid; grid-template-columns: 28px minmax(0, 2.2fr) minmax(0, 1fr) 56px minmax(0, 6fr); gap: 0 12px; padding: 8px 16px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E; border-bottom: 1px solid #E6E4DA">
+          <span></span><span>Account</span><span>Type</span><span>Shows</span><span>Where they go (2027 first)</span>
+        </div>
+        <sc-for list="{{accRows}}" as="a" hint-placeholder-count="8">
+          <div style="{{a.row}}">
+            <span style="{{a.tick}}">{{a.tickT}}</span>
+            <span style="display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14.5px; min-width: 0"><span style="{{a.dot}}"></span>{{a.o}}</span>
+            <span style="font-size: 13.5px; color: #4E5951">{{a.t}}</span>
+            <span style="{{a.nStyle}}">{{a.n}}</span>
+            <span style="display: flex; gap: 5px; flex-wrap: wrap">
+              <sc-for list="{{a.chips}}" as="c" hint-placeholder-count="3"><button class="ch" onClick="{{c.toggle}}" title="{{c.tip}}" style="{{c.style}}">{{c.n}}<span style="{{c.stStyle}}">{{c.st}}</span></button></sc-for>
+            </span>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- 2. YEAR BY GEOGRAPHY -->
+  <sc-if value="{{v.geo}}" hint-placeholder-val="{{ false }}">
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center">
+        <p style="margin: 0; font-size: 15px; color: #4E5951; max-width: 760px">Each country across 2027. On the left, what stands out in that country: how many dock users show up there, and its Go events. Countries with the most dock users come first in each region.</p>
+        <button onClick="{{toggleNg}}" aria-pressed="{{hideNg}}" style="{{ngBtn}}">Hide No-go and Skip</button>
+      </div>
+      <div style="overflow-x: auto; background: #FFFFFF; border: 1px solid #C9C8BC">
+        <div style="min-width: 1280px">
+          <div style="display: grid; grid-template-columns: 300px repeat(12, minmax(0, 1fr)); border-bottom: 1px solid #C9C8BC; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">
+            <span style="padding: 8px 12px">Country</span>
+            <sc-for list="{{months}}" as="m" hint-placeholder-count="12"><span style="padding: 8px 6px; border-left: 1px solid #F0EFE8">{{m}}</span></sc-for>
+          </div>
+          <sc-for list="{{geo}}" as="g" hint-placeholder-count="3">
+            <div style="padding: 10px 12px; background: #1B2A20; color: #EEF2EA; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; display: flex; justify-content: space-between"><span>{{g.r}}</span><span style="color: #A3E635">{{g.sum}}</span></div>
+            <sc-for list="{{g.cs}}" as="c" hint-placeholder-count="4">
+              <div style="display: grid; grid-template-columns: 300px repeat(12, minmax(0, 1fr)); border-bottom: 1px solid #E6E4DA; align-items: stretch">
+                <div style="padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E6E4DA">
+                  <span style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px"><b style="font-size: 16px; font-weight: 600">{{c.co}}</b><span style="{{c.badge}}">{{c.ngT}}</span></span>
+                  <span style="font-size: 13px; color: #4E5951; line-height: 1.4">{{c.hl}}</span>
+                  <sc-if value="{{c.who}}" hint-placeholder-val="{{ false }}"><span style="font-size: 12.5px; color: #2F5D0A; line-height: 1.4">{{c.who}}</span></sc-if>
+                </div>
+                <sc-for list="{{c.cells}}" as="cell" hint-placeholder-count="12">
+                  <div style="padding: 6px 4px; display: flex; flex-direction: column; gap: 4px; border-left: 1px solid #F0EFE8; min-width: 0">
+                    <sc-for list="{{cell}}" as="e" hint-placeholder-count="1"><button class="ch" onClick="{{e.toggle}}" title="{{e.tip}}" style="{{e.style}}">{{e.n}}<sc-if value="{{e.ng}}" hint-placeholder-val="{{ false }}"><span style="{{e.ngStyle}}">{{e.ng}}</span></sc-if></button></sc-for>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-for>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- 3. CALENDAR -->
+  <sc-if value="{{v.cal}}" hint-placeholder-val="{{ false }}">
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center">
+        <p style="margin: 0; font-size: 15px; color: #4E5951; max-width: 760px">The 2027 calendar. The number on an event is its DJI dock users. Busy months show where picks would clash.</p>
+        <button onClick="{{toggleNg}}" aria-pressed="{{hideNg}}" style="{{ngBtn}}">Hide No-go and Skip</button>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+        <sc-for list="{{cal}}" as="m" hint-placeholder-count="12">
+          <div style="background: #FFFFFF; border: 1px solid #C9C8BC; display: flex; flex-direction: column; min-width: 0">
+            <div style="padding: 10px 12px; border-bottom: 1px solid #E6E4DA; display: flex; justify-content: space-between; align-items: baseline"><b style="font-size: 18px; font-weight: 500">{{m.m}}</b><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #5B665E">{{m.sum}}</span></div>
+            <div style="padding: 8px; display: flex; flex-direction: column; gap: 5px">
+              <sc-for list="{{m.evs}}" as="e" hint-placeholder-count="4">
+                <button class="ch" onClick="{{e.toggle}}" title="{{e.tip}}" style="{{e.style}}"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; opacity: .75; flex-shrink: 0; width: 22px">{{e.day}}</span><span style="flex: 1; min-width: 0; text-align: left">{{e.n}} <span style="opacity: .7; font-weight: 400">· {{e.co}}</span></span><sc-if value="{{e.ng}}" hint-placeholder-val="{{ false }}"><span style="{{e.ngStyle}}">{{e.ng}}</span></sc-if></button>
+              </sc-for>
+              <sc-if value="{{m.none}}" hint-placeholder-val="{{ false }}"><span style="font-size: 13px; color: #8A938C; padding: 4px">Nothing this month</span></sc-if>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- 4. VENN -->
+  <sc-if value="{{v.venn}}" hint-placeholder-val="{{ false }}">
+    <section style="display: flex; flex-direction: column; gap: 16px">
+      <p style="margin: 0; font-size: 15px; color: #4E5951; max-width: 820px">Security industry means buyers (police, public safety, security companies, enterprise security, government) plus security and public-safety tech. Drone industry means DJI, drone competitors, drone tech and counter-drone. Events in the middle put both worlds in one room. The numbers on each event are security + drone organisations.</p>
+      <div style="display: flex; justify-content: center">
+        <div style="position: relative; width: 560px; max-width: 100%; height: 300px">
+          <div style="position: absolute; left: 40px; top: 10px; width: 280px; height: 280px; border-radius: 50%; background: rgba(27,42,32,.12); border: 2px solid #1B2A20"></div>
+          <div style="position: absolute; left: 240px; top: 10px; width: 280px; height: 280px; border-radius: 50%; background: rgba(163,230,53,.28); border: 2px solid #4D7C0F"></div>
+          <div style="position: absolute; left: 70px; top: 110px; width: 150px; text-align: center; display: flex; flex-direction: column"><b style="font-size: 44px; font-weight: 500">{{venn.s.n}}</b><span style="font-size: 13px">security only</span></div>
+          <div style="position: absolute; left: 230px; top: 110px; width: 100px; text-align: center; display: flex; flex-direction: column"><b style="font-size: 44px; font-weight: 500">{{venn.b.n}}</b><span style="font-size: 13px">both</span></div>
+          <div style="position: absolute; left: 340px; top: 110px; width: 150px; text-align: center; display: flex; flex-direction: column"><b style="font-size: 44px; font-weight: 500">{{venn.d.n}}</b><span style="font-size: 13px">drone only</span></div>
+        </div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: start">
+        <sc-for list="{{vennCols}}" as="col" hint-placeholder-count="3">
+          <div style="background: #FFFFFF; border: 1px solid #C9C8BC; display: flex; flex-direction: column">
+            <div style="{{col.head}}"><b style="font-size: 16px; font-weight: 600">{{col.t}}</b><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">{{col.n}}</span></div>
+            <div style="padding: 8px; display: flex; flex-direction: column; gap: 5px">
+              <sc-for list="{{col.evs}}" as="e" hint-placeholder-count="5"><button class="ch" onClick="{{e.toggle}}" title="{{e.tip}}" style="{{e.style}}"><span style="flex: 1; min-width: 0; text-align: left">{{e.n}}</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; opacity: .8; flex-shrink: 0">{{e.sd}}</span></button></sc-for>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- 5. OPPORTUNITY MAP -->
+  <sc-if value="{{v.map}}" hint-placeholder-val="{{ false }}">
+    <section style="display: flex; flex-direction: column; gap: 14px">
+      <p style="margin: 0; font-size: 15px; color: #4E5951; max-width: 820px">Right means more buyer accounts seen at the event. Up means more of the industry there (security tech and drone). Bigger dots have more DJI dock users. Colour is the verdict. Click a dot to pick it.</p>
+      <div style="background: #FFFFFF; border: 1px solid #C9C8BC; padding: 20px 24px 44px 56px">
+        <div style="position: relative; height: 620px; border-left: 1px solid #8E8C7E; border-bottom: 1px solid #8E8C7E">
+          <div style="position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px dashed #C9C8BC"></div>
+          <div style="position: absolute; top: 50%; left: 0; right: 0; border-top: 1px dashed #C9C8BC"></div>
+          <span style="position: absolute; right: 8px; top: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Many buyers, busy industry</span>
+          <span style="position: absolute; left: 8px; top: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Industry-heavy, few buyers</span>
+          <span style="position: absolute; right: 8px; bottom: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Buyers, quiet industry</span>
+          <span style="position: absolute; left: 8px; bottom: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Thin on both</span>
+          <sc-for list="{{dots}}" as="d" hint-placeholder-count="10">
+            <button class="dot" onClick="{{d.toggle}}" title="{{d.tip}}" aria-label="{{d.tip}}" style="{{d.style}}"></button>
+          </sc-for>
+          <sc-for list="{{labels}}" as="l" hint-placeholder-count="5"><span style="{{l.style}}">{{l.n}}</span></sc-for>
+          <span style="position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%); font-size: 13px; color: #4E5951">Buyer accounts seen →</span>
+          <span style="position: absolute; left: -46px; top: 50%; transform: rotate(-90deg) translateX(-50%); transform-origin: left top; font-size: 13px; color: #4E5951; white-space: nowrap">Industry present →</span>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3600}}'>
+__D__
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const VDS = {
+  go: ['Go', 'background:#A3E635;color:#0E1A13;border:1px solid #A3E635'],
+  tp: ['With tech partner', 'background:#FFFFFF;color:#0E1A13;border:1.5px solid #1B2A20'],
+  lp: ['Local partner', 'background:#DDF5B0;color:#0E1A13;border:1px solid #DDF5B0'],
+  sk: ['Skip', 'background:#F3F2EC;color:#4E5951;border:1px dashed #8E8C7E'],
+  ng: ['No-go', 'background:#E6E4DA;color:#6E7A72;border:1px solid #E6E4DA;text-decoration:line-through']
+};
+const DOTC = { go: '#A3E635', tp: '#FFFFFF', lp: '#DDF5B0', sk: '#E6E4DA', ng: '#C9C8BC' };
+const TYP = { ps: 'Police & public safety', secco: 'Security company', ent: 'Enterprise security', gov: 'Government' };
+const STL = { c: '2027', l: 'last', o: 'older', i: 'inf.' };
+const MONO = 'font-family:"JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;';
+const EVM = {}; D.ev.forEach(e => EVM[e.id] = e);
+const short = n => n.replace(/\s*\(.*?\)/g, '').replace(/ Conference| Exhibition| Expo$/g, '').slice(0, 30);
+const ICP = D.acc.filter(a => !a.dk);
+
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { view: 'acc', af: 'g', hideNg: false, picks: [] }; }
+  toggle(id) { const P = this.state.picks; this.setState({ picks: P.indexOf(id) >= 0 ? P.filter(x => x != id) : P.concat([id]) }); }
+  chip(e, extra) {
+    const on = this.state.picks.indexOf(e.id) >= 0;
+    return 'display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:3px 8px;font-size:12.5px;line-height:1.25;text-align:left;' + VDS[e.vd][1] +
+      (on ? ';outline:2.5px solid #0E1A13;outline-offset:1px;font-weight:700' : '') + (extra || '');
+  }
+  tip(e) { return e.n + ' · ' + e.d + ' · ' + e.city + ', ' + e.co + ' · ' + VDS[e.vd][0] + (e.ng ? ' · ' + e.ng + ' DJI dock users' : '') + '\n' + e.why; }
+  ngB(e) { return e.ng ? String(e.ng) : ''; }
+
+  renderVals() {
+    const s = this.state, P = new Set(s.picks), self = this;
+    const hit = a => a.ev.some(x => P.has(x[0]));
+    const G = D.acc.filter(a => a.dk == 'g'), S = D.acc.filter(a => a.dk == 's');
+    const ngStyle = 'flex-shrink:0;' + MONO + 'font-size:10.5px;padding:1px 5px;background:#1B2A20;color:#A3E635;margin-left:4px';
+    const keep = e => !s.hideNg || (e.vd != 'ng' && e.vd != 'sk');
+    const evItem = (e, extra) => ({ id: e.id, n: short(e.n), co: e.co, day: e.day, tip: self.tip(e), ng: self.ngB(e), ngStyle, toggle: () => self.toggle(e.id), style: self.chip(e, extra) });
+
+    const tabs = [['acc','Accounts → shows'],['geo','Year by geography'],['cal','Calendar'],['venn','Security vs drone'],['map','Opportunity map']].map(([k, label]) => ({ label, on: s.view == k,
+      pick: () => self.setState({ view: k }),
+      style: 'border:none;min-height:46px;padding:10px 18px;font-size:15px;' + (s.view == k ? 'background:#0E1A13;color:#F5F4EE;font-weight:600' : 'background:transparent;color:#4E5951') }));
+
+    const out = {
+      nEv: D.ev.length,
+      legend: Object.keys(VDS).map(k => ({ label: VDS[k][0], sw: 'display:inline-block;width:14px;height:14px;' + VDS[k][1] })),
+      v: { acc: s.view == 'acc', geo: s.view == 'geo', cal: s.view == 'cal', venn: s.view == 'venn', map: s.view == 'map' },
+      tabs,
+      nPick: s.picks.length, noPicks: s.picks.length == 0,
+      picks: s.picks.map(id => ({ n: short(EVM[id].n), un: () => self.toggle(id) })),
+      clearPicks: () => self.setState({ picks: [] }),
+      cov: { g: G.filter(hit).length, s: S.filter(hit).length, i: ICP.filter(hit).length },
+      tot: { g: G.length, s: S.length, i: ICP.length },
+      hideNg: s.hideNg, toggleNg: () => self.setState({ hideNg: !s.hideNg }),
+      ngBtn: 'min-height:36px;padding:6px 12px;font-size:13.5px;border:1px solid ' + (s.hideNg ? '#1B2A20' : '#C9C8BC') + ';background:' + (s.hideNg ? '#1B2A20' : '#FFFFFF') + ';color:' + (s.hideNg ? '#EEF2EA' : '#0E1A13'),
+      months: MON
+    };
+
+    if (s.view == 'acc') {
+      const F = [['g','DJI dock users',G],['s','Other dock users',S],['i','ICP on 2+ shows',ICP],['one','Only one show',D.acc.filter(a => a.ev.length == 1)]];
+      out.accF = F.map(([k, label, L]) => ({ label, n: L.length, on: s.af == k, pick: () => self.setState({ af: k }),
+        style: 'min-height:36px;padding:6px 10px;font-size:13.5px;border:1px solid ' + (s.af == k ? '#1B2A20' : '#C9C8BC') + ';' + (s.af == k ? 'background:#1B2A20;color:#EEF2EA' : 'background:#FFFFFF;color:#0E1A13') }));
+      const L = F.find(f => f[0] == s.af)[2];
+      out.accRows = L.map(a => { const h = hit(a);
+        const ev = a.ev.slice().sort((x, y) => 'clio'.indexOf(x[1]) - 'clio'.indexOf(y[1]) || EVM[x[0]].m - EVM[y[0]].m);
+        return { o: a.o, t: TYP[a.t], n: a.ev.length, tickT: h ? '✓' : '',
+          tick: 'display:flex;align-items:center;justify-content:center;width:22px;height:22px;font-weight:700;' + (h ? 'background:#A3E635;color:#0E1A13' : 'border:1px solid #E6E4DA'),
+          dot: 'width:9px;height:9px;border-radius:50%;flex-shrink:0;' + (a.dk == 'g' ? 'background:#4D7C0F' : a.dk == 's' ? 'background:#8E8C7E' : 'border:1px solid #C9C8BC'),
+          nStyle: 'font-size:18px;font-weight:500;' + (a.ev.length == 1 ? 'color:#B45309' : ''),
+          row: 'display:grid;grid-template-columns:28px minmax(0,2.2fr) minmax(0,1fr) 56px minmax(0,6fr);gap:0 12px;padding:9px 16px;border-bottom:1px solid #F0EFE8;align-items:start;' + (h ? 'background:#F1FADF' : ''),
+          chips: ev.map(([id, st]) => { const e = EVM[id]; return { n: short(e.n), st: STL[st], tip: self.tip(e), toggle: () => self.toggle(id),
+            stStyle: MONO + 'font-size:9.5px;opacity:.7;margin-left:2px', style: self.chip(e) }; }) }; });
+    }
+
+    if (s.view == 'geo') {
+      const R = {};
+      D.ev.filter(keep).forEach(e => { (R[e.r] = R[e.r] || {})[e.co] = (R[e.r][e.co] || []).concat([e]); });
+      const order = ['Europe','North America','Middle East','Asia Pacific','Latin America','Africa'];
+      out.geo = order.filter(r => R[r]).map(r => {
+        const cs = Object.keys(R[r]).map(co => { const L = R[r][co];
+          const names = new Set(); L.forEach(e => e.gn.forEach(n => names.add(n)));
+          const go = L.filter(e => e.vd == 'go').map(e => short(e.n));
+          const top = L.slice().sort((a, b) => b.ng - a.ng || b.nb - a.nb)[0];
+          const hl = L.length + ' event' + (L.length > 1 ? 's' : '') + (go.length ? ' · Go: ' + go.join(', ') : '') + (top && top.ng ? ' · Most dock users: ' + short(top.n) : '');
+          const w = [...names];
+          return { co, nd: names.size, ngT: names.size ? names.size + ' dock' : '–',
+            badge: MONO + 'font-size:11px;padding:2px 6px;' + (names.size ? 'background:#A3E635;color:#0E1A13' : 'color:#8A938C'),
+            hl, who: w.length ? 'Dock users seen: ' + w.slice(0, 4).join(', ') + (w.length > 4 ? ' +' + (w.length - 4) : '') : '',
+            cells: MON.map((m, i) => L.filter(e => e.m == i + 1).map(e => evItem(e, ';width:100%;font-size:11.5px;padding:3px 5px'))) };
+        }).sort((a, b) => b.nd - a.nd || b.cells.flat().length - a.cells.flat().length);
+        const nd = cs.reduce((n, c) => n + c.nd, 0);
+        return { r, cs, sum: cs.length + ' countries' };
+      });
+    }
+
+    if (s.view == 'cal') {
+      out.cal = MON.map((m, i) => { const L = D.ev.filter(e => e.m == i + 1 && keep(e)).sort((a, b) => a.day - b.day);
+        const g = L.filter(e => e.vd == 'go').length;
+        return { m, none: L.length == 0, sum: L.length + ' events' + (g ? ' · ' + g + ' Go' : ''),
+          evs: L.map(e => evItem(e, ';width:100%;display:flex')) }; });
+    }
+
+    if (s.view == 'venn') {
+      const g = { s: [], b: [], d: [] };
+      D.ev.forEach(e => { const sc = e.nb + e.nsec, dc = e.ndro; if (!sc && !dc) return; (sc && dc ? g.b : sc ? g.s : g.d).push(e); });
+      Object.values(g).forEach(L => L.sort((a, b) => (b.nb + b.nsec + b.ndro) - (a.nb + a.nsec + a.ndro)));
+      out.venn = { s: { n: g.s.length }, b: { n: g.b.length }, d: { n: g.d.length } };
+      const it = e => ({ n: short(e.n), sd: (e.nb + e.nsec) + ' + ' + e.ndro, tip: self.tip(e), toggle: () => self.toggle(e.id), style: self.chip(e, ';width:100%;display:flex;gap:8px') });
+      out.vennCols = [['Security industry only', g.s, 'background:#1B2A20;color:#EEF2EA'], ['Both', g.b, 'background:#0E1A13;color:#A3E635'], ['Drone industry only', g.d, 'background:#A3E635;color:#0E1A13']]
+        .map(([t, L, h]) => ({ t, n: L.length, evs: L.map(it), head: 'padding:12px 14px;display:flex;justify-content:space-between;align-items:baseline;' + h }));
+    }
+
+    if (s.view == 'map') {
+      const mx = Math.sqrt(Math.max(...D.ev.map(e => e.nb), 1)), my = Math.sqrt(Math.max(...D.ev.map(e => e.nsec + e.ndro), 1)), mg = Math.max(...D.ev.map(e => e.ng), 1);
+      const pts = D.ev.map(e => ({ e, x: 2 + Math.sqrt(e.nb) / mx * 95, y: 97 - Math.sqrt(e.nsec + e.ndro) / my * 93 + ((e.id * 37) % 7 - 3) * 0.3, r: 10 + Math.sqrt(e.ng / mg) * 26 }));
+      out.dots = pts.slice().sort((a, b) => b.r - a.r).map(p => { const on = P.has(p.e.id);
+        return { tip: self.tip(p.e), toggle: () => self.toggle(p.e.id),
+          style: 'position:absolute;left:' + p.x + '%;top:' + p.y + '%;width:' + p.r + 'px;height:' + p.r + 'px;transform:translate(-50%,-50%);border-radius:50%;padding:0;transition:transform .12s;background:' + DOTC[p.e.vd] +
+            ';border:' + (on ? '3px solid #0E1A13' : p.e.vd == 'tp' ? '1.5px solid #1B2A20' : '1px solid rgba(14,26,19,.35)') + ';opacity:' + (p.e.vd == 'ng' ? .55 : .95) }; });
+      const lab = [];
+      pts.filter(p => p.e.ng > 0 || P.has(p.e.id) || p.e.vd == 'go').sort((a, b) => b.r - a.r).forEach(p => {
+        if (lab.some(l => Math.abs(l.x - p.x) < 9 && Math.abs(l.y - p.y) < 3.2)) return;
+        lab.push({ x: p.x, y: p.y, n: short(p.e.n), r: p.r, on: P.has(p.e.id) });
+      });
+      out.labels = lab.slice(0, 34).map(l => ({ n: l.n, style: 'position:absolute;left:' + l.x + '%;top:calc(' + l.y + '% - ' + (l.r / 2 + 12) + 'px);transform:translateX(-50%);font-size:12px;white-space:nowrap;pointer-events:none;' + (l.on ? 'font-weight:700' : 'font-weight:500;color:#1B2A20') }));
+    }
+    return out;
+  }
+}
+</script>
+</body>
+</html>

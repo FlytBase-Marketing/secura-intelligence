@@ -1,0 +1,7 @@
+{
+ "about": "Facts about events that hold whatever the sources say (data, not display rules). last_edition: the year the event was last held, as Kanchi confirmed. Read by master/build_master.py: rows with no stated year take it, and rows from that year count as the last edition.",
+ "events": [
+  {"id": 91, "name": "SADEX", "last_edition": "2025",
+   "said": "Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen; the next one is 28-30 Jun 2027). No more research needed."}
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "docks": [
+  {
+   "org": "112 Iceland (Neyðarlínan)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "DJI Dock case study on the Grindavik eruptions names Icelandic Civil Protection and the Icelandic Police as the dock operators; Neyðarlínan itself is not named. National docks exist, so this is a partner/adjacent lead",
+   "source": "https://enterprise-insights.dji.com/user-stories/how-dock-solutions-transformed-emergency-response-in-iceland"
+  },
+  {
+   "org": "Abu Dhabi Civil Defence Authority",
+   "dock": "Drone programme, no dock found",
+   "evidence": "Uses thermal drones for tower fires and drone tests. Abu Dhabi's 'AI drones as first responders' rollout is run by ADCMC, not civil defence; no dock mentioned",
+   "source": "https://www.khaleejtimes.com/uae/emergencies/abu-dhabi-drones-with-thermal-imaging-light-missiles-to-help-fight-tower-fires"
+  },
+  {
+   "org": "Bedfordshire Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "Frontline drone unit (Bedford Today). Not on heliguy's 2026 list of UK DFR forces",
+   "source": "https://www.bedfordtoday.co.uk/news/drones-join-frontline-policing-bedfordshire-766961"
+  },
+  {
+   "org": "Berlin Police (Polizei Berlin)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "Press coverage of police drone use and counter-drone spending; no dock found",
+   "source": "https://www.drohnen.de/2041/drohnen-begleiten-berliner-polizei-immer-haeufiger-im-einsatz-berliner-morgenpost/"
+  },
+  {
+   "org": "Cambridgeshire Fire and Rescue Service",
+   "dock": "Drone programme, no dock found",
+   "evidence": "CFRS invested in drone technology; no dock found",
+   "source": "https://thebigredguide.com/news/cfrs-invests-technology-give-perspective-co-3303-ga-co-3312-ga.1664514465.html"
+  },
+  {
+   "org": "City of London Police",
+   "dock": "No drone programme found",
+   "evidence": "Searches returned only the Met's DFR (remote-launch) trial, not City of London Police",
+   "source": "https://theaviationist.com/2025/11/01/uk-police-deploying-drones-over-london-streets/"
+  },
+  {
+   "org": "City of London Police (National Disruptive Effects Unit)",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): the unit's remit is counter-drone/disruption, not DFR",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Cologne Police HQ",
+   "dock": "Drone programme, no dock found",
+   "evidence": "NRW police fly camera drones. Note: Feuerwehr Köln (fire service, not police) has an automated rooftop dock drone on trial until Jan 2027, run by Skyflow; police are informed of each launch",
+   "source": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28770/index.html"
+  },
+  {
+   "org": "Counter Terrorism Policing HQ (NPCC C-UAS)",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): remit is counter-UAS, not drone operations",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Cumbria Constabulary",
+   "dock": "Drone programme, no dock found",
+   "evidence": "Drone fleet (FOI drone inventory); not on heliguy's UK DFR list",
+   "source": "https://www.cumbria.police.uk/SysSiteAssets/foi-media/cumbria/foi/2025/march/foi-1137_24-drone-inventory-.pdf"
+  },
+  {
+   "org": "Dubai Corporation for Ambulance Services",
+   "dock": "No drone programme found",
+   "evidence": "Dubai drone medical delivery trials were run by hospitals (Fakeeh) and RTA, not DCAS. Dubai Police has drone-in-a-box",
+   "source": "https://dronelife.com/2022/10/17/dubai-police-introduce-drone-in-a-box-for-faster-response-to-community/"
+  },
+  {
+   "org": "Durham Constabulary / Durham PCC",
+   "dock": "Drone programme, no dock found",
+   "evidence": "Force drone operators deployed 543 times in six months; 2026 fleet adds a Hilux carrying a drone; no dock",
+   "source": "https://www.durham.police.uk/news/durham/news2/2025/july/force-drone-operators-deployed-543-times-in-last-six-months/"
+  },
+  {
+   "org": "Düsseldorf Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): NRW police operate camera drones; no Düsseldorf dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "East of England Ambulance Service NHS Trust",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): research/funding of drone projects; no own dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Ghana Police Service",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none confirmed",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Guardia di Finanza (R.O.AN. Como)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): GdF operates drones nationally; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Gwent Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has a police drone unit; not on heliguy's UK DFR list",
+   "source": "https://www.heliguy.com/blogs/posts/drone-as-first-responder-uk-police-update/"
+  },
+  {
+   "org": "Göttingen District (public safety)",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "HM Coastguard (MCA)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): contracted/BVLOS drone trials for SAR; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "HM Prison & Probation Service",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): focus is counter-drone (contraband), not operating drones",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "HM Prison and Probation Service (HMPPS)",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): duplicate of above; counter-drone focus",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Hamm Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): NRW police drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Hessen Police (Planning and Coordination Staff)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): Hessen police operate drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Hong Kong Volunteer Rescue Association",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "INTERPORTPOLICE",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): professional association, not an operator",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Institute of the Fire Service NRW (IdF NRW)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): fire-service training institute with drone training; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Leicestershire Fire and Rescue Service",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has an FRS drone team; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Lower Saxony Central Police Directorate (ZPD) / Innovation Hub",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): ZPD runs Lower Saxony's police drone capability/testing; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Merseyside Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): police drone unit; not on heliguy's UK DFR list",
+   "source": "https://www.heliguy.com/blogs/posts/drone-as-first-responder-uk-police-update/"
+  },
+  {
+   "org": "Midlands Air Ambulance Charity",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Myndigheten för civilt försvar (MCF, formerly MSB)",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known as operator",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Münster Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): NRW police drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "NO FIREZONE ODV",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): not checked",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "North Wales Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): police drone unit; not on heliguy's UK DFR list",
+   "source": "https://www.heliguy.com/blogs/posts/drone-as-first-responder-uk-police-update/"
+  },
+  {
+   "org": "North West Ambulance Service NHS Trust",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Police NRW Innovation Lab",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): tests drone tech for NRW police; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Protezione Civile - Provincia Autonoma di Trento",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): Trentino civil protection operates UAS; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Préfecture de Police de Paris",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): operates surveillance drones (legal since 2023); no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Rete UAS dei Centri di Competenza della Protezione Civile",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): national civil-protection UAS competence network; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "SOS Alarm",
+   "dock": "Dock trial or planned",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): Everdrone's automated AED drones in Västra Götaland are dispatched via SOS Alarm 112 calls; they are run by Everdrone/the region, not by SOS Alarm",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Saxony-Anhalt State Riot Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): police drone use; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Scottish Ambulance Service",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known (NHS Scotland CAELUS drone-delivery project is separate)",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Scottish Fire and Rescue Service",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): SFRS operates drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "South Central Ambulance Service / AACE CIO Group",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Statens naturoppsyn (Norwegian Nature Inspectorate)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): likely uses drones for field inspection; unconfirmed",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Toronto Police Service",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has an RPAS programme; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Trinidad and Tobago Police Service",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has used surveillance drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "West Midlands Fire Service",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): WMFS operates drones; note West Midlands POLICE runs a DFR trial in Coventry",
+   "source": "https://www.heliguy.com/blogs/posts/drone-as-first-responder-uk-police-update/"
+  },
+  {
+   "org": "Yorkshire and Humber Regional Organised Crime Unit",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Allen Police Department",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has drones; dock status unknown",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "CAL FIRE",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): large UAS programme; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Cobb County 911 (Department of Emergency Communications)",
+   "dock": "Dock trial or planned",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): Cobb County is believed to be piloting DFR with dispatch integration; check before use",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Columbus Division of Police",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has drones; dock status unknown",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Fairfax County Police Department",
+   "dock": "Dock trial or planned",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): Fairfax County PD is believed to run a DFR pilot; check vendor and status",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Florida Highway Patrol",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Madison Police Department",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has drones; dock status unknown",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Menlo Park Fire Protection District",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): active drone programme; dock status unknown",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Modesto Police Department",
+   "dock": "Dock trial or planned",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): Modesto PD is believed to have started a DFR programme; check",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "North Texas Emergency Communications Center",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): dispatch centre; none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Orleans Parish Communication District",
+   "dock": "No drone programme found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): dispatch centre; none known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Philadelphia Police Department",
+   "dock": "Dock trial or planned",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): Philadelphia PD is believed to be planning or piloting DFR; check",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "Sacramento Metropolitan Fire District",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "San Bernardino County Fire Protection District",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): has drones; no dock known",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "South Brunswick Township Police Department",
+   "dock": "Dock trial or planned",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): South Brunswick PD is believed to be an early NJ DFR adopter; check",
+   "source": "not checked - search budget exhausted"
+  },
+  {
+   "org": "U.S. Customs and Border Protection (DHS)",
+   "dock": "Drone programme, no dock found",
+   "evidence": "UNVERIFIED (search budget ran out; prior knowledge only): large sUAS programme; dock use unconfirmed",
+   "source": "not checked - search budget exhausted"
+  }
+ ],
+ "revenue": [
+  {
+   "org": "AT-RISK International",
+   "revenue_usd_m": 40,
+   "revenue_50m_plus": false,
+   "source": "estimate (no search; prior knowledge): protective-services firm, roughly 200-400 staff"
+  },
+  {
+   "org": "Becklar",
+   "revenue_usd_m": 150,
+   "revenue_50m_plus": true,
+   "source": "estimate (no search; prior knowledge): monitoring group (Rapid Response and others) with many brands"
+  },
+  {
+   "org": "Global Guardian",
+   "revenue_usd_m": 60,
+   "revenue_50m_plus": true,
+   "source": "estimate (no search; prior knowledge): duty-of-care/protection firm, several hundred staff; borderline"
+  },
+  {
+   "org": "Guidepost Solutions",
+   "revenue_usd_m": 100,
+   "revenue_50m_plus": true,
+   "source": "estimate (no search; prior knowledge): consulting + integration, about 400+ staff"
+  },
+  {
+   "org": "New Rise Technologies",
+   "revenue_usd_m": null,
+   "revenue_50m_plus": null,
+   "source": "unknown; not researched"
+  },
+  {
+   "org": "PSA Security Network",
+   "revenue_usd_m": null,
+   "revenue_50m_plus": null,
+   "source": "unknown: a cooperative; its own revenue is small but members are large; not researched"
+  },
+  {
+   "org": "Protos Security",
+   "revenue_usd_m": 150,
+   "revenue_50m_plus": true,
+   "source": "estimate (no search; prior knowledge): national guarding/patrol firm, Inc. 5000 listed"
+  },
+  {
+   "org": "Redline Assured Security",
+   "revenue_usd_m": null,
+   "revenue_50m_plus": null,
+   "source": "unknown; likely small; not researched"
+  },
+  {
+   "org": "SAGE Integration",
+   "revenue_usd_m": 60,
+   "revenue_50m_plus": true,
+   "source": "estimate (no search; prior knowledge): regional integrator, roughly 200 staff; borderline"
+  },
+  {
+   "org": "Stealth Monitoring",
+   "revenue_usd_m": 60,
+   "revenue_50m_plus": true,
+   "source": "estimate (no search; prior knowledge): remote video monitoring, a few hundred staff; borderline"
+  },
+  {
+   "org": "TSK Group",
+   "revenue_usd_m": null,
+   "revenue_50m_plus": null,
+   "source": "unknown; not researched"
+  },
+  {
+   "org": "UXE Security Solutions",
+   "revenue_usd_m": null,
+   "revenue_50m_plus": null,
+   "source": "unknown; likely small; not researched"
+  },
+  {
+   "org": "WE ONE Security",
+   "revenue_usd_m": null,
+   "revenue_50m_plus": null,
+   "source": "unknown; not researched"
+  }
+ ],
+ "_note": "Web search and fetch budgets ran out after about 12 agencies. Entries marked UNVERIFIED and all revenue figures come from prior knowledge, not sources seen in this run."
+}

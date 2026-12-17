@@ -1,0 +1,23 @@
+[
+{
+"org": "Knightscope",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at GSX 2026 (security robots)",
+"src": "https://finviz.com/news/384946/knightscope-to-unveil-the-autonomous-security-force-at-gsx-2026"
+},
+{
+"org": "Network Optix",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at GSX 2026 (VMS)",
+"src": "https://www.securityinfowatch.com/gsx/news/55407602/gsx-2026-wrap-up-technology-trends-and-conversations-from-atlanta"
+},
+{
+"org": "Asylon",
+"kind": "drone",
+"status": "i",
+"role": "Exhibitor at GSX 2025 (DroneDog, drone security), older edition",
+"src": "https://asylonrobotics.com/company/news/asylon-showcases-robotic-security-gsx-2025/"
+}
+]

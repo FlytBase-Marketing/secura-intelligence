@@ -1,0 +1,6190 @@
+[
+ {
+  "id": 1,
+  "event": "ACA Winter Conference",
+  "dates_2027": "7–10 Jan",
+  "place": "Phoenix, US",
+  "country": "US",
+  "region": "North America",
+  "what": "American Correctional Association's conference for prison and jail leaders.",
+  "drone_agenda": "1 in 2026, on counter-drone programmes. 6 in 2025, all counter-drone.",
+  "size_known": null,
+  "coverage": "2026 programme book read in full. 2027 list not out.",
+  "notes": "Prisons want to stop drones, so the interest is mostly counter-drone.",
+  "todo": "2027 exhibitor list.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Prisons and jails only want to stop drones (contraband drops), not fly them: every drone session in 2025 and 2026 was counter-drone. US corrections is not a dock buyer, and the security companies on the floor (Allied, Securitas) are better met at GSX or ISC West.",
+   "who_attends": "US prison and jail leaders: state corrections departments, wardens, county sheriffs' jail staff, corrections architects and suppliers.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1312"
+   },
+   {
+    "org": "AirSight",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1106",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true,
+    "note": "This is their offender-tagging division, not guarding. Also exhibited in 2024 and 2025."
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 456"
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 237",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Gold sponsor",
+    "person": "Booth 762"
+   },
+   {
+    "org": "Dedrone",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "event": "PDAC Convention",
+  "dates_2027": "7–10 Mar",
+  "place": "Toronto, Canada",
+  "country": "Canada",
+  "region": "North America",
+  "what": "The world's biggest mineral exploration convention.",
+  "drone_agenda": "2 in 2025, on mining surveys",
+  "size_known": null,
+  "coverage": "The 2026 exhibitor list is a PDF the site blocks me from reading.",
+  "notes": "A mining event, so closer to Octane or mining than Secura.",
+  "todo": "The 2026 exhibitor PDF. If you download it and send it here, I can check it.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Mineral exploration. Drone talks are about geological surveys, and mine-site security leaders don't come for security.",
+   "who_attends": "Over 25,000 people from mining and exploration companies, investors and governments.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "ExoDrone",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor / On a partner's stand",
+    "person": "Abitibi Géophysique's stand",
+    "note": "No 2026 page found. Ask Jean-François Pominville if he goes."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "event": "DRONERESPONDERS National Conference",
+  "dates_2027": "16–17 Mar",
+  "place": "Richmond, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The main US conference for police and fire drone programmes.",
+  "drone_agenda": "The whole event is about public safety drones. 2027 session list not readable.",
+  "size_known": null,
+  "coverage": "2027 sponsors taken from your CSV (11 names).",
+  "notes": "Most direct drone-as-first-responder audience here, but it is in the US. Your lead Augusta County Sheriff's Office is also in Virginia, so ask if they go.",
+  "todo": "2026 sponsors and the 2027 speakers.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "The right audience (US police and fire drone programme leads; DFR from rooftop docks was a 2026 theme, with the FAA speaking on BVLOS). But US public safety is a low priority for you, and the same network runs a Public Safety Summit inside Commercial UAV Expo in September.",
+   "who_attends": "US federal, state and local police, fire, emergency management and aviation units running drone programmes.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Platinum sponsor",
+    "person": ""
+   },
+   {
+    "org": "BRINC",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Platinum sponsor",
+    "person": ""
+   },
+   {
+    "org": "D-Fend Solutions",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Bronze sponsor",
+    "person": ""
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Gold sponsor",
+    "person": ""
+   },
+   {
+    "org": "Versaterm (DroneSense)",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Platinum sponsor",
+    "person": ""
+   },
+   {
+    "org": "FAA Advanced Aviation Technologies",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Paul Strande, Deputy Executive Director",
+    "gov_dock_fit": "no",
+    "note": "2026 speaker"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "event": "NACCU Annual Conference",
+  "dates_2027": "4–7 Apr",
+  "place": "Chattanooga, US",
+  "country": "US",
+  "region": "North America",
+  "what": "Conference for campus card and access control teams. 500 to 600 people.",
+  "drone_agenda": "None",
+  "size_known": null,
+  "coverage": "Organiser's pages read. Exhibitors are only listed in the event app.",
+  "notes": "Campus access cards, so not a drone audience.",
+  "todo": "Exhibitor list.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Campus ID card and access control teams, 500 to 600 people. No drone content, and Genetec is the only account there.",
+   "who_attends": "Conference for campus card and access control teams. 500 to 600 people.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Attending / Delegation",
+    "person": "On Genetec's own events list",
+    "note": "On Genetec's own events list."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Speaker",
+    "person": "Bruce Canal, Account Executive, Education"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "event": "ISC West",
+  "dates_2027": "5–9 Apr",
+  "place": "Las Vegas, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The biggest security trade show in the US. Over 29,000 people in 2026.",
+  "drone_agenda": "1 found in 2026, by Flock Safety on drones as first responders",
+  "size_known": 29000,
+  "coverage": "2027 list read in full (562 exhibitors). 2026 exhibitors checked by invitation pages.",
+  "notes": "The call for speakers closed in June 2026.",
+  "todo": "2027 session list.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "The biggest US security show (29,000+), with 12 of your security-company accounts plus remote-monitoring firms that fit dock patrols: LiveView Technologies, Stealth Monitoring, Becklar, RAD, Cobalt AI, Alarm.com.",
+   "who_attends": "The biggest security trade show in the US. Over 29,000 people in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 11053",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true,
+    "note": "AMAG used to be part of G4S. Check who owns it now."
+   },
+   {
+    "org": "Asylon",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 22125"
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 11109"
+   },
+   {
+    "org": "Convergint",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 18059",
+    "revenue": "USD 2.7 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Everbridge",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 10037",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 22059",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 13062"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 20017"
+   },
+   {
+    "org": "M.C. Dean",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 31053",
+    "revenue": "more than USD 3 billion (press report)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 18053"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Prosegur",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 21117",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via Runco (NQN Petrol)",
+    "flytbase_customer": true,
+    "revenue": "EUR 4,930 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 23039",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 9147"
+   },
+   {
+    "org": "Sunstates Security",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Stand 29107",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Unitree",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "AeroDefense",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "AirSight",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Alarm.com",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Showcased unified platform at ISC West 2026"
+   },
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Asylon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Avigilon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": "John Kim, Senior Director of Product and Design"
+   },
+   {
+    "org": "Axis Communications",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Becklar",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "''Join us at ISC West 2026' page"
+   },
+   {
+    "org": "Bosch Security Systems",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Boston Dynamics",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": "Stand 35065",
+    "note": "Boston Dynamics' own event page: Spot shown at ISC West 2026, Las Vegas."
+   },
+   {
+    "org": "Convergint",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 2.7 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Eagle Eye Networks",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Flying Lion",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Former US Secret Service (keynote)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "no",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Guidepost Solutions",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Angela Osborne, VP Risk and Emergency Management Solutions",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Co-presented ISC West 2026 critical-infrastructure strategy session"
+   },
+   {
+    "org": "Hanwha Vision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "IEC Infrared Systems",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Knightscope",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "LiveView Technologies (LVT)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Launched 'Live Unit Surround' at ISC West 2026 (Las Vegas, 24 Mar 2026)"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": "Andrew Burnett, Chief Technology Officer"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "PSA Security Network",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "PSA published ISC West 2026 recap"
+   },
+   {
+    "org": "Pavion",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 905.0 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Robotic Assistance Devices (RAD / AITX)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "USD 7.75 million",
+    "usd_500m_plus": false,
+    "note": "RAD exhibited and presented at ISC West 2026"
+   },
+   {
+    "org": "Salesforce (CSO keynote)",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Security 101",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 300.8 million",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Senstar",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "SiteStream Security",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Showcased mobile surveillance at ISC West"
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "SoundThinking (ShotSpotter)",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Spotter Global",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Stealth Monitoring",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Company ISC West events page"
+   },
+   {
+    "org": "Sunstates Security",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Teledyne FLIR",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Trinity River Authority of Texas",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Andrew Jordan, Security Manager; Robert Warren, Risk Manager",
+    "dock_detail": "'",
+    "note": "ISC West 2026 session 'Developing a Comprehensive Security Strategic Plan for Critical Infrastructure' (25 Mar 2026)"
+   },
+   {
+    "org": "Unitree",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the ISC West 2026 A-Z exhibitor index (858 exhibitors)."
+   },
+   {
+    "org": "Verkada",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at ISC West 2026",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Jason de Souza, director general para Latinoamérica"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": "Phil Malencsik, Account Executive, Public Sector"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor and speaker",
+    "person": "Morten Illum, Chief Revenue Officer; Tim Palmquist, Vice President of Milestone Systems Americas; Rahul Yadav, Chief Technology Officer"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "event": "FDIC",
+  "dates_2027": "12–17 Apr",
+  "place": "Indianapolis, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The biggest firefighter show in the US.",
+  "drone_agenda": "None among 705 sessions in 2026",
+  "size_known": null,
+  "coverage": "2027 (785) and 2026 (951) lists read in full.",
+  "notes": "Fire service audience. Competitors are growing here.",
+  "todo": "2027 sessions.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Huge US fire show and DJI exhibits, so docks will be shown to fire departments. But not one of 705 sessions in 2026 was on drones, and US public safety is a low priority for you. Johnson Controls is there for fire products, not security. If US fire becomes a focus, this is the room to revisit.",
+   "who_attends": "The biggest firefighter show in the US.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "BRINC",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 15105"
+   },
+   {
+    "org": "Dronetag",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 8827"
+   },
+   {
+    "org": "Frontier Precision",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "DJI dealer."
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1301",
+    "note": "Their fire suppression brands, not security."
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Ohio Drone Repair",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Seiler",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 9545"
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 8432"
+   },
+   {
+    "org": "Tyler Technologies",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Versaterm (DroneSense)",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 9027"
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 15310",
+    "note": "DJI's US company."
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 8218"
+   },
+   {
+    "org": "Frontier Precision",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "DJI dealer."
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1705"
+   },
+   {
+    "org": "Ohio Drone Repair",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Paladin",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 3408"
+   },
+   {
+    "org": "Seiler",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 8339"
+   },
+   {
+    "org": "Toronto Fire Services (TFS)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Award recipient (ISFSI Instructor of the Year) at the opening ceremony, 22 Apr 2026",
+    "person": "Brent Brooks, Acting District Chief",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic fire-rescue page; brand not named",
+    "note": "The article (13 Jan 2026) says the award is scheduled for the FDIC 2026 opening ceremony."
+   },
+   {
+    "org": "Tyler Technologies",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Unitree",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Toronto Fire Services (TFS)",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "FDIC Advisory Board member; long-time FDIC instructor",
+    "person": "Brent Brooks, Acting District Chief",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic fire-rescue page; brand not named",
+    "note": "Appointed to the advisory board on 12 May 2025."
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "event": "LAAD Defence & Security",
+  "dates_2027": "13–16 Apr",
+  "place": "Rio de Janeiro, Brazil",
+  "country": "Brazil",
+  "region": "Latin America",
+  "what": "Latin America's biggest defence and security show. Runs every two years. 365 exhibitors in 2025.",
+  "drone_agenda": "Not checked",
+  "size_known": null,
+  "coverage": "2025 exhibitor list read in full.",
+  "notes": "You are already pitching a speaking slot for Nitin here.",
+  "todo": "Conference programme. 2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "Latin America's biggest defence and security show (365 exhibitors in 2025). Helper Tecnologia, which already runs docks per your inbound leads, exhibited, and Brazilian state police visit. Only worth it if Latin America is a 2027 target.",
+   "who_attends": "Latin America's biggest defence and security show. Runs every two years. 365 exhibitors in 2025.",
+   "local_partner": "Aurora Data; C.P Galassi (Brazil)",
+   "kanchi_note": null
+  },
+  "kanchi_call": {
+   "id": 38,
+   "event": "LAAD Defence & Security",
+   "call": "Refer to local partner",
+   "said": "refer to local partner: Oka Drones or Federico from Martin Fablet"
+  },
+  "rows": [
+   {
+    "org": "Martin Fablet",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Attending",
+    "person": ""
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true,
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Listed only as Axon, beside a separate Axon Cable. Probably the police technology company."
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Skyfend, Spotter Global, Shield AI and Teal Drones were there too."
+   },
+   {
+    "org": "Helper Tecnologia",
+    "type": "Integrator",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Has a dock (inbound: Form: owns the hardware, naming DJI Dock 3 and GDU K02)",
+    "note": "One of your inbound leads, now at proposal stage. The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hikvision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Listed as Motorola."
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "event": "Security Canada East",
+  "dates_2027": "28 Apr",
+  "place": "Laval, Canada",
+  "country": "Canada",
+  "region": "North America",
+  "what": "One-day regional security show. Over 1,100 people in 2026.",
+  "drone_agenda": "None",
+  "size_known": null,
+  "coverage": "2026 floor plan read in full.",
+  "notes": "",
+  "todo": "2027 exhibitor list is due about 60 days before the show (28 Apr 2027).",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "Kanchi, 16 Dec 2026: agreed it won't be much relevant. It is a dealer and installer trade show: the 2026 exhibitors (Central 175, East 76) are vendors, distributors and small alarm-monitoring firms, and the buyers are attendees the show doesn't publish. The only ICP accounts on the lists are GardaWorld (DJI dock, FlytBase customer, Diamond sponsor of Security Canada 2027), Securitas Technology and Ericsson (Central). Refer to the local partner.",
+   "who_attends": "One-day regional security show. Over 1,100 people in 2026.",
+   "local_partner": "ExoDrone (Canada)",
+   "kanchi_note": "Kanchi, 16 Dec 2026: \"you are right about this reasoning. this event wont be much relevant. add the note.\""
+  },
+  "kanchi_call": {
+   "id": 50,
+   "event": "Security Canada East",
+   "call": "Refer to local partner",
+   "said": "won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published (16 Dec)"
+  },
+  "rows": [
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Diamond sponsor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true,
+    "note": "Diamond sponsor of Security Canada 2027 (with DSC and Inaxsys). The 2027 sponsor image is shown on both the Central and East pages."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Attending",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Diamond sponsor (DSC brand)",
+    "person": "",
+    "note": "DSC is a Johnson Controls brand. Diamond sponsor of Security Canada 2027."
+   },
+   {
+    "org": "Ajax Systems",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Alarm.com",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Axis Communications",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Eagle Eye Networks",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Gallagher Security",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Sponsor and exhibitor",
+    "person": "Booth 111 and 113",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true,
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 602",
+    "note": "On Genetec's 2027 events list too."
+   },
+   {
+    "org": "GeoVision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "HID",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Hanwha Vision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 402",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 510",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "OpenEye",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 213",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true,
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Uniview",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Verkada",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Zenitel",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "dormakaba",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada East exhibitor list (76 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Sponsor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "event": "IACP Technology Conference",
+  "dates_2027": "3–5 May",
+  "place": "Charlotte, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The police chiefs' association's technology conference.",
+  "drone_agenda": "1 found in 2026, on drones as first responders. 3 in 2025.",
+  "size_known": null,
+  "coverage": "Past programmes read. 2026 exhibitors only partly readable.",
+  "notes": "Small show, high drone interest.",
+  "todo": "2027 programme and exhibitors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "US police technology leaders, with drone-as-first-responder sessions every year (3 in 2025). Right audience, but US public safety is low priority for you and the IACP Annual Conference covers it bigger.",
+   "who_attends": "The police chiefs' association's technology conference.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Industry Leader sponsor",
+    "person": ""
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Industry Leader sponsor",
+    "person": ""
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Industry Leader sponsor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "event": "RILA Retail Asset Protection Conference",
+  "dates_2027": "4–7 May",
+  "place": "Louisville, US",
+  "country": "US",
+  "region": "North America",
+  "what": "US retail theft prevention conference.",
+  "drone_agenda": "None found in 2026",
+  "size_known": null,
+  "coverage": "2027 list read (35 so far). 2026 agenda read.",
+  "notes": "",
+  "todo": "More 2027 exhibitors and speakers.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Yes. No drone focus. Security heads of Costco, Dick's Sporting Goods and Dollar General were in the 2026 sessions.",
+   "who_attends": "US retail theft prevention conference.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 919",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 809"
+   },
+   {
+    "org": "Vector Security",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 818",
+    "revenue": "USD 454.6 million",
+    "usd_500m_plus": false,
+    "note": "Vector Security's business customers division."
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Platinum sponsor",
+    "person": ""
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Platinum sponsor",
+    "person": ""
+   },
+   {
+    "org": "CIS Security",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 910",
+    "revenue": "GBP 133.55 million",
+    "usd_500m_plus": false,
+    "note": "A US company. Yours is CIS Security Ltd in the UK."
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "event": "AAAE Annual Conference",
+  "dates_2027": "16–18 May",
+  "place": "Phoenix, US",
+  "country": "US",
+  "region": "North America",
+  "what": "US airport managers' conference.",
+  "drone_agenda": "1 in 2026, on stopping drones at airports",
+  "size_known": null,
+  "coverage": "2026 and first 2027 exhibitors read.",
+  "notes": "Airports mostly want to stop drones.",
+  "todo": "More 2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "US airport managers. Their drone interest is stopping drones near runways, and M.C. Dean and Genetec are better met at GSX or ISC West.",
+   "who_attends": "US airport managers' conference.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1132"
+   },
+   {
+    "org": "D-Fend Solutions",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 852"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "M.C. Dean",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Sponsor",
+    "person": "",
+    "revenue": "more than USD 3 billion (press report)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Dedrone",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Dedrone",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "event": "XPONENTIAL",
+  "dates_2027": "17–20 May",
+  "place": "Miami, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The main US show for drones and robots. About 10,000 people in 2026.",
+  "drone_agenda": "The whole event is about unmanned systems: 46 drone sessions in 2026, several on first responders",
+  "size_known": null,
+  "coverage": "2026 and current 2027 lists read in full.",
+  "notes": "None of your accounts exhibit. Skydio and BRINC were not on the 2026 list.",
+  "todo": "More 2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "The main US drone industry show (about 10,000) with first-responder sessions, but few buyers were found: DRONERESPONDERS and a couple of Michigan police departments. US public safety is low priority; Commercial UAV Expo has more dock-owning agencies.",
+   "who_attends": "The main US show for drones and robots. About 10,000 people in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Canadian UAVs",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the 2027 exhibitor list",
+    "person": ""
+   },
+   {
+    "org": "Dronetag",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the 2027 exhibitor list (Remote ID / drone detection)",
+    "person": ""
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hextronics",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Makes drone docks."
+   },
+   {
+    "org": "Hollyway",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Starling",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "uAvionix",
+    "type": "Drone industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Censys Technologies",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Booth 38010 at XPONENTIAL 2026",
+    "person": ""
+   },
+   {
+    "org": "DRONERESPONDERS",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Organiser/partner",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Ran co-located DRONERESPONDERS forum at XPONENTIAL 2026 and announced public-safety UAS training catalogue there"
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hextronics",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hollyway",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Ondas",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Skyfish",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Booth 34019 at XPONENTIAL 2026",
+    "person": ""
+   },
+   {
+    "org": "Starling",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "State of Michigan",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Gretchen Whitmer, Governor",
+    "dock_detail": "'",
+    "gov_dock_fit": "no",
+    "note": "Opened XPONENTIAL 2026 in Detroit"
+   },
+   {
+    "org": "Sunflower Labs",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Versaterm (DroneSense)",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Volatus Aerospace",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Danielle Gagne; Greg Colacitti"
+   },
+   {
+    "org": "uAvionix",
+    "type": "Drone industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Jon Damush"
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 1521",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Airdata",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Airdata",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Aloft",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Jon Hegranes, Founder & CEO"
+   },
+   {
+    "org": "Aloft",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor and speaker",
+    "person": "Jon Hegranes, Founder and CEO"
+   },
+   {
+    "org": "BRINC",
+    "type": "Drone competitor",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 3521"
+   },
+   {
+    "org": "Boston Dynamics",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 4015",
+    "note": "Boston Dynamics' own event page for XPONENTIAL 2025."
+   },
+   {
+    "org": "Drone Nerds",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hextronics",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Involi",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "MFE Inspection",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Starling",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Titan Protection",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 2605",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true,
+    "note": "Not on the 2026 or 2027 lists."
+   },
+   {
+    "org": "Unitree",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Volatus Aerospace",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Volatus Aerospace",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "uAvionix",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Cyriel Kronenburg, VP of UAS and Aviation Networks"
+   },
+   {
+    "org": "uAvionix",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Dearborn Police Department",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Attendee",
+    "person": "'",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "First Michigan DFR agency, next to 2026 venue; attendance not confirmed"
+   },
+   {
+    "org": "Sterling Heights Police Department",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Attendee",
+    "person": "'",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Detroit-area DFR agency (Axon/Skydio) covered alongside XPONENTIAL Detroit; attendance not confirmed"
+   },
+   {
+    "org": "Qualcomm (India)",
+    "type": "Integrator",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Your lead is Qualcomm India. This is a different Qualcomm unit."
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "event": "ITS Canada",
+  "dates_2027": "1–3 Jun",
+  "place": "Montreal, Canada",
+  "country": "Canada",
+  "region": "North America",
+  "what": "Traffic and transport technology conference.",
+  "drone_agenda": "None found",
+  "size_known": null,
+  "coverage": "2025 and 2026 exhibitors and programme read.",
+  "notes": "A Secura team note plans a joint booth with GardaWorld here. GardaWorld is not on any past list.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Traffic and transport technology. No security or drone content; only Siemens Mobility.",
+   "who_attends": "Traffic and transport technology conference.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Siemens",
+    "type": "Lead",
+    "status": "Noted, not counted",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Your lead is Siemens Belgium. This is a different Siemens unit."
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "event": "IPMI Conference & Expo",
+  "dates_2027": "6–9 Jun",
+  "place": "Orlando, US",
+  "country": "US",
+  "region": "North America",
+  "what": "Parking industry show.",
+  "drone_agenda": "1 in 2026, on drones for parking data",
+  "size_known": null,
+  "coverage": "2026 and first 2027 exhibitors read.",
+  "notes": "Parking audience.",
+  "todo": "Nothing major.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Parking industry show; its one drone talk was on parking data.",
+   "who_attends": "Parking industry show.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1006"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor and speaker",
+    "person": "Booth 1404"
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 449"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "event": "Security Canada West",
+  "dates_2027": "9 Jun",
+  "place": "Richmond, Canada",
+  "country": "Canada",
+  "region": "North America",
+  "what": "One-day regional security show.",
+  "drone_agenda": "None",
+  "size_known": null,
+  "coverage": "2026 and 2025 floor plans read in full.",
+  "notes": "",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "Western Canadian installers. Too regional for you, but a fine one-day show for a Canadian partner.",
+   "who_attends": "One-day regional security show.",
+   "local_partner": "ExoDrone (Canada)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Attending",
+    "person": ""
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Sponsor and exhibitor",
+    "person": "Booth 508",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 200",
+    "note": "On Genetec's 2027 events list too."
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 101"
+   },
+   {
+    "org": "Chubb Fire & Security (APi Group)",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 602",
+    "revenue": "Not reported separately (APi Group: USD 7,911 million)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "event": "NRF Protect",
+  "dates_2027": "14–16 Jun",
+  "place": "Tampa, US",
+  "country": "US",
+  "region": "North America",
+  "what": "US retail loss prevention show.",
+  "drone_agenda": "None in 2026",
+  "size_known": null,
+  "coverage": "2027 list read, but four letters (A, C, P, S) show only their first 10 names.",
+  "notes": "Skydio being here is a sign that retail is a drone target.",
+  "todo": "The rest of the 2027 list, and the speakers.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Yes. No drone focus. It brings the loss prevention heads of big US retailers.",
+   "who_attends": "US retail loss prevention show.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1305",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1043",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true,
+    "note": "A GardaWorld company."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 828"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 305"
+   },
+   {
+    "org": "Pavion",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1308",
+    "revenue": "USD 905.0 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 405",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true,
+    "note": "Securitas Security Services USA also has booth 409."
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1609"
+   },
+   {
+    "org": "Vector Security",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 515",
+    "revenue": "USD 454.6 million",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Verkada",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 911"
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Andy Frain Services",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 1609",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 1304"
+   },
+   {
+    "org": "Prosegur",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 928",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via Runco (NQN Petrol)",
+    "flytbase_customer": true,
+    "revenue": "EUR 4,930 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "CIS Security",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1005",
+    "revenue": "GBP 133.55 million",
+    "usd_500m_plus": false,
+    "note": "A US company. Yours is CIS Security Ltd in the UK."
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "event": "Milestone XPerience Days USA",
+  "dates_2027": "16–17 Jun",
+  "place": "Nashville, US",
+  "country": "US",
+  "region": "North America",
+  "what": "Milestone's own event for its partners and customers.",
+  "drone_agenda": "Not published",
+  "size_known": null,
+  "coverage": "News coverage only.",
+  "notes": "",
+  "todo": "2027 partner list.",
+  "earlier_research": {
+   "verdict": "Partner only",
+   "why": "Milestone's own event for its installers and end customers. Useful to meet Milestone and its integrators as partners, but you'd be a guest at a vendor's event. (An earlier note said Yes.)",
+   "who_attends": "Milestone's own event for its partners and customers.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Host / Organiser",
+    "person": "",
+    "note": "This is Milestone's own event."
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Organiser",
+    "person": "Andrew Burnett, Chief Technology Officer; Tim Palmquist, Vice President for North America"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "event": "Expo Seguridad México",
+  "dates_2027": "22–24 Jun",
+  "place": "Mexico City, Mexico",
+  "country": "Mexico",
+  "region": "North America",
+  "what": "Mexico's main security show. Over 400 exhibitors in 2026.",
+  "drone_agenda": "Not readable",
+  "size_known": null,
+  "coverage": "2026 exhibitors checked by invitation pages (237 names).",
+  "notes": "",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "Mexico's main security show (400+ exhibitors) is too far from your priorities. But Walross Tech, your most active Mexican Secura partner, should be there to meet Mexican security companies and city security buyers.",
+   "who_attends": "Mexico's main security show. Over 400 exhibitors in 2026.",
+   "local_partner": "Walross Tech (Mexico)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attending / On DJI's own events page",
+    "person": "",
+    "note": "On DJI's own events page."
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 326"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 826"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 514"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Presenting",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "José Brito, Solutions Engineering Manager LATAM"
+   },
+   {
+    "org": "SoundThinking (ShotSpotter)",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor in 2025 (booth 1924); a later stand (booth 232) is reported but the year is unclear",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "event": "National Sports Safety and Security Conference",
+  "dates_2027": "22–24 Jun",
+  "place": "Miami, US",
+  "country": "US",
+  "region": "North America",
+  "what": "US stadium and event security conference. About 600 people in 2026.",
+  "drone_agenda": "None in 2026. 1 in 2024, on drone threats at events.",
+  "size_known": null,
+  "coverage": "2026 programme topics read. Exhibitors are not published.",
+  "notes": "",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Yes. No drone focus. Heads of security for US stadiums and leagues attend.",
+   "who_attends": "US stadium and event security conference. About 600 people in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Attending / Delegation",
+    "person": "On Genetec's own events list",
+    "note": "On Genetec's own events list."
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "event": "ESX (Electronic Security Expo)",
+  "dates_2027": "28 Jun–1 Jul",
+  "place": "Tampa, US",
+  "country": "US",
+  "region": "North America",
+  "what": "US show for alarm and security installers.",
+  "drone_agenda": "None",
+  "size_known": null,
+  "coverage": "2026 speakers and first 2027 exhibitors read.",
+  "notes": "",
+  "todo": "More 2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Partner only",
+   "why": "Leaders of the big US alarm and monitoring companies speak (Pye-Barker, ADT, Everon, Pavion). They are channel partners for remote monitoring with drones rather than end buyers, and there is no drone content.",
+   "who_attends": "US show for alarm and security installers.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "ADT",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Mike Picciola, VP Monitoring and Customer Care",
+    "revenue": "USD 5,129 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "David Charney, SVP Video Command; Tammy Cozby, VP Monitoring Operations",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Pavion",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Merridth Pelletier",
+    "revenue": "USD 905.0 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Pye-Barker",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Jeremy Bates; Cindy Ponder",
+    "revenue": "USD 2,000 million",
+    "usd_500m_plus": true
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "event": "SJA Leaders in Security, Chicago",
+  "dates_2027": "15 Jul",
+  "place": "Chicago, US",
+  "country": "US",
+  "region": "North America",
+  "what": "Invitation-only day for security leaders across the Americas, run by Security Journal Americas. 211 people in 2026.",
+  "drone_agenda": "None in 2026",
+  "size_known": 150,
+  "coverage": "2026 agenda and partners read in full, plus the advisory panel.",
+  "notes": "From your deck: a stand is £10,000, gold with a panel seat is £20,000. Networking evening on 14 July.",
+  "todo": "2027 speakers and partners.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Yes. 70% of the 2026 audience was director level or above.",
+   "who_attends": "Invitation-only day for security leaders across the Americas, run by Security Journal Americas. 211 people in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Partner",
+    "person": ""
+   },
+   {
+    "org": "Canada Goose",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Senior leader attending",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Colgate-Palmolive",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Senior leader attending",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Partner",
+    "person": ""
+   },
+   {
+    "org": "FedEx",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Senior leader attending",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Kroll",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Michael Gips, 2026 chair",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "L'Oréal",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Dora Cortés, Director of Security Mexico & LATAM (2026 speaker)",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "McDonald's",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Bart Brown, VP Global CSO (2026 speaker)",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "NXP Semiconductors",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Senior leader attending",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Netflix",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Senior leader attending",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "PepsiCo",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Harold Wax, Director of Global Security (2026 speaker)",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Twilio",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Senior leader attending",
+    "note": "From the organiser’s deck"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "event": "APCO International",
+  "dates_2027": "25–28 Jul",
+  "place": "Anaheim, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The main US show for 911 call centres. About 275 exhibitors.",
+  "drone_agenda": "Not readable",
+  "size_known": null,
+  "coverage": "Exhibitor list and programme are not readable.",
+  "notes": "911 centres launch first-responder drones, so this is worth reading once the list is out.",
+  "todo": "Exhibitors for both years.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "US 911 call-centre leaders. Drone-as-first-responder ties into dispatch, but these are not the drone buyers, and US public safety is a low priority for you.",
+   "who_attends": "The main US show for 911 call centres. About 275 exhibitors.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Noted, not counted",
+    "year": "Not stated",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On an undated floor plan, so the year is unknown."
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Noted, not counted",
+    "year": "Not stated",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On an undated floor plan, so the year is unknown."
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Noted, not counted",
+    "year": "Not stated",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On an undated floor plan, so the year is unknown."
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "event": "Fire-Rescue International",
+  "dates_2027": "18–20 Aug",
+  "place": "Anaheim, US",
+  "country": "US",
+  "region": "North America",
+  "what": "US fire chiefs' conference. About 316 exhibitors in 2026.",
+  "drone_agenda": "1 in 2024, on drones in the fire service",
+  "size_known": null,
+  "coverage": "Only one 2025 exhibitor page was readable.",
+  "notes": "",
+  "todo": "Exhibitors for both years.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "US fire chiefs' conference; only one drone session since 2024 and none of your accounts.",
+   "who_attends": "US fire chiefs' conference. About 316 exhibitors in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Unmanned Vehicle Technologies",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 1365",
+    "note": "The 2026 list could not be read."
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "event": "Commercial UAV Expo",
+  "dates_2027": "7–9 Sep",
+  "place": "Las Vegas, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The main US commercial drone show. 251 exhibitors in 2026.",
+  "drone_agenda": "The whole event is about drones. 2026 had sessions on first responders and on running many docks.",
+  "size_known": null,
+  "coverage": "2026 (251) and current 2027 (39) lists read in full.",
+  "notes": "None of your accounts exhibit.",
+  "todo": "More 2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "The strongest dock audience anywhere: police that already run docks (Las Vegas Metro, Alameda County Sheriff, Elk Grove), plus Phoenix Police and Fire, FDNY and Texas DPS, and a DRONERESPONDERS public-safety summit inside. US-only, which is its limit for you.",
+   "who_attends": "The main US commercial drone show. 251 exhibitors in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Airdata",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Drone Nerds",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2141",
+    "note": "DJI dealer."
+   },
+   {
+    "org": "Frontier Precision",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1903",
+    "note": "DJI dealer."
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2243"
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2347"
+   },
+   {
+    "org": "A2Z Drone Delivery",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor 2026 (AirDock)",
+    "person": ""
+   },
+   {
+    "org": "Airdata",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor and speaker",
+    "person": ""
+   },
+   {
+    "org": "Alameda County Sheriff's Office",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Justin Brannon",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock or DFR programme (research 16 Dec, not a verified DJI dock)",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "BRINC",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Booth 845 (2026) / Exhibitor",
+    "person": "Booth 845"
+   },
+   {
+    "org": "CAL FIRE",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Peter York",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Crown Castle",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Thomas Reese",
+    "dock_detail": "'",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "DJI Enterprise, booth 903 at Commercial UAV Expo 2026 / Exhibitor / Exhibitor and speaker",
+    "person": "Booth 903",
+    "note": "Also on DJI's own events page."
+   },
+   {
+    "org": "DeTect",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Booth 1925 (2026), radar and airspace awareness",
+    "person": ""
+   },
+   {
+    "org": "Drone Nerds",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "DJI dealer, booth 831 (2026) / Exhibitor",
+    "person": "Booth 831",
+    "note": "DJI dealer."
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 444"
+   },
+   {
+    "org": "Elk Grove Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Nate Lange",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock or DFR programme (research 16 Dec, not a verified DJI dock)",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "FDNY",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Michael Leo (FDNY Robotics); Matt Dargin also on DRONERESPONDERS firefighting panel",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Listed speaker, Commercial UAV Expo 2026 and DRONERESPONDERS summit"
+   },
+   {
+    "org": "Falcon Unmanned Systems",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": ""
+   },
+   {
+    "org": "Florida Highway Patrol",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Robert Dooley",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Counter-UAS panel at DRONERESPONDERS summit, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Flyability",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Booth 1837 (2026)",
+    "person": ""
+   },
+   {
+    "org": "Frederick Police Department (MD)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Vincent Brown",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Frontier Precision",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 503",
+    "note": "DJI dealer."
+   },
+   {
+    "org": "Hextronics",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hoverfly",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1718"
+   },
+   {
+    "org": "Inspired Flight",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Booth 447 (2026)",
+    "person": ""
+   },
+   {
+    "org": "Las Vegas Metropolitan Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Steven Oscar",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock or DFR programme (research 16 Dec, not a verified DJI dock)",
+    "note": "Listed speaker at Commercial UAV Expo 2026; LVMPD also hosted the DRONERESPONDERS summit at the Expo"
+   },
+   {
+    "org": "MassDOT Aeronautics Division",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Christopher Grazioso (Drone Program); Garrett Connolly",
+    "dock_detail": "'",
+    "gov_dock_fit": "no",
+    "note": "Listed speakers, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Menlo Park Fire Protection District",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Tom Owen",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1030"
+   },
+   {
+    "org": "Nine Ten Drones",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": ""
+   },
+   {
+    "org": "Pacific Gas and Electric (PG&E)",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Janet Henkai",
+    "dock_detail": "'",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Phoenix Fire Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Kenny Overton",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Phoenix Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Lance Infanger",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 950"
+   },
+   {
+    "org": "Sacramento Metropolitan Fire District",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Matt Dargan",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Seiler",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Southern California Edison",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Robert Ford",
+    "dock_detail": "'",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Southern Company",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Will Wheeler",
+    "dock_detail": "'",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Texas Department of Public Safety",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Jason Day, Director of Unmanned Aircraft (also DRONERESPONDERS Deputy Director)",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Led DRONERESPONDERS Public Safety Summit sessions at Commercial UAV Expo 2026"
+   },
+   {
+    "org": "UAS Sentry",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor 2026, Remote ID detection",
+    "person": ""
+   },
+   {
+    "org": "Xcel Energy",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Zachary Roach",
+    "dock_detail": "'",
+    "note": "Listed speaker, Commercial UAV Expo 2026"
+   },
+   {
+    "org": "Airdata",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Airdata",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Aloft",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Speaker",
+    "person": ""
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Drone Nerds",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Drone Nerds",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "EuroUSC Italia",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "ExoDrone",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Attending / Delegation",
+    "person": "From its own blog",
+    "note": "Not on the 2026 or 2027 exhibitor lists."
+   },
+   {
+    "org": "Hextronics",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hextronics",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hollyway",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Multicopter Warehouse",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Multicopter Warehouse",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Seiler",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Seiler",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Unitree",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Volatus Aerospace",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "uAvionix",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "uAvionix",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "event": "GSX",
+  "dates_2027": "20–22 Sep",
+  "place": "Orlando, US",
+  "country": "US",
+  "region": "North America",
+  "what": "ASIS International's global security show. Over 16,500 people in 2026.",
+  "drone_agenda": "5 in 2026, including how managed drone operations perform",
+  "size_known": 16500,
+  "coverage": "2027 (345) and 2026 (522) lists and all 2026 sessions read in full.",
+  "notes": "Your booth application form is filled in but not sent.",
+  "todo": "2027 sessions.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Security leaders from Amazon, Meta, Walmart, Visa and FedEx, 12 security-company accounts, and remote-monitoring and robotics firms (Knightscope, RAD, Cobalt AI, LandSkyAI). 5 drone sessions in 2026.",
+   "who_attends": "ASIS International's global security show. Over 16,500 people in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "ASSA ABLOY",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2031",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1549"
+   },
+   {
+    "org": "AirSight",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1310",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Alarm.com",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 4011",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2203",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Arrow Security",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 4017",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Asylon",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3729"
+   },
+   {
+    "org": "Axis Communications",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2542, 4243",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Becklar",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1557",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Brivo",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1503",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "CBX Solutions",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1229",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Constellis",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1043",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Convergint",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1912",
+    "revenue": "USD 2.7 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1621"
+   },
+   {
+    "org": "Esri",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3735",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Everbridge",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3125, 4229",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3003",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Evolv Technology",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2730",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Fiber SenSys",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2853",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1527"
+   },
+   {
+    "org": "Gallagher",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3311",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2243",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2811"
+   },
+   {
+    "org": "Global Guardian",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3029",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Hanwha Vision",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2803",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026; booth confirmed by Kanchi, next to Securitas"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3629"
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2724",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "IDEMIA Public Security",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3950",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Inner Range",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1749",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2003"
+   },
+   {
+    "org": "Knightscope",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2231",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "March Networks Limited",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2925",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2011"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2843",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Network Optix",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 4115",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "OpenEye",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3413",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Optex",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1829",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Protos Security",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3443",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Rhombus",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3527",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Rohde & Schwarz",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1633",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2503",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true,
+    "note": "Shared with Securitas Security Services USA."
+   },
+   {
+    "org": "Senstar",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2660",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "SkySafe",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Kanchi said on 16 Dec 2026 that SkySafe is coming to GSX 2027. It is not yet on the public GSX 2027 exhibitor list (345 exhibitors, read 16 Dec 2026), so no booth number yet."
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3754"
+   },
+   {
+    "org": "Spotter Global",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2954",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Sunflower Labs",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1203"
+   },
+   {
+    "org": "Sunstates Security",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1431",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Suprema",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 2150",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Trackforce",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3635",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "Verkada",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1515",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "ZKTeco",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1521",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "ZeroEyes",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 1008",
+    "note": "On the GSX 2027 exhibitor list (345 exhibitors), read 16 Dec 2026"
+   },
+   {
+    "org": "AT-RISK International",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Chuck Tobin",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "CSO Center speaker at GSX 2026"
+   },
+   {
+    "org": "Accenture",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Leonardo Ogihara, Regional Protective Services Employee Assistance Officer",
+    "dock_detail": "'",
+    "note": "GSX 2026 session on behavioral threat assessment programme"
+   },
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Airbnb (CSO Center speaker)",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1611",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true,
+    "note": "Rachelle Loyear also spoke."
+   },
+   {
+    "org": "Amazon",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Apple",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Arrow Security",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 3759",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Asylon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Atlanta Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Skydio DFR Center of Excellence with 3 docks at the APD training centre (own research)",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Avigilon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 3632"
+   },
+   {
+    "org": "Boeing (CSO Center speaker)",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "CBX Solutions",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1352",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Constellis",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 3559",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Convergint",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 3804",
+    "revenue": "USD 2.7 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Diebold Nixdorf (CSO Center speaker)",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Ecolab (CSO Center)",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Everbridge",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 2432",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 2232",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true,
+    "note": "Youssouf Camara (GardaWorld) and several Crisis24 people also spoke."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Global Guardian",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Colin O'Brien",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "CSO Center speaker at GSX 2026; has a GSX 2026 landing page"
+   },
+   {
+    "org": "Google",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1633"
+   },
+   {
+    "org": "Knightscope",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at GSX 2026 (security robots)",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Unveiled 'Autonomous Security Force' at GSX 2026; leaders spoke at GSX 2026"
+   },
+   {
+    "org": "LandSkyAI",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Booth 3007 at GSX 2026 promoting fully managed drone and robotic security service"
+   },
+   {
+    "org": "Microsoft",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 2312"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "MyDefence",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "NASA",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "no",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Network Optix",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at GSX 2026 (VMS)",
+    "person": ""
+   },
+   {
+    "org": "Prosegur",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 2705",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via Runco (NQN Petrol)",
+    "flytbase_customer": true,
+    "revenue": "EUR 4,930 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Protos Security",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Sponsor",
+    "person": "Tom Szczepanski (Protos Security)",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Sponsored GSX 2026 general session (Travis Mills keynote) and ran a GSX 2026 'experience'"
+   },
+   {
+    "org": "Robotic Assistance Devices (RAD / AITX)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "USD 7.75 million",
+    "usd_500m_plus": false,
+    "note": "Announced Immix integration for ROSA/RIO at GSX 2026"
+   },
+   {
+    "org": "SAGE Integration",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attendee",
+    "person": "John Nemerofsky, COO",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Appeared at Splan SENA robot unveiling at GSX 2026"
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1905",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 3146"
+   },
+   {
+    "org": "Sunstates Security",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 2413",
+    "revenue": "Not published",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Tesla",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "US Secret Service",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "maybe",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Boston Dynamics",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Demo on ASSA ABLOY's stand",
+    "person": "",
+    "note": "Spot shown with ASSA ABLOY at GSX 2024, not its own booth. Not on the GSX 2027 exhibitor index (340 so far, read 16 Dec)."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Tim Palmquist, Vice President, Americas"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Asylon",
+    "type": "Drone competitor",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Exhibitor at GSX 2025 (DroneDog, drone security), older edition",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "event": "Expo Seguridad Monterrey",
+  "dates_2027": "6–7 Oct",
+  "place": "Monterrey, Mexico",
+  "country": "Mexico",
+  "region": "North America",
+  "what": "New regional edition of Mexico's security show. About 100 exhibitors planned.",
+  "drone_agenda": "Not published",
+  "size_known": null,
+  "coverage": "Launch news only.",
+  "notes": "Monterrey is an industrial city, which may suit sites more than cities.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "New regional Mexican show, not for you. Easy for your Mexican partner to cover.",
+   "who_attends": "New regional edition of Mexico's security show. About 100 exhibitors planned.",
+   "local_partner": "Walross Tech (Mexico)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Secretaría de Economía de Nuevo León",
+    "type": "Government",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "backer",
+    "person": "",
+    "gov_dock_fit": "no"
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "event": "IACP Annual Conference",
+  "dates_2027": "9–12 Oct",
+  "place": "Philadelphia, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The world's biggest police chiefs' conference. Over 16,000 people in 2026.",
+  "drone_agenda": "7 in 2026, several on drones as first responders",
+  "size_known": 16000,
+  "coverage": "2027 (611) and 2026 (662) lists read in full. 2026 programme read.",
+  "notes": "Every competitor you track in police drones is here.",
+  "todo": "2027 programme.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "16,000 police and several dock users (Orlando, Jefferson Parish, St. Charles County, Chula Vista), and Netherlands Police (has a dock), Dubai and Sharjah Police come too. Right audience, but mostly US, which is a low priority for you.",
+   "who_attends": "The world's biggest police chiefs' conference. Over 16,000 people in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Axis Communications",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 2624"
+   },
+   {
+    "org": "BRINC",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 3151"
+   },
+   {
+    "org": "Boston Dynamics",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 1201"
+   },
+   {
+    "org": "Cellebrite",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "CentralSquare",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "D-Fend Solutions",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Esri",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Evolv Technology",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 4224"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 2815"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Booth 3441"
+   },
+   {
+    "org": "Icarus Aerospace",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "L3Harris",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Leonardo US Cyber & Security Solutions",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Mark43",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 3025"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "MyDefence",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Nomad GCS",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Paladin",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 2831"
+   },
+   {
+    "org": "Peregrine",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Performance Drone Works",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Rapid Drone",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Samsung",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "SkySafe",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 1025"
+   },
+   {
+    "org": "SkyfireAI",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "SoundThinking (ShotSpotter)",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Tyler Technologies",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Verkada",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Versaterm (DroneSense)",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": "Booth 2651"
+   },
+   {
+    "org": "Zebra Technologies",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "ZeroEyes",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "uAvionix",
+    "type": "Drone industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "On the IACP 2027 exhibitor list (610 exhibitors, read 16 Dec)",
+    "person": ""
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1439",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Allen Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Steve Dye, Chief of Police",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Presented IACP 2026 session on 911 communications centres"
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "BRINC",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 2561"
+   },
+   {
+    "org": "Boston Dynamics",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 451",
+    "note": "Boston Dynamics' own event page, Orange County Convention Center."
+   },
+   {
+    "org": "CentralSquare",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Chula Vista Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Anthony Molina; Roxana Kennedy",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Has a dock (inbound: Emails, Sept 2025: dock at police headquarters, used in its FlytBase trial)",
+    "note": "One of your inbound leads, and a pioneer of drones as first responders."
+   },
+   {
+    "org": "Cincinnati Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Kristen Cosgrove, Chief of Staff",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Panelist on 'DFR at Scale' session at IACP 2026"
+   },
+   {
+    "org": "Columbus Division of Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "'",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Columbus police leaders presented on crowd management at IACP 2026"
+   },
+   {
+    "org": "Denver Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "2 Skydio docks on HQ roof, DFR pilot (own research)",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Dubai Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Four officers, on police wellbeing",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 4 · Deployed (Secura Intelligence, 16 Dec)",
+    "note": "Not about drones."
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Fairfax County Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "'",
+    "dock_detail": "Not verified (best guess: dock trial or planned)",
+    "note": "Featured in IACP 2026 session on police social media"
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Fotokite",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at IACP 2026",
+    "person": ""
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1004",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true,
+    "note": "A GardaWorld company."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Ghana Police Service",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Delegation",
+    "person": "IGP Christian Tetteh Yohuno (led delegation)",
+    "dock_detail": "Not verified (best guess: no drone programme found)",
+    "note": "IGP led a Ghana Police delegation to IACP 2026 and held talks with Netherlands Police and IACP"
+   },
+   {
+    "org": "International police delegations",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Jefferson Parish Sheriff's Office",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Joe Lopinto, Sheriff",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock or DFR programme (research 16 Dec, not a verified DJI dock)",
+    "note": "Panelist on 'DFR at Scale' session at IACP 2026"
+   },
+   {
+    "org": "LiveView Technologies (LVT)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Listed among IACP 2026 exhibitors"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor and speaker",
+    "person": ""
+   },
+   {
+    "org": "Modesto Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "'",
+    "dock_detail": "Not verified (best guess: dock trial or planned)",
+    "note": "Presented at IACP 2026 on crime reduction and retail theft"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 1901"
+   },
+   {
+    "org": "Multicopter Warehouse",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at IACP 2026",
+    "person": ""
+   },
+   {
+    "org": "Netherlands Police (Politie)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Delegation",
+    "person": "Yvonne Hondema, Chief Constable",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Dock (pilot / trial, not a verified DJI dock)",
+    "note": "Met Ghana Police delegation on the sidelines of IACP 2026 (26 Oct 2026)"
+   },
+   {
+    "org": "Orlando Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Eric Smith, Chief of Police",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock or DFR programme (research 16 Dec, not a verified DJI dock)",
+    "note": "Panelist on Skydio-sponsored 'DFR at Scale' session at IACP 2026"
+   },
+   {
+    "org": "Paladin",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Philadelphia Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "'",
+    "dock_detail": "Not verified (best guess: dock trial or planned)",
+    "note": "Presented at IACP 2026 session on organized retail theft; Philadelphia hosts IACP 2027"
+   },
+   {
+    "org": "Red Cat",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor at IACP 2026",
+    "person": ""
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at IACP 2026",
+    "person": ""
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 2141"
+   },
+   {
+    "org": "St. Charles County Police Department",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Commander John Yeast",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock or DFR programme (research 16 Dec, not a verified DJI dock)",
+    "note": "Presented IACP 2026 session on drone operations for mass gatherings"
+   },
+   {
+    "org": "Texas Department of Public Safety",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attendee",
+    "person": "'",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Received the IACP/Skydio Leadership in Police Aviation Award (fifth time) at IACP 2026, Oct 2026"
+   },
+   {
+    "org": "Trinidad and Tobago Police Service",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Delegation",
+    "person": "Allister Guevarro, Commissioner of Police (led delegation)",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Commissioner led T&T delegation to IACP 2026 Orlando, stated aim to identify emerging tech incl. drones"
+   },
+   {
+    "org": "Tyler Technologies",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "US police chiefs and sheriffs (16,000 attendees)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Versaterm (DroneSense)",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Volatus Aerospace",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at IACP 2026",
+    "person": "Booth 2550"
+   },
+   {
+    "org": "Boston Dynamics",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Booth 249",
+    "note": "Also on the IACP 2025 exhibitor list PDF (policechiefmagazine.org) as 'Boston Dynamics 249'. Denver."
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Dedrone",
+    "type": "Drone industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Phil Malencsik, Vertical Account Manager"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Tim Palmquist, Vice President, Americas"
+   },
+   {
+    "org": "Toronto Police Service",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Award winner and presenters",
+    "person": "Three TPS forensic genealogists (IACP forensic science award); five TPS members asked to present (antisemitism, victim services, disinformation, social media)",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic policing page; brand not named",
+    "note": "TPS story dated 23 Oct 2025 about IACP 2025 in Denver. Replaces the existing Inferred TPS row at IACP. The 2026 edition was not checked for TPS."
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "DJI Creative Studio at IACP 2025 (booth 2613), older edition",
+    "person": ""
+   },
+   {
+    "org": "Hanwha Vision",
+    "type": "Security tech",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Exhibitor at IACP 2025 (booth 376), older edition",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Exhibitor at IACP 2025 (booth 553), older edition",
+    "person": ""
+   },
+   {
+    "org": "Sharjah Police",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Attendee",
+    "person": "'",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Dock user (Kanchi, 16 Dec)",
+    "note": "Won two IACP awards in 2026 (awards are presented at the annual conference; attendance not directly confirmed)"
+   },
+   {
+    "org": "Toronto Police Service",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Attendee",
+    "person": "'",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Verified dock user (Kanchi, 16 Dec); logo on the Remote Robotic policing page; brand not named",
+    "note": "TPS stories report members presenting and winning an award at an IACP conference; year not verified"
+   },
+   {
+    "org": "Versaterm (DroneSense)",
+    "type": "Drone competitor",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Exhibitor at IACP 2025 (booth 4401), older edition",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "event": "Security Canada Central",
+  "dates_2027": "20–21 Oct",
+  "place": "Toronto, Canada",
+  "country": "Canada",
+  "region": "North America",
+  "what": "Canada's biggest security show.",
+  "drone_agenda": "None in 2024. 1 in 2025 that touched on drone intrusions.",
+  "size_known": null,
+  "coverage": "2026, 2025 and 2024 floor plans read in full.",
+  "notes": "",
+  "todo": "2027 exhibitor list is due about 60 days before the show (20–21 Oct 2027).",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "Kanchi, 16 Dec 2026: agreed it won't be much relevant. It is a dealer and installer trade show: the 2026 exhibitors (Central 175, East 76) are vendors, distributors and small alarm-monitoring firms, and the buyers are attendees the show doesn't publish. The only ICP accounts on the lists are GardaWorld (DJI dock, FlytBase customer, Diamond sponsor of Security Canada 2027), Securitas Technology and Ericsson (Central). Refer to the local partner.",
+   "who_attends": "Canada's biggest security show.",
+   "local_partner": "ExoDrone (Canada)",
+   "kanchi_note": "Kanchi, 16 Dec 2026: \"you are right about this reasoning. this event wont be much relevant. add the note.\""
+  },
+  "kanchi_call": {
+   "id": 128,
+   "event": "Security Canada Central",
+   "call": "Refer to local partner",
+   "said": "won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published (16 Dec)"
+  },
+  "rows": [
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Diamond sponsor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true,
+    "note": "Diamond sponsor of Security Canada 2027 (with DSC and Inaxsys). The 2027 sponsor image is shown on both the Central and East pages."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Attending",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Diamond sponsor (DSC brand)",
+    "person": "",
+    "note": "DSC is a Johnson Controls brand. Diamond sponsor of Security Canada 2027."
+   },
+   {
+    "org": "Ajax Systems",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Alarm.com",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Axis Communications",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Eagle Eye Networks",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Ericsson",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "FLIR",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Gallagher Security",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "GardaWorld",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Sponsor and exhibitor",
+    "person": "Booth 136 and 423",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via ExoDrone",
+    "flytbase_customer": true,
+    "revenue": "CAD 6,732 million",
+    "usd_500m_plus": true,
+    "note": "A Secura team note says GardaWorld will sponsor 2027 and that a joint speaking slot should be easy to get."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 422",
+    "note": "On Genetec's 2027 events list too."
+   },
+   {
+    "org": "GeoVision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "HID",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "HIRSCH",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Hanwha Vision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "IDEMIA Public Security",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Inner Range",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 405",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 722",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "OpenEye",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Optex",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Rightcrowd",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Salto",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 323",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true,
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Senstar",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Verkada",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Wavestore Global Limited",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Zenitel",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "dormakaba",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On the 2026 Security Canada Central exhibitor list (175 exhibitors, read in full 16 Dec 2026)."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor and speaker",
+    "person": "Louis-Alexandre Saint-Laurent Migos, Product Marketing Manager"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "event": "Securing New Ground",
+  "dates_2027": "26–27 Oct",
+  "place": "New York, US",
+  "country": "US",
+  "region": "North America",
+  "what": "Two-day meeting of US security company chief executives, run by the Security Industry Association.",
+  "drone_agenda": "None in 2026",
+  "size_known": null,
+  "coverage": "2026 agenda and speakers read in full.",
+  "notes": "",
+  "todo": "2027 speakers and sponsors.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Yes, the strongest one for your security company list. The heads of Convergint, Allied Universal, Johnson Controls and Everon have all spoken since 2024.",
+   "who_attends": "Two-day meeting of US security company chief executives, run by the Security Industry Association.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Kevin Brooks, VP Engineering and Technology",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Convergint",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Ann Fandozzi, chief executive; Eric Yunag; Mike Mathes",
+    "revenue": "USD 2.7 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Flock Safety",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Sean Kay, head of sales and customer operations"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Sponsor / Sponsor and speaker",
+    "person": "Pierre Racz, chief executive"
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Jesse Nercessian, VP Global Products"
+   },
+   {
+    "org": "Kastle Systems",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Todd Burner, Chief Product Officer",
+    "revenue": "USD 282 million",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "M.C. Dean",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Eric Dean, Chief Technology Officer",
+    "revenue": "more than USD 3 billion (press report)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Executive sponsor",
+    "person": ""
+   },
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Don Young, chief executive",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": "Christian Morin, Vice President, Product Engineering"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Sponsor",
+    "person": "Pierre Racz, President & CEO"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker / Sponsor",
+    "person": "Thomas Jensen, chief executive"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Sponsor",
+    "person": ""
+   },
+   {
+    "org": "Siemens",
+    "type": "Lead",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Head of Building Security Business",
+    "note": "Your lead is Siemens Belgium. This is a different Siemens unit."
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "event": "ISC East",
+  "dates_2027": "2–4 Nov",
+  "place": "New York, US",
+  "country": "US",
+  "region": "North America",
+  "what": "The east coast edition of ISC. About 200 exhibitors.",
+  "drone_agenda": "Not readable",
+  "size_known": null,
+  "coverage": "2026 list read from saved pages. 2025 checked by invitation pages.",
+  "notes": "",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "A smaller copy of ISC West with the same exhibitors (Johnson Controls, Convergint). ISC West covers them better.",
+   "who_attends": "The east coast edition of ISC. About 200 exhibitors.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand 1003"
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand 1106"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand 719"
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand 745",
+    "note": "Its first year at this show."
+   },
+   {
+    "org": "Convergint",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 2.7 billion",
+    "usd_500m_plus": true
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "event": "APCO Canada",
+  "dates_2027": "15–19 Nov",
+  "place": "Vancouver, Canada",
+  "country": "Canada",
+  "region": "North America",
+  "what": "Canadian 911 and emergency communications conference.",
+  "drone_agenda": "None in 2026",
+  "size_known": null,
+  "coverage": "2026 programme read. Sponsors are logos only.",
+  "notes": "",
+  "todo": "2027 programme.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Canadian 911 call-centre conference; no drone sessions in 2026.",
+   "who_attends": "Canadian 911 and emergency communications conference.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Two talks"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Booth 601"
+   },
+   {
+    "org": "Hamilton Police Service",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Jenn Moreton; Lisa Osika",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+    "note": "On incidents that cross police borders."
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "event": "AfricaCom",
+  "dates_2027": "16–18 Nov",
+  "place": "Cape Town, South Africa",
+  "country": "South Africa",
+  "region": "Africa",
+  "what": "African telecoms event.",
+  "drone_agenda": "Not checked",
+  "size_known": null,
+  "coverage": "2026 sponsors read.",
+  "notes": "Telecoms audience.",
+  "todo": "Nothing major.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "African telecoms event. No security or drone buyers.",
+   "who_attends": "African telecoms event.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "FS Systems",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "event": "CITE Annual Conference",
+  "dates_2027": "16–17 Nov",
+  "place": "Sacramento, US",
+  "country": "US",
+  "region": "North America",
+  "what": "Technology conference for Californian schools.",
+  "drone_agenda": "None in 2026",
+  "size_known": null,
+  "coverage": "2026 exhibitors and programme read.",
+  "notes": "School technology teams.",
+  "todo": "Nothing major.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Technology conference for Californian schools. No drone content.",
+   "who_attends": "Technology conference for Californian schools.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Convergint",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 2.7 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "event": "TMA Annual Meeting",
+  "dates_2027": "2027, date not set",
+  "place": "Scottsdale, US",
+  "country": "US",
+  "region": "North America",
+  "what": "Meeting of US alarm monitoring company leaders, run by The Monitoring Association.",
+  "drone_agenda": "None in 2025. 2026 only partly readable.",
+  "size_known": null,
+  "coverage": "2026 and 2025 speakers read.",
+  "notes": "Your CSV took TMA for a different group. It is The Monitoring Association.",
+  "todo": "2027 date and sponsors.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Yes. No drone focus. The heads of US alarm monitoring companies attend.",
+   "who_attends": "Meeting of US alarm monitoring company leaders, run by The Monitoring Association.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "ADT",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Sponsor and speaker",
+    "person": "Mike Picciola; Tiffany Galarza",
+    "revenue": "USD 5,129 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Bay Alarm",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Tim Westphal, chief executive",
+    "revenue": "USD 263.8 million",
+    "usd_500m_plus": false
+   },
+   {
+    "org": "Everon",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "David Charney, SVP Video Command",
+    "revenue": "USD 1,618.7 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": ""
+   },
+   {
+    "org": "NRG Energy (Vivint)",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Jake Braunger",
+    "revenue": "USD 2,144 million (Vivint Smart Home segment)",
+    "usd_500m_plus": true
+   }
+  ]
+ }
+]

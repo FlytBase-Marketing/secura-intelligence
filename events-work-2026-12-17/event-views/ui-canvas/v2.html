@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Event page v2: IACP</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1B2A20}a:hover{color:#0B110D}
+button,textarea,input{font-family:inherit}
+button{cursor:pointer}
+.ed:hover{background:#F3F2EC}
+.ed:focus-visible,button:focus-visible{outline:2px solid #4D7C0F;outline-offset:2px}
+</style>
+</helmet>
+<div style="box-sizing: border-box; min-height: 100vh; padding: 28px 40px 64px; background-color: #F5F4EE; background-image: linear-gradient(#E6E4DA 1px, transparent 1px), linear-gradient(90deg, #E6E4DA 1px, transparent 1px); background-size: 56px 56px; font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; color: #0E1A13">
+<div style="max-width: 1360px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+
+  <a href="#" style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: #4E5951; padding: 8px 0">← All events</a>
+
+  <!-- HERO -->
+  <header style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; padding-bottom: 20px; border-bottom: 1px solid #C9C8BC">
+    <div style="display: flex; flex-direction: column; gap: 12px; min-width: 0">
+      <h1 style="margin: 0; font-size: 52px; line-height: 1.03; font-weight: 500; letter-spacing: -0.035em">{{e.n}}</h1>
+      <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 18px; color: #4E5951">
+        <span>{{e.d}}</span><span aria-hidden="true">·</span><span>{{e.flag}} {{e.city}}, {{e.co}}</span>
+        <span style="padding: 5px 9px; background: #1B2A20; color: #A3E635; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase">In {{e.days}} days</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-end; position: relative">
+      <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Decision</span>
+      <button onClick="{{toggle}}" aria-expanded="{{open}}" style="{{pill}}"><span style="{{sw}}"></span>{{cur}} <span aria-hidden="true">▾</span></button>
+      <sc-if value="{{open}}" hint-placeholder-val="{{ false }}">
+        <div role="menu" style="position: absolute; top: 100%; right: 0; z-index: 5; margin-top: 6px; display: flex; flex-direction: column; min-width: 210px; background: #FFFFFF; border: 1px solid #C9C8BC; box-shadow: 0 8px 20px rgba(11,17,13,.14)">
+          <sc-for list="{{opts}}" as="o" hint-placeholder-count="5"><button role="menuitemradio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.sw}}"></span>{{o.label}}</button></sc-for>
+        </div>
+      </sc-if>
+    </div>
+  </header>
+
+  <!-- BODY: main + side -->
+  <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+    <!-- MAIN -->
+    <main style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+
+      <!-- KEY SIGNALS -->
+      <section style="background: #1B2A20; color: #EEF2EA; display: flex; flex-direction: column">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 18px 22px 14px">
+          <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
+            <h2 style="margin: 0; font-size: 24px; font-weight: 500; letter-spacing: -0.01em">Key signals</h2>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #A3E635; border: 1px solid #4D6B3A; padding: 3px 7px">Draft · agent will write these</span>
+          </div>
+          <div role="group" aria-label="Filter signals" style="display: flex; gap: 0; border: 1px solid #3A4D40">
+            <sc-for list="{{sigTabs}}" as="t" hint-placeholder-count="3"><button onClick="{{t.pick}}" aria-pressed="{{t.on}}" style="{{t.style}}">{{t.label}} <span style="opacity: .7">{{t.n}}</span></button></sc-for>
+          </div>
+        </div>
+        <ul style="list-style: none; margin: 0; padding: 0 22px 18px; display: flex; flex-direction: column; gap: 0">
+          <sc-for list="{{sigs}}" as="s" hint-placeholder-count="5">
+            <li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; padding: 11px 0; border-top: 1px solid #2E4034">
+              <span aria-label="{{s.kind}}" style="{{s.mark}}">{{s.sym}}</span>
+              <span style="font-size: 16px; line-height: 1.45">{{s.t}}</span>
+            </li>
+          </sc-for>
+        </ul>
+      </section>
+
+      <!-- EDITION SWITCHER -->
+      <section style="display: flex; flex-direction: column; gap: 0">
+        <div role="tablist" aria-label="Edition" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0">
+          <sc-for list="{{edTabs}}" as="t" hint-placeholder-count="2">
+            <button role="tab" aria-selected="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">
+              <span style="{{t.yrStyle}}">{{t.yr}}</span>
+              <span style="display: flex; flex-direction: column; gap: 2px; text-align: left">
+                <span style="font-size: 18px; font-weight: 600">{{t.label}}</span>
+                <span style="{{t.subStyle}}">{{t.sub}}</span>
+              </span>
+            </button>
+          </sc-for>
+        </div>
+
+        <div style="{{panelStyle}}">
+          <!-- accounts -->
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 18px 20px 12px">
+            <h3 style="margin: 0; font-size: 20px; font-weight: 500">Accounts <span style="color: #5B665E">{{accN}}</span></h3>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap">
+              <sc-for list="{{chips}}" as="c" hint-placeholder-count="4"><button onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="{{c.style}}">{{c.label}} <span style="opacity: .65">{{c.n}}</span></button></sc-for>
+              <button onClick="{{toggleDock}}" aria-pressed="{{dockOnly}}" style="{{dockBtn}}"><span style="{{dockDot}}"></span>Dock users only</button>
+            </div>
+          </div>
+          <sc-if value="{{accEmpty}}" hint-placeholder-val="{{ false }}">
+            <p style="margin: 0 20px 18px; padding: 14px 16px; border: 1px dashed #C9C8BC; color: #4E5951; font-size: 15px; line-height: 1.5">{{emptyMsg}}</p>
+          </sc-if>
+          <sc-if value="{{accAny}}" hint-placeholder-val="{{ true }}">
+            <div style="overflow-x: auto">
+              <div style="min-width: 760px">
+                <div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 2fr); gap: 0 12px; padding: 8px 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E; border-top: 1px solid #E6E4DA; border-bottom: 1px solid #E6E4DA">
+                  <span>Organisation</span><span>Type</span><span>Role</span><span>Person</span><span>Drone or dock</span>
+                </div>
+                <sc-for list="{{acc}}" as="a" hint-placeholder-count="6">
+                  <div style="{{a.rowStyle}}">
+                    <span style="display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px"><span style="{{a.dot}}"></span>{{a.o}}</span>
+                    <span style="font-size: 14px; color: #4E5951">{{a.cat}}</span>
+                    <span style="font-size: 14px; color: #4E5951">{{a.roleYr}}</span>
+                    <span style="font-size: 14px; color: #4E5951">{{a.p}}</span>
+                    <span style="{{a.dkStyle}}">{{a.dt}}<sc-if value="{{a.l}}" hint-placeholder-val="{{ false }}"> <a href="{{a.l}}" target="_blank" rel="noopener" style="font-size: 12.5px">source</a></sc-if></span>
+                  </div>
+                </sc-for>
+              </div>
+            </div>
+          </sc-if>
+
+          <!-- industry -->
+          <div style="padding: 22px 20px 20px; border-top: 1px solid #C9C8BC; display: flex; flex-direction: column; gap: 14px">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px">
+              <h3 style="margin: 0; font-size: 20px; font-weight: 500">Industry <span style="color: #5B665E">{{indN}}</span></h3>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: start">
+              <sc-for list="{{eco}}" as="g" hint-placeholder-count="3">
+                <div style="border: 1px solid #E6E4DA; display: flex; flex-direction: column">
+                  <div style="padding: 10px 12px; border-bottom: 1px solid #E6E4DA; display: flex; justify-content: space-between; align-items: baseline; background: #FAFAF6"><h4 style="margin: 0; font-size: 15px; font-weight: 600">{{g.label}}</h4><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5B665E">{{g.count}}</span></div>
+                  <div style="padding: 10px 12px; display: flex; flex-wrap: wrap; gap: 6px">
+                    <sc-for list="{{g.items}}" as="x" hint-placeholder-count="5"><span style="{{x.style}}">{{x.o}}</span></sc-for>
+                    <sc-if value="{{g.none}}" hint-placeholder-val="{{ false }}"><span style="font-size: 14px; color: #6E7A72">None</span></sc-if>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT + SOURCES -->
+      <section style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid #C9C8BC; background: #FFFFFF">
+        <div style="padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; border-right: 1px solid #E6E4DA"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Attendees (2025)</span><b style="font-size: 30px; font-weight: 500; letter-spacing: -0.03em">{{e.att}}</b></div>
+        <div style="padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; border-right: 1px solid #E6E4DA"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Vendors (2025)</span><b style="font-size: 30px; font-weight: 500; letter-spacing: -0.03em">{{e.exh}}</b></div>
+        <div style="padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; border-right: 1px solid #E6E4DA"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Drone sessions (2026)</span><b style="font-size: 30px; font-weight: 500; letter-spacing: -0.03em">{{e.ses}}</b></div>
+        <div style="padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; background: #DDF5B0"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #2F5D0A">Dock users seen</span><b style="font-size: 30px; font-weight: 500; letter-spacing: -0.03em">{{e.nDock}}</b></div>
+      </section>
+    </main>
+
+    <!-- SIDE -->
+    <aside style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px; position: sticky; top: 16px">
+
+      <!-- COSTS -->
+      <section style="background: #FFFFFF; border: 1px solid #C9C8BC; display: flex; flex-direction: column">
+        <div style="padding: 14px 16px; border-bottom: 1px solid #E6E4DA; display: flex; justify-content: space-between; align-items: baseline">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 600">Costs</h2>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Click a value to edit</span>
+        </div>
+
+        <div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E6E4DA">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Booth price</span>
+          <sc-for list="{{fBooth}}" as="f" hint-placeholder-count="1">
+            <sc-if value="{{f.editing}}" hint-placeholder-val="{{ false }}">
+              <input aria-label="{{f.label}}" autoFocus="{{ true }}" value="{{f.draft}}" onChange="{{f.onChange}}" onBlur="{{f.commit}}" onKeyDown="{{f.onKey}}" placeholder="{{f.ph}}" style="font-size: 28px; font-weight: 500; letter-spacing: -0.02em; padding: 4px 8px; border: 1.5px solid #4D7C0F; background: #FFFFFF; color: #0E1A13; min-height: 44px; box-sizing: border-box; width: 100%">
+            </sc-if>
+            <sc-if value="{{f.view}}" hint-placeholder-val="{{ true }}">
+              <button class="ed" onClick="{{f.start}}" style="{{f.btnStyle}}">{{f.shown}}</button>
+            </sc-if>
+          </sc-for>
+        </div>
+
+        <div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #E6E4DA">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">Speaking slot</span>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+            <sc-for list="{{fSpk}}" as="f" hint-placeholder-count="2">
+              <div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+                <span style="font-size: 13px; color: #4E5951">{{f.label}}</span>
+                <sc-if value="{{f.editing}}" hint-placeholder-val="{{ false }}">
+                  <input aria-label="{{f.label}}" autoFocus="{{ true }}" value="{{f.draft}}" onChange="{{f.onChange}}" onBlur="{{f.commit}}" onKeyDown="{{f.onKey}}" placeholder="{{f.ph}}" style="font-size: 17px; padding: 6px 8px; border: 1.5px solid #4D7C0F; background: #FFFFFF; color: #0E1A13; min-height: 44px; box-sizing: border-box; width: 100%">
+                </sc-if>
+                <sc-if value="{{f.view}}" hint-placeholder-val="{{ true }}">
+                  <button class="ed" onClick="{{f.start}}" style="{{f.btnStyle}}">{{f.shown}}</button>
+                </sc-if>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="padding: 12px 16px; display: flex; justify-content: space-between; align-items: baseline; background: #F3F2EC">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #4E5951">Booth + slot</span>
+          <b style="font-size: 20px; font-weight: 600">{{total}}</b>
+        </div>
+      </section>
+
+      <!-- TEAM NOTES -->
+      <section style="background: #FFFFFF; border: 1px solid #C9C8BC; display: flex; flex-direction: column">
+        <div style="padding: 14px 16px; border-bottom: 1px solid #E6E4DA; display: flex; justify-content: space-between; align-items: baseline">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 600">Team notes</h2>
+        </div>
+        <div style="padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; border-bottom: 1px solid #E6E4DA">
+          <label style="display: flex; flex-direction: column; gap: 4px">
+            <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Note</span>
+            <textarea value="{{draft}}" onChange="{{onDraft}}" placeholder="Why in or out, what to check, who to meet…" rows="3" style="font-size: 15px; padding: 10px 12px; border: 1px solid #C9C8BC; background: #FFFFFF; resize: vertical; color: #0E1A13"></textarea>
+          </label>
+          <button onClick="{{addNote}}" style="align-self: flex-end; min-height: 40px; padding: 8px 14px; border: none; background: #1B2A20; color: #EEF2EA; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">Add note</button>
+        </div>
+        <sc-if value="{{noNotes}}" hint-placeholder-val="{{ true }}">
+          <p style="margin: 0; padding: 14px 16px; font-size: 14px; color: #6E7A72">No notes yet.</p>
+        </sc-if>
+        <sc-for list="{{notes}}" as="n" hint-placeholder-count="0">
+          <div style="padding: 12px 16px; border-bottom: 1px solid #F0EFE8; display: flex; flex-direction: column; gap: 3px">
+            <span style="font-size: 15px; line-height: 1.45; white-space: pre-wrap">{{n.t}}</span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5B665E">{{n.when}}</span>
+          </div>
+        </sc-for>
+      </section>
+
+      <!-- ABOUT -->
+      <section style="background: #FFFFFF; border: 1px solid #C9C8BC; display: flex; flex-direction: column">
+        <div style="padding: 14px 16px; border-bottom: 1px solid #E6E4DA">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 600">About the event</h2>
+        </div>
+        <div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; line-height: 1.5; color: #4E5951">
+          <p style="margin: 0; color: #0E1A13">{{e.size}}</p>
+          <p style="margin: 0">Drone content: {{e.sesNote}}.</p>
+          <p style="margin: 0; font-size: 13.5px"><b style="color: #0E1A13">Read so far:</b> {{e.cov}} <b style="color: #0E1A13">Still to check:</b> {{e.todo}}</p>
+          <div style="display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; padding-top: 8px; border-top: 1px solid #F0EFE8">
+            <sc-for list="{{srcs}}" as="s" hint-placeholder-count="3"><a href="{{s.u}}" target="_blank" rel="noopener">{{s.t}}</a></sc-for>
+          </div>
+        </div>
+      </section>
+    </aside>
+  </div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2700}}'>
+const D = {"n": "IACP Annual Conference 2027", "d": "9–12 Oct 2027", "city": "Philadelphia", "co": "United States", "flag": "🇺🇸", "days": 297, "what": "The world's biggest police chiefs' conference. Over 16,000 people in 2026.", "att": "16,000+", "exh": "600+", "ses": "7", "sesNote": "7 in 2026, several on drones as first responders", "size": "Over 16,000 law enforcement representatives and 600+ vendors (2025, Denver), with police delegations from South America, Africa, Europe and Asia. The world’s largest police conference. Axon, Skydio, Flock Safety and Motorola are headline sponsors.", "nt": "Every competitor you track in police drones is here.", "cov": "2027 (611) and 2026 (662) lists read in full. 2026 programme read.", "todo": "2027 programme.", "acc27": [], "accPast": [{"o": "Airbus", "cat": "Enterprise", "role": "Speaker", "yr": "2026", "hit": false, "p": "Exhibitor", "dk": "g", "dt": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)", "l": "", "inf": false}, {"o": "Chula Vista Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "", "dk": "g", "dt": "Has a dock (inbound: Emails, Sept 2025: dock at police headquarters, used in its FlytBase trial)", "l": "", "inf": false}, {"o": "Dubai Police", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "", "dk": "g", "dt": "DJI Dock 4 · Deployed (Secura Intelligence, 16 Dec)", "l": "https://www.khaleejtimes.com/uae/dubai-police-drones-emergency-scenes-patrols-999-control-room", "inf": false}, {"o": "GardaWorld", "cat": "Security company", "role": "Exhibitor", "yr": "2026", "hit": false, "p": "", "dk": "g", "dt": "Verified dock SSP · FlytBase customer via ExoDrone", "l": "", "inf": false}, {"o": "Cincinnati Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "Kristen Cosgrove, Chief of Staff", "dk": "s", "dt": "Drone programme, no dock found", "l": "https://www.cincinnati-oh.gov/police/department-references/cpd-drones-as-first-responders1/", "inf": false}, {"o": "Denver Police Department", "cat": "Police & public safety", "role": "Listed", "yr": "2026", "hit": false, "p": "", "dk": "s", "dt": "2 Skydio docks on HQ roof, DFR pilot · Skydio, not DJI", "l": "https://www.denver7.com/news/crime/denver-police-quietly-launch-drones-as-first-responders-in-program-to-fight-crime-from-the-sky", "inf": false}, {"o": "Jefferson Parish Sheriff's Office", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "Joe Lopinto, Sheriff", "dk": "s", "dt": "Has a dock or DFR programme · DJI not confirmed", "l": "https://www.axios.com/local/new-orleans/2025/12/15/jefferson-parish-drones-law-enforcement", "inf": false}, {"o": "Netherlands Police (Politie)", "cat": "Police & public safety", "role": "Delegation", "yr": "2026", "hit": false, "p": "Yvonne Hondema, Chief Constable", "dk": "s", "dt": "Dock (pilot / trial, not a verified DJI dock) · DJI not confirmed", "l": "https://www.politie.nl/binaries/content/assets/politie/nieuws/2024/april/infographic-automatische-drone.pdf", "inf": false}, {"o": "Orlando Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "Eric Smith, Chief of Police", "dk": "s", "dt": "Has a dock or DFR programme · Skydio, not DJI", "l": "https://westorlandonews.com/orlando-police-department-launches-drone-as-first-responder-program/", "inf": false}, {"o": "St. Charles County Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "Commander John Yeast", "dk": "s", "dt": "Has a dock or DFR programme · BRINC, not DJI", "l": "https://dronexl.co/2026/05/05/st-charles-brinc-drone-program/", "inf": false}, {"o": "Texas Department of Public Safety", "cat": "Police & public safety", "role": "Attending", "yr": "2026", "hit": false, "p": "", "dk": "s", "dt": "Drone programme, no dock found", "l": "https://www.dps.texas.gov/node/1177", "inf": false}, {"o": "Sharjah Police", "cat": "Police & public safety", "role": "Attending", "yr": "Inferred", "hit": false, "p": "", "dk": "s", "dt": "Dock user (Kanchi, 16 Dec) · DJI not confirmed", "l": "https://gulfnews.com/uae/crime/watch-sharjah-police-use-drones-to-reduce-response-time-to-accidents-1.88701586", "inf": true}, {"o": "Allen Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "Steve Dye, Chief of Police", "dk": "", "dt": "", "l": "https://www.police1.com/iacp/5-things-police-chiefs-should-rethink-about-their-911-communications-centers", "inf": false}, {"o": "Columbus Division of Police", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "", "dk": "", "dt": "", "l": "https://www.police1.com/iacp/can-dialogue-change-the-way-police-manage-crowds", "inf": false}, {"o": "Fairfax County Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "", "dk": "", "dt": "", "l": "https://www.police1.com/iacp/stop-the-scroll-7-ways-to-make-your-pds-social-media-more-useful", "inf": false}, {"o": "Ghana Police Service", "cat": "Police & public safety", "role": "Delegation", "yr": "2026", "hit": false, "p": "IGP Christian Tetteh Yohuno (led delegation)", "dk": "", "dt": "", "l": "https://www.citinewsroom.com/2026/11/igp-leads-ghana-police-delegation-in-talks-to-strengthen-ties-with-netherlands-iacp/", "inf": false}, {"o": "International police delegations", "cat": "Police & public safety", "role": "Listed", "yr": "2026", "hit": false, "p": "", "dk": "", "dt": "", "l": "", "inf": false}, {"o": "LiveView Technologies (LVT)", "cat": "Security company", "role": "Exhibitor", "yr": "2026", "hit": false, "p": "", "dk": "", "dt": "", "l": "https://www.kokoquest.com/tradeshows/iacp-2026", "inf": false}, {"o": "Modesto Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "", "dk": "", "dt": "", "l": "https://www.police1.com/iacp/how-modesto-pd-cut-crime-and-built-a-culture-designed-to-sustain-the-gains", "inf": false}, {"o": "Philadelphia Police Department", "cat": "Police & public safety", "role": "Speaker", "yr": "2026", "hit": false, "p": "", "dk": "", "dt": "", "l": "https://www.police1.com/iacp/how-two-police-departments-built-a-year-round-response-to-organized-retail-theft", "inf": false}, {"o": "Trinidad and Tobago Police Service", "cat": "Police & public safety", "role": "Delegation", "yr": "2026", "hit": false, "p": "Allister Guevarro, Commissioner of Police (led delegation)", "dk": "", "dt": "", "l": "https://www.ttt.live/commissioner-of-police-leads-trinidad-and-tobago-delegation-to-iacp-2026-conference-in-orlando/", "inf": false}, {"o": "US police chiefs and sheriffs", "cat": "Police & public safety", "role": "Listed", "yr": "2026", "hit": false, "p": "", "dk": "", "dt": "", "l": "", "inf": false}, {"o": "Toronto Police Service", "cat": "Police & public safety", "role": "Attending", "yr": "Inferred", "hit": false, "p": "", "dk": "", "dt": "", "l": "https://www.tps.ca/media-centre/stories/tps-members-champion-officer-wellness-at-iacp-conf/", "inf": true}], "tech": [{"o": "Genetec", "yr": "2027", "hit": true, "kp": true, "k": "techpartner", "cust": false}, {"o": "Hexagon", "yr": "2027", "hit": true, "kp": true, "k": "techpartner", "cust": false}, {"o": "Milestone Systems", "yr": "2027", "hit": true, "kp": true, "k": "techpartner", "cust": false}, {"o": "SoundThinking (ShotSpotter)", "yr": "2027", "hit": true, "kp": true, "k": "partner", "cust": false}, {"o": "Axon", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Axis Communications", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Boston Dynamics", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Cellebrite", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "CentralSquare", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Esri", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Evolv Technology", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "L3Harris", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Leonardo US Cyber & Security Solutions", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Mark43", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Motorola Solutions", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Peregrine", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Samsung", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Tyler Technologies", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Verkada", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Zebra Technologies", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "ZeroEyes", "yr": "2027", "hit": true, "kp": false, "k": "sectech", "cust": false}, {"o": "Hanwha Vision", "yr": "Inferred", "hit": false, "kp": false, "k": "sectech", "cust": false}], "drone": [{"o": "DJI", "yr": "2025", "hit": false, "kp": false, "k": "dji", "cust": false}, {"o": "BRINC", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Flock Safety", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Icarus Aerospace", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Nomad GCS", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Paladin", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Paladin Drones", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Performance Drone Works", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Rapid Drone", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Skydio", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "SkyfireAI", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "Versaterm (DroneSense)", "yr": "2027", "hit": true, "kp": false, "k": "comp", "cust": false}, {"o": "DroneSense", "yr": "Inferred", "hit": false, "kp": false, "k": "comp", "cust": false}, {"o": "Fotokite", "yr": "2026", "hit": false, "kp": false, "k": "comp", "cust": false}, {"o": "Red Cat", "yr": "2026", "hit": false, "kp": false, "k": "comp", "cust": false}, {"o": "D-Fend Solutions", "yr": "2027", "hit": true, "kp": false, "k": "cuas", "cust": false}, {"o": "DroneShield", "yr": "2027", "hit": true, "kp": false, "k": "cuas", "cust": false}, {"o": "Echodyne", "yr": "2027", "hit": true, "kp": false, "k": "cuas", "cust": false}, {"o": "MyDefence", "yr": "2027", "hit": true, "kp": false, "k": "cuas", "cust": false}, {"o": "SkySafe", "yr": "2027", "hit": true, "kp": false, "k": "cuas", "cust": false}, {"o": "Dedrone (Axon)", "yr": "2024", "hit": false, "kp": false, "k": "cuas", "cust": false}, {"o": "Robin Radar", "yr": "2026", "hit": false, "kp": false, "k": "cuas", "cust": false}], "part": [{"o": "uAvionix", "yr": "2027", "hit": true, "kp": false, "k": "partner", "cust": false}, {"o": "Multicopter Warehouse", "yr": "2026", "hit": false, "kp": false, "k": "partner", "cust": false}, {"o": "Volatus Aerospace", "yr": "2026", "hit": false, "kp": false, "k": "partner", "cust": false}], "srcs": [["Exhibitor list 2027", "https://iacp2027.mapyourshow.com/8_0/explore/exhibitor-gallery.cfm"], ["Size source 1", "https://www.denvergazette.com/2025/10/20/denver-hosts-worlds-largest-police-conference-as-dpd-responded-to-weekend-protest"], ["Size source 2", "https://www.theiacpconference.org/wrap-up/"], ["SoundThinking at IACP 2026, booth 1109", "https://www.globenewswire.com/news-release/2026/10/23/3387239/0/en/soundthinking-advances-responsible-license-plate-recognition-with-new-plateranger-capabilities.html"], ["SoundThinking at IACP 2025 (drones + ShotSpotter)", "https://go.soundthinking.com/soundthinking-at-iacp-2025"]], "nDock": 4};
+const SIGS = [
+  ['for', 'Four dock users came to past editions: Airbus, Chula Vista PD, Dubai Police and GardaWorld.'],
+  ['for', 'Genetec, Milestone and Hexagon exhibit in 2027, so a partner-booth route is open.'],
+  ['for', 'The world’s biggest police audience: 16,000+ people, police delegations from every region.'],
+  ['against', 'No buyer account is confirmed for 2027 yet. The 2027 speaker programme isn’t out.'],
+  ['for', '11 drone competitors are confirmed for 2027, led by Skydio, Flock Safety and BRINC, so drone buyers come here.'],
+  ['open', 'Check the 2027 programme when it lands for dock users on stage.']
+];
+const SW = 'display:inline-block;width:10px;height:10px;flex-shrink:0;';
+const OPTS = [['','Not decided','background:#F5F4EE;color:#4E5951;border:1px dashed #8E8C7E',SW+'border:1.5px dashed #8E8C7E'],['secura','Secura','background:#A3E635;color:#0E1A13;border:none',SW+'background:#A3E635;border:1px solid #4D7C0F'],['local','Local partner','background:#DDF5B0;color:#0E1A13;border:none',SW+'background:#DDF5B0;border:1px solid #8FBF4A'],['tech','Tech partner','background:#FFFFFF;color:#0E1A13;border:1.5px solid #1B2A20',SW+'background:#FFFFFF;border:1.5px solid #1B2A20'],['skip','Skip','background:#1B2A20;color:#EEF2EA;border:none',SW+'background:#1B2A20']];
+const PEOPLE = ['Kanchi', 'Nitin', 'Vaishali'];
+const DRONE_FIRST = ['dji', 'skydio', 'flock', 'brinc', 'hextronics'];
+const AV = { Kanchi: '#A3E635', Nitin: '#DDF5B0', Vaishali: '#E6E4DA' };
+const CATS = ['Police & public safety', 'Security company', 'Enterprise'];
+const MONO = 'font-family:"JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;';
+const num = v => { const m = String(v || '').replace(/[, ]/g, '').match(/[\d.]+/); return m ? parseFloat(m[0]) : 0; };
+const cur = v => { const m = String(v || '').match(/[$€£₹]|USD|EUR|GBP/); return m ? m[0] : '$'; };
+
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { pick: '', open: false, sig: 'all', ed: '27', cat: 'all', dockOnly: false,
+    vals: { booth: '', spkType: '', spkPrice: '' }, editing: null, draftVal: '',
+    me: 'Kanchi', draft: '', notes: [] }; }
+
+  field(key, label, ph, big) {
+    const s = this.state, v = s.vals[key], editing = s.editing == key;
+    const commit = () => { if (this.state.editing != key) return; this.setState({ vals: { ...this.state.vals, [key]: this.state.draftVal.trim() }, editing: null }); };
+    return { label, ph, editing, view: !editing, draft: s.draftVal, shown: v || ph,
+      start: () => this.setState({ editing: key, draftVal: v }),
+      onChange: ev => this.setState({ draftVal: ev.target.value }),
+      commit,
+      onKey: ev => { if (ev.key == 'Enter') commit(); if (ev.key == 'Escape') this.setState({ editing: null }); },
+      btnStyle: 'display:block;width:100%;text-align:left;border:1px dashed ' + (v ? 'transparent' : '#C9C8BC') + ';background:transparent;padding:4px 8px;min-height:44px;margin-left:-8px;box-sizing:content-box;' +
+        (big ? 'font-size:28px;font-weight:500;letter-spacing:-0.02em;' : 'font-size:17px;font-weight:500;') + (v ? 'color:#0E1A13' : 'color:#8A938C') };
+  }
+
+  renderVals() {
+    const s = this.state, curO = OPTS.find(o => o[0] == s.pick) || OPTS[0];
+    const is27 = s.ed == '27';
+
+    // signals
+    const SYM = { for: ['+', '#A3E635', '#0E1A13', 'For'], against: ['–', 'transparent', '#F2B8A0', 'Against'], open: ['?', 'transparent', '#C5CEC3', 'Open question'] };
+    const sigs = SIGS.filter(x => s.sig == 'all' || x[0] == s.sig).map(([k, t]) => ({ t, sym: SYM[k][0], kind: SYM[k][3],
+      mark: 'display:flex;align-items:center;justify-content:center;width:24px;height:24px;font-weight:600;font-size:16px;background:' + SYM[k][1] + ';color:' + SYM[k][2] + ';border:1px solid ' + (k == 'for' ? '#A3E635' : '#4D6B3A') }));
+    const sigTabs = [['all', 'All'], ['for', 'For'], ['against', 'Against']].map(([k, label]) => ({ label, on: s.sig == k,
+      n: k == 'all' ? SIGS.length : SIGS.filter(x => x[0] == k).length,
+      pick: () => this.setState({ sig: k }),
+      style: 'border:none;min-height:36px;padding:6px 12px;font-size:13px;' + MONO + (s.sig == k ? 'background:#A3E635;color:#0E1A13' : 'background:transparent;color:#C5CEC3') }));
+
+    // edition data
+    const accAll = is27 ? D.acc27 : D.accPast;
+    const ind = L => L.filter(x => is27 ? x.yr == '2027' : x.yr != '2027');
+    const rank = x => { const n = x.o.toLowerCase(), i = DRONE_FIRST.findIndex(p => n.indexOf(p) == 0); return i < 0 ? 99 : i; };
+    const tech = ind(D.tech), drone = ind(D.drone).map((x, j) => [x, j]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(a => a[0]), part = ind(D.part);
+    const count = (A, T) => A.length + T;
+    const n27a = D.acc27.length, nPa = D.accPast.length;
+    const n27i = [D.tech, D.drone, D.part].reduce((n, L) => n + L.filter(x => x.yr == '2027').length, 0);
+    const nPi = [D.tech, D.drone, D.part].reduce((n, L) => n + L.filter(x => x.yr != '2027').length, 0);
+    const edTabs = [['27', '2027', '2027 edition', n27a + ' accounts · ' + n27i + ' industry, confirmed'], ['past', '2026', 'Past editions', nPa + ' accounts · ' + nPi + ' industry, seen before']].map(([k, yr, label, sub]) => {
+      const on = s.ed == k;
+      return { yr, label, sub, on, pick: () => this.setState({ ed: k, cat: 'all', dockOnly: false }),
+        style: 'display:flex;align-items:center;gap:16px;padding:16px 20px;min-height:76px;border:1px solid #C9C8BC;' + (on ? 'background:#FFFFFF;border-bottom-color:#FFFFFF;color:#0E1A13' : 'background:#E9E8E0;color:#4E5951') + (k == 'past' ? ';border-left:none' : ''),
+        yrStyle: 'font-size:34px;font-weight:500;letter-spacing:-0.03em;padding:2px 10px;' + (on ? (k == '27' ? 'background:#A3E635;color:#0E1A13' : 'background:#1B2A20;color:#EEF2EA') : 'background:transparent;color:#5B665E;border:1px solid #C9C8BC'),
+        subStyle: 'font-size:14px;color:' + (on ? '#4E5951' : '#5B665E') };
+    });
+
+    // filters
+    const byCat = s.cat == 'all' ? accAll : accAll.filter(a => a.cat == s.cat);
+    const acc = (s.dockOnly ? byCat.filter(a => a.dk == 'g') : byCat);
+    const chips = [['all', 'All']].concat(CATS.map(c => [c, c])).map(([k, label]) => {
+      const n = k == 'all' ? accAll.length : accAll.filter(a => a.cat == k).length;
+      return { label, n, on: s.cat == k, pick: () => this.setState({ cat: k }),
+        style: 'min-height:36px;padding:6px 10px;font-size:13.5px;border:1px solid ' + (s.cat == k ? '#1B2A20' : '#C9C8BC') + ';' + (s.cat == k ? 'background:#1B2A20;color:#EEF2EA' : 'background:#FFFFFF;color:#0E1A13') + (n == 0 && k != 'all' ? ';opacity:.45' : '') };
+    });
+
+    const chip = 'display:inline-flex;padding:3px 8px;font-size:14px;line-height:1.3;background:#F3F2EC;';
+    const itemStyle = x => x.kp ? chip + 'background:#DDF5B0;color:#2F5D0A;font-weight:600' : x.k == 'dji' ? chip + 'background:#FFFFFF;border:1px solid #1B2A20;font-weight:700' : x.k == 'cuas' ? chip + 'background:#FFFFFF;border:1px dashed #8E8C7E' : chip;
+    const grp = (label, L) => ({ label, count: L.length, none: L.length == 0, items: L.map(x => ({ ...x, style: itemStyle(x) })) });
+
+    // costs
+    const fBooth = [this.field('booth', 'Booth price', 'Add booth price', true)];
+    const fSpk = [this.field('spkType', 'Type', 'e.g. Panel'), this.field('spkPrice', 'Price', 'Add price')];
+    const tb = num(s.vals.booth), ts = num(s.vals.spkPrice);
+    const total = (tb || ts) ? cur(s.vals.booth || s.vals.spkPrice) + ' ' + (tb + ts).toLocaleString('en-US') : '—';
+
+    // notes
+    const addNote = () => { const t = this.state.draft.trim(); if (!t) return;
+      this.setState({ notes: [{ who: this.state.me, t, at: Date.now() }].concat(this.state.notes), draft: '' }); };
+
+    return {
+      e: D, srcs: D.srcs.map(x => ({ t: x[0], u: x[1] })),
+      cur: curO[1], sw: curO[3], open: s.open,
+      pill: 'display:inline-flex;align-items:center;gap:8px;padding:11px 16px;min-height:44px;font-size:12.5px;' + MONO + curO[2],
+      toggle: () => this.setState({ open: !s.open }),
+      opts: OPTS.map(([k, label, st, sw]) => ({ label, sw, on: s.pick == k, pick: () => this.setState({ pick: k, open: false }),
+        style: 'display:flex;align-items:center;gap:10px;border:none;border-top:1px solid #ECEAE1;text-align:left;padding:10px 12px;min-height:40px;font-size:14px;' + (s.pick == k ? 'background:#F3F2EC;font-weight:600' : 'background:#FFFFFF') })),
+      sigs, sigTabs, edTabs,
+      panelStyle: 'background:#FFFFFF;border:1px solid #C9C8BC;border-top:none;display:flex;flex-direction:column;' + (is27 ? 'box-shadow:inset 0 3px 0 #A3E635' : 'box-shadow:inset 0 3px 0 #1B2A20'),
+      accN: acc.length, chips, dockOnly: s.dockOnly,
+      toggleDock: () => this.setState({ dockOnly: !s.dockOnly }),
+      dockBtn: 'display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:6px 10px;font-size:13.5px;border:1px solid ' + (s.dockOnly ? '#4D7C0F' : '#C9C8BC') + ';background:' + (s.dockOnly ? '#DDF5B0' : '#FFFFFF') + ';color:#0E1A13',
+      dockDot: 'width:9px;height:9px;border-radius:50%;background:#4D7C0F',
+      accEmpty: acc.length == 0, accAny: acc.length > 0,
+      emptyMsg: accAll.length == 0 ? (is27 ? 'No police, security company or enterprise account is confirmed for 2027 yet. The 2027 exhibitor list is out and is all vendors (see Industry). The 2027 speaker programme isn’t out.' : 'No accounts seen at past editions.') : 'No accounts match this filter.',
+      acc: acc.map(a => ({ ...a, roleYr: a.role + (a.yr ? ' · ' + a.yr : '') + (a.inf ? ' (inferred)' : ''),
+        dot: 'width:9px;height:9px;border-radius:50%;flex-shrink:0;' + (a.dk == 'g' ? 'background:#4D7C0F' : 'background:transparent'),
+        rowStyle: 'display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.6fr) minmax(0,2fr);gap:0 12px;padding:11px 20px;border-bottom:1px solid #F0EFE8;align-items:start;' + (a.dk == 'g' ? 'background:#F1FADF' : ''),
+        dkStyle: a.dk == 'g' ? 'font-size:14px;font-weight:600;color:#2F5D0A' : 'font-size:13.5px;color:#6E7A72' })),
+      indN: tech.length + drone.length + part.length,
+      eco: [grp('Security & public safety tech', tech), grp('Drone industry', drone), grp('Partners', part)],
+      fBooth, fSpk, total,
+      who: PEOPLE.map(n => ({ n, on: s.me == n, pick: () => this.setState({ me: n }),
+        style: 'min-height:32px;padding:4px 10px;font-size:13px;border:1px solid ' + (s.me == n ? '#1B2A20' : '#C9C8BC') + ';background:' + (s.me == n ? AV[n] : '#FFFFFF') + ';color:#0E1A13;' + (s.me == n ? 'font-weight:600' : '') })),
+      draft: s.draft, onDraft: ev => this.setState({ draft: ev.target.value }), addNote,
+      notesN: s.notes.length, noNotes: s.notes.length == 0,
+      notes: s.notes.map(n => ({ ...n, ini: n.who[0], when: new Date(n.at).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }),
+        av: 'display:flex;align-items:center;justify-content:center;width:32px;height:32px;font-weight:600;font-size:14px;background:' + AV[n.who] + ';border:1px solid #C9C8BC' }))
+    };
+  }
+}
+</script>
+</body>
+</html>

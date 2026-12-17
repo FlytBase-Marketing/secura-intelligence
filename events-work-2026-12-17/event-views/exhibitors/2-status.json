@@ -1,0 +1,21 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "exhibitors",
+   "size": 774,
+   "read": "full",
+   "source": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+  },
+  {
+   "year": 2026,
+   "kind": "exhibitors",
+   "size": 1180,
+   "read": "partial (A to J)",
+   "source": "https://libmeintersec2026.expofp.com/data/data.js"
+  }
+ ],
+ "no_list": false,
+ "note": "Full 2027 directory read in the browser (774 companies). DJI exhibits on the Aero Nex stand. Bosch, Hanwha and Airbus are not on the 2027 list yet. Tagging was by name, so small unknown names may be missed.",
+ "rows": 61
+}

@@ -1,0 +1,5558 @@
+{
+ "big_security_companies": [
+  "ABM UK",
+  "ADT",
+  "Allied Universal",
+  "Chubb Fire & Security (APi Group)",
+  "City Group Security (OCS)",
+  "Convergint",
+  "Crisis24",
+  "Everon",
+  "GardaWorld",
+  "ICTS International",
+  "M.C. Dean",
+  "Mitie",
+  "Mitie Security",
+  "NRG Energy (Vivint)",
+  "Pavion",
+  "Prosegur",
+  "Pye-Barker",
+  "SECOM",
+  "Securitas AB",
+  "Securitas Technology (Securitas AB)",
+  "Securitas UK",
+  "Transguard Group",
+  "Verisure"
+ ],
+ "events": [
+  {
+   "id": 120,
+   "event": "The Emergency Tech Show",
+   "dates": "6–7 Oct",
+   "place": "Birmingham, UK",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 21.6,
+   "dji": [
+    "British Transport Police",
+    "Cleveland Police",
+    "Gloucestershire Police",
+    "Greater Manchester Fire and Rescue",
+    "Greater Manchester Police",
+    "Hampshire & Isle of Wight Constabulary",
+    "Hertfordshire Constabulary",
+    "Humberside Police",
+    "Lancashire Constabulary",
+    "Leicestershire Police",
+    "Merseyside Police",
+    "Metropolitan Police Service",
+    "NPCC (National Police Chiefs’ Council)",
+    "North Yorkshire Police",
+    "Police Scotland",
+    "South Wales Police",
+    "West Midlands Police"
+   ],
+   "customers": [
+    "NPCC (National Police Chiefs’ Council)"
+   ],
+   "grey": [
+    "Thames Valley Police and Hampshire & Isle of Wight Constabulary",
+    "UK Home Office"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "AACE (Association of Ambulance Chief Executives)",
+     "Civil Nuclear Constabulary",
+     "Dyfed-Powys Police",
+     "Hertfordshire, Lancashire, Surrey, Essex, Norfolk, Avon and West Yorkshire fire services",
+     "Hong Kong Volunteer Rescue Association",
+     "Humberside Fire & Rescue",
+     "Kent Police",
+     "London Fire Brigade",
+     "Merseyside Fire and Rescue",
+     "Midlands Air Ambulance Charity",
+     "Myndigheten för civilt försvar (MCF, formerly MSB)",
+     "National Fire Chiefs Council",
+     "North Wales Police",
+     "North West, North East, Yorkshire and Welsh ambulance services",
+     "Northamptonshire Fire and Rescue",
+     "Nottinghamshire Police",
+     "Police AI (national)",
+     "Scottish Fire and Rescue Service",
+     "Wiltshire Police"
+    ],
+    "Enterprise security": [
+     "Birmingham Airport",
+     "Microsoft National Policing",
+     "NEC Birmingham",
+     "Waymo"
+    ]
+   },
+   "nicp": 23,
+   "sec": [
+    "Honeywell",
+    "Motorola Solutions"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [],
+   "orgs_counted": 50,
+   "drone_side": 1,
+   "rows_total": 59,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Heliguy; Coptrz (UK)",
+   "rank": 1
+  },
+  {
+   "id": 27,
+   "event": "BAPCO",
+   "dates": "23–24 Mar",
+   "place": "Liverpool, UK",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 6.6,
+   "dji": [
+    "Hampshire & Isle of Wight Constabulary",
+    "Merseyside Police",
+    "Warwickshire Police"
+   ],
+   "customers": [],
+   "grey": [
+    "North Yorkshire Police / North Yorkshire Fire & Rescue (joint PFCC)",
+    "UK Home Office"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "112 Iceland (Neyðarlínan)",
+     "Ambulance Radio Programme (NHS England)",
+     "Cobb County 911 (Department of Emergency Communications)",
+     "Cumbria Constabulary",
+     "Dorset & Wiltshire Fire and Rescue Service",
+     "EENA (European Emergency Number Association)",
+     "East of England Ambulance Service NHS Trust",
+     "HM Coastguard (MCA)",
+     "National Fire Chiefs Council",
+     "North Texas Emergency Communications Center",
+     "North West Ambulance Service NHS Trust",
+     "Orleans Parish Communication District",
+     "San Bernardino County Fire Protection District",
+     "Scottish Ambulance Service",
+     "South Central Ambulance Service / AACE CIO Group",
+     "Washington DC Office of Unified Communications",
+     "West Midlands Fire Service"
+    ],
+    "Enterprise security": [
+     "Ericsson"
+    ]
+   },
+   "nicp": 18,
+   "sec": [
+    "Aristi",
+    "Exponential-e",
+    "Palo Alto Networks",
+    "Wordwatch"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 27,
+   "drone_side": 0,
+   "rows_total": 33,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 2
+  },
+  {
+   "id": 142,
+   "event": "International Security Expo",
+   "dates": "24–25 Nov",
+   "place": "London, UK",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 6.2,
+   "dji": [
+    "City of London Police",
+    "GardaWorld",
+    "UK Border Force"
+   ],
+   "customers": [
+    "GardaWorld"
+   ],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "ABM UK",
+     "City Group Security (OCS)",
+     "Securitas UK"
+    ],
+    "Enterprise security": [
+     "Barts Health NHS Trust",
+     "CBRE",
+     "CVS Health Corporate Security",
+     "KeolisAmey Docklands (DLR)",
+     "Pay.UK",
+     "Red Sea Global",
+     "SCS Railways (HS2 contractor)",
+     "UK Power Networks"
+    ],
+    "Police & public safety": [
+     "HM Prison & Probation Service",
+     "INTERPORTPOLICE",
+     "London Fire Brigade",
+     "NaCTSO (Counter Terrorism Policing)",
+     "South Brunswick Township Police Department"
+    ]
+   },
+   "nicp": 16,
+   "sec": [
+    "Advancis",
+    "Gallagher Security",
+    "GeoVision",
+    "HIRSCH",
+    "Hexagon",
+    "Inner Range",
+    "Motorola Solutions",
+    "Nedap",
+    "NeuralGuard Inc.",
+    "Senstar",
+    "Sintela",
+    "Star Robotics",
+    "Track24",
+    "Verkada",
+    "Vicon Security",
+    "ZeroEyes",
+    "samdesk"
+   ],
+   "drn": [
+    "D-Fend Solutions",
+    "DroneShield",
+    "Revector",
+    "Robin Radar",
+    "Rohde & Schwarz",
+    "Sentrycs"
+   ],
+   "partners": [],
+   "orgs_counted": 49,
+   "drone_side": 8,
+   "rows_total": 73,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "Heliguy; Coptrz (UK)",
+   "rank": 3
+  },
+  {
+   "id": 12,
+   "event": "ASIS Europe",
+   "dates": "3–5 Mar",
+   "place": "Liverpool, UK",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 5.4,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Amazon",
+     "ArcelorMittal",
+     "Axel Springer",
+     "Cargill",
+     "Deutsche Telekom",
+     "ENGIE",
+     "Elia Group",
+     "Equinix",
+     "Fever",
+     "International SOS",
+     "Large companies attending (Amazon, Apple, BASF, DHL, Nestlé…)",
+     "LyondellBasell",
+     "Mastercard",
+     "NIE Networks",
+     "Naturgy",
+     "Radisson Hotel Group",
+     "SSC Space",
+     "Shell",
+     "Solventum",
+     "Telenor Group",
+     "Umicore"
+    ],
+    "Security company (USD 500m+)": [
+     "Crisis24"
+    ]
+   },
+   "nicp": 22,
+   "sec": [
+    "Axis Communications",
+    "Dragonfly (Dow Jones)",
+    "Everbridge",
+    "Genetec",
+    "Rightcrowd",
+    "Trackforce"
+   ],
+   "drn": [
+    "Skeydrone"
+   ],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 37,
+   "drone_side": 1,
+   "rows_total": 48,
+   "basis": "Exhibitors: 2027 · Speakers: 2027",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 4
+  },
+  {
+   "id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "dates": "23 Jun",
+   "place": "Manchester, UK",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 4.6,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Securitas AB",
+    "UK Home Office"
+   ],
+   "icp": {
+    "Enterprise security": [
+     "BBC",
+     "Fortnum & Mason",
+     "Global Switch",
+     "HSBC",
+     "Mott MacDonald",
+     "NBA",
+     "National Highways",
+     "Royal Albert Hall",
+     "St Paul's Cathedral",
+     "Tesco",
+     "The British Library",
+     "Vodafone"
+    ],
+    "Police & public safety": [
+     "National Crime Agency"
+    ]
+   },
+   "nicp": 13,
+   "sec": [
+    "Advancis",
+    "Egnyte",
+    "HID",
+    "Rhombus"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 25,
+   "drone_side": 2,
+   "rows_total": 36,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "",
+   "rank": 5
+  },
+  {
+   "id": 122,
+   "event": "IACP Annual Conference",
+   "dates": "9–12 Oct",
+   "place": "Philadelphia, US",
+   "region": "North America",
+   "verdict": "Secura candidate",
+   "score": 4.2,
+   "dji": [
+    "Chula Vista Police Department",
+    "Dubai Police"
+   ],
+   "customers": [],
+   "grey": [
+    "Denver Police Department",
+    "Jefferson Parish Sheriff's Office",
+    "Netherlands Police (Politie)",
+    "Orlando Police Department",
+    "St. Charles County Police Department"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "Allen Police Department",
+     "Cincinnati Police Department",
+     "Columbus Division of Police",
+     "Fairfax County Police Department",
+     "Ghana Police Service",
+     "International police delegations",
+     "Modesto Police Department",
+     "Philadelphia Police Department",
+     "Texas Department of Public Safety",
+     "Trinidad and Tobago Police Service",
+     "US police chiefs and sheriffs (16,000 attendees)"
+    ]
+   },
+   "nicp": 11,
+   "sec": [
+    "Axis Communications",
+    "Boston Dynamics",
+    "Cellebrite",
+    "CentralSquare",
+    "Esri",
+    "Evolv Technology",
+    "Genetec",
+    "Hexagon",
+    "L3Harris",
+    "Leonardo US Cyber & Security Solutions",
+    "Mark43",
+    "Milestone Systems",
+    "Motorola Solutions",
+    "Peregrine",
+    "Samsung",
+    "SoundThinking (ShotSpotter)",
+    "Tyler Technologies",
+    "Verkada",
+    "Zebra Technologies",
+    "ZeroEyes"
+   ],
+   "drn": [
+    "D-Fend Solutions",
+    "DroneShield",
+    "Echodyne",
+    "MyDefence",
+    "SkySafe",
+    "uAvionix"
+   ],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 55,
+   "drone_side": 17,
+   "rows_total": 92,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 6
+  },
+  {
+   "id": 105,
+   "event": "GSX",
+   "dates": "20–22 Sep",
+   "place": "Orlando, US",
+   "region": "North America",
+   "verdict": "Secura candidate",
+   "score": 3.6,
+   "dji": [
+    "GardaWorld"
+   ],
+   "customers": [
+    "GardaWorld"
+   ],
+   "grey": [
+    "Atlanta Police Department",
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Allied Universal",
+     "Convergint",
+     "Everon"
+    ],
+    "Enterprise security": [
+     "Accenture",
+     "Airbnb (CSO Center speaker)",
+     "Amazon",
+     "Apple",
+     "Boeing (CSO Center speaker)",
+     "Diebold Nixdorf (CSO Center speaker)",
+     "Ecolab (CSO Center)",
+     "Google",
+     "Microsoft",
+     "Tesla"
+    ]
+   },
+   "nicp": 13,
+   "sec": [
+    "ASSA ABLOY",
+    "Advancis",
+    "Alarm.com",
+    "Axis Communications",
+    "Brivo",
+    "Esri",
+    "Everbridge",
+    "Evolv Technology",
+    "Fiber SenSys",
+    "Gallagher",
+    "Genetec",
+    "Hanwha Vision",
+    "Hexagon",
+    "Honeywell",
+    "IDEMIA Public Security",
+    "Inner Range",
+    "Johnson Controls",
+    "Knightscope",
+    "March Networks Limited",
+    "Milestone Systems",
+    "Motorola Solutions",
+    "Network Optix",
+    "OpenEye",
+    "Optex",
+    "Rhombus",
+    "Senstar",
+    "Suprema",
+    "Trackforce",
+    "Verkada",
+    "ZKTeco",
+    "ZeroEyes"
+   ],
+   "drn": [
+    "AirSight",
+    "Echodyne",
+    "Rohde & Schwarz",
+    "SkySafe",
+    "Spotter Global"
+   ],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 67,
+   "drone_side": 9,
+   "rows_total": 103,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "",
+   "rank": 7
+  },
+  {
+   "id": 140,
+   "event": "Milipol Paris",
+   "dates": "16–19 Nov",
+   "place": "Paris, France",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 3.6,
+   "dji": [
+    "Airbus",
+    "Qatar Ministry of Interior",
+    "Spanish National Police"
+   ],
+   "customers": [
+    "Airbus",
+    "Qatar Ministry of Interior"
+   ],
+   "grey": [
+    "Atlas Aerospace"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "GIGN and French elite police units",
+     "Gendarmerie nationale (whole force: Major général, CNO, UNPJ, SPAD anti-drone)",
+     "Préfecture de Police de Paris"
+    ]
+   },
+   "nicp": 3,
+   "sec": [
+    "Genetec",
+    "Milestone Systems",
+    "Motorola Solutions"
+   ],
+   "drn": [
+    "Aaronia",
+    "D-Fend Solutions",
+    "HGH",
+    "ParaZero",
+    "Rohde & Schwarz",
+    "Senhive",
+    "Thales"
+   ],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 27,
+   "drone_side": 13,
+   "rows_total": 28,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Groupe Protec; ABOT (France)",
+   "rank": 8
+  },
+  {
+   "id": 30,
+   "event": "ISC West",
+   "dates": "5–9 Apr",
+   "place": "Las Vegas, US",
+   "region": "North America",
+   "verdict": "Secura candidate",
+   "score": 3.2,
+   "dji": [
+    "GardaWorld",
+    "Prosegur"
+   ],
+   "customers": [
+    "GardaWorld",
+    "Prosegur"
+   ],
+   "grey": [
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Allied Universal",
+     "Convergint",
+     "Everon",
+     "M.C. Dean"
+    ],
+    "Enterprise security": [
+     "Salesforce (CSO keynote)",
+     "Trinity River Authority of Texas"
+    ]
+   },
+   "nicp": 6,
+   "sec": [
+    "Advancis",
+    "Everbridge",
+    "Genetec",
+    "Hexagon",
+    "Honeywell",
+    "Johnson Controls",
+    "Milestone Systems",
+    "Motorola Solutions",
+    "Unitree"
+   ],
+   "drn": [
+    "DroneShield",
+    "Echodyne",
+    "Robin Radar"
+   ],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 27,
+   "drone_side": 6,
+   "rows_total": 74,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "",
+   "rank": 9
+  },
+  {
+   "id": 2,
+   "event": "Intersec Global",
+   "dates": "12–14 Jan",
+   "place": "Dubai, UAE",
+   "region": "Middle East",
+   "verdict": "Secura candidate",
+   "score": 3.0,
+   "dji": [
+    "Securiton"
+   ],
+   "customers": [
+    "Securiton"
+   ],
+   "grey": [
+    "UK Home Office"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "Dubai Civil Defence",
+     "Dubai Corporation for Ambulance Services"
+    ],
+    "Enterprise security": [
+     "Dubai Airports",
+     "Humain",
+     "IHS Towers",
+     "Saudi Aramco",
+     "The Walt Disney Company"
+    ],
+    "Government (dock fit)": [
+     "Dubai Customs",
+     "Dubai Municipality",
+     "Dubai Ports and Borders Security Council"
+    ]
+   },
+   "nicp": 10,
+   "sec": [
+    "AMAG Technology",
+    "ASSA ABLOY",
+    "Advancis",
+    "Ajax Systems",
+    "Axis Communications",
+    "Calibre Defence Systems",
+    "Carrier",
+    "Dahua",
+    "Digifort",
+    "Everbridge",
+    "Fiber SenSys",
+    "Gallagher",
+    "Genetec",
+    "HID",
+    "Hikvision",
+    "Honeywell",
+    "IDEMIA Public Security",
+    "Ipsotek",
+    "Johnson Controls",
+    "Maxvision",
+    "Milestone Systems",
+    "Motorola Solutions",
+    "Nedap",
+    "Pitagone",
+    "Salto",
+    "Senstar",
+    "Suprema",
+    "Teledyne FLIR",
+    "Thermal Imaging Radar",
+    "Uniview",
+    "Vaxtor",
+    "Verkada",
+    "ZKTeco",
+    "dormakaba"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [
+    "Genetec",
+    "Hikvision",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 54,
+   "drone_side": 2,
+   "rows_total": 101,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Wisemate (UAE); Fusion Integrated Solutions (Qatar)",
+   "rank": 10
+  },
+  {
+   "id": 34,
+   "event": "SEDEXPO",
+   "dates": "7–9 Apr",
+   "place": "Silleda, Spain",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 3.0,
+   "dji": [
+    "Airbus",
+    "Prosegur",
+    "Spanish National Police"
+   ],
+   "customers": [
+    "Airbus",
+    "Prosegur"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "DJI Store Iberia",
+    "Dronetag"
+   ],
+   "partners": [],
+   "orgs_counted": 5,
+   "drone_side": 2,
+   "rows_total": 5,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Securitas Spain; Dlos.ai; Wolf Avionic",
+   "rank": 11
+  },
+  {
+   "id": 141,
+   "event": "Security, Democracy & Cities",
+   "dates": "17–19 Nov",
+   "place": "Lisbon, Portugal",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 3.0,
+   "dji": [
+    "Police Scotland"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Brussels Local Police",
+     "Brussels North Police Zone",
+     "Federal Judicial Police Liège",
+     "Gandia Local Police",
+     "Ixelles Police (Brussels-Capital/Ixelles zone)",
+     "Lisbon Municipal Police",
+     "Madrid Municipal Police",
+     "Montreal Police Department (SPVM)",
+     "Riga Municipal Police",
+     "Valencia Local Police"
+    ]
+   },
+   "nicp": 10,
+   "sec": [
+    "Space Hellas"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 21,
+   "drone_side": 0,
+   "rows_total": 21,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 12
+  },
+  {
+   "id": 126,
+   "event": "ICAR Congress",
+   "dates": "19–24 Oct",
+   "place": "Sinaia, Romania",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 3.0,
+   "dji": [
+    "Airbus",
+    "Croatian Mountain Rescue Service",
+    "Tatra Mountain Rescue (TOPR)"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 13
+  },
+  {
+   "id": 71,
+   "event": "Hsbo forum",
+   "dates": "25–27 May",
+   "place": "Gothenburg, Sweden",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.6,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Royal Canadian Mounted Police (RCMP)"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "Belgian Federal Police",
+     "Dutch Caribbean Coast Guard",
+     "Marine Rescue NSW",
+     "Portuguese GNR (UCCF coastal control unit)",
+     "Spanish Red Cross",
+     "Swedish Coast Guard",
+     "Swedish Sea Rescue Society (SSRS)",
+     "Turkish Coast Guard"
+    ]
+   },
+   "nicp": 8,
+   "sec": [
+    "BRNKL",
+    "CONTROP Precision Technologies",
+    "Saab (Surface Radar; Barracuda)",
+    "SeaCross / SOAL"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 18,
+   "drone_side": 0,
+   "rows_total": 18,
+   "basis": "Exhibitors: 2027 · Speakers: 2027",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 14
+  },
+  {
+   "id": 175,
+   "event": "ISJ Leaders in Security, Dubai",
+   "dates": "5 May",
+   "place": "Dubai, UAE",
+   "region": "Middle East",
+   "verdict": "Secura candidate",
+   "score": 2.6,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Amazon",
+     "Careem",
+     "Caterpillar",
+     "DHL Express",
+     "EY",
+     "Emirates Group Security",
+     "GSK",
+     "Marsh",
+     "Mastercard",
+     "SAP",
+     "Shell",
+     "The Boeing Company",
+     "Unilever"
+    ]
+   },
+   "nicp": 13,
+   "sec": [
+    "Advancis"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 14,
+   "drone_side": 0,
+   "rows_total": 16,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 15
+  },
+  {
+   "id": 42,
+   "event": "European Police Congress",
+   "dates": "20–21 Apr",
+   "place": "Berlin, Germany",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.4,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Baden-Württemberg Police",
+     "Bavarian Police",
+     "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+     "German Federal Police (Bundespolizei)",
+     "Guardia di Finanza",
+     "Hannover Police",
+     "Hessen Police (Planning and Coordination Staff)",
+     "LKA NRW / Hesse / Lower Saxony / Rhineland-Palatinate / Berlin",
+     "Police NRW Innovation Lab"
+    ],
+    "Enterprise security": [
+     "BER Airport",
+     "Deutsche Bahn Group Security"
+    ],
+    "Government (dock fit)": [
+     "Frontex"
+    ]
+   },
+   "nicp": 12,
+   "sec": [
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 25,
+   "drone_side": 2,
+   "rows_total": 56,
+   "basis": "Exhibitors: last edition · Speakers: 2027",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "Droniq (Germany)",
+   "rank": 16
+  },
+  {
+   "id": 18,
+   "event": "SPIK (Swiss Police IT Congress)",
+   "dates": "15–16 Mar",
+   "place": "Bern, Switzerland",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.2,
+   "dji": [
+    "Airbus",
+    "Securiton"
+   ],
+   "customers": [
+    "Airbus",
+    "Securiton"
+   ],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "PTI Schweiz"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Hexagon"
+   ],
+   "drn": [
+    "Nokia",
+    "Trenderia"
+   ],
+   "partners": [],
+   "orgs_counted": 8,
+   "drone_side": 3,
+   "rows_total": 13,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 17
+  },
+  {
+   "id": 14,
+   "event": "Civil Defence Congress",
+   "dates": "4 Mar",
+   "place": "Warsaw, Poland",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.2,
+   "dji": [
+    "Polish Police General HQ",
+    "Polish State Fire Service HQ"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Polish Border Guard"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 4,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Navigate; Megadron Poland",
+   "rank": 18
+  },
+  {
+   "id": 75,
+   "event": "Rallye Rejvíz",
+   "dates": "26–30 May",
+   "place": "Kouty nad Desnou, Czechia",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.2,
+   "dji": [
+    "Polish Police"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Hungarian Police",
+     "Policie ČR (Czech Police)",
+     "Slovak Police",
+     "Vojenská policie (Czech Military Police)",
+     "ZZS (Slovak and Czech ambulance services)"
+    ],
+    "Enterprise security": [
+     "Skupina ČEZ"
+    ]
+   },
+   "nicp": 6,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 7,
+   "drone_side": 0,
+   "rows_total": 7,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 19
+  },
+  {
+   "id": 48,
+   "event": "The Security Event",
+   "dates": "27–29 Apr",
+   "place": "Birmingham, UK",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Convergint",
+     "Mitie"
+    ],
+    "Enterprise security": [
+     "AUCSO (university chief security officers)",
+     "BBC Corporate Security",
+     "EdgeConneX (data centres)",
+     "English Football League (EFL)",
+     "Laine Pub Company",
+     "National Museums Liverpool",
+     "Toolstation (Travis Perkins)"
+    ],
+    "Police & public safety": [
+     "Police Crime Prevention Initiatives (Secured by Design)"
+    ]
+   },
+   "nicp": 10,
+   "sec": [
+    "AMAG Technology",
+    "Advancis",
+    "Alarm.com",
+    "Alcatraz AI",
+    "Apex Radio Systems",
+    "Brivo",
+    "Codra Software Limited",
+    "Dahua",
+    "Deep Alert",
+    "Digifort",
+    "FLIR",
+    "Gallagher Security",
+    "Genetec",
+    "GeoVision",
+    "HID",
+    "HIRSCH",
+    "Hikvision",
+    "Honeywell",
+    "Hytera Communications UK Company Limited",
+    "Inner Range",
+    "Integrated Control Technology Europe Limited",
+    "Johnson Controls",
+    "MAGOS SYSTEMS",
+    "March Networks Limited",
+    "Milestone Systems",
+    "Motorola Solutions",
+    "Nedap Security Management",
+    "OpenEye",
+    "Optex",
+    "Reconeyez UK Ltd",
+    "Rhombus",
+    "Salto",
+    "Senstar",
+    "Solink",
+    "Suprema",
+    "Tait Communications",
+    "Thermal Imaging Radar",
+    "Umbo Computer Vision Limited",
+    "VIVOTEK EMEA",
+    "Vicon Industries",
+    "Wavestore Global Limited",
+    "Zenitel",
+    "ZeroEyes"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Hikvision",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 65,
+   "drone_side": 1,
+   "rows_total": 78,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "",
+   "rank": 20
+  },
+  {
+   "id": 110,
+   "event": "FireSafety & Security Congress",
+   "dates": "29 Sep",
+   "place": "s-Hertogenbosch, Netherlands",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.0,
+   "dji": [
+    "Drone Flight Academy and Trigion",
+    "LUGN Security"
+   ],
+   "customers": [
+    "Drone Flight Academy and Trigion",
+    "LUGN Security"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec",
+    "Hikvision",
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Hikvision",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 6,
+   "drone_side": 0,
+   "rows_total": 7,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "DroneStars; DroneLand; LUGN; Drone Flight Academy (Netherlands)",
+   "rank": 21
+  },
+  {
+   "id": 177,
+   "event": "SJA Leaders in Security, Chicago",
+   "dates": "15 Jul",
+   "place": "Chicago, US",
+   "region": "North America",
+   "verdict": "Secura candidate",
+   "score": 2.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Canada Goose",
+     "Colgate-Palmolive",
+     "FedEx",
+     "Kroll",
+     "L'Oréal",
+     "McDonald's",
+     "NXP Semiconductors",
+     "Netflix",
+     "PepsiCo",
+     "Twilio"
+    ]
+   },
+   "nicp": 10,
+   "sec": [
+    "Advancis"
+   ],
+   "drn": [
+    "Echodyne"
+   ],
+   "partners": [],
+   "orgs_counted": 12,
+   "drone_side": 1,
+   "rows_total": 12,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 22
+  },
+  {
+   "id": 56,
+   "event": "Critical Communications World",
+   "dates": "11–13 May",
+   "place": "Amsterdam, Netherlands",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 2.0,
+   "dji": [
+    "Airbus",
+    "Polish Police General HQ"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 4,
+   "drone_side": 0,
+   "rows_total": 13,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "",
+   "rank": 23
+  },
+  {
+   "id": 107,
+   "event": "RETTER",
+   "dates": "23–25 Sep",
+   "place": "Wels, Austria",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.8,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Bergrettung / Wasserrettung",
+     "Feuerwehr Wels",
+     "Landesfeuerwehrverband Oberösterreich",
+     "Landespolizeidirektion Oberösterreich",
+     "Oberösterreichischer Zivilschutzverband",
+     "Samariterbund",
+     "Österreichischer Bundesfeuerwehrverband (ÖBFV)",
+     "Österreichisches Rotes Kreuz"
+    ],
+    "Government (dock fit)": [
+     "Justizwache"
+    ]
+   },
+   "nicp": 9,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 13,
+   "drone_side": 0,
+   "rows_total": 13,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 24
+  },
+  {
+   "id": 165,
+   "event": "Norwegian Fire Service Conference",
+   "dates": "2027, date not set",
+   "place": "Gardermoen, Norway",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.6,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Brann Midt",
+     "Midt-Hedmark brann- og redningsvesen",
+     "Norges brannskole (Fire and Rescue School)",
+     "Ofoten Brann",
+     "PST (Police Security Service)",
+     "Trøndelag brann- og redningstjeneste"
+    ],
+    "Government (dock fit)": [
+     "DSB (Norwegian Directorate for Civil Protection)",
+     "Norwegian Public Roads Administration"
+    ]
+   },
+   "nicp": 8,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 13,
+   "drone_side": 0,
+   "rows_total": 13,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 25
+  },
+  {
+   "id": 84,
+   "event": "NRF Protect",
+   "dates": "14–16 Jun",
+   "place": "Tampa, US",
+   "region": "North America",
+   "verdict": "Secura candidate",
+   "score": 1.4,
+   "dji": [
+    "GardaWorld"
+   ],
+   "customers": [
+    "GardaWorld"
+   ],
+   "grey": [
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Everon",
+     "Pavion"
+    ]
+   },
+   "nicp": 2,
+   "sec": [
+    "Genetec",
+    "Motorola Solutions",
+    "Verkada"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 9,
+   "drone_side": 1,
+   "rows_total": 17,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "",
+   "rank": 26
+  },
+  {
+   "id": 118,
+   "event": "FinnSec",
+   "dates": "6–7 Oct",
+   "place": "Helsinki, Finland",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.2,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Securitas AB"
+   ],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Verisure"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Advancis",
+    "Hikvision",
+    "Honeywell",
+    "Milestone Systems",
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [
+    "Hikvision",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 8,
+   "drone_side": 0,
+   "rows_total": 8,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Partner only",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 27
+  },
+  {
+   "id": 23,
+   "event": "Security & Policing",
+   "dates": "16–18 Mar",
+   "place": "Farnborough, UK",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.2,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Mitie"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [
+    "Anduril",
+    "D-Fend Solutions",
+    "Robin Radar"
+   ],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 8,
+   "drone_side": 4,
+   "rows_total": 17,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 28
+  },
+  {
+   "id": 96,
+   "event": "Security Exhibition & Conference",
+   "dates": "25–27 Aug",
+   "place": "Sydney, Australia",
+   "region": "Asia Pacific",
+   "verdict": "Secura candidate",
+   "score": 1.2,
+   "dji": [
+    "MSS Security"
+   ],
+   "customers": [
+    "MSS Security"
+   ],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Convergint"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 6,
+   "drone_side": 2,
+   "rows_total": 10,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "MSS Security; D1 store; Ripper Corp (Australia)",
+   "rank": 29
+  },
+  {
+   "id": 125,
+   "event": "French Firefighters' Congress",
+   "dates": "13–16 Oct",
+   "place": "Bordeaux, France",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.2,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Chubb Fire & Security (APi Group)"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 5,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Groupe Protec; ABOT (France)",
+   "rank": 30
+  },
+  {
+   "id": 16,
+   "event": "INFEUER",
+   "dates": "5 Mar",
+   "place": "Lauf an der Pegnitz, Germany",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Berufsfeuerwehr / ILS Nürnberg",
+     "Berufsfeuerwehr München",
+     "Freiwillige Feuerwehr Lauf a.d. Pegnitz",
+     "Landesfeuerwehrverband Bayern",
+     "Malteser Hilfsdienst Nürnberg",
+     "Polizeipräsidium Mittelfranken"
+    ]
+   },
+   "nicp": 6,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 7,
+   "drone_side": 0,
+   "rows_total": 7,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 31
+  },
+  {
+   "id": 111,
+   "event": "ISAF International",
+   "dates": "29 Sep–2 Oct",
+   "place": "Istanbul, Türkiye",
+   "region": "Middle East",
+   "verdict": "Secura candidate",
+   "score": 1.2,
+   "dji": [
+    "Turkish National Police"
+   ],
+   "customers": [],
+   "grey": [
+    "Securitas AB"
+   ],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Allied Universal"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 32
+  },
+  {
+   "id": 36,
+   "event": "FDIC",
+   "dates": "12–17 Apr",
+   "place": "Indianapolis, US",
+   "region": "North America",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Toronto Fire Services (TFS)"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Honeywell",
+    "Johnson Controls",
+    "Motorola Solutions",
+    "Tyler Technologies"
+   ],
+   "drn": [
+    "Dronetag"
+   ],
+   "partners": [],
+   "orgs_counted": 12,
+   "drone_side": 4,
+   "rows_total": 24,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": true,
+   "lp": "",
+   "rank": 33
+  },
+  {
+   "id": 168,
+   "event": "PMRExpo",
+   "dates": "23–25 Nov",
+   "place": "Cologne, Germany",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Advancis",
+    "Everbridge",
+    "Hexagon",
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 7,
+   "drone_side": 2,
+   "rows_total": 7,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 34
+  },
+  {
+   "id": 25,
+   "event": "Sectech Norge",
+   "dates": "17–18 Mar",
+   "place": "Lillestrøm, Norway",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec",
+    "Honeywell",
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 4,
+   "drone_side": 0,
+   "rows_total": 8,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Partner only",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 35
+  },
+  {
+   "id": 129,
+   "event": "Sectech Sweden",
+   "dates": "26–27 Oct",
+   "place": "Stockholm, Sweden",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Partner only",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 36
+  },
+  {
+   "id": 137,
+   "event": "APCO Canada",
+   "dates": "15–19 Nov",
+   "place": "Vancouver, Canada",
+   "region": "North America",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Hamilton Police Service"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec",
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 4,
+   "drone_side": 1,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 37
+  },
+  {
+   "id": 41,
+   "event": "GPEC digital",
+   "dates": "14–15 Apr",
+   "place": "Leipzig, Germany",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Securiton"
+   ],
+   "customers": [
+    "Securiton"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 12,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 38
+  },
+  {
+   "id": 108,
+   "event": "APS",
+   "dates": "28–30 Sep",
+   "place": "Paris, France",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [
+    "Securitas AB"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Hexagon"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 4,
+   "drone_side": 0,
+   "rows_total": 5,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Groupe Protec; ABOT (France)",
+   "rank": 39
+  },
+  {
+   "id": 158,
+   "event": "Border Management Without Borders",
+   "dates": "2027, date not set",
+   "place": "Narva, Estonia",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Estonian Police and Border Guard Board (PPA)",
+     "Finnmark Police (Norway)",
+     "Norwegian Police University College",
+     "State Border Guard Service of Ukraine"
+    ],
+    "Government (dock fit)": [
+     "Frontex"
+    ]
+   },
+   "nicp": 5,
+   "sec": [
+    "Cybernetica"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 12,
+   "drone_side": 0,
+   "rows_total": 12,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 40
+  },
+  {
+   "id": 74,
+   "event": "IDET",
+   "dates": "26–28 May",
+   "place": "Brno, Czechia",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "Echodyne"
+   ],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 1,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 41
+  },
+  {
+   "id": 83,
+   "event": "Kielce IFRE-EXPO",
+   "dates": "10–12 Jun",
+   "place": "Kielce, Poland",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Polish State Fire Service HQ"
+   ],
+   "customers": [],
+   "grey": [
+    "Atlas Aerospace"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [],
+   "orgs_counted": 5,
+   "drone_side": 3,
+   "rows_total": 5,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Navigate; Megadron Poland",
+   "rank": 42
+  },
+  {
+   "id": 157,
+   "event": "Croatian Firefighters' Autumn Conference",
+   "dates": "October 2027, date not set",
+   "place": "Croatia, city not announced",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Croatian Mountain Rescue Service"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 43
+  },
+  {
+   "id": 78,
+   "event": "Luftambulansedagene",
+   "dates": "1 Jun",
+   "place": "Bodø, Norway",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Oslo Police District / Norwegian Police"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 44
+  },
+  {
+   "id": 39,
+   "event": "National Fire Officers' Days",
+   "dates": "13–15 Apr",
+   "place": "Tampere, Finland",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Finnish Police University College"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Skydata Finland",
+   "rank": 45
+  },
+  {
+   "id": 47,
+   "event": "Räddningstjänst",
+   "dates": "27–28 Apr",
+   "place": "Södertälje, Sweden",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Securitas AB"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Amkvo (Sweden)",
+   "rank": 46
+  },
+  {
+   "id": 44,
+   "event": "Security Day (SäkerhetsDagen)",
+   "dates": "20 Apr",
+   "place": "Stockholm, Sweden",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Amkvo (Sweden)",
+   "rank": 47
+  },
+  {
+   "id": 61,
+   "event": "Security of Poland Congress",
+   "dates": "17–18 May",
+   "place": "Rzeszów, Poland",
+   "region": "Europe",
+   "verdict": "Secura candidate",
+   "score": 1.0,
+   "dji": [
+    "Polish State Fire Service HQ"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Navigate; Megadron Poland",
+   "rank": 48
+  },
+  {
+   "id": 130,
+   "event": "Securing New Ground",
+   "dates": "26–27 Oct",
+   "place": "New York, US",
+   "region": "North America",
+   "verdict": "Via tech partner booth (L2)",
+   "score": 0.6,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Allied Universal",
+     "Convergint",
+     "M.C. Dean"
+    ]
+   },
+   "nicp": 3,
+   "sec": [
+    "Genetec",
+    "Johnson Controls",
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 8,
+   "drone_side": 1,
+   "rows_total": 14,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "A few leads, and Genetec exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 49
+  },
+  {
+   "id": 123,
+   "event": "Airport Issues Conference",
+   "dates": "10–14 Oct",
+   "place": "Vienna, Austria",
+   "region": "Europe",
+   "verdict": "Via tech partner booth (L2)",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Vienna Airport"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads, and Genetec exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 50
+  },
+  {
+   "id": 54,
+   "event": "RILA Retail Asset Protection Conference",
+   "dates": "4–7 May",
+   "place": "Louisville, US",
+   "region": "North America",
+   "verdict": "Via tech partner booth (L2)",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Everon"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 6,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "A few leads, and Genetec exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 51
+  },
+  {
+   "id": 49,
+   "event": "Defence24 Days",
+   "dates": "28–29 Apr",
+   "place": "Warsaw, Poland",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 3.0,
+   "dji": [
+    "Airbus",
+    "Polish Police General HQ",
+    "Polish State Fire Service HQ"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Navigate; Megadron Poland",
+   "rank": 52
+  },
+  {
+   "id": 32,
+   "event": "Dronitaly",
+   "dates": "7–9 Apr",
+   "place": "Bologna, Italy",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 2.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Acque del Sud SpA",
+     "Acquedotto Pugliese SpA",
+     "Autostrada del Brennero (platinum sponsor)",
+     "Bureau Veritas Nexta",
+     "RINA",
+     "UrbanV"
+    ],
+    "Police & public safety": [
+     "Corpo Nazionale dei Vigili del Fuoco",
+     "Guardia di Finanza",
+     "NO FIREZONE ODV",
+     "Protezione Civile - Provincia Autonoma di Trento",
+     "Rete UAS dei Centri di Competenza della Protezione Civile"
+    ]
+   },
+   "nicp": 11,
+   "sec": [],
+   "drn": [
+    "D-Flight",
+    "DJI",
+    "GALEELEO",
+    "Terjin Drone Defence"
+   ],
+   "partners": [],
+   "orgs_counted": 28,
+   "drone_side": 5,
+   "rows_total": 34,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "Kanchi: small or regional event, refer to local partner",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "AI View Group; DroneBase (Italy)",
+   "rank": 53
+  },
+  {
+   "id": 38,
+   "event": "LAAD Defence & Security",
+   "dates": "13–16 Apr",
+   "place": "Rio de Janeiro, Brazil",
+   "region": "Latin America",
+   "verdict": "Refer to local partner",
+   "score": 2.0,
+   "dji": [
+    "Airbus",
+    "Helper Tecnologia"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Hexagon",
+    "Hikvision",
+    "Motorola Solutions"
+   ],
+   "drn": [
+    "DroneShield"
+   ],
+   "partners": [
+    "Hikvision"
+   ],
+   "orgs_counted": 8,
+   "drone_side": 2,
+   "rows_total": 8,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Kanchi: refer to local partner: Oka Drones or Federico from Martin Fablet",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Aurora Data; C.P Galassi (Brazil)",
+   "rank": 54
+  },
+  {
+   "id": 128,
+   "event": "Security Canada Central",
+   "dates": "20–21 Oct",
+   "place": "Toronto, Canada",
+   "region": "North America",
+   "verdict": "Refer to local partner",
+   "score": 1.2,
+   "dji": [
+    "GardaWorld"
+   ],
+   "customers": [
+    "GardaWorld"
+   ],
+   "grey": [
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {
+    "Enterprise security": [
+     "Ericsson"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Ajax Systems",
+    "Alarm.com",
+    "Axis Communications",
+    "Eagle Eye Networks",
+    "FLIR",
+    "Gallagher Security",
+    "Genetec",
+    "GeoVision",
+    "HID",
+    "HIRSCH",
+    "Hanwha Vision",
+    "IDEMIA Public Security",
+    "Inner Range",
+    "Johnson Controls",
+    "Milestone Systems",
+    "Motorola Solutions",
+    "OpenEye",
+    "Optex",
+    "Rightcrowd",
+    "Salto",
+    "Senstar",
+    "Verkada",
+    "Wavestore Global Limited",
+    "Zenitel",
+    "dormakaba"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 28,
+   "drone_side": 0,
+   "rows_total": 35,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Kanchi: won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published (16 Dec)",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "ExoDrone (Canada)",
+   "rank": 55
+  },
+  {
+   "id": 11,
+   "event": "Enforce Tac",
+   "dates": "1–3 Mar",
+   "place": "Nürnberg, Germany",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 1.2,
+   "dji": [
+    "Securiton"
+   ],
+   "customers": [
+    "Securiton"
+   ],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "German Police University (DHPol)"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [
+    "Aaronia",
+    "Echodyne"
+   ],
+   "partners": [],
+   "orgs_counted": 5,
+   "drone_side": 3,
+   "rows_total": 12,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Droniq; Securiton (Germany)",
+   "rank": 56
+  },
+  {
+   "id": 50,
+   "event": "Security Canada East",
+   "dates": "28 Apr",
+   "place": "Laval, Canada",
+   "region": "North America",
+   "verdict": "Refer to local partner",
+   "score": 1.0,
+   "dji": [
+    "GardaWorld"
+   ],
+   "customers": [
+    "GardaWorld"
+   ],
+   "grey": [
+    "Securitas Technology (Securitas AB)"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Ajax Systems",
+    "Alarm.com",
+    "Axis Communications",
+    "Eagle Eye Networks",
+    "Gallagher Security",
+    "Genetec",
+    "GeoVision",
+    "HID",
+    "Hanwha Vision",
+    "Johnson Controls",
+    "Milestone Systems",
+    "Motorola Solutions",
+    "OpenEye",
+    "Uniview",
+    "Verkada",
+    "Zenitel",
+    "dormakaba"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 19,
+   "drone_side": 0,
+   "rows_total": 26,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Kanchi: won't be much relevant: a dealer and installer show; exhibitors are vendors, buyers aren't published (16 Dec)",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "ExoDrone (Canada)",
+   "rank": 57
+  },
+  {
+   "id": 3,
+   "event": "Perimeter Protection",
+   "dates": "19–21 Jan",
+   "place": "Nürnberg, Germany",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 1.0,
+   "dji": [
+    "Securiton"
+   ],
+   "customers": [
+    "Securiton"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Hexagon",
+    "Hikvision",
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Hikvision",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 5,
+   "drone_side": 0,
+   "rows_total": 11,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Kanchi: small or regional event, refer to local partner",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Droniq; Securiton (Germany)",
+   "rank": 58
+  },
+  {
+   "id": 156,
+   "event": "Adria Security Summit",
+   "dates": "2027, date not set",
+   "place": "City not announced",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Securitas AB"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Advancis",
+    "Milestone Systems"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 4,
+   "drone_side": 1,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "DronX (Serbia)",
+   "rank": 59
+  },
+  {
+   "id": 82,
+   "event": "Security Canada West",
+   "dates": "9 Jun",
+   "place": "Richmond, Canada",
+   "region": "North America",
+   "verdict": "Refer to local partner",
+   "score": 1.0,
+   "dji": [
+    "GardaWorld"
+   ],
+   "customers": [
+    "GardaWorld"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec",
+    "Johnson Controls"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "ExoDrone (Canada)",
+   "rank": 60
+  },
+  {
+   "id": 22,
+   "event": "Red Rooster (Červený kohout)",
+   "dates": "16–17 Mar",
+   "place": "České Budějovice, Czechia",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 1.0,
+   "dji": [
+    "Slovak Fire and Rescue Corps"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Zephyr UAS (Czech Republic)",
+   "rank": 61
+  },
+  {
+   "id": 172,
+   "event": "States General of Civil Protection",
+   "dates": "April 2027, date not set",
+   "place": "Italy, city not announced",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 1.0,
+   "dji": [
+    "Calabria Region"
+   ],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "AI View Group (Italy)",
+   "rank": 62
+  },
+  {
+   "id": 90,
+   "event": "ESX (Electronic Security Expo)",
+   "dates": "28 Jun–1 Jul",
+   "place": "Tampa, US",
+   "region": "North America",
+   "verdict": "Refer to local partner",
+   "score": 0.8,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "ADT",
+     "Everon",
+     "Pavion",
+     "Pye-Barker"
+    ]
+   },
+   "nicp": 4,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 4,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Partner only",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 63
+  },
+  {
+   "id": 114,
+   "event": "Security and Defence Day",
+   "dates": "2–3 Oct",
+   "place": "Prague, Czechia",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.8,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Government (dock fit)": [
+     "Celní správa ČR (Czech Customs)",
+     "Vězeňská služba ČR (Prison Service)"
+    ],
+    "Police & public safety": [
+     "Hasičský záchranný sbor ČR (Czech Fire Rescue Service)",
+     "Policie ČR (Czech Police)"
+    ]
+   },
+   "nicp": 4,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 5,
+   "drone_side": 0,
+   "rows_total": 5,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 64
+  },
+  {
+   "id": 119,
+   "event": "Security Fair (Turvallisuusmessut)",
+   "dates": "6–7 Oct",
+   "place": "Helsinki, Finland",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.6,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Helsingin Pelastuskoulu (Helsinki Rescue School)",
+     "Pirkanmaan pelastuslaitos (Pirkanmaa Rescue Department)",
+     "Suomen Palopäällystöliitto (Finnish Fire Officers' Association)"
+    ]
+   },
+   "nicp": 3,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 4,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Skydata Finland",
+   "rank": 65
+  },
+  {
+   "id": 37,
+   "event": "EMS Europe Congress",
+   "dates": "13–15 Apr",
+   "place": "Killarney, Ireland",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.4,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Ambulancezorg Nederland",
+     "Region Stockholm prehospital emergency care"
+    ]
+   },
+   "nicp": 2,
+   "sec": [
+    "ESO"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 66
+  },
+  {
+   "id": 98,
+   "event": "Fire Protection",
+   "dates": "1–2 Sep",
+   "place": "Ostrava, Czechia",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.4,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "HZS ČR (Czech Fire Rescue Service)"
+    ],
+    "Government (dock fit)": [
+     "Ministerstvo vnitra – GŘ HZS ČR"
+    ]
+   },
+   "nicp": 2,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Zephyr UAS (Czech Republic)",
+   "rank": 67
+  },
+  {
+   "id": 7,
+   "event": "Population Protection",
+   "dates": "3–4 Feb",
+   "place": "Ostrava, Czechia",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.4,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Fire Rescue Service of the Czech Republic"
+    ],
+    "Enterprise security": [
+     "ČEZ"
+    ]
+   },
+   "nicp": 2,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Zephyr UAS (Czech Republic)",
+   "rank": 68
+  },
+  {
+   "id": 173,
+   "event": "TMA Annual Meeting",
+   "dates": "2027, date not set",
+   "place": "Scottsdale, US",
+   "region": "North America",
+   "verdict": "Refer to local partner",
+   "score": 0.4,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "ADT",
+     "Everon"
+    ]
+   },
+   "nicp": 2,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 5,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 69
+  },
+  {
+   "id": 4,
+   "event": "Tulimeri",
+   "dates": "22–23 Jan",
+   "place": "Turku, Finland (ferry to Stockholm)",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.4,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Kaakkois-Suomen Pelastusalan Liitto",
+     "Länsi-Suomen Pelastusalan Liitto"
+    ]
+   },
+   "nicp": 2,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Skydata Finland",
+   "rank": 70
+  },
+  {
+   "id": 136,
+   "event": "Romanian Security Summit",
+   "dates": "3–4 Nov",
+   "place": "Bucharest, Romania",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Convergint"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Genetec",
+    "Johnson Controls",
+    "Milestone Systems"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 6,
+   "drone_side": 1,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "SkylineDrones Romania; Dronshop Romania; SkyGrid",
+   "rank": 71
+  },
+  {
+   "id": 33,
+   "event": "EENA Conference",
+   "dates": "7–9 Apr",
+   "place": "Malmö, Sweden",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Verisure"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Hexagon",
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 5,
+   "drone_side": 0,
+   "rows_total": 8,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 72
+  },
+  {
+   "id": 5,
+   "event": "Civil Protection Research Congress",
+   "dates": "27–29 Jan",
+   "place": "Bonn, Germany",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Federal Office of Civil Protection and Disaster Assistance (BBK)"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 73
+  },
+  {
+   "id": 62,
+   "event": "DEFEA",
+   "dates": "18–20 May",
+   "place": "Athens, Greece",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Hellenic Police"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "ADESCO (Greece)",
+   "rank": 74
+  },
+  {
+   "id": 81,
+   "event": "Danish Emergency Preparedness Conference",
+   "dates": "9–10 Jun",
+   "place": "Odense, Denmark",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Danske Beredskaber"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 75
+  },
+  {
+   "id": 57,
+   "event": "Intersec Shanghai",
+   "dates": "11–13 May",
+   "place": "Shanghai, China",
+   "region": "Asia Pacific",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Petronas"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 76
+  },
+  {
+   "id": 113,
+   "event": "SOBRA",
+   "dates": "30 Sep–3 Oct",
+   "place": "Gornja Radgona, Slovenia",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Slovenian Police (Policija)"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 77
+  },
+  {
+   "id": 159,
+   "event": "Swiss Civil Protection Conference",
+   "dates": "Autumn 2027, date not set",
+   "place": "Switzerland, city not announced",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Government (dock fit)": [
+     "BABS (Swiss Federal Office for Civil Protection)"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 78
+  },
+  {
+   "id": 13,
+   "event": "iSSUE Conference",
+   "dates": "3–4 Mar",
+   "place": "Geneva, Switzerland",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Palexpo, Paléo Festival, LDLC Arena"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "A few leads but under the bar",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 79
+  },
+  {
+   "id": 86,
+   "event": "Expo Seguridad México",
+   "dates": "22–24 Jun",
+   "place": "Mexico City, Mexico",
+   "region": "North America",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Johnson Controls",
+    "Milestone Systems",
+    "Motorola Solutions"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 4,
+   "drone_side": 1,
+   "rows_total": 7,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Walross Tech (Mexico)",
+   "rank": 80
+  },
+  {
+   "id": 68,
+   "event": "Securex",
+   "dates": "19–20 May",
+   "place": "Poznań, Poland",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Johnson Controls",
+    "Milestone Systems"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 3,
+   "drone_side": 1,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Navigate; Megadron Poland",
+   "rank": 81
+  },
+  {
+   "id": 164,
+   "event": "EXPÒL",
+   "dates": "10–11 Nov, not confirmed",
+   "place": "Bologna, Italy",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "AI View Group; DroneBase (Italy)",
+   "rank": 82
+  },
+  {
+   "id": 64,
+   "event": "Crisis Management Congress",
+   "dates": "19 May",
+   "place": "Netherlands, city not stated",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 15,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "DroneStars; DroneLand; LUGN; Drone Flight Academy (Netherlands)",
+   "rank": 83
+  },
+  {
+   "id": 117,
+   "event": "Expo Seguridad Monterrey",
+   "dates": "6–7 Oct",
+   "place": "Monterrey, Mexico",
+   "region": "North America",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Walross Tech (Mexico)",
+   "rank": 84
+  },
+  {
+   "id": 160,
+   "event": "German Fire Service Congress",
+   "dates": "8 Sep",
+   "place": "Berlin, Germany",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 8,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Droniq (Germany)",
+   "rank": 85
+  },
+  {
+   "id": 67,
+   "event": "PROTEGA",
+   "dates": "19–20 May",
+   "place": "Poznań, Poland",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Navigate; Megadron Poland",
+   "rank": 86
+  },
+  {
+   "id": 58,
+   "event": "RETTmobil",
+   "dates": "12–14 May",
+   "place": "Fulda, Germany",
+   "region": "Europe",
+   "verdict": "Refer to local partner",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Research verdict: small or local event",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Droniq (Germany)",
+   "rank": 87
+  },
+  {
+   "id": 99,
+   "event": "Commercial UAV Expo",
+   "dates": "7–9 Sep",
+   "place": "Las Vegas, US",
+   "region": "North America",
+   "verdict": "Not for Secura (agenda)",
+   "score": 5.8,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Alameda County Sheriff's Office",
+    "Elk Grove Police Department",
+    "Las Vegas Metropolitan Police Department"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "CAL FIRE",
+     "FDNY",
+     "Florida Highway Patrol",
+     "Frederick Police Department (MD)",
+     "Menlo Park Fire Protection District",
+     "Phoenix Fire Department",
+     "Phoenix Police Department",
+     "Sacramento Metropolitan Fire District",
+     "Texas Department of Public Safety"
+    ],
+    "Enterprise security": [
+     "Crown Castle",
+     "Pacific Gas and Electric (PG&E)",
+     "Southern California Edison",
+     "Southern Company",
+     "Xcel Energy"
+    ]
+   },
+   "nicp": 14,
+   "sec": [
+    "Hexagon"
+   ],
+   "drn": [
+    "DJI",
+    "Robin Radar"
+   ],
+   "partners": [],
+   "orgs_counted": 26,
+   "drone_side": 2,
+   "rows_total": 61,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "Agenda is drone-only (Kanchi: may suit FlytBase)",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 88
+  },
+  {
+   "id": 174,
+   "event": "Nordic Security Summit",
+   "dates": "27–28 Jan",
+   "place": "Malmö, Sweden",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 4.8,
+   "dji": [
+    "Spanish Ministry of Interior",
+    "Spanish National Police",
+    "Statnett"
+   ],
+   "customers": [
+    "Statnett"
+   ],
+   "grey": [
+    "Dutch National Police",
+    "Swedish Police Authority"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "Counter Terrorism Policing HQ (UK)",
+     "Moldovan Border Police",
+     "NWROCU (UK)",
+     "National Crime Agency",
+     "Royal Malaysia Police",
+     "Swedish Coast Guard"
+    ],
+    "Enterprise security": [
+     "FIFA",
+     "Scandinavian Airlines (SAS)",
+     "UEFA"
+    ]
+   },
+   "nicp": 9,
+   "sec": [
+    "ICEYE",
+    "L3Harris"
+   ],
+   "drn": [
+    "Aaronia",
+    "Blue Lights Digital",
+    "Centinus.AI",
+    "DroneSec",
+    "Dronetag",
+    "MyDefence",
+    "Robin Radar",
+    "S.E.A. Datentechnik GmbH"
+   ],
+   "partners": [],
+   "orgs_counted": 35,
+   "drone_side": 13,
+   "rows_total": 62,
+   "basis": "Exhibitors: last edition · Speakers: 2027",
+   "research_verdict": "Go",
+   "why": "Agenda is drone-only (Kanchi: may suit FlytBase)",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 89
+  },
+  {
+   "id": 109,
+   "event": "DroneX",
+   "dates": "28–29 Sep",
+   "place": "London, UK",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 4.8,
+   "dji": [
+    "Avon and Somerset Police",
+    "British Transport Police",
+    "NPCC (National Police Chiefs’ Council)",
+    "Network Rail"
+   ],
+   "customers": [
+    "NPCC (National Police Chiefs’ Council)"
+   ],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "BT Group",
+     "NATS (UK air navigation service)",
+     "National Highways"
+    ],
+    "Police & public safety": [
+     "London Fire Brigade"
+    ]
+   },
+   "nicp": 4,
+   "sec": [],
+   "drn": [
+    "Ainstein",
+    "DJI",
+    "Phantom Defense",
+    "TUALCOM"
+   ],
+   "partners": [],
+   "orgs_counted": 29,
+   "drone_side": 20,
+   "rows_total": 32,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "Agenda is drone-only (Kanchi: may suit FlytBase)",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "Heliguy; Coptrz (UK)",
+   "rank": 90
+  },
+  {
+   "id": 89,
+   "event": "Almedalen Week",
+   "dates": "28 Jun–2 Jul",
+   "place": "Visby, Sweden",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 3.8,
+   "dji": [
+    "Airbus",
+    "Humberside Police"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [
+    "Securitas AB",
+    "Securitas Sverige",
+    "Swedish Police Authority"
+   ],
+   "icp": {
+    "Police & public safety": [
+     "Brandskyddsföreningen (Swedish Fire Protection Association)",
+     "Myndigheten för civilt försvar (MCF, formerly MSB)"
+    ],
+    "Enterprise security": [
+     "Ellevio",
+     "Ericsson",
+     "Länsförsäkringar",
+     "Svenska kraftnät",
+     "Swedbank",
+     "Vattenfall"
+    ],
+    "Government (dock fit)": [
+     "Trafikverket (Swedish Transport Administration)"
+    ]
+   },
+   "nicp": 9,
+   "sec": [
+    "Avarn Security",
+    "Securitas Sverige",
+    "Teracom"
+   ],
+   "drn": [
+    "Nordic Air Defence"
+   ],
+   "partners": [],
+   "orgs_counted": 24,
+   "drone_side": 4,
+   "rows_total": 27,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "Agenda is cross-industry (Kanchi: may suit FlytBase)",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "Amkvo (Sweden)",
+   "rank": 91
+  },
+  {
+   "id": 106,
+   "event": "Counter UAS Homeland Security Europe",
+   "dates": "22–23 Sep",
+   "place": "London, UK",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 2.4,
+   "dji": [
+    "NPCC (National Police Chiefs’ Council)"
+   ],
+   "customers": [
+    "NPCC (National Police Chiefs’ Council)"
+   ],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Confederation of African Football",
+     "FIFA World Cup 2026",
+     "Gatwick Airport",
+     "UEFA"
+    ],
+    "Police & public safety": [
+     "Counter Terrorism Policing HQ (UK)",
+     "HM Prison and Probation Service: Counter-Drones Taskforce",
+     "Yorkshire and Humber Regional Organised Crime Unit"
+    ]
+   },
+   "nicp": 7,
+   "sec": [],
+   "drn": [
+    "Aaronia",
+    "CHAOS Industries",
+    "D-Fend Solutions",
+    "Drone Round",
+    "Echodyne",
+    "Fortem Technologies",
+    "KnitMesh Technologies",
+    "Robin Radar",
+    "Sentrycs",
+    "Terma"
+   ],
+   "partners": [],
+   "orgs_counted": 26,
+   "drone_side": 10,
+   "rows_total": 39,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Agenda is drone-only (Kanchi: may suit FlytBase)",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 92
+  },
+  {
+   "id": 8,
+   "event": "Unmanned Nordic Conference",
+   "dates": "16–17 Feb",
+   "place": "Oslo, Norway",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 2.2,
+   "dji": [
+    "Statnett"
+   ],
+   "customers": [
+    "Statnett"
+   ],
+   "grey": [
+    "Oslo Police District / Norwegian Police",
+    "Swedish Police Authority"
+   ],
+   "icp": {
+    "Enterprise security": [
+     "Aker Solutions",
+     "Avinor",
+     "Lede",
+     "Microsoft",
+     "Tensio",
+     "Vattenfall"
+    ]
+   },
+   "nicp": 6,
+   "sec": [
+    "Teledyne FLIR"
+   ],
+   "drn": [
+    "D-Flight",
+    "Dronetag"
+   ],
+   "partners": [],
+   "orgs_counted": 30,
+   "drone_side": 17,
+   "rows_total": 47,
+   "basis": "Exhibitors: last edition · Speakers: 2027",
+   "research_verdict": "Go",
+   "why": "Agenda is drone-only (Kanchi: may suit FlytBase)",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 93
+  },
+  {
+   "id": 24,
+   "event": "XPONENTIAL Europe",
+   "dates": "16–18 Mar",
+   "place": "Düsseldorf, Germany",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 1.2,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Airbus Helicopters"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Honeywell",
+    "L3Harris"
+   ],
+   "drn": [
+    "Ainstein",
+    "DeTect",
+    "Dronetag",
+    "HENSOLDT",
+    "Hirth Engines",
+    "MICROFLOWN AVISA",
+    "Rheinmetall",
+    "Walaris"
+   ],
+   "partners": [],
+   "orgs_counted": 46,
+   "drone_side": 39,
+   "rows_total": 89,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Partner only",
+   "why": "Kanchi: drone-only or cross-industry agenda; may be fine for FlytBase, not Secura",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "Droniq; Securiton (Germany)",
+   "rank": 94
+  },
+  {
+   "id": 43,
+   "event": "LIMA",
+   "dates": "20–24 Apr",
+   "place": "Langkawi, Malaysia",
+   "region": "Asia Pacific",
+   "verdict": "Not for Secura (agenda)",
+   "score": 1.2,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Petronas"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Agenda is cross-industry (Kanchi: may suit FlytBase)",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "Aerodyne (Malaysia)",
+   "rank": 95
+  },
+  {
+   "id": 6,
+   "event": "Web Summit Qatar",
+   "dates": "31 Jan–3 Feb",
+   "place": "Doha, Qatar",
+   "region": "Middle East",
+   "verdict": "Not for Secura (agenda)",
+   "score": 1.2,
+   "dji": [
+    "Qatar Ministry of Interior"
+   ],
+   "customers": [
+    "Qatar Ministry of Interior"
+   ],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Qatar Airways"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry (Kanchi: may suit FlytBase)",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 96
+  },
+  {
+   "id": 162,
+   "event": "DroneHorizon",
+   "dates": "2027, date not set",
+   "place": "Hamburg, Germany",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 1.0,
+   "dji": [],
+   "customers": [],
+   "grey": [
+    "Skeye"
+   ],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "Dedrone"
+   ],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 1,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Agenda is drone-only (Kanchi: may suit FlytBase)",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 97
+  },
+  {
+   "id": 69,
+   "event": "DroneVation & Defence",
+   "dates": "20 May",
+   "place": "Vienna, Austria",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 1.0,
+   "dji": [
+    "Securiton"
+   ],
+   "customers": [
+    "Securiton"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "Aaronia"
+   ],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 1,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is drone-only (Kanchi: may suit FlytBase)",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 98
+  },
+  {
+   "id": 10,
+   "event": "GOVSATCOM",
+   "dates": "25 Feb",
+   "place": "Luxembourg",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 1.0,
+   "dji": [
+    "Airbus"
+   ],
+   "customers": [
+    "Airbus"
+   ],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry (Kanchi: may suit FlytBase)",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 99
+  },
+  {
+   "id": 91,
+   "event": "SADEX",
+   "dates": "28–30 Jun",
+   "place": "Riyadh, Saudi Arabia",
+   "region": "Middle East",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.8,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Enterprise security": [
+     "Saudi Aramco",
+     "Zain KSA"
+    ],
+    "Police & public safety": [
+     "Saudi General Directorate of Civil Defense",
+     "Special Forces for Environmental Security"
+    ]
+   },
+   "nicp": 4,
+   "sec": [],
+   "drn": [
+    "AZ Aerials",
+    "DJI",
+    "FalconViz",
+    "Firnas Aero",
+    "Skyfend"
+   ],
+   "partners": [],
+   "orgs_counted": 17,
+   "drone_side": 6,
+   "rows_total": 19,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Kanchi: only a drone event, not really meant for Secura; last held 2025",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "Nesma; AISC; ITSQ; NineTenths (Saudi Arabia)",
+   "rank": 100
+  },
+  {
+   "id": 73,
+   "event": "UAS Forum Sweden",
+   "dates": "25–27 May",
+   "place": "Västervik, Sweden",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.4,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Myndigheten för civilt försvar (MCF, formerly MSB)"
+    ],
+    "Enterprise security": [
+     "NCC"
+    ]
+   },
+   "nicp": 2,
+   "sec": [],
+   "drn": [
+    "Monava",
+    "Visgrid"
+   ],
+   "partners": [],
+   "orgs_counted": 15,
+   "drone_side": 4,
+   "rows_total": 15,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Agenda is drone-only",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "Amkvo (Sweden)",
+   "rank": 101
+  },
+  {
+   "id": 60,
+   "event": "XPONENTIAL",
+   "dates": "17–20 May",
+   "place": "Miami, US",
+   "region": "North America",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "DRONERESPONDERS"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [
+    "Dronetag",
+    "Echodyne",
+    "Robin Radar",
+    "uAvionix"
+   ],
+   "partners": [],
+   "orgs_counted": 11,
+   "drone_side": 5,
+   "rows_total": 47,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Agenda is drone-only",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 102
+  },
+  {
+   "id": 139,
+   "event": "CITE Annual Conference",
+   "dates": "16–17 Nov",
+   "place": "Sacramento, US",
+   "region": "North America",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Security company (USD 500m+)": [
+     "Everon"
+    ]
+   },
+   "nicp": 1,
+   "sec": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 3,
+   "drone_side": 0,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 103
+  },
+  {
+   "id": 79,
+   "event": "International Drone Show",
+   "dates": "2–3 Jun",
+   "place": "Odense, Denmark",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "AirPlate",
+    "BlueShadow",
+    "Quantum Systems",
+    "ResilienX",
+    "Thunderstrike",
+    "UAS Denmark Test Center",
+    "Unisphere"
+   ],
+   "partners": [],
+   "orgs_counted": 15,
+   "drone_side": 12,
+   "rows_total": 18,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Agenda is drone-only",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 104
+  },
+  {
+   "id": 134,
+   "event": "Smart City Expo World Congress",
+   "dates": "2–4 Nov",
+   "place": "Barcelona, Spain",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec",
+    "Honeywell",
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 6,
+   "drone_side": 0,
+   "rows_total": 11,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "Aeronovus (Latvia), for the Riga contact",
+   "rank": 105
+  },
+  {
+   "id": 20,
+   "event": "DRONERESPONDERS National Conference",
+   "dates": "16–17 Mar",
+   "place": "Richmond, US",
+   "region": "North America",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "D-Fend Solutions",
+    "Echodyne"
+   ],
+   "partners": [],
+   "orgs_counted": 6,
+   "drone_side": 5,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Agenda is drone-only",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "",
+   "rank": 106
+  },
+  {
+   "id": 80,
+   "event": "IPMI Conference & Expo",
+   "dates": "6–9 Jun",
+   "place": "Orlando, US",
+   "region": "North America",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 5,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 107
+  },
+  {
+   "id": 163,
+   "event": "DronTech Asia",
+   "dates": "19–21 Oct",
+   "place": "Kuala Lumpur, Malaysia",
+   "region": "Asia Pacific",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 2,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Agenda is drone-only",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "Systronics (Thailand); Aerodyne (Malaysia)",
+   "rank": 108
+  },
+  {
+   "id": 138,
+   "event": "AfricaCom",
+   "dates": "16–18 Nov",
+   "place": "Cape Town, South Africa",
+   "region": "Africa",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 109
+  },
+  {
+   "id": 65,
+   "event": "Drone Seminar in Mikkeli",
+   "dates": "19–20 May",
+   "place": "Mikkeli, Finland",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 7,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Agenda is drone-only",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "Skydata Finland",
+   "rank": 110
+  },
+  {
+   "id": 31,
+   "event": "DroneCon",
+   "dates": "7 Apr",
+   "place": "Prague, Czechia",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Send local partner",
+   "why": "Agenda is drone-only",
+   "agenda": "drone-only",
+   "front_runner": false,
+   "lp": "Zephyr UAS (Czech Republic)",
+   "rank": 111
+  },
+  {
+   "id": 45,
+   "event": "EXPO-GAS",
+   "dates": "21–22 Apr",
+   "place": "Kielce, Poland",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 112
+  },
+  {
+   "id": 77,
+   "event": "ITS Canada",
+   "dates": "1–3 Jun",
+   "place": "Montreal, Canada",
+   "region": "North America",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 113
+  },
+  {
+   "id": 17,
+   "event": "PDAC Convention",
+   "dates": "7–10 Mar",
+   "place": "Toronto, Canada",
+   "region": "North America",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 114
+  },
+  {
+   "id": 53,
+   "event": "Portugal Smart Cities Summit",
+   "dates": "4–6 May",
+   "place": "Lisbon, Portugal",
+   "region": "Europe",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 115
+  },
+  {
+   "id": 101,
+   "event": "TEFMA Conference",
+   "dates": "12–15 Sep",
+   "place": "Adelaide, Australia",
+   "region": "Asia Pacific",
+   "verdict": "Not for Secura (agenda)",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Agenda is cross-industry",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 116
+  },
+  {
+   "id": 103,
+   "event": "Intersec Europe",
+   "dates": "14–16 Sep",
+   "place": "Frankfurt, Germany",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "ABUS",
+    "ASSA ABLOY",
+    "ECO Schulte",
+    "GEZE",
+    "Hodapp",
+    "NSC Sicherheitstechnik",
+    "Salto",
+    "Winkhaus",
+    "dormakaba"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 9,
+   "drone_side": 0,
+   "rows_total": 9,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 117
+  },
+  {
+   "id": 133,
+   "event": "ISC East",
+   "dates": "2–4 Nov",
+   "place": "New York, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec",
+    "Johnson Controls",
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec",
+    "Milestone Systems"
+   ],
+   "orgs_counted": 4,
+   "drone_side": 1,
+   "rows_total": 5,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Genetec, Milestone Systems exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 118
+  },
+  {
+   "id": 46,
+   "event": "Secutech",
+   "dates": "21–23 Apr",
+   "place": "Taipei, Taiwan",
+   "region": "Asia Pacific",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "3S System Tech",
+    "Network Optix"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 119
+  },
+  {
+   "id": 95,
+   "event": "Danish Security Fair",
+   "dates": "25–26 Aug",
+   "place": "Fredericia, Denmark",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Milestone Systems"
+   ],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 2,
+   "drone_side": 1,
+   "rows_total": 7,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "Milestone Systems exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "No active Danish partner in CRM",
+   "rank": 120
+  },
+  {
+   "id": 52,
+   "event": "IDEF",
+   "dates": "3–9 May",
+   "place": "Istanbul, Türkiye",
+   "region": "Middle East",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "Bogazici Defense Technologies",
+    "MKE"
+   ],
+   "partners": [],
+   "orgs_counted": 4,
+   "drone_side": 3,
+   "rows_total": 4,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 121
+  },
+  {
+   "id": 97,
+   "event": "MSPO",
+   "dates": "31 Aug–3 Sep",
+   "place": "Kielce, Poland",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "Anduril",
+    "D-Fend Solutions"
+   ],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 2,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 122
+  },
+  {
+   "id": 59,
+   "event": "AAAE Annual Conference",
+   "dates": "16–18 May",
+   "place": "Phoenix, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 9,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Genetec exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 123
+  },
+  {
+   "id": 1,
+   "event": "ACA Winter Conference",
+   "dates": "7–10 Jan",
+   "place": "Phoenix, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 8,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Genetec exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 124
+  },
+  {
+   "id": 167,
+   "event": "Intersec Saudi Arabia",
+   "dates": "October 2027, date not set",
+   "place": "Riyadh, Saudi Arabia",
+   "region": "Middle East",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 12,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Milestone Systems exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Nesma; AISC; ITSQ (Saudi Arabia)",
+   "rank": 125
+  },
+  {
+   "id": 104,
+   "event": "Local Police and Urban Security Days",
+   "dates": "16–18 Sep",
+   "place": "Riccione, Italy",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 2,
+   "drone_side": 1,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "Milestone Systems exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "AI View Group; DroneBase (Italy)",
+   "rank": 126
+  },
+  {
+   "id": 85,
+   "event": "Milestone XPerience Days USA",
+   "dates": "16–17 Jun",
+   "place": "Nashville, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Partner only",
+   "why": "Milestone Systems exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 127
+  },
+  {
+   "id": 29,
+   "event": "NACCU Annual Conference",
+   "dates": "4–7 Apr",
+   "place": "Chattanooga, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Genetec exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 128
+  },
+  {
+   "id": 87,
+   "event": "National Sports Safety and Security Conference",
+   "dates": "22–24 Jun",
+   "place": "Miami, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Genetec"
+   ],
+   "drn": [],
+   "partners": [
+    "Genetec"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "Genetec exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 129
+  },
+  {
+   "id": 94,
+   "event": "Secutech Vietnam",
+   "dates": "18–20 Aug",
+   "place": "Ho Chi Minh City, Vietnam",
+   "region": "Asia Pacific",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Hikvision"
+   ],
+   "drn": [],
+   "partners": [
+    "Hikvision"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Hikvision exhibit",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 130
+  },
+  {
+   "id": 51,
+   "event": "IACP Technology Conference",
+   "dates": "3–5 May",
+   "place": "Charlotte, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Motorola Solutions"
+   ],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 2,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 131
+  },
+  {
+   "id": 35,
+   "event": "BEDEX",
+   "dates": "12–14 Apr",
+   "place": "Brussels, Belgium",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "Senhive"
+   ],
+   "partners": [],
+   "orgs_counted": 3,
+   "drone_side": 1,
+   "rows_total": 12,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 132
+  },
+  {
+   "id": 70,
+   "event": "Combined Naval Event",
+   "dates": "25–27 May",
+   "place": "Farnborough, UK",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "Anduril"
+   ],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 1,
+   "rows_total": 2,
+   "basis": "Exhibitors: 2027 · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 133
+  },
+  {
+   "id": 121,
+   "event": "REAS",
+   "dates": "7–9 Oct",
+   "place": "Montichiari, Italy",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [
+    "DJI"
+   ],
+   "partners": [],
+   "orgs_counted": 5,
+   "drone_side": 1,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "AI View Group; DroneBase (Italy)",
+   "rank": 134
+  },
+  {
+   "id": 92,
+   "event": "APCO International",
+   "dates": "25–28 Jul",
+   "place": "Anaheim, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 3,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 135
+  },
+  {
+   "id": 124,
+   "event": "ASTRID User Days",
+   "dates": "13–14 Oct",
+   "place": "Leuven, Belgium",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "Droprise (Belgium)",
+   "rank": 136
+  },
+  {
+   "id": 66,
+   "event": "Academy of Security Sciences Science Festival",
+   "dates": "19 May",
+   "place": "Estonia, city not stated",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 137
+  },
+  {
+   "id": 19,
+   "event": "Athens Defence Summit",
+   "dates": "16–17 Mar",
+   "place": "Athens, Greece",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 6,
+   "drone_side": 0,
+   "rows_total": 6,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 138
+  },
+  {
+   "id": 115,
+   "event": "BALTEXPO",
+   "dates": "5–7 Oct",
+   "place": "Gdańsk, Poland",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 139
+  },
+  {
+   "id": 135,
+   "event": "Dutch Fire Service Event",
+   "dates": "3–4 Nov",
+   "place": "Leeuwarden, Netherlands",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "Maybe",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "DroneStars; DroneLand; LUGN (Netherlands)",
+   "rank": 140
+  },
+  {
+   "id": 93,
+   "event": "Fire-Rescue International",
+   "dates": "18–20 Aug",
+   "place": "Anaheim, US",
+   "region": "North America",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 141
+  },
+  {
+   "id": 131,
+   "event": "SEGUREX",
+   "dates": "26–28 Oct",
+   "place": "Lisbon, Portugal",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 0,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 142
+  },
+  {
+   "id": 127,
+   "event": "Sikringskonferansen",
+   "dates": "19–20 Oct",
+   "place": "Oslo, Norway",
+   "region": "Europe",
+   "verdict": "No leads found",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 2,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 143
+  },
+  {
+   "id": 76,
+   "event": "World Maritime Rescue Congress",
+   "dates": "30 May–1 Jun",
+   "place": "Gothenburg, Sweden",
+   "region": "Europe",
+   "verdict": "No-go",
+   "score": 0.2,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {
+    "Police & public safety": [
+     "Swedish Sea Rescue Society (SSRS)"
+    ]
+   },
+   "nicp": 1,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Kanchi: hard no-go, not relevant",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 144
+  },
+  {
+   "id": 88,
+   "event": "InCabin.Sensing Europe",
+   "dates": "24–25 Jun",
+   "place": "Berlin, Germany",
+   "region": "Europe",
+   "verdict": "No-go",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [
+    "Milestone Systems"
+   ],
+   "drn": [],
+   "partners": [
+    "Milestone Systems"
+   ],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Kanchi: hard no-go (vehicle safety rules, Euro NCAP)",
+   "agenda": "cross-industry",
+   "front_runner": false,
+   "lp": "",
+   "rank": 145
+  },
+  {
+   "id": 21,
+   "event": "Milipol India",
+   "dates": "16–18 Mar",
+   "place": "New Delhi, India",
+   "region": "Asia Pacific",
+   "verdict": "No-go",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 2,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Kanchi: audience is India's MHA, won't adopt docks soon",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 146
+  },
+  {
+   "id": 132,
+   "event": "Total Defence Fair",
+   "dates": "26–28 Oct",
+   "place": "Stockholm, Sweden",
+   "region": "Europe",
+   "verdict": "No-go",
+   "score": 0.0,
+   "dji": [],
+   "customers": [],
+   "grey": [],
+   "icp": {},
+   "nicp": 0,
+   "sec": [],
+   "drn": [],
+   "partners": [],
+   "orgs_counted": 1,
+   "drone_side": 0,
+   "rows_total": 1,
+   "basis": "Exhibitors: last edition · Speakers: last edition",
+   "research_verdict": "No-go",
+   "why": "Kanchi: No-go",
+   "agenda": "",
+   "front_runner": false,
+   "lp": "",
+   "rank": 147
+  }
+ ]
+}

@@ -1,0 +1,856 @@
+[
+ {
+  "id": 4,
+  "event": "Tulimeri",
+  "verdict": "Refer to local partner",
+  "reason": "A yearly social cruise for about 1,900 Finnish firefighters, with a few talks and no drone content in 2026. The only names we have are the two organisers, Länsi-Suomen Pelastusalan Liitto and Kaakkois-Suomen Pelastusalan Liitto. It is cheap, informal networking with Finnish rescue services, which suits Skydata Finland better than a trip of our own.",
+  "dock_users": [],
+  "icp": [
+   "Länsi-Suomen Pelastusalan Liitto (rescue, confirmed 2027, organiser)",
+   "Kaakkois-Suomen Pelastusalan Liitto (rescue, confirmed 2027, co-organiser)"
+  ],
+  "signals": "No security tech, drone tech, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "Skydata Finland",
+  "evidence_basis": "mixed",
+  "data_gaps": "No attendee or speaker list exists; only the two organisers are known. 2027 speakers are due late in the year.",
+  "confidence": "medium"
+ },
+ {
+  "id": 174,
+  "event": "Nordic Security Summit",
+  "verdict": "Go",
+  "reason": "A small, invitation-only room where almost everyone is a buyer. Statnett (a FlytBase customer), the Spanish National Police and the Spanish Ministry of Interior, all verified DJI dock users, are confirmed for 2027, with the Swedish Police Authority and Dutch National Police (grey docks), UK counter-terrorism and crime agencies, FIFA, UEFA and SAS. The framing is drone threats, but 2027 has drone policing talks, and Axon, Kelluu and Robot Aviation being there shows the buyers are too. A $5,000 stand is cheap for this access.",
+  "dock_users": [
+   "Statnett (DJI, confirmed 2027, FlytBase customer)",
+   "Spanish National Police (DJI, confirmed 2027)",
+   "Spanish Ministry of Interior (DJI, confirmed 2027)",
+   "Metropolitan Police Service (DJI, last edition 2026)",
+   "Swedish Police Authority (grey, confirmed 2027)",
+   "Dutch National Police (grey, confirmed 2027)",
+   "Police Commissioner for Northeast Iceland (DJI, noted not counted 2027)",
+   "Oslo Police District / Norwegian Police (grey, noted not counted 2027)"
+  ],
+  "icp": [
+   "Counter Terrorism Policing HQ (UK) (police, confirmed 2027)",
+   "National Crime Agency (police, confirmed 2027)",
+   "NWROCU (UK) (police, confirmed 2027)",
+   "Swedish Coast Guard (coast guard, confirmed 2027)",
+   "Moldovan Border Police (police, confirmed 2027)",
+   "Royal Malaysia Police (police, confirmed 2027)",
+   "FIFA (enterprise security, confirmed 2027)",
+   "UEFA (enterprise security, confirmed 2027)",
+   "Scandinavian Airlines (SAS) (enterprise security, confirmed 2027)",
+   "Europol Innovation Lab (police, last edition 2026)",
+   "HM Prison & Probation Service (prisons, last edition 2026)",
+   "Equinor & Gassco (enterprise security, last edition 2026)",
+   "Avinor (enterprise security, last edition 2026)",
+   "Aker Solutions (enterprise security, last edition 2026)",
+   "Telia (enterprise security, last edition 2026)",
+   "Telenor Towers (enterprise security, last edition 2026)"
+  ],
+  "signals": "Security tech light (L3Harris, ICEYE, Frequentis); counter-drone heavy (Aaronia, MyDefence, Robin Radar, Dronetag); competitors Axon, Kelluu, Robot Aviation; no named champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "2027 exhibitors and the day 2 programme are not out. About 300 people, so the scale is small. Much of the agenda is counter-drone, so check how much of 2027 is about flying drones rather than stopping them.",
+  "confidence": "medium"
+ },
+ {
+  "id": 8,
+  "event": "Unmanned Nordic Conference",
+  "verdict": "No-go",
+  "reason": "This is the Nordic drone industry conference, so it may suit FlytBase but not Secura. Its buyers are Statnett (already a FlytBase customer), the Swedish Police Authority and Oslo Police (grey docks), and Statnett and the Swedish police are also confirmed for Nordic Security Summit, run by the same organiser three weeks earlier. The enterprise speakers from Aker Solutions, Tensio and Vattenfall are drone and inspection leads, not security leaders.",
+  "dock_users": [
+   "Statnett (DJI, confirmed 2027, FlytBase customer)",
+   "Swedish Police Authority (grey, confirmed 2027)",
+   "Oslo Police District / Norwegian Police (grey, confirmed 2027)"
+  ],
+  "icp": [
+   "Norwegian Public Roads Administration (government, dock fit yes, last edition 2026)",
+   "NVE (Norwegian Water Resources and Energy Directorate) (government, dock fit yes, last edition 2026)",
+   "Avinor (enterprise security, confirmed 2027)",
+   "Aker Solutions (enterprise security, confirmed 2027)",
+   "Vattenfall (enterprise security, confirmed 2027)",
+   "Tensio (enterprise security, confirmed 2027)",
+   "Lede (enterprise security, confirmed 2027)",
+   "Bane NOR (enterprise security, last edition 2026)",
+   "Equinor (enterprise security, last edition 2026)",
+   "Statens naturoppsyn (Norwegian Nature Inspectorate) (public safety, last edition 2026)"
+  ],
+  "signals": "Drone tech very high (Nordic Unmanned, sees.ai, Scopito, Cyberhawk and many more competitors); security tech only Teledyne FLIR; no champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "Exhibitors and the day 2 programme are not published. Size not known. FlytBase spoke here in 2026, so the core team may still want to go.",
+  "confidence": "medium"
+ },
+ {
+  "id": 12,
+  "event": "ASIS Europe",
+  "verdict": "Go",
+  "reason": "Europe's main room for corporate security chiefs, and the 2027 speaker list is out. Airbus, a verified DJI dock user and FlytBase customer, speaks through its head of physical security, alongside security leaders from Amazon, Shell, Mastercard, ENGIE, Deutsche Telekom, Equinix, ArcelorMittal and NIE Networks. Crisis24 (GardaWorld) sponsors and Genetec speaks, so a partner route also exists. Drone content is thin, so the value is meetings, not the programme.",
+  "dock_users": [
+   "Airbus (DJI, confirmed 2027, FlytBase customer)",
+   "GardaWorld (DJI, older edition 2025, FlytBase customer via ExoDrone)",
+   "LUGN Security (DJI, older edition 2023, FlytBase customer)",
+   "Securitas AB (grey, older edition 2025, USD 500m+ security company)"
+  ],
+  "icp": [
+   "Crisis24 (security company, USD 500m+ via GardaWorld, confirmed 2027)",
+   "Allied Universal (security company, USD 500m+, older edition 2025)",
+   "Amazon (enterprise security, confirmed 2027)",
+   "Shell (enterprise security, confirmed 2027)",
+   "Mastercard (enterprise security, confirmed 2027)",
+   "ENGIE (enterprise security, confirmed 2027)",
+   "Deutsche Telekom (enterprise security, confirmed 2027)",
+   "Equinix (enterprise security, confirmed 2027)",
+   "ArcelorMittal (enterprise security, confirmed 2027)",
+   "NIE Networks (enterprise security, confirmed 2027)",
+   "Axel Springer (enterprise security, confirmed 2027)",
+   "SSC Space (enterprise security, confirmed 2027)",
+   "Solventum (enterprise security, confirmed 2027)",
+   "International SOS (enterprise security, confirmed 2027)",
+   "Fever (enterprise security, confirmed 2027)",
+   "Elia Group (enterprise security, last edition 2026)",
+   "Naturgy (enterprise security, last edition 2026)",
+   "LyondellBasell (enterprise security, last edition 2026)",
+   "Cargill (enterprise security, last edition 2026)",
+   "Telenor Group (enterprise security, last edition 2026)",
+   "Umicore (enterprise security, last edition 2026)",
+   "Radisson Hotel Group (enterprise security, last edition 2026)"
+  ],
+  "signals": "Security tech high (Genetec, Axis Communications, Everbridge, Rightcrowd, Trackforce); drone tech low (Skeydrone only); no competitors or champions.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "Drone content for 2027 unknown (one drone talk in 2025). 2027 size in Liverpool not known. The coverage note says the 2027 page was empty, but the rows show the 2027 speaker and sponsor list read on 16 Dec. Siemens and SWIFT are noted, not counted.",
+  "confidence": "high"
+ },
+ {
+  "id": 23,
+  "event": "Security & Policing",
+  "verdict": "Attend with tech partner",
+  "reason": "The Home Office's own police and security show, with 254 exhibitors on the 2027 list, but visitors are vetted and not published, so we cannot see which police forces come. On our rows, Airbus (a FlytBase customer and DJI dock user) and Mitie exhibit in 2027, and Hampshire & Isle of Wight Constabulary (DJI dock) spoke in 2024. Axon, Skydio and several counter-drone firms exhibit, a sign that police buyers are there. Genetec exhibits in 2027, so joining its stand is the safe route, and this could move to Go if UK police drone leads confirm they attend.",
+  "dock_users": [
+   "Airbus (DJI, confirmed 2027, FlytBase customer)",
+   "Hampshire & Isle of Wight Constabulary (DJI, older edition 2024)"
+  ],
+  "icp": [
+   "Mitie (security company, USD 500m+, confirmed 2027)",
+   "Convergint (security company, USD 500m+, last edition 2026)",
+   "ICTS International (security company, USD 500m+, noted not counted 2027)"
+  ],
+  "signals": "Security tech: only Genetec on our rows; counter-drone medium (Anduril, D-Fend Solutions, Robin Radar); competitors Axon (2027) and Skydio (2026); no champions recorded.",
+  "tech_partners": [
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Visitor list is vetted and not published, so UK police dock users are likely there but not visible in our rows. 2027 agenda not out. Exhibiting, even on a partner stand, needs Home Office approval, so start early.",
+  "confidence": "medium"
+ },
+ {
+  "id": 25,
+  "event": "Sectech Norge",
+  "verdict": "Attend with tech partner",
+  "reason": "Norway's security trade show, held every two years, with Securitas Technology (Securitas group, a grey dock user and USD 500m+) confirmed for 2027. It is an installer and integrator crowd with no drone content, so it does not justify our own stand, and the floor is sold out anyway. Milestone Systems and Genetec are both confirmed for 2027, so joining Milestone's stand is the practical way in.",
+  "dock_users": [
+   "Securitas Technology (Securitas AB) (grey, confirmed 2027, USD 500m+ security company)"
+  ],
+  "icp": [],
+  "signals": "Security tech present (Milestone Systems, Genetec, Honeywell); no drone tech, competitors or champions.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "Visitor numbers and end-user names not known. 2027 seminar speakers not out. No Norwegian local partner named.",
+  "confidence": "medium"
+ },
+ {
+  "id": 27,
+  "event": "BAPCO",
+  "verdict": "Go",
+  "reason": "The UK emergency services communications show, and its 2026 speakers included three police forces with verified DJI docks: Hampshire & Isle of Wight Constabulary, Merseyside Police and Warwickshire Police. NPCC (a FlytBase customer) is inferred through its DFR sessions, and North Yorkshire Police and Fire and the UK Home Office run grey docks. Fire, ambulance and coastguard leaders fill the rest of the room, and 2026 had sessions on drones as first responders.",
+  "dock_users": [
+   "Hampshire & Isle of Wight Constabulary (DJI, last edition 2026)",
+   "Merseyside Police (DJI, last edition 2026)",
+   "Warwickshire Police (DJI, last edition 2026)",
+   "NPCC (DJI, inferred, FlytBase customer)",
+   "North Yorkshire Police / North Yorkshire Fire & Rescue (grey, last edition 2026)",
+   "UK Home Office (grey, last edition 2026)"
+  ],
+  "icp": [
+   "Thames Valley Police (police, inferred)",
+   "Cumbria Constabulary (police, last edition 2026)",
+   "National Fire Chiefs Council (fire, last edition 2026)",
+   "Dorset & Wiltshire Fire and Rescue Service (fire, last edition 2026)",
+   "West Midlands Fire Service (fire, last edition 2026)",
+   "HM Coastguard (MCA) (coast guard, last edition 2026)",
+   "Ambulance Radio Programme (NHS England) (EMS, last edition 2026)",
+   "Scottish Ambulance Service (EMS, last edition 2026)",
+   "North West Ambulance Service NHS Trust (EMS, last edition 2026)",
+   "East of England Ambulance Service NHS Trust (EMS, last edition 2026)",
+   "South Central Ambulance Service / AACE CIO Group (EMS, last edition 2026)",
+   "San Bernardino County Fire Protection District (fire, last edition 2026)"
+  ],
+  "signals": "Security tech medium (Airbox Systems, Hexagon, Wordwatch, Aristi, Palo Alto Networks); drone content via Ericsson's DFR session; no competitors recorded; champion Taryn Evans (NPCC) inferred only.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitors and programme not out; size not known (about 110 exhibitors in 2026). The same UK forces appear in greater numbers at the Emergency Tech Show, so if only one UK emergency services show fits, pick that one. Taryn Evans's attendance is inferred, not confirmed.",
+  "confidence": "medium"
+ },
+ {
+  "id": 33,
+  "event": "EENA Conference",
+  "verdict": "Skip",
+  "reason": "Over 700 people who run 112 emergency call centres: a public-safety crowd, but not drone buyers. The 2027 topics are call handling and crisis management, and 2026 had no drone session and no drone company. Canton of Valais (DJI dock) spoke in 2025 and Verisure hosted a 2026 workshop, which is too little to justify any effort.",
+  "dock_users": [
+   "Canton of Valais (DJI, older edition 2025)"
+  ],
+  "icp": [
+   "Verisure (security company, USD 500m+, last edition 2026)"
+  ],
+  "signals": "Security tech: Motorola Solutions (platinum sponsor) and Hexagon (gold sponsor); no drone tech, competitors or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 programme due in January. The site also names Riga for 2027, so the city needs checking.",
+  "confidence": "medium"
+ },
+ {
+  "id": 37,
+  "event": "EMS Europe Congress",
+  "verdict": "Skip",
+  "reason": "A European ambulance congress with over 1,200 people, but the agenda is clinical and there are no drone sessions in 2025 or the 2027 draft. The only names we have are Region Stockholm prehospital care, Ambulancezorg Nederland and the software firm ESO, none of them dock users or accounts. Ambulance services are public safety in principle, but there is nothing here to work with.",
+  "dock_users": [],
+  "icp": [
+   "Region Stockholm prehospital emergency care (EMS, last edition 2025)",
+   "Ambulancezorg Nederland (EMS, last edition 2025)"
+  ],
+  "signals": "Security tech: ESO only (EMS software); no drone tech, competitors or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "Only four rows for a 1,200-person event. Final 2027 programme not out. AACE is noted, not counted.",
+  "confidence": "medium"
+ },
+ {
+  "id": 39,
+  "event": "National Fire Officers' Days",
+  "verdict": "Refer to local partner",
+  "reason": "A yearly meeting of Finnish fire officers, small and in Finnish. Its 2026 programme had a drone-in-a-box talk by the Finnish Police University College's national drone coordinator (a grey dock user), so Finnish rescue services are already looking at docks. That is a good opening for Skydata Finland, not for a trip of our own.",
+  "dock_users": [
+   "Finnish Police University College (grey, last edition 2026)"
+  ],
+  "icp": [],
+  "signals": "One drone-in-a-box talk in 2026; no security tech, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "Skydata Finland",
+  "evidence_basis": "last edition",
+  "data_gaps": "Exhibitors and attendees not published; only one row. 2027 programme not out. Size not known.",
+  "confidence": "medium"
+ },
+ {
+  "id": 44,
+  "event": "Security Day (SäkerhetsDagen)",
+  "verdict": "Refer to local partner",
+  "reason": "The Swedish security industry's yearly day, with about 240 people in 2025. Securitas Technology, a grey dock user and USD 500m+, was an exhibiting partner in 2026, and 2026 had a talk on firefighters and drones. Earlier research says the national police chief and heads of Swedish security companies attend, but our rows do not show them, so this suits Amkvo rather than a trip of our own.",
+  "dock_users": [
+   "Securitas Technology (Securitas AB) (grey, last edition 2026, USD 500m+ security company)"
+  ],
+  "icp": [],
+  "signals": "One drone talk in 2026; no security tech vendors, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "Amkvo (Sweden)",
+  "evidence_basis": "last edition",
+  "data_gaps": "Only one row. 2027 programme and partners not out. The police and security company leaders mentioned in earlier research are not in our rows.",
+  "confidence": "low"
+ },
+ {
+  "id": 47,
+  "event": "Räddningstjänst",
+  "verdict": "Refer to local partner",
+  "reason": "Swedish fire chiefs meet here once a year, which is a relevant public-safety audience. But the 2027 programme has no drone session, and our only row is Securitas AB (grey dock, USD 500m+) as a 2026 exhibitor. Worth it only if Amkvo exhibits or wants support.",
+  "dock_users": [
+   "Securitas AB (grey, last edition 2026, USD 500m+ security company)"
+  ],
+  "icp": [],
+  "signals": "No drone session in 2027; no security tech, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "Amkvo (Sweden)",
+  "evidence_basis": "last edition",
+  "data_gaps": "Only one row; the fire services attending are not named in our data. 2027 exhibitors not out, and the 2027 page still shows an old list. Size not known.",
+  "confidence": "low"
+ },
+ {
+  "id": 48,
+  "event": "The Security Event",
+  "verdict": "Go",
+  "reason": "The UK's main commercial security show, with 337 exhibitors on what reads as the 2027 list, and Milestone Systems, Genetec and Hikvision all exhibiting. The 2026 edition drew security leaders from the BBC, EdgeConneX, the English Football League, Toolstation and National Museums Liverpool, plus Mitie's director of security strategy, and Convergint (USD 500m+) exhibits again in 2027. City of London Police, a DJI dock user, is inferred as a speaker, and Axon exhibits. Dock-user evidence is thin, so this Go rests on the buyer cluster, the scale and the partners.",
+  "dock_users": [
+   "City of London Police (DJI, inferred)"
+  ],
+  "icp": [
+   "Convergint (security company, USD 500m+, confirmed 2027)",
+   "Mitie (security company, USD 500m+, last edition 2026)",
+   "Allied Universal (security company, USD 500m+, noted not counted 2027)",
+   "BBC Corporate Security (enterprise security, last edition 2026)",
+   "EdgeConneX (data centres) (enterprise security, last edition 2026)",
+   "English Football League (EFL) (enterprise security, last edition 2026)",
+   "Toolstation (Travis Perkins) (enterprise security, last edition 2026)",
+   "National Museums Liverpool (enterprise security, last edition 2026)",
+   "Laine Pub Company (enterprise security, last edition 2026)",
+   "AUCSO (university chief security officers) (enterprise security, last edition 2026)",
+   "NaCTSO / ProtectUK (police, last edition 2026)",
+   "Police Crime Prevention Initiatives (Secured by Design) (police, last edition 2026)"
+  ],
+  "signals": "Security tech very high (Johnson Controls, Motorola Solutions, Honeywell, Gallagher, Senstar and many more); drone tech low; competitor Axon (2027); no champions recorded.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec",
+   "Hikvision"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Front-runner: dock-user data thin (only City of London Police, and that row is inferred), but the ICP cluster and scale support Go. 2027 talks not out and the drone agenda was not checked. The many UK guarding firms speaking (Professional Security, Dardan, K4, FGH, Vespasian) are under USD 500m, so they don't count as ICP.",
+  "confidence": "medium"
+ },
+ {
+  "id": 65,
+  "event": "Drone Seminar in Mikkeli",
+  "verdict": "Refer to local partner",
+  "reason": "A free local Finnish drone seminar, so the agenda is general drones rather than security. Its 2025 speakers included the Finnish Police and the Emergency Services Academy Finland, alongside drone makers such as Nordic Drones (Patria Drones) and Summa Defence. Easy, cheap visibility for Skydata Finland, but not worth any Secura time.",
+  "dock_users": [],
+  "icp": [
+   "Finnish Police (Poliisi) (police, older edition 2025)",
+   "Pelastusopisto (Emergency Services Academy Finland) (rescue, older edition 2025)"
+  ],
+  "signals": "Drone-only agenda; competitors Innoavia, Nordic Drones (Patria Drones), Summa Defence (2025); no security tech or champions.",
+  "tech_partners": [],
+  "local_partner": "Skydata Finland",
+  "evidence_basis": "older editions",
+  "data_gaps": "Rows are from 2025 only and the session list is not readable. The 2027 date needs confirming (2026 was in April). Size not known.",
+  "confidence": "low"
+ },
+ {
+  "id": 66,
+  "event": "Academy of Security Sciences Science Festival",
+  "verdict": "No-go",
+  "reason": "A small academic day run by the Estonian Academy of Security Sciences, with 86 people in 2026 and no drone content. There are no buyers in the room, so the agenda does not fit Secura.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "None recorded.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "City not stated. Only the organiser is known.",
+  "confidence": "high"
+ },
+ {
+  "id": 70,
+  "event": "Combined Naval Event",
+  "verdict": "No-go",
+  "reason": "A naval defence conference with over 2,700 people and nothing on land security or public safety. Navy buyers won't run docks for site security, and the only names we have are Anduril and Sirius Insights.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Counter-drone: Anduril (2027 sponsor); Sirius Insights (regional partner, 2024).",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "None that would change the call.",
+  "confidence": "high"
+ },
+ {
+  "id": 71,
+  "event": "Hsbo forum",
+  "verdict": "No-go",
+  "reason": "A maritime forum about coast guard and boat operations, with the Swedish Armed Forces, UK Ministry of Defence, NATO SOFCOM and UNODC among the 2027 speakers. Coast guards and sea rescue groups (Swedish Coast Guard, Swedish Sea Rescue Society, Turkish Coast Guard) are public safety, but docks are a land product and this agenda is about work at sea. The RCMP (grey dock) speaks on high-speed boat operations, not site security.",
+  "dock_users": [
+   "Royal Canadian Mounted Police (RCMP) (grey, confirmed 2027)"
+  ],
+  "icp": [
+   "Swedish Coast Guard (coast guard, confirmed 2027)",
+   "Swedish Sea Rescue Society (SSRS) (rescue, confirmed 2027)",
+   "Turkish Coast Guard (coast guard, confirmed 2027)",
+   "Dutch Caribbean Coast Guard (coast guard, confirmed 2027)",
+   "Portuguese GNR (UCCF coastal control unit) (police, confirmed 2027)",
+   "Belgian Federal Police (police, confirmed 2027)",
+   "Marine Rescue NSW (rescue, confirmed 2027)",
+   "Spanish Red Cross (rescue, confirmed 2027)"
+  ],
+  "signals": "Maritime security tech (Saab, CONTROP Precision Technologies, SeaCross / SOAL, BRNKL); no drone tech, competitors or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "The coverage note says no 2027 page was found, yet the rows show a preliminary 2027 programme; check which is right. Size not known.",
+  "confidence": "medium"
+ },
+ {
+  "id": 73,
+  "event": "UAS Forum Sweden",
+  "verdict": "No-go",
+  "reason": "The Swedish drone community's own forum, small and leaning to defence: its 2026 speakers were mostly the Swedish Armed Forces, the Ministry of Defence, FMV, NATO SHAPE and the Defence University. The only public-safety name is the civil defence agency MCF, and there are no dock users. It may suit FlytBase, or Amkvo for visibility, but not Secura.",
+  "dock_users": [],
+  "icp": [
+   "Myndigheten för civilt försvar (MCF, formerly MSB) (public safety, last edition 2026)",
+   "NCC (enterprise security, last edition 2026)"
+  ],
+  "signals": "Drone-only agenda; competitors Sweden Dynamics and Västervik Drone Science Park; counter-drone Monava and Visgrid; no security tech or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 programme not out. The description says Swedish police spoke in 2025 on stopping drones, but that is not in our rows.",
+  "confidence": "medium"
+ },
+ {
+  "id": 76,
+  "event": "World Maritime Rescue Congress",
+  "verdict": "No-go",
+  "reason": "Kanchi's call: \"hard no-go, not relevant\". It is the world sea rescue congress, hosted by the Swedish Sea Rescue Society, for lifeboat crews and sea rescue charities. Docks are a land product, so the agenda does not fit Secura.",
+  "dock_users": [],
+  "icp": [
+   "Swedish Sea Rescue Society (SSRS) (rescue, confirmed 2027, host)"
+  ],
+  "signals": "None recorded.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "2027 list",
+  "data_gaps": "2027 programme and exhibitors not out, but Kanchi's call is fixed.",
+  "confidence": "high"
+ },
+ {
+  "id": 78,
+  "event": "Luftambulansedagene",
+  "verdict": "No-go",
+  "reason": "A Norwegian air ambulance day where drones come up only as a hazard to helicopters. Oslo Police (grey dock) spoke in 2026 through the person who runs its drone service, but one name doesn't make this a security event.",
+  "dock_users": [
+   "Oslo Police District / Norwegian Police (grey, last edition 2026)"
+  ],
+  "icp": [],
+  "signals": "One 2026 panel on the problems drones cause; no security tech, competitors or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 programme not out.",
+  "confidence": "high"
+ },
+ {
+  "id": 79,
+  "event": "International Drone Show",
+  "verdict": "No-go",
+  "reason": "The main Nordic drone show, with 1,500 people and 170 exhibitors in 2026, but defence and logistics lead the programme. Our rows show drone makers such as AeroVironment, DeltaQuad and Tekever, plus Danish Defence and DALO, and no police, security companies or dock users. It may suit FlytBase, and Boston Group exhibits in 2027, but it is not a Secura event.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "Drone tech very high (Thunderstrike, Quantum Systems, ResilienX); competitors AeroVironment, DeltaQuad, Dropla Tech, Tekever, High Eye; counter-drone AirPlate, BlueShadow; no security tech or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "2027 exhibitors only partly out and the session list only partly readable. Earlier research mentions a civil use-case track; check whether Danish police or utilities join it.",
+  "confidence": "medium"
+ },
+ {
+  "id": 81,
+  "event": "Danish Emergency Preparedness Conference",
+  "verdict": "Refer to local partner",
+  "reason": "All Danish fire and emergency services meet here, over 1,200 people and 80 exhibitors in 2026, but there is no drone session. Our only row is the organiser, Danske Beredskaber, so the audience is relevant but our data cannot show any dock users. A Danish partner's stand is the right route, but no Danish partner is named yet.",
+  "dock_users": [],
+  "icp": [
+   "Danske Beredskaber (public safety, confirmed 2027, organiser)"
+  ],
+  "signals": "No drone session; no security tech, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "Big event with one row: exhibitors are not published and none of the 2026 speakers are on our lists. No Danish local partner named. Same city as the International Drone Show a week earlier.",
+  "confidence": "low"
+ },
+ {
+  "id": 176,
+  "event": "SJUK Leaders in Security, Manchester",
+  "verdict": "Go",
+  "reason": "An invitation-only day for about 250 senior UK security leaders, 70% at director level or above, which is exactly the enterprise-security room Kanchi ranks high. Past speakers, attendees and advisers include the BBC, National Highways, HSBC, Tesco, Vodafone, Unilever and Alstom, and Mott MacDonald sits on the 2027 advisory panel. Securitas AB (grey dock, USD 500m+) sat on the advisory panel and Allied Universal was a 2024 partner. There are no verified dock users in our rows, but a £7,500 stand buys direct access to this buyer group.",
+  "dock_users": [
+   "Securitas AB (grey, last edition 2026, USD 500m+ security company)",
+   "UK Home Office (grey, last edition, year not stated)"
+  ],
+  "icp": [
+   "Mott MacDonald (enterprise security, confirmed 2027)",
+   "BBC (enterprise security, last edition 2026)",
+   "National Highways (enterprise security, last edition 2026)",
+   "HSBC (enterprise security, last edition, year not stated)",
+   "Tesco (enterprise security, last edition, year not stated)",
+   "Vodafone (enterprise security, last edition, year not stated)",
+   "Global Switch (enterprise security, last edition, year not stated)",
+   "Fortnum & Mason (enterprise security, last edition, year not stated)",
+   "Royal Albert Hall (enterprise security, last edition, year not stated)",
+   "St Paul's Cathedral (enterprise security, last edition, year not stated)",
+   "The British Library (enterprise security, last edition, year not stated)",
+   "NBA (enterprise security, last edition, year not stated)",
+   "National Crime Agency (police, last edition, year not stated)",
+   "Unilever (enterprise security, older edition 2024)",
+   "Alstom (enterprise security, older edition 2024)",
+   "ASM Global (enterprise security, older edition 2024)",
+   "Co-op Live (enterprise security, older edition 2024)",
+   "Nuclear Restoration Services (enterprise security, older edition 2024)",
+   "International SOS (enterprise security, older edition 2024)",
+   "South Western Railway (enterprise security, older edition 2024)",
+   "Suntory Beverage & Food GB&I (enterprise security, older edition 2024)",
+   "Warner Bros. Studio Tour London (enterprise security, older edition 2024)",
+   "Allied Universal (security company, USD 500m+, older edition 2024)"
+  ],
+  "signals": "Security tech medium (Advancis, HID, Rhombus, Egnyte on stage in 2026); drone tech low; competitors Createc and echomis in the 2026 robotics and drones session; no champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "2027 speakers and partners not out, and no full 2026 speaker list was found. Many names come from the organiser's deck with no year. No verified DJI dock users in our rows.",
+  "confidence": "medium"
+ },
+ {
+  "id": 89,
+  "event": "Almedalen Week",
+  "verdict": "Refer to local partner",
+  "reason": "Sweden's political week, not a trade show: you host or join seminars in Swedish rather than book a stand. 2026 had 11 drone sessions and brought the National Police Commissioner (Swedish Police Authority, grey dock), Securitas (grey dock, USD 500m+), Swedbank's group security chief, Trafikverket and Svenska kraftnät. Airbus and Humberside Police (DJI docks) also appeared, but both are easier to meet elsewhere. This suits Amkvo, which can work the Swedish seminars.",
+  "dock_users": [
+   "Airbus (DJI, last edition 2026, FlytBase customer)",
+   "Humberside Police (DJI, last edition 2026)",
+   "Swedish Police Authority (grey, last edition 2026)",
+   "Securitas AB (grey, last edition 2026, USD 500m+ security company)",
+   "Securitas Sverige (grey, last edition 2026)"
+  ],
+  "icp": [
+   "Trafikverket (Swedish Transport Administration) (government, dock fit yes, last edition 2026)",
+   "Swedbank (enterprise security, last edition 2026)",
+   "Svenska kraftnät (enterprise security, last edition 2026)",
+   "Vattenfall (enterprise security, last edition 2026)",
+   "Ellevio (enterprise security, last edition 2026)",
+   "Ericsson (enterprise security, last edition 2026)",
+   "Länsförsäkringar (enterprise security, last edition 2026)",
+   "Myndigheten för civilt försvar (MCF, formerly MSB) (public safety, last edition 2026)",
+   "Brandskyddsföreningen (Swedish Fire Protection Association) (public safety, last edition 2026)",
+   "Swedish Coast Guard (coast guard, inferred)",
+   "SOS Alarm (public safety, older edition)"
+  ],
+  "signals": "Security tech: Teracom, Avarn Security; counter-drone Nordic Air Defence; competitors Arctic Aviation Hub, Svenska Drönarnätverket, Västervik Drone Science Park; no champions.",
+  "tech_partners": [],
+  "local_partner": "Amkvo (Sweden)",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 programme not out. Most enterprise rows are organisations hosting their own seminars, with no named person. With over 3,000 events, the drone and security share is small.",
+  "confidence": "medium"
+ },
+ {
+  "id": 95,
+  "event": "Danish Security Fair",
+  "verdict": "Attend with tech partner",
+  "reason": "Denmark's security fair, held every two years, with 128 exhibitors in 2025 and a talk on guarding sites with DJI Dock, so Danish security firms are already selling dock patrols. Securitas AB (grey dock, USD 500m+) exhibited, and DJI came with its resellers Boston Group and Droner.dk. It is too small for our own stand, but Milestone Systems is confirmed for 2027, so joining its stand is the way in.",
+  "dock_users": [
+   "Securitas AB (grey, last edition 2025, USD 500m+ security company)"
+  ],
+  "icp": [],
+  "signals": "Security tech medium (Milestone Systems, Genetec, Johnson Controls; Hikvision noted); drone tech DJI with dealers; no competitors or champions.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "2027 exhibitor list only partly out. Visitor names not known (2,200+ security professionals expected in 2025). No active Danish partner in CRM. Genetec exhibited in 2025 but is not yet confirmed for 2027.",
+  "confidence": "medium"
+ },
+ {
+  "id": 106,
+  "event": "Counter UAS Homeland Security Europe",
+  "verdict": "No-go",
+  "reason": "The whole event is about stopping hostile drones, which Secura does not sell. The police in the room are counter-drone teams: NPCC's less-lethal and counter-drone manager (a different team from the customer's DFR programme), Counter Terrorism Policing and the prison service's counter-drone taskforce. Gatwick, UEFA and the Spanish Ministry of Interior (DJI dock, 2025) are relevant names, but we meet the same UK police and venues at shows with the right agenda.",
+  "dock_users": [
+   "NPCC (DJI, last edition 2026, FlytBase customer, counter-drone team)",
+   "Spanish Ministry of Interior (DJI, older edition 2025)",
+   "UK Home Office (grey, older edition 2025)",
+   "Oslo Police District / Norwegian Police (grey, older edition 2025)"
+  ],
+  "icp": [
+   "Counter Terrorism Policing HQ (UK) (police, last edition 2026)",
+   "HM Prison and Probation Service: Counter-Drones Taskforce (prisons, last edition 2026)",
+   "Yorkshire and Humber Regional Organised Crime Unit (police, last edition 2026)",
+   "Gatwick Airport (enterprise security, last edition 2026)",
+   "UEFA (enterprise security, last edition 2026)",
+   "FIFA World Cup 2026 (enterprise security, last edition 2026)",
+   "Confederation of African Football (enterprise security, last edition 2026)",
+   "French Gendarmerie (Air Transport Gendarmerie / Paris Air Support Unit) (police, older edition 2025)",
+   "U.S. Customs and Border Protection (DHS) (police, older edition 2025)",
+   "Airpol (European network of airport law enforcement) (police, older edition 2025)",
+   "INTERPORTPOLICE (police, older edition 2025)"
+  ],
+  "signals": "Counter-drone very high (Robin Radar, D-Fend Solutions, Echodyne, Fortem Technologies, Terma and more); no security tech, competitors or champions on our rows.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "mixed",
+  "data_gaps": "2027 speakers not out. Earlier research says Taryn Evans spoke in 2026, but our rows show a different NPCC speaker, so treat that as unconfirmed.",
+  "confidence": "medium"
+ },
+ {
+  "id": 109,
+  "event": "DroneX",
+  "verdict": "Refer to local partner",
+  "reason": "The UK drone trade show, with 4,000 people and 152 exhibitors in 2026, so the agenda is drones rather than security. Still, Taryn Evans of NPCC (a FlytBase customer) gave a DFR trials talk in 2026, and British Transport Police, Avon and Somerset Police and Network Rail, all DJI dock users, are listed supporters. Coptrz or Heliguy can work these relationships for us at much lower cost.",
+  "dock_users": [
+   "NPCC (DJI, last edition 2026, FlytBase customer)",
+   "British Transport Police (DJI, last edition 2026, supporter)",
+   "Avon and Somerset Police (DJI, last edition 2026, supporter)",
+   "Network Rail (DJI, last edition 2026, supporter)"
+  ],
+  "icp": [
+   "London Fire Brigade (fire, last edition 2026)",
+   "National Highways (enterprise security, last edition 2026)",
+   "BT Group (enterprise security, last edition 2026)",
+   "National Grid (enterprise security, inferred)"
+  ],
+  "signals": "Drone tech very high, including dock makers Airborne Robotics and GDU Tech, and DJI (2026); counter-drone Ainstein, Phantom Defense, TUALCOM; no security tech; champion Taryn Evans spoke in 2026.",
+  "tech_partners": [],
+  "local_partner": "Heliguy; Coptrz (UK)",
+  "evidence_basis": "mixed",
+  "data_gaps": "2027 exhibitors only partly out and the session list is not readable. The police and Network Rail rows are supporter logos, not confirmed speakers or visitors.",
+  "confidence": "medium"
+ },
+ {
+  "id": 118,
+  "event": "FinnSec",
+  "verdict": "Refer to local partner",
+  "reason": "Finland's security fair, held every two years, with 86 exhibitors in 2025, mostly installers and integrators. Securitas AB (grey dock) and Verisure, both over USD 500m, exhibited, as did Milestone Systems and Hikvision. It runs beside the 7,500-person Security Fair on the same days, so one Finnish partner can walk both.",
+  "dock_users": [
+   "Securitas AB (grey, last edition 2025, USD 500m+ security company)"
+  ],
+  "icp": [
+   "Verisure (security company, USD 500m+, last edition 2025)"
+  ],
+  "signals": "Security tech medium (Milestone Systems, Hikvision, Honeywell, Motorola Solutions, Advancis); DJI reseller Boston Group exhibited; no competitors or champions.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Hikvision"
+  ],
+  "local_partner": "Skydata Finland (named for the Security Fair next door); Boston Group exhibited in 2025",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitors not out and the drone agenda was not readable. No local partner is named for FinnSec itself.",
+  "confidence": "medium"
+ },
+ {
+  "id": 119,
+  "event": "Security Fair (Turvallisuusmessut)",
+  "verdict": "Refer to local partner",
+  "reason": "A Finnish safety fair for authorities and workplaces, with over 7,500 people in 2025, held on the same days and site as FinnSec. Its 2025 speakers were rescue services and the Ministry of the Interior: Pirkanmaa Rescue Department, Helsinki Rescue School and the Finnish Fire Officers' Association. There is no drone content, so it suits Skydata Finland rather than a trip of our own.",
+  "dock_users": [],
+  "icp": [
+   "Pirkanmaan pelastuslaitos (Pirkanmaa Rescue Department) (fire, last edition 2025)",
+   "Helsingin Pelastuskoulu (Helsinki Rescue School) (fire, last edition 2025)",
+   "Suomen Palopäällystöliitto (Finnish Fire Officers' Association) (fire, last edition 2025)",
+   "Sisäministeriö (Finnish Ministry of the Interior) (government, dock fit maybe, last edition 2025)"
+  ],
+  "signals": "No drone sessions in 2025; no security tech, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "Skydata Finland",
+  "evidence_basis": "last edition",
+  "data_gaps": "Large event with only four rows; exhibitors not in our data. 2027 exhibitors not out.",
+  "confidence": "medium"
+ },
+ {
+  "id": 120,
+  "event": "The Emergency Tech Show",
+  "verdict": "Go",
+  "reason": "The strongest UK public-safety room in our data. Its 2026 speakers included 16 police and fire services with verified DJI docks, among them Greater Manchester Police, the Metropolitan Police, West Midlands Police, Lancashire Constabulary, Police Scotland and British Transport Police, plus NPCC, a FlytBase customer. Both champions spoke, Taryn Evans (NPCC) and Simon Bachelor (BTP), and a police panel covered drones as first responders. Over 8,000 people attend, so the scale clearly justifies our own stand.",
+  "dock_users": [
+   "NPCC (DJI, last edition 2026, FlytBase customer)",
+   "British Transport Police (DJI, last edition 2026)",
+   "Cleveland Police (DJI, last edition 2026)",
+   "Gloucestershire Police (DJI, last edition 2026)",
+   "Greater Manchester Fire and Rescue (DJI, last edition 2026)",
+   "Greater Manchester Police (DJI, last edition 2026)",
+   "Hampshire & Isle of Wight Constabulary (DJI, last edition 2026)",
+   "Hertfordshire Constabulary (DJI, last edition 2026)",
+   "Humberside Police (DJI, last edition 2026)",
+   "Lancashire Constabulary (DJI, last edition 2026)",
+   "Leicestershire Police (DJI, last edition 2026)",
+   "Merseyside Police (DJI, last edition 2026)",
+   "Metropolitan Police Service (DJI, last edition 2026)",
+   "North Yorkshire Police (DJI, last edition 2026)",
+   "Police Scotland (DJI, last edition 2026)",
+   "South Wales Police (DJI, last edition 2026)",
+   "West Midlands Police (DJI, last edition 2026)",
+   "Bedfordshire Police (DJI, older edition 2025)",
+   "Thames Valley Police and Hampshire & Isle of Wight Constabulary (grey, last edition 2026)",
+   "UK Home Office (grey, last edition 2026)",
+   "Network Rail (DJI, noted not counted 2027)"
+  ],
+  "icp": [
+   "Nottinghamshire Police (police, last edition 2026)",
+   "Kent Police (police, last edition 2026)",
+   "Dyfed-Powys Police (police, last edition 2026)",
+   "Wiltshire Police (police, last edition 2026)",
+   "North Wales Police (police, last edition 2026)",
+   "Civil Nuclear Constabulary (police, last edition 2026)",
+   "Police AI (national) (police, last edition 2026)",
+   "London Fire Brigade (fire, last edition 2026)",
+   "National Fire Chiefs Council (fire, last edition 2026)",
+   "Humberside Fire & Rescue (fire, last edition 2026)",
+   "Merseyside Fire and Rescue (fire, last edition 2026)",
+   "Northamptonshire Fire and Rescue (fire, last edition 2026)",
+   "Scottish Fire and Rescue Service (fire, last edition 2026)",
+   "Hertfordshire, Lancashire, Surrey, Essex, Norfolk, Avon and West Yorkshire fire services (fire, last edition 2026)",
+   "North West, North East, Yorkshire and Welsh ambulance services (EMS, last edition 2026)",
+   "Myndigheten för civilt försvar (MCF, formerly MSB) (public safety, last edition 2026)",
+   "NEC Birmingham (enterprise security, last edition 2026)",
+   "Waymo (enterprise security, last edition 2026)",
+   "Birmingham Airport (enterprise security, last edition 2026)",
+   "Microsoft National Policing (enterprise security, last edition 2026)"
+  ],
+  "signals": "Security tech light (Motorola Solutions, Honeywell); DJI exhibiting; no competitors recorded; both champions, Taryn Evans and Simon Bachelor, spoke in 2026.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "The current exhibitor list has only 41 names and the 2027 programme is not out, so the case rests on 2026 speakers. It now includes the Emergency Services Show on the same NEC dates.",
+  "confidence": "high"
+ },
+ {
+  "id": 127,
+  "event": "Sikringskonferansen",
+  "verdict": "Skip",
+  "reason": "A Norwegian government conference on protecting buildings, which is close to Secura's site-security pitch. But its two drone talks in 2026 were about stopping drones, and the only names we have are the organisers, Forsvarsbygg and NKSB. Too little to justify any effort, and no Norwegian partner is named.",
+  "dock_users": [],
+  "icp": [
+   "Forsvarsbygg (Norwegian Defence Estates Agency) (government, dock fit maybe, last edition 2026)"
+  ],
+  "signals": "Two counter-drone talks in 2026; no security tech, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "The full 2026 programme was read, but no speaker organisations beyond the organisers are in our rows. 2027 programme not out. Size not known.",
+  "confidence": "low"
+ },
+ {
+  "id": 129,
+  "event": "Sectech Sweden",
+  "verdict": "Refer to local partner",
+  "reason": "Sweden's security trade show, held every two years, with 3,324 visitors in 2025 and no drone content. Securitas Technology (Securitas group, grey dock, USD 500m+) exhibited and spoke, and Milestone Systems and Genetec both exhibited. It is a national installer show in a local market, so Amkvo should cover it, with a Milestone or Genetec stand as the fallback.",
+  "dock_users": [
+   "Securitas Technology (Securitas AB) (grey, last edition 2025, USD 500m+ security company)"
+  ],
+  "icp": [],
+  "signals": "Security tech present (Milestone Systems, Genetec); no drone tech, competitors or champions.",
+  "tech_partners": [
+   "Milestone Systems",
+   "Genetec"
+  ],
+  "local_partner": "Amkvo (Sweden)",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitors not out. End-user visitors not named. Amkvo is named for other Swedish events, not for this one.",
+  "confidence": "medium"
+ },
+ {
+  "id": 132,
+  "event": "Total Defence Fair",
+  "verdict": "No-go",
+  "reason": "Kanchi's call: \"No-go\". It is a Swedish civil and military defence fair, about 15,000 people and 400 exhibitors in 2026, and our only row is AMKVO exhibiting in 2026.",
+  "dock_users": [],
+  "icp": [],
+  "signals": "AMKVO (regional partner) exhibited in 2026; drone area planned.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "Not researched further, per Kanchi.",
+  "confidence": "high"
+ },
+ {
+  "id": 142,
+  "event": "International Security Expo",
+  "verdict": "Go",
+  "reason": "The UK homeland security show, 221 exhibitors in 2026, with protective-security buyers on stage. GardaWorld (a FlytBase customer with DJI docks) exhibited and spoke, and City of London Police and UK Border Force, both DJI dock users, spoke in 2026. Security leaders from UK Power Networks, KeolisAmey Docklands (DLR), SCS Railways (HS2), Pay.UK and Barts Health also spoke, and ABM UK, City Group Security (OCS) and Securitas UK are all over USD 500m. Axon and six counter-drone firms exhibit, which confirms the buyers are there.",
+  "dock_users": [
+   "GardaWorld (DJI, last edition 2026, FlytBase customer via ExoDrone)",
+   "City of London Police (DJI, last edition 2026)",
+   "UK Border Force (DJI, last edition 2026)",
+   "Network Rail (DJI, older edition 2025)",
+   "Metropolitan Police Service (DJI, older edition 2024)",
+   "NPCC (DJI, older edition, FlytBase customer)",
+   "UK Home Office (grey, older edition 2024)"
+  ],
+  "icp": [
+   "ABM UK (security company, USD 500m+, last edition 2026)",
+   "City Group Security (OCS) (security company, USD 500m+, last edition 2026)",
+   "Securitas UK (security company, USD 500m+, last edition 2026)",
+   "Mitie (security company, USD 500m+, older edition 2025)",
+   "UK Power Networks (enterprise security, last edition 2026)",
+   "KeolisAmey Docklands (DLR) (enterprise security, last edition 2026)",
+   "SCS Railways (HS2 contractor) (enterprise security, last edition 2026)",
+   "Pay.UK (enterprise security, last edition 2026)",
+   "Barts Health NHS Trust (enterprise security, last edition 2026)",
+   "CBRE (enterprise security, last edition 2026)",
+   "CVS Health Corporate Security (enterprise security, last edition 2026)",
+   "Red Sea Global (enterprise security, last edition 2026)",
+   "NaCTSO (Counter Terrorism Policing) (police, last edition 2026)",
+   "London Fire Brigade (fire, last edition 2026)",
+   "HM Prison & Probation Service (prisons, last edition 2026)",
+   "INTERPORTPOLICE (police, last edition 2026)",
+   "South Brunswick Township Police Department (police, last edition 2026)",
+   "College of Policing (police, older edition 2025)",
+   "UAE Ministry of Interior (government, dock fit yes, older edition)",
+   "Heathrow Airport (enterprise security, older edition)",
+   "National Grid (enterprise security, older edition)",
+   "British Land (enterprise security, older edition)",
+   "Emirates Stadium (Arsenal) (enterprise security, older edition)"
+  ],
+  "signals": "Security tech high (Motorola Solutions, Gallagher, Senstar, Verkada, Star Robotics and more); counter-drone high (D-Fend Solutions, DroneShield, Robin Radar, Sentrycs); competitors Axon and DRONE BAND; no champions recorded.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 exhibitors not out, and the 2027 dates (24 to 25 Nov) differ from 2026 (29 to 30 Sep). None of Milestone Systems, Genetec or Hikvision is on our rows.",
+  "confidence": "high"
+ },
+ {
+  "id": 158,
+  "event": "Border Management Without Borders",
+  "verdict": "Skip",
+  "reason": "An academic and government border conference in Narva with about 200 people and no drone content. Border police are the right type, with the Estonian Police and Border Guard Board, Finnmark Police and Frontex speaking in 2026, but there are no dock users and the format is academic. Too few leads to justify any effort.",
+  "dock_users": [],
+  "icp": [
+   "Estonian Police and Border Guard Board (PPA) (police, last edition 2026)",
+   "Finnmark Police (Norway) (police, last edition 2026)",
+   "State Border Guard Service of Ukraine (police, last edition 2026)",
+   "Norwegian Police University College (police, last edition 2026)",
+   "Frontex (government, dock fit yes, last edition 2026)",
+   "Estonian Ministry of the Interior (government, dock fit maybe, last edition 2026)"
+  ],
+  "signals": "Security tech: Cybernetica only; no drone tech, competitors or champions.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 date not set and the 2027 programme is not out.",
+  "confidence": "medium"
+ },
+ {
+  "id": 165,
+  "event": "Norwegian Fire Service Conference",
+  "verdict": "Skip",
+  "reason": "The Norwegian civil protection directorate's yearly conference, with fire services such as Trøndelag, Brann Midt and Ofoten Brann, plus DSB and the Public Roads Administration, both plausible dock users. But there was no drone session in 2024, 2025 or 2026, no dock users appear, and no Norwegian partner is named to send. Too little to justify any effort.",
+  "dock_users": [],
+  "icp": [
+   "DSB (Norwegian Directorate for Civil Protection) (government, dock fit yes, last edition 2026)",
+   "Norwegian Public Roads Administration (government, dock fit yes, last edition 2026)",
+   "Trøndelag brann- og redningstjeneste (fire, last edition 2026)",
+   "Brann Midt (fire, last edition 2026)",
+   "Midt-Hedmark brann- og redningsvesen (fire, last edition 2026)",
+   "Ofoten Brann (fire, last edition 2026)",
+   "Norges brannskole (Fire and Rescue School) (fire, last edition 2026)",
+   "PST (Police Security Service) (police, last edition 2026)"
+  ],
+  "signals": "No drone sessions in three years; no security tech, competitors or champions recorded.",
+  "tech_partners": [],
+  "local_partner": "",
+  "evidence_basis": "last edition",
+  "data_gaps": "2027 date not set and stands are not listed. Size not known.",
+  "confidence": "medium"
+ }
+]

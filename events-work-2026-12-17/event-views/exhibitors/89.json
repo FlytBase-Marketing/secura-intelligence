@@ -1,0 +1,51 @@
+[
+{
+"org": "Nordic Air Defence",
+"kind": "cuas",
+"status": "l",
+"role": "Speaker-company at Almedalen Week 2026: Swedish interceptor C-UAS; panel at Dagens industri/Ericsson drone-threat seminar",
+"src": "https://almedalsveckan.info/rg/almedalsveckan/officiellt-program/program-2026?search=dr\u00f6nare"
+},
+{
+"org": "Teracom",
+"kind": "sectech",
+"status": "l",
+"role": "Speaker-company at Almedalen Week 2026: critical comms network operator; organiser of seminar on Ukraine drone-war lessons",
+"src": "https://almedalsveckan.info/rg/almedalsveckan/officiellt-program/program-2026?search=dr\u00f6nare"
+},
+{
+"org": "V\u00e4stervik Drone Science Park",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Almedalen Week 2026: panel at Governo Insikt crisis-preparedness seminar",
+"src": "https://almedalsveckan.info/rg/almedalsveckan/officiellt-program/program-2026?search=dr\u00f6nare"
+},
+{
+"org": "Arctic Aviation Hub",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Almedalen Week 2026: drone test area; panels at FKG low-altitude-economy and Transportf\u00f6retagen 'Dr\u00f6nare \u2013 hot eller m\u00f6jlighet?'",
+"src": "https://almedalsveckan.info/rg/almedalsveckan/officiellt-program/program-2026?search=dr\u00f6nare"
+},
+{
+"org": "Svenska Dr\u00f6narn\u00e4tverket",
+"kind": "drone",
+"status": "l",
+"role": "Speaker-company at Almedalen Week 2026: Swedish drone network; Transportf\u00f6retagen drone seminar",
+"src": "https://almedalsveckan.info/rg/almedalsveckan/officiellt-program/program-2026?search=dr\u00f6nare"
+},
+{
+"org": "Securitas Sverige",
+"kind": "sectech",
+"status": "l",
+"role": "Speaker-company at Almedalen Week 2026: security services (guarding + electronic security); organised 'personskydd' seminar and co-organised hybrid-threat seminar with KPMG; on 4 other panels",
+"src": "https://almedalsveckan.info/rg/almedalsveckan/officiellt-program/program-2026?search=Securitas"
+},
+{
+"org": "Avarn Security",
+"kind": "sectech",
+"status": "l",
+"role": "Speaker-company at Almedalen Week 2026: security services; Almega S\u00e4kerhetsf\u00f6retagen panels",
+"src": "https://almedalsveckan.info/rg/almedalsveckan/officiellt-program/program-2026?search=Securitas"
+}
+]

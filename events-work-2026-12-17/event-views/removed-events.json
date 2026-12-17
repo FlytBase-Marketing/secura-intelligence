@@ -1,0 +1,49 @@
+{
+  "about": "Events taken out of the master data at Kanchi's request. They stay in events.json and in the research files (gaps/<id>-status.json says what was searched), but the master Sheet leaves them out.",
+  "said": "Kanchi, 16 Dec 2026: delete all the events with no organisations found yet from the master sheet",
+  "events": [
+    {
+      "id": 15,
+      "n": "Austrian Fire Service Leadership Seminars"
+    },
+    {
+      "id": 40,
+      "n": "Brno Emergency Medicine Days"
+    },
+    {
+      "id": 55,
+      "n": "National Firefighters' Congress"
+    },
+    {
+      "id": 63,
+      "n": "Austrian Cities and Towns Congress"
+    },
+    {
+      "id": 72,
+      "n": "Protection Technologies / PozhTech"
+    },
+    {
+      "id": 112,
+      "n": "Public Authority Days"
+    },
+    {
+      "id": 166,
+      "n": "Customs Directors' Conference"
+    },
+    {
+      "id": 102,
+      "n": "HUSUM WIND",
+      "said": "Kanchi, 16 Dec 2026: we can remove HUSUM WIND from the database"
+    },
+    {
+      "id": 28,
+      "n": "Congress of Mayors of Romania",
+      "said": "Kanchi's rule of 16 Dec (delete events with no organisations found); it became empty when its only rows, organisers, were deleted in the 'Other' cleanup"
+    },
+    {
+      "id": 100,
+      "n": "SJA Leaders in Security, Dallas–Fort Worth",
+      "said": "Kanchi's rule of 16 Dec (delete events with no organisations found); it became empty when its only rows, organisers, were deleted in the 'Other' cleanup"
+    }
+  ]
+}

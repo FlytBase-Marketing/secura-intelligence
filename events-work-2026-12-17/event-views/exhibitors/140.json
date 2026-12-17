@@ -1,0 +1,58 @@
+[
+{
+"org": "Drone Volt",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at Milipol 2025",
+"src": "https://live.euronext.com/en/products/equities/company-news/2025-11-28-drone-volt-achieves-record-results-milipol-and-confirms"
+},
+{
+"org": "Dronivo",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at Milipol 2025 (Milan 17 VTOL)",
+"src": "https://armyrecognition.com/news/aerospace-news/2025/milipol-2025-german-dronivo-presents-milan-17-vtol-drone-with-new-reconnaissance-payloads"
+},
+{
+"org": "Elistair",
+"kind": "drone",
+"status": "l",
+"role": "Exhibitor at Milipol 2025 (tethered drones)",
+"src": "https://www.armyrecognition.com/archives/archives-land-defense/defense-news-army-2025/milipol-2025-frances-elistair-unveils-khronos-dual-payload-advancing-aerial-tactical-support-capabilities"
+},
+{
+"org": "Aaronia",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at Milipol 2025",
+"src": "https://www.everythingrf.com/news/details/21131-aaronia-showcases-its-drone-detection-and-defense-system-at-milipol-paris-2025"
+},
+{
+"org": "ParaZero",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at Milipol 2025 (DefendAir)",
+"src": "https://www.unmannedsystemstechnology.com/2025/11/parazero-to-showcase-advanced-defendair-counter-drone-solutions-at-milipol-paris-2025/"
+},
+{
+"org": "Thales",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at Milipol 2025",
+"src": "https://thalesgroup.com/en/news-centre/events/milipol"
+},
+{
+"org": "HGH",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at Milipol 2025",
+"src": "https://www.milipol.com/en/press-area/exhibitors-press-release/hgh"
+},
+{
+"org": "Rohde & Schwarz",
+"kind": "cuas",
+"status": "l",
+"role": "Exhibitor at Milipol 2025",
+"src": "https://www.rohde-schwarz.com/jp/_251618.html"
+}
+]

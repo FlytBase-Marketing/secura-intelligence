@@ -1,0 +1,20 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "exhibitors",
+   "size": 153,
+   "read": "full",
+   "source": "https://dronexpo.co.uk/exhibitors"
+  },
+  {
+   "year": 2026,
+   "kind": "exhibitors",
+   "read": "none",
+   "note": "paywalled resellers only"
+  }
+ ],
+ "no_list": false,
+ "note": "153 exhibitors listed, labelled DroneX UK 2027. Mostly components and batteries. No DJI or DJI dealer on the list so far.",
+ "rows": 21
+}
