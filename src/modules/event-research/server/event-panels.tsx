@@ -7,7 +7,7 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime, type FieldDef } from "../rules/fields";
-import { ACCOUNT_TYPES, DECISIONS, HOW_WE_GO, buildColumns, emptyIndustryText, groupOf, matchesSearch, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, DECISIONS, HOW_WE_GO, industrySplit, shownDecision, buildColumns, emptyIndustryText, groupOf, matchesSearch, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell, SuggestionLine } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -29,7 +29,7 @@ const text = (row: RecordRow, field: string): string | null => {
 type HomeParams = { tab?: string; object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string };
 
 /**
- * Event research home. Three views of the same data: Priority events, Calendar: all events (the user's design
+ * Event research home. Four views of the same data: Priority events, Calendar: all events, Security vs drone (the user's designs
  * "Main page", 17 Dec 2026) and Table (every list as an editable table).
  */
 export async function EventResearchHome({ sp }: { sp: HomeParams }) {
@@ -41,19 +41,26 @@ export async function EventResearchHome({ sp }: { sp: HomeParams }) {
       </EmptyState>
     );
   }
-  const tab = sp.tab === "table" || sp.object ? "table" : sp.tab === "calendar" ? "calendar" : "priority";
+  const tab = sp.tab === "table" || sp.object ? "table" : sp.tab === "calendar" ? "calendar" : sp.tab === "security-drone" ? "security-drone" : "priority";
   const { events, byEvent } = await getEventOverview();
   const tabs = [
     { label: "Priority events", href: BASE, count: events.filter((e) => val(e, "priority") === true).length },
     { label: "Calendar: all events", href: `${BASE}?tab=calendar`, count: events.length },
+    { label: "Security vs drone", href: `${BASE}?tab=security-drone` },
     { label: "Table", href: `${BASE}?tab=table` },
   ];
-  const active = tab === "table" ? `${BASE}?tab=table` : tab === "calendar" ? `${BASE}?tab=calendar` : BASE;
+  const active = tab === "priority" ? BASE : `${BASE}?tab=${tab}`;
   return (
     <Stack gap={4}>
       <PageHeader title="Secura - 2027 Event Prioritization" />
       <Tabs label="View" active={active} items={tabs} />
-      {tab === "table" ? <EventResearchListPanel sp={sp} embedded /> : <MainTable tab={tab} events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />}
+      {tab === "table" ? (
+        <EventResearchListPanel sp={sp} embedded />
+      ) : tab === "security-drone" ? (
+        <SecurityDroneView events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
+      ) : (
+        <MainTable tab={tab} events={events} byEvent={byEvent} q={sp.q?.trim() ?? ""} />
+      )}
     </Stack>
   );
 }
@@ -137,11 +144,11 @@ function EventRow({ e, cols, today, decisionField }: { e: RecordRow; cols: Event
 }
 
 /** The search bar above the Priority / Calendar table: a plain GET form, so a search is a link that can be shared. */
-function SearchBar({ tab, q, shown, total }: { tab: "priority" | "calendar"; q: string; shown: number; total: number }) {
-  const clear = tab === "calendar" ? `${BASE}?tab=calendar` : BASE;
+function SearchBar({ tab, q, shown, total }: { tab: "priority" | "calendar" | "security-drone"; q: string; shown: number; total: number }) {
+  const clear = tab === "priority" ? BASE : `${BASE}?tab=${tab}`;
   return (
     <form method="get" action={BASE} role="search" className={s.searchBar}>
-      {tab === "calendar" ? <input type="hidden" name="tab" value="calendar" /> : null}
+      {tab !== "priority" ? <input type="hidden" name="tab" value={tab} /> : null}
       <Input className={s.searchInput} type="search" name="q" defaultValue={q} placeholder="Search events, places, accounts, partners" aria-label="Search events" />
       <Button type="submit">Search</Button>
       {q ? (
@@ -153,6 +160,89 @@ function SearchBar({ tab, q, shown, total }: { tab: "priority" | "calendar"; q: 
         </>
       ) : null}
     </form>
+  );
+}
+
+/**
+ * Security vs drone (the user's design "6. Views", Kanchi's Venn rule): each event counts its security and drone
+ * organisations from Attendance and their Type, and falls in Security only, Both or Drone only. Worked out live.
+ */
+function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEvent: Map<string, SummaryRow[]>; q: string }) {
+  const all = events.map((e) => ({ e, split: industrySplit(byEvent.get(e.id) ?? []) }));
+  const rows = all.filter((r) => matchesSearch([r.e.name, text(r.e, "place"), text(r.e, "country"), text(r.e, "dates_2027")], byEvent.get(r.e.id) ?? [], q));
+  const bySize = (a: (typeof rows)[number], b: (typeof rows)[number]) =>
+    b.split.security + b.split.drone - (a.split.security + a.split.drone) || (a.e.name ?? "").localeCompare(b.e.name ?? "");
+  const col = (c: "security" | "both" | "drone") => rows.filter((r) => r.split.circle === c).sort(bySize);
+  const security = col("security");
+  const both = col("both");
+  const drone = col("drone");
+  const empty = rows.filter((r) => r.split.circle === null).length;
+  const legend = ["Secura", "Tech partner", "Local partner", "Skip", "No-go"];
+  const list = (items: typeof rows) => (
+    <ol className={s.vennList}>
+      {items.map(({ e, split }) => {
+        const d = shownDecision(val(e, "priority") === true, text(e, "decision"), false);
+        return (
+          <li key={e.id} className={s.vennRow} data-d={d}>
+            <Link href={`${BASE}/event/${e.id}`} className={s.vennName} title={`${e.name ?? ""}: ${d}`}>
+              {e.name?.trim() || "No name"}
+            </Link>
+            <span className={s.vennNum} aria-label={`${split.security} security, ${split.drone} drone`}>
+              {split.security} + {split.drone}
+            </span>
+          </li>
+        );
+      })}
+      {items.length === 0 ? <li className={s.none}>None</li> : null}
+    </ol>
+  );
+  return (
+    <Stack gap={4}>
+      <SearchBar tab="security-drone" q={q} shown={rows.length} total={all.length} />
+      <div className={s.tabRow}>
+        <p className={s.vennIntro}>
+          Security industry means buyers (police, public safety, security companies, enterprise security, government) plus security and public-safety tech. Drone industry means DJI,
+          drone competitors, drone tech and counter-drone. Events in the middle put both worlds in one room. The numbers on each event are security + drone organisations, from every
+          edition we have.
+        </p>
+        <div className={s.legend}>
+          {legend.map((d) => (
+            <span key={d}>
+              <span className={s.sw} data-d={d} /> {d}
+            </span>
+          ))}
+        </div>
+      </div>
+      <figure className={s.venn}>
+        <svg viewBox="0 0 420 210" role="img" aria-label={`${security.length} events security only, ${both.length} both, ${drone.length} drone only`}>
+          <circle cx="150" cy="105" r="98" className={s.vennSec} />
+          <circle cx="270" cy="105" r="98" className={s.vennDrone} />
+          <text x="100" y="108" className={s.vennBig}>{security.length}</text>
+          <text x="100" y="132" className={s.vennSmall}>security only</text>
+          <text x="210" y="108" className={s.vennBig}>{both.length}</text>
+          <text x="210" y="132" className={s.vennSmall}>both</text>
+          <text x="320" y="108" className={s.vennBig}>{drone.length}</text>
+          <text x="320" y="132" className={s.vennSmall}>drone only</text>
+        </svg>
+        {empty ? <figcaption className={s.none}>{empty} {empty === 1 ? "event has" : "events have"} no security or drone organisations recorded yet.</figcaption> : null}
+      </figure>
+      <div className={s.vennCols}>
+        {(
+          [
+            ["Security industry only", security, "security"],
+            ["Both", both, "both"],
+            ["Drone industry only", drone, "drone"],
+          ] as const
+        ).map(([title, items, k]) => (
+          <section key={k} className={s.vennCol}>
+            <h2 className={s.vennHead} data-k={k}>
+              {title} <span>{items.length}</span>
+            </h2>
+            {list(items)}
+          </section>
+        ))}
+      </div>
+    </Stack>
   );
 }
 

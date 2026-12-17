@@ -853,3 +853,124 @@ a.chip:hover {
   color: var(--ink-body);
   cursor: pointer;
 }
+
+/* ───── Security vs drone ───── */
+.vennIntro {
+  margin: 0;
+  max-width: 70ch;
+  font-size: var(--fs-small);
+  color: var(--ink-body);
+}
+.venn {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s2);
+}
+.venn svg {
+  width: min(100%, 420px);
+  height: auto;
+}
+.vennSec {
+  fill: var(--paper-300);
+  fill-opacity: 0.85;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.vennDrone {
+  fill: var(--lime-200);
+  fill-opacity: 0.6;
+  stroke: var(--lime-deep);
+  stroke-width: 1.5;
+}
+.vennBig {
+  font-size: 34px;
+  font-weight: 500;
+  text-anchor: middle;
+  fill: var(--ink);
+}
+.vennSmall {
+  font-size: 12px;
+  text-anchor: middle;
+  fill: var(--ink-body);
+}
+.vennCols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--s4);
+  align-items: start;
+}
+.vennCol {
+  border: 1px solid var(--line-control);
+  background: var(--surface);
+}
+.vennHead {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s3);
+  padding: 12px 14px;
+  font-size: 17px;
+  font-weight: 600;
+  background: var(--forest);
+  color: var(--paper);
+}
+.vennHead span {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+}
+.vennHead[data-k="both"] {
+  color: var(--lime);
+}
+.vennHead[data-k="drone"] {
+  background: var(--lime);
+  color: var(--on-lime);
+}
+.vennList {
+  list-style: none;
+  margin: 0;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.vennRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s2);
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--hairline);
+  background: var(--surface);
+  font-size: var(--fs-small);
+}
+.vennName {
+  /* a class keeps the app's link arrow off the names */
+}
+.vennRow a {
+  color: var(--ink);
+  text-decoration: none;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.vennRow a:hover {
+  text-decoration: underline;
+}
+.vennNum {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-body);
+}
+.vennRow[data-d="Secura"] { background: var(--lime); border-color: var(--lime); }
+.vennRow[data-d="Local partner"] { background: var(--lime-200); border-color: var(--lime-200); }
+.vennRow[data-d="Tech partner"] { border: 1.5px solid var(--forest); }
+.vennRow[data-d="Skip"] { border: 1px dashed var(--muted); }
+.vennRow[data-d="No-go"] { background: var(--paper-300); border-color: var(--paper-300); }
+.vennRow[data-d="No-go"] a,
+.vennRow[data-d="No-go"] .vennNum { text-decoration: line-through; color: var(--muted); }

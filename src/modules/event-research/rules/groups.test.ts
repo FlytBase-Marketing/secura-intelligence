@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cityOf, daysLabel, daysUntil, monthOf, todayIso } from "./dates";
-import { buildColumns, decisionChange, emptyIndustryText, groupOf, matchesSearch, priorityChange, shownDecision, type SummaryRow } from "./groups";
+import { buildColumns, decisionChange, emptyIndustryText, groupOf, industrySide, industrySplit, matchesSearch, priorityChange, shownDecision, type SummaryRow } from "./groups";
 
 const row = (name: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org: name, name, type, dji: false, kp: false, in27: false, past: true, ...o });
 
@@ -124,5 +124,31 @@ describe("matchesSearch", () => {
   it("every word must match", () => {
     expect(matchesSearch(["Sectech Sweden", "Stockholm"], people, "sectech genetec")).toBe(true);
     expect(matchesSearch(["Sectech Sweden", "Stockholm"], people, "sectech axis")).toBe(false);
+  });
+});
+
+describe("industrySide and industrySplit (Kanchi's Venn rule)", () => {
+  it.each([
+    ["Met Police", "Police & public safety", "security"],
+    ["Genetec", "Security industry tech partner", "security"],
+    ["Motorola Solutions", "Security tech", "security"],
+    ["DJI", "DJI and dealers", "drone"],
+    ["Dedrone", "Counter-drone", "drone"],
+    ["Skydio", "Drone competitor", "drone"],
+    ["Heliguy", "Regional partner", null],
+    ["ASTRID", "Regional partner", "security"],
+    ["LUGN Security", null, "security"],
+  ] as const)("%s (%s) → %s", (name, type, side) => {
+    expect(industrySide({ name, type })).toBe(side);
+  });
+  const r = (org: string, type: string, o: Partial<SummaryRow> = {}): SummaryRow => ({ event: "e", org, name: org, type, dji: false, kp: false, in27: false, past: true, ...o });
+  it.each([
+    [[r("A", "Police & public safety"), r("B", "Security tech")], { security: 2, drone: 0, circle: "security" }],
+    [[r("A", "Police & public safety"), r("D", "Drone competitor")], { security: 1, drone: 1, circle: "both" }],
+    [[r("D", "Drone competitor"), r("C", "Counter-drone")], { security: 0, drone: 2, circle: "drone" }],
+    [[r("P", "Regional partner")], { security: 0, drone: 0, circle: null }],
+    [[r("A", "Police & public safety", { past: false })], { security: 0, drone: 0, circle: null }],
+  ] as const)("split %#", (rows, expected) => {
+    expect(industrySplit(rows)).toEqual(expected);
   });
 });

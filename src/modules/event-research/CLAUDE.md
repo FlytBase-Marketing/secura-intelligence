@@ -14,11 +14,12 @@
 - Results of the database's functions are parsed with Zod (`server/types.ts`); there are no generated types for this project yet.
 - Screen words: field type names are Twenty's (`FIELD_TYPE_WORDS`); field labels come from Kanchi's Sheets; "AI suggestion", Accept, Dismiss, Activity, Details, Related records are the app's existing words.
 
-**Three views of the same data (user's designs, 17 Dec 2026)**
-- `/event-research` = `EventResearchHome`: tabs **Priority events** (Priority is ticked, soonest first), **Calendar: all events** (by month) and **Table** (`?tab=table` or any `?object=`: the generic editable table).
+**Four views of the same data (user's designs, 17 Dec 2026)**
+- `/event-research` = `EventResearchHome`: tabs **Priority events** (Priority is ticked, soonest first), **Calendar: all events** (by month), **Security vs drone** (`?tab=security-drone`: Venn of events by who attends, `industrySplit`) and **Table** (`?tab=table` or any `?object=`: the generic editable table).
 - `/event-research/event/<id>` = `EventResearchEventPanel`: the event page (Key signals, 2027 edition / Past editions, Accounts, Industry, figures, Costs, Floor plan and decks, Team notes, About the event). `?fields=1`, and every other object, shows the generic record page with all fields and the activity.
 - **Priority and decision rules** (`rules/groups.ts`, tested; the user's words): Not priority is a Skip, saved together in one change; back to Priority clears a Skip or No-go; picking Secura, Local partner or Tech partner makes the event a priority; picking Skip or No-go makes it not a priority. No-go reads as Skip on the main page.
 - **Chip columns** (`buildColumns`): Accounts in 2027, Security tech, Partners going, Drone industry, Past editions, worked out from Attendance and the organisation's Type, DJI dock and Known partner. The grouping of types lives in code, not in the data (Kanchi's rule).
+- **Security vs drone** (`industrySide`, `industrySplit`, Kanchi's Venn rule): security side = account types + security tech + Kanchi's named list; drone side = DJI and dealers, drone competitors, drone tech, counter-drone; regional partners and integrators on neither. Distinct organisations across every edition; worked out live, no field on the event.
 - "In N days" uses the event's Start date and India's day (`rules/dates.ts`).
 - Decks go to the events project's private bucket `event-decks` (≤ 15 MB; the app's server-action limit is 16 MB) and are opened with 1-hour signed links.
 
