@@ -7,7 +7,7 @@ import { Button, CountryFlag, EmptyState, Input, PageHeader, Small, Stack, Tabs,
 import { costTotal } from "../rules/costs";
 import { daysLabel, daysUntil, monthOf, todayIso } from "../rules/dates";
 import { formatDateTime, type FieldDef } from "../rules/fields";
-import { ACCOUNT_TYPES, DECISIONS, HOW_WE_GO, industrySplit, placeEvent, shownDecision, buildColumns, emptyIndustryText, groupOf, matchesSearch, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
+import { ACCOUNT_TYPES, buildColumns, emptyIndustryText, groupOf, industrySplit, matchesSearch, placeEvent, shownLevel, type ChipColumn, type EventColumns, type SummaryRow } from "../rules/groups";
 import { EditableCell, SuggestionLine } from "../ui/editable-cell";
 import { AddNoteForm, AddSignalForm, AddSourceForm, RemoveButton, UploadDeck } from "../ui/event-page-forms";
 import s from "../ui/event-views.module.css";
@@ -132,7 +132,7 @@ function EventRow({ e, cols, today, decisionField }: { e: RecordRow; cols: Event
           <CountryFlag code={text(e, "country")} name={null} />
           {text(e, "place") ?? "Place not set"}
         </span>
-        <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} options={HOW_WE_GO} variant="main" />
+        <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="main" />
         {suggestion && decisionField ? <SuggestionLine field={decisionField} suggestion={suggestion} /> : null}
       </div>
       <ChipCell col={cols.accounts27} empty={none} keyColumn />
@@ -180,7 +180,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
           {
             id: e.id,
             name: e.name?.trim() || "No name",
-            decision: shownDecision(val(e, "priority") === true, text(e, "decision"), false),
+            decision: shownLevel(val(e, "priority") === true, text(e, "decision")) ?? "No level",
             security: split.security,
             drone: split.drone,
             circle: place.circle,
@@ -190,7 +190,7 @@ function SecurityDroneView({ events, byEvent, q }: { events: RecordRow[]; byEven
         ]
       : [],
   );
-  const legend = ["Secura", "Tech partner", "Local partner", "Skip", "No-go"];
+  const legend = ["L1", "L2", "L3", "Skip"];
   return (
     <Stack gap={4}>
       <SearchBar tab="security-drone" q={q} shown={rows.length} total={all.length} />
@@ -242,7 +242,7 @@ async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calen
         {search}
         <div className={s.tabRow}>
           <Small>
-            {inTab.length} priority {inTab.length === 1 ? "event" : "events"}, soonest first. Switch any event to Not priority here, or to Priority in the calendar.
+            {inTab.length} priority {inTab.length === 1 ? "event" : "events"}, soonest first.
           </Small>
           <Legend />
         </div>
@@ -273,7 +273,7 @@ async function MainTable({ tab, events, byEvent, q }: { tab: "priority" | "calen
     <Stack gap={3}>
       {search}
       <div className={s.tabRow}>
-        <Small>All {inTab.length} events by month. An event that is not a priority is a Skip.</Small>
+        <Small>All {inTab.length} events by month. An event that is not a priority shows Skip until you pick a level.</Small>
         <Legend />
       </div>
       <div className={s.scroll}>
@@ -406,7 +406,7 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
           </div>
         </div>
         <div>
-          <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} options={DECISIONS} variant="event" />
+          <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="event" />
           {e._suggestions.decision && fields.get("decision") ? <SuggestionLine field={fields.get("decision") as FieldDef} suggestion={e._suggestions.decision} /> : null}
           <div className={s.heroIndustry}>
             <span className={s.mono}>Industry</span>
