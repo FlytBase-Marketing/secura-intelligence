@@ -18,7 +18,7 @@ const attendanceSchema = z.array(
     name: z.string(),
     type: z.string().nullable(),
     dji: z.boolean(),
-    /** any dock fact (DJI dock Yes or No); missing before migration 009 */
+    /** any dock fact (DJI dock Yes or No); missing before migration 010 */
     dock: z.boolean().default(false),
     dock_brand: z.string().nullable(),
     revenue: z.string().nullish(),

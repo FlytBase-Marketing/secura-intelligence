@@ -757,7 +757,7 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
               <span className={s.mono}>Read so far</span>
               {edit("coverage")}
             </div>
-            {/* Whether the 2027 lists are out (migration 009), not what our research has covered. Empty = nobody checked. */}
+            {/* Whether the 2027 lists are out (migration 010), not what our research has covered. Empty = nobody checked. */}
             {fields.has("exhibitors_2027") ? (
               <div className={s.costRow}>
                 <span className={s.mono}>2027 exhibitor list</span>

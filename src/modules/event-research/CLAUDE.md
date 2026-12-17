@@ -22,7 +22,7 @@
 - **Chip columns** (`buildColumns`): Accounts in 2027, Security tech, Partners going, Drone industry, Past editions, worked out from Attendance and the organisation's Type, DJI dock and Known partner. The grouping of types lives in code, not in the data (Kanchi's rule).
 - **Security vs drone** (`industrySide`, `industrySplit`, Kanchi's Venn rule): security side = account types + security tech + Kanchi's named list; drone side = DJI and dealers, drone competitors, drone tech, counter-drone; regional partners and integrators on neither. Distinct organisations across every edition, worked out live. **Event › Industry** (Security / Both / Drone, set by a person) wins over the attendees (`placeEvent`); empty = worked out. On the view: drag an event to another column, or use its ⋯ Move to menu (the non-drag alternative), to set it; "Back to default" clears it (the event page dropdown calls it Default). A hand-set event shows "Set by hand", and when the attendees point elsewhere, what they say.
 - **Sticky header** (List view): the dark header row sticks under the 64px top bar and the page scrolls (`overflow-x: clip`); below 1400px wide the table is its own full-height scroll box.
-- **Event page Accounts list** (`accountOrder`, `revenueLine`, `cleanNote`): DJI dock users first with a lime row, then other dock facts (grey dot, "Dock, DJI not confirmed (brand)"), then the rest; known revenue under the type ("USD 454.6 million · 2025"; "Not published" hidden). Needs `event_attendance` from migration 009 (`dock`, `revenue`, `revenue_period`).
+- **Event page Accounts list** (`accountOrder`, `revenueLine`, `cleanNote`): DJI dock users first with a lime row, then other dock facts (grey dot, "Dock, DJI not confirmed (brand)"), then the rest; known revenue under the type ("USD 454.6 million · 2025"; "Not published" hidden). Needs `event_attendance` from migration 010 (`dock`, `revenue`, `revenue_period`).
 - "In N days" uses the event's Start date and India's day (`rules/dates.ts`).
 - Decks go to the events project's private bucket `event-decks` (≤ 15 MB; the app's server-action limit is 16 MB) and are opened with 1-hour signed links.
 
@@ -38,6 +38,6 @@
 
 ## 2027 exhibitor and speaker lists
 `exhibitors_2027` / `speakers_2027` (Select: Not published yet / Published, not read yet / Published and read; migration
-`events-work-2026-12-17/db/migrations/009_list_status.sql`) say whether each 2027 list is out, checked on the event's own
+`events-work-2026-12-17/db/migrations/010_list_status.sql`) say whether each 2027 list is out, checked on the event's own
 site. Empty shows as "Not checked yet". The event page shows these, not `still_to_research` (the research sheet's note on
 what our research had not covered, still in the Master sheet). Never fill "Not published yet" without checking the site.

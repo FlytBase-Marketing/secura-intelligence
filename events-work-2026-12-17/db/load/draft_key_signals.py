@@ -27,7 +27,7 @@ for e in events:
     if any(r['in27'] and r['name'].lower().startswith('dji') for r in R): sig.append(('For', 'DJI is confirmed for 2027.'))
     kp = [r['name'] for r in R if r['kp'] and r['in27']]
     if kp: sig.append(('For', f"Known partners confirmed for 2027: {names(kp)}."))
-    # No "Still to check" line: whether the 2027 lists are out lives in exhibitors_2027 / speakers_2027 (009).
+    # No "Still to check" line: whether the 2027 lists are out lives in exhibitors_2027 / speakers_2027 (010).
     for i, (kind, line) in enumerate(sig):
         out.append({'id': str(uuid.uuid5(NS, f"{e['id']}|{i}")), 'name': line, 'event': e['id'], 'kind': kind, 'position': i})
 print('\\set ON_ERROR_STOP on')

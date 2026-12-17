@@ -1,4 +1,4 @@
-"""Fills Event › 2027 exhibitor list / 2027 speaker list (migration 009) from the web check of 17 Dec 2026,
+"""Fills Event › 2027 exhibitor list / 2027 speaker list (migration 010) from the web check of 17 Dec 2026,
 event-views/lists-2027/results.json (one entry per event: what the event's own site showed, with the page and a line of
 evidence). Only fills fields nobody has set yet, so a person's value always wins; "unclear" is left empty (the page
 says "Not checked yet"). Matched on event_id. Prints SQL for db/psql.sh -1 -f -, one batch (source AGENT), so

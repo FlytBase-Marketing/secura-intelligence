@@ -22,6 +22,6 @@ begin
        and created_by_name = 'Draft key signals from the data (Claude, 17 Dec 2026)'
        and updated_by_name = created_by_name
   loop
-    perform public.delete_record('key_signal', r.id, 'AI_ON_COMMAND', 'Kanchi', 'Replaced by 2027 exhibitor list / 2027 speaker list (009)');
+    perform public.delete_record('key_signal', r.id, 'AI_ON_COMMAND', 'Kanchi', 'Replaced by 2027 exhibitor list / 2027 speaker list (010)');
   end loop;
 end $$;
