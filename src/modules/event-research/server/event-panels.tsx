@@ -423,12 +423,12 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
             </span>
             {days ? <span className={s.daysDark}>{days}</span> : null}
           </div>
+          <div className={s.heroLine} role="group" aria-label="Level and industry">
+            <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="event" />
+            {e._suggestions.decision && fields.get("decision") ? <SuggestionLine field={fields.get("decision") as FieldDef} suggestion={e._suggestions.decision} why /> : null}
+            <IndustrySelect id={e.id} value={text(e, "industry")} hint={industryHint} />
+          </div>
         </div>
-        <aside className={s.heroPanel} aria-label="Level and industry">
-          <PriorityControls id={e.id} name={name} priority={val(e, "priority") === true} decision={text(e, "decision")} variant="event" />
-          {e._suggestions.decision && fields.get("decision") ? <SuggestionLine field={fields.get("decision") as FieldDef} suggestion={e._suggestions.decision} why /> : null}
-          <IndustrySelect id={e.id} value={text(e, "industry")} hint={industryHint} />
-        </aside>
       </header>
 
       <div className={s.body}>
