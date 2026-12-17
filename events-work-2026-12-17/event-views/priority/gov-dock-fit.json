@@ -1,0 +1,830 @@
+{
+ "about": "Which government orgs could plausibly run drone docks (Kanchi, 16 Dec: be cautious; NATO would not be a good dock user). yes = counted as an ICP account in the priority score. maybe = shown, NOT counted, for Kanchi to decide. no = not counted (defence, aviation regulators, EU and international bodies, research, policy-only). A draft for Kanchi to vet.",
+ "orgs": [
+  {
+   "org": "163 official foreign delegations",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "ANCI (Italian municipalities association)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Amt der Oö. Landesregierung",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Armed Forces CBRN School",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Armáda ČR (Czech Armed Forces)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Asian Development Bank",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Austrian Federal Ministry of the Interior (DSN, critical infrastructure protection)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "BABS (Swiss Federal Office for Civil Protection)",
+   "dock_fit": "yes",
+   "why": "civil protection operations"
+  },
+  {
+   "org": "BDBOS (German public safety radio agency)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Bahrain Ministry of Interior",
+   "dock_fit": "yes",
+   "why": "commands the police directly"
+  },
+  {
+   "org": "Belgian FPS Home Affairs",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Belgian security and police authorities (French Security Days)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Berlin Senate Department for the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Brandenburg Ministry of the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "British Red Cross",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Bundesheer (Austrian Armed Forces)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Bundesministerium für Europa, Integration und Familie",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Bundesministerium für Inneres (BMI)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Bundeswehr",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "CISA (US)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Cabinet Office (resilience)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Cabinet Office COBR Directorate",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Catalan Government, Interior Department",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Celní správa ČR (Czech Customs)",
+   "dock_fit": "yes",
+   "why": "customs field operations"
+  },
+  {
+   "org": "City of Amsterdam",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "City of Barcelona",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "City of Mechelen",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "City of Mikkeli",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "City of Nice",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "City of Rome",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "City of Rotterdam",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "DALO (Danish Defence Acquisition and Logistics Organisation)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "DSB (Norwegian Directorate for Civil Protection)",
+   "dock_fit": "yes",
+   "why": "civil protection operations"
+  },
+  {
+   "org": "Danish Defence",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Department for Transport (Aviation Security)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Deutscher Wetterdienst",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Dubai Civil Aviation Authority",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Dubai Customs",
+   "dock_fit": "yes",
+   "why": "ports and borders"
+  },
+  {
+   "org": "Dubai Municipality",
+   "dock_fit": "yes",
+   "why": "city operations, Dubai already uses docks"
+  },
+  {
+   "org": "Dubai Ports and Borders Security Council",
+   "dock_fit": "yes",
+   "why": "ports and borders"
+  },
+  {
+   "org": "Dubai State Security Department",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Dublin City / Atlanta / Coimbra / Tokyo",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "EASA",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "ENAC (Italian civil aviation authority)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "EUAM (EU Advisory Mission)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "EUROCONTROL",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Embassy of Ukraine in Sweden",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Estonian Academy of Security Sciences",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Estonian Defence Forces",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Estonian Ministry of the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Estonian Ministry of the Interior / Estonian Academy of Security Sciences",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "European Commission",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "European Commission DG HOME",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "European Commission Joint Research Centre",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "European External Action Service",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "European Investment Bank",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "European Parliament (SEDE / Civil Protection Mechanism rapporteur)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Europol",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "FAA Advanced Aviation Technologies",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "FMV (Swedish Defence Materiel Administration)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Foreign government delegations (ES, DE, SE, PL, IT, FR, CH, NATO, UN)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Former US Secret Service (keynote)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Forsvarsbygg (Norwegian Defence Estates Agency)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "French Ministry of the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Frontex",
+   "dock_fit": "yes",
+   "why": "border surveillance"
+  },
+  {
+   "org": "Försvarsdepartementet (Swedish Ministry of Defence)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Försvarshögskolan (Swedish Defence University)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "GACA (General Authority of Civil Aviation)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "German Federal Armed Forces",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "German Federal Ministry of Transport",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "German Federal Ministry of the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Hellenic Ministry of Digital Governance",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Hellenic Ministry of Maritime Affairs",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Hellenic Ministry of National Defence",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "ICAO",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "INTERPOL",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "ISPRA / SNPA (national environmental protection system)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "India Ministry of Home Affairs",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Interior Ministers of Bavaria, Baden-Württemberg, Lower Saxony, Hesse, Thuringia, Saarland, Bremen",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Israel Ministry of Defense (SIBAT) national pavilion",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Italian Ministry of the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "JESIP",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Jordanian security authorities (official delegation)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Justizwache",
+   "dock_fit": "yes",
+   "why": "prison perimeter security"
+  },
+  {
+   "org": "KACST (King Abdulaziz City for Science and Technology)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Lewisham Council",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "London Borough of Redbridge / LB Hounslow / North East Lincolnshire Council",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Luftfartstilsynet (Norwegian CAA)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "MassDOT Aeronautics Division",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Minister Coordinator of Special Services (Poland)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Ministerie van Defensie",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Ministerstvo vnitra – GŘ HZS ČR",
+   "dock_fit": "yes",
+   "why": "Czech Fire Rescue Service HQ"
+  },
+  {
+   "org": "Ministry of Infrastructure and Water Management (MIW)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Ministry of Justice and Public Security (Norway)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Ministry of Municipalities and Housing",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Moravian-Silesian Region",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "NASA",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NATO",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NATO Allied Rapid Reaction Corps",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NATO SHAPE",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NATO SOFCOM",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NCTV",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NHS Grampian (NHSG)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NIPV",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NKSB (Norwegian Centre of Expertise for Building Security)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "NVE (Norwegian Water Resources and Energy Directorate)",
+   "dock_fit": "yes",
+   "why": "dams, floods, landslides"
+  },
+  {
+   "org": "National Industrial Development Center (NIDC)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Niedersächsisches Landesamt für Brand- und Katastrophenschutz",
+   "dock_fit": "yes",
+   "why": "fire and disaster protection"
+  },
+  {
+   "org": "Nigeria Customs Service",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Nkom",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Norwegian National Security Authority (NSM)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Norwegian Public Roads Administration",
+   "dock_fit": "yes",
+   "why": "road and bridge inspection, incidents"
+  },
+  {
+   "org": "Parliament of Finland",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Polish Armament Agency",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Polish Ministry of State Assets",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Qatar Ministry of Interior",
+   "dock_fit": "yes",
+   "why": "commands the police directly"
+  },
+  {
+   "org": "Regeringen (Swedish Government)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Regierungspräsidium Freiburg",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Region Gotland",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Regione Autonoma Valle d'Aosta / ARPA Valle d'Aosta",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Regione Emilia-Romagna (Centro di Competenza Droni)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Regione Sardegna",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Regione Toscana",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Regione del Veneto / ARPAV (VEDRO project)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Rhineland-Palatinate Ministry of the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Romanian security authorities (official delegation)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "SIRA (Dubai)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Saudi Ministry of Interior",
+   "dock_fit": "yes",
+   "why": "commands the police directly"
+  },
+  {
+   "org": "Secretaría de Economía de Nuevo León",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Security Industry Authority (SIA)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Sisäministeriö (Finnish Ministry of the Interior)",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Slovenian Ministry of Defence / Slovenian Armed Forces",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Slovenian Ministry of the Interior",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Spanish Ministry of Interior",
+   "dock_fit": "yes",
+   "why": "already a DJI dock user (National Police)"
+  },
+  {
+   "org": "Standing Conference of Interior Ministers (IMK) / Hamburg",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "State of Michigan",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Statsbygg",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Statsforvalteren i Nordland",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Swedish Armed Forces",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Swedish Ministry of Justice",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Swiss Armed Forces Cyber Command",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Säpo (Swedish Security Service)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "The Royal Household",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Trafikverket (Swedish Transport Administration)",
+   "dock_fit": "yes",
+   "why": "rail and road infrastructure, like Network Rail"
+  },
+  {
+   "org": "Transport Canada",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Turkish Defence Industries Secretariat (SSB)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "UAE Ministry of Interior",
+   "dock_fit": "yes",
+   "why": "commands the police directly"
+  },
+  {
+   "org": "UK Border Force",
+   "dock_fit": "yes",
+   "why": "border patrol"
+  },
+  {
+   "org": "UK Civil Aviation Authority",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "UK Defence Innovation (UKDI)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "UK Health Security Agency",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "UK Home Office",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "UK Ministry of Defence",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "UK MoD Joint C-UAS Office",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "UK Parliament Security Department",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "UN Office of Counter-Terrorism (UNOCT)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "UNODC",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "US DHS, FAA and ICE",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "US Secret Service",
+   "dock_fit": "maybe",
+   "why": "policy level or local body; the operating units may use drones, but this org itself is not a clear dock user"
+  },
+  {
+   "org": "Västerviks kommun",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "Vězeňská služba ČR (Prison Service)",
+   "dock_fit": "yes",
+   "why": "prison perimeter security"
+  },
+  {
+   "org": "Worcestershire County Council (Emergency Planning)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "World Bank Group",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "ZITiS (German Central Office for IT in the Security Sector)",
+   "dock_fit": "no",
+   "why": ""
+  },
+  {
+   "org": "eu-LISA",
+   "dock_fit": "no",
+   "why": ""
+  }
+ ]
+}

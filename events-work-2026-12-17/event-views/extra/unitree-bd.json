@@ -1,0 +1,18 @@
+[
+ {"event": 122, "org": "Boston Dynamics", "status": "Older edition", "year": "2025", "role": "Exhibitor", "person": "Booth 249", "type": "Security tech",
+  "source": "https://bostondynamics.com/event/2025-international-association-of-chiefs-of-police-conference/", "note": "Also on the IACP 2025 exhibitor list PDF (policechiefmagazine.org) as 'Boston Dynamics 249'. Denver."},
+ {"event": 122, "org": "Boston Dynamics", "status": "Last edition", "year": "2026", "role": "Exhibitor", "person": "Booth 451", "type": "Security tech",
+  "source": "https://bostondynamics.com/?p=9897", "note": "Boston Dynamics' own event page, Orange County Convention Center."},
+ {"event": 30, "org": "Boston Dynamics", "status": "Last edition", "year": "2026", "role": "Exhibitor", "person": "Stand 35065", "type": "Security tech",
+  "source": "https://bostondynamics.com/event/isc-west/", "note": "Boston Dynamics' own event page: Spot shown at ISC West 2026, Las Vegas."},
+ {"event": 60, "org": "Boston Dynamics", "status": "Older edition", "year": "2025", "role": "Exhibitor", "person": "Booth 4015", "type": "Security tech",
+  "source": "https://bostondynamics.com/?p=9158", "note": "Boston Dynamics' own event page for XPONENTIAL 2025."},
+ {"event": 105, "org": "Boston Dynamics", "status": "Older edition", "year": "2024", "role": "Demo on ASSA ABLOY's stand", "person": "", "type": "Security tech",
+  "source": "https://assaabloy.com/group/en/news-media/stories/news/assa-abloy-collaborates-with-boston-dynamics", "note": "Spot shown with ASSA ABLOY at GSX 2024, not its own booth. Not on the GSX 2027 exhibitor index (340 so far, read 16 Dec)."},
+ {"event": 11, "org": "Boston Dynamics", "status": "Noted, not counted", "year": "Not stated", "role": "Product shown by a reseller", "person": "", "name": "Spot X-DiS (ELP GmbH)", "type": "Security tech",
+  "source": "https://enforcetac.com/en/exhibitors-products/e/elp-gmbh-european-logistic-partners/spot-x-dis", "note": "Spot was listed as a product of exhibitor ELP GmbH (European Logistic Partners), not by Boston Dynamics itself. Year not stated; the page now returns 404."},
+ {"event": 30, "org": "Unitree", "status": "Last edition", "year": "2026", "role": "Exhibitor", "person": "", "name": "Unitree Robotics/YuShu TECHNOLOGY CO.,LTD", "type": "Security tech",
+  "source": "https://www.kokoquest.com/tradeshows/isc-west-2026", "note": "On the ISC West 2026 A-Z exhibitor index (858 exhibitors)."},
+ {"event": 2, "org": "Unitree", "status": "Inferred", "year": null, "role": "Robot shown by others", "person": "", "name": "", "type": "Security tech",
+  "source": "https://www.thenationalnews.com/news/uae/2026/01/13/firefighting-robot-dogs-to-tackle-high-rise-blazes-in-dubai", "note": "Intersec 2026: a firefighting 'B2W' robot dog was shown. B2W is a Unitree model, but the article does not name the maker or the stand. Brand not confirmed."}
+]

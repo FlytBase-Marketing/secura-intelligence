@@ -1,0 +1,67 @@
+{
+ "_about": "Display rules shared by BOTH dashboards (Kanchi 16 Dec: the data is just data; rules belong to the dashboard). Data files hold facts only.",
+ "dock_green": "Green chip/row = org with DJI dock evidence (dock brand = DJI in the data). Other brands or brand unknown = grey 'DJI not confirmed'.",
+ "dock_is_never_a_category": true,
+ "drone_column_order": [
+  "DJI first",
+  "then drone competitors",
+  "then drone industry tech",
+  "then counter-drone"
+ ],
+ "highlight_known_partners": [
+  "SoundThinking",
+  "ShotSpotter",
+  "Genetec",
+  "Milestone",
+  "Hexagon",
+  "Avigilon",
+  "Securiton",
+  "Sirius Insights",
+  "DataFromSky",
+  "IoT squared",
+  "AI View Group"
+ ],
+ "venn_security_side_extra": [
+  "ASTRID",
+  "LUGN Security",
+  "MSS Security",
+  "Titan Protection",
+  "Belgian Police",
+  "FS Systems",
+  "Solectric",
+  "Navigate",
+  "EMY"
+ ],
+ "champions_flag": [
+  {
+   "name": "Taryn Evans",
+   "org": "Met Police / NPCC drones"
+  },
+  {
+   "name": "Simon Bachelor",
+   "org": "British Transport Police"
+  },
+  {
+   "name": "Christiaan De Ridder",
+   "org": "Politie Westkust (Belgium)"
+  }
+ ],
+ "split_2027_vs_past": true,
+ "no_keynote_or_speaking_advice": true,
+ "status_labels": {
+  "c": "Confirmed 2027",
+  "l": "Last edition",
+  "o": "Older edition",
+  "i": "Inferred",
+  "n": "Noted (organiser list or deck, not counted)"
+ },
+ "_highlight_note": "Advancis removed 16 Dec 2026: Kanchi says it is a security tech company, not a partner.",
+ "drone_name_order": [
+  "DJI",
+  "Skydio",
+  "Flock Safety",
+  "BRINC",
+  "Hextronics"
+ ],
+ "_drone_name_order_note": "Kanchi, 16 Dec 2026: \"if Skydio is present it should always be the first in drone industry. DJI > Skydio > Flock > BRINC > hextronics\". These names come first in the drone column, in this order; everything else follows drone_column_order."
+}

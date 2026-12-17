@@ -1,0 +1,191 @@
+{
+ "about": "Draft agenda tags for Kanchi to vet (16 Dec 2026). Her rule: drone-only or cross-industry agendas are Not for Secura, even with leads (may still suit FlytBase). Drone-only = the research note says the whole event is about drones, unmanned systems or counter-drone. Cross-industry = the event is not about security or public safety. Everything else is untagged.",
+ "events": [
+  {
+   "id": 174,
+   "event": "Nordic Security Summit",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones. 2027 talks include the Swedish police on drone policing, FIFA, UEFA and CISA."
+  },
+  {
+   "id": 8,
+   "event": "Unmanned Nordic Conference",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones: 13 sessions on day 1 of 2027, 28 in 2026."
+  },
+  {
+   "id": 20,
+   "event": "DRONERESPONDERS National Conference",
+   "agenda": "drone-only",
+   "basis": "The whole event is about public safety drones. 2027 session list not readable."
+  },
+  {
+   "id": 24,
+   "event": "XPONENTIAL Europe",
+   "agenda": "drone-only",
+   "basis": "The whole event is about unmanned systems. Session list not readable."
+  },
+  {
+   "id": 31,
+   "event": "DroneCon",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones: 4 panels in 2026"
+  },
+  {
+   "id": 32,
+   "event": "Dronitaly",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones: 23 sessions in 2026"
+  },
+  {
+   "id": 60,
+   "event": "XPONENTIAL",
+   "agenda": "drone-only",
+   "basis": "The whole event is about unmanned systems: 46 drone sessions in 2026, several on first responders"
+  },
+  {
+   "id": 65,
+   "event": "Drone Seminar in Mikkeli",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones. Session list not readable."
+  },
+  {
+   "id": 69,
+   "event": "DroneVation & Defence",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones, mostly military"
+  },
+  {
+   "id": 73,
+   "event": "UAS Forum Sweden",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones. Swedish police spoke in 2025 on stopping them."
+  },
+  {
+   "id": 79,
+   "event": "International Drone Show",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones. Session list only partly readable."
+  },
+  {
+   "id": 91,
+   "event": "SADEX",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones: 8 sessions in 2025. One covered drones in oil and gas, and none covered policing."
+  },
+  {
+   "id": 99,
+   "event": "Commercial UAV Expo",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones. 2026 had sessions on first responders and on running many docks."
+  },
+  {
+   "id": 106,
+   "event": "Counter UAS Homeland Security Europe",
+   "agenda": "drone-only",
+   "basis": "The whole event is about counter-drone"
+  },
+  {
+   "id": 109,
+   "event": "DroneX",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones. Session list not readable."
+  },
+  {
+   "id": 162,
+   "event": "DroneHorizon",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones. Session list not readable."
+  },
+  {
+   "id": 163,
+   "event": "DronTech Asia",
+   "agenda": "drone-only",
+   "basis": "The whole event is about drones: 11 talks in 2026, including disaster relief, military use and buying counter-drone systems. None on policing or docks."
+  },
+  {
+   "id": 6,
+   "event": "Web Summit Qatar",
+   "agenda": "cross-industry",
+   "basis": "Large technology and start-up event. Over 30,000 people in 2026."
+  },
+  {
+   "id": 89,
+   "event": "Almedalen Week",
+   "agenda": "cross-industry",
+   "basis": "Sweden's political week, with over 3,000 events in 2026."
+  },
+  {
+   "id": 17,
+   "event": "PDAC Convention",
+   "agenda": "cross-industry",
+   "basis": "The world's biggest mineral exploration convention."
+  },
+  {
+   "id": 45,
+   "event": "EXPO-GAS",
+   "agenda": "cross-industry",
+   "basis": "Gas industry fair. Over 140 exhibitors in 2025."
+  },
+  {
+   "id": 134,
+   "event": "Smart City Expo World Congress",
+   "agenda": "cross-industry",
+   "basis": "The world's biggest smart city event. Over 27,000 people in 2026."
+  },
+  {
+   "id": 53,
+   "event": "Portugal Smart Cities Summit",
+   "agenda": "cross-industry",
+   "basis": "Portugal's smart city event for mayors and city teams. Over 5,300 people in 2026."
+  },
+  {
+   "id": 138,
+   "event": "AfricaCom",
+   "agenda": "cross-industry",
+   "basis": "African telecoms event."
+  },
+  {
+   "id": 10,
+   "event": "GOVSATCOM",
+   "agenda": "cross-industry",
+   "basis": "Government satellite communications conference. 1,500 people in 2026."
+  },
+  {
+   "id": 43,
+   "event": "LIMA",
+   "agenda": "cross-industry",
+   "basis": "Maritime and aerospace exhibition. Runs every two years. 350,000 visitors in 2025, public included."
+  },
+  {
+   "id": 80,
+   "event": "IPMI Conference & Expo",
+   "agenda": "cross-industry",
+   "basis": "Parking industry show."
+  },
+  {
+   "id": 101,
+   "event": "TEFMA Conference",
+   "agenda": "cross-industry",
+   "basis": "University facilities managers' conference."
+  },
+  {
+   "id": 139,
+   "event": "CITE Annual Conference",
+   "agenda": "cross-industry",
+   "basis": "Technology conference for Californian schools."
+  },
+  {
+   "id": 77,
+   "event": "ITS Canada",
+   "agenda": "cross-industry",
+   "basis": "Traffic and transport technology conference."
+  },
+  {
+   "id": 88,
+   "event": "InCabin.Sensing Europe",
+   "agenda": "cross-industry",
+   "basis": "Sensors inside cars."
+  }
+ ]
+}

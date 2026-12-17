@@ -1,0 +1,200 @@
+[
+ {
+  "org": "Försvarsdepartementet (Swedish Ministry of Defence)",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Per Bolinder",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Västerviks kommun",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Harald Hjalmarson; Ulf Nilsson",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Radelgo",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Juha Artama",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Sweden Dynamics",
+  "type": "Drone competitor",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Sebastian Merlöv",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "FMV (Swedish Defence Materiel Administration)",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Johan Gullman-Strand",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Monava",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Alexander Hebbe",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "MCF (Swedish Civil Contingencies Agency)",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Åke Holmgren",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "NCC",
+  "type": "Enterprise security",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Rémy Nordin",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Försvarsmakten (Swedish Armed Forces)",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Magnus Frykvall",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Försvarshögskolan (Swedish Defence University)",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Viktoriya Fedorchak",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "AM Printservice",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Ulf Qviberg",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Agtech Sweden",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Per Frankelius; Magnus Samuelsson",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Regeringen (Swedish Government)",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Carl-Oskar Bohlin",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Visgrid",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Daniel Forsgren",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "UADUT",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Denys Sviatokum",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Grafren",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Erik Khranovskyy",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "WARA Public Safety (WASP Research Arena)",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Jesper Tordenlid",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Rapid Säkerhet",
+  "type": "Security company",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Mats B. Adman",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "T2 Data",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Peter Pennsäter; Mikael Ekbom",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Embassy of Ukraine in Sweden",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Svitlana Zalishchuk",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "NATO SHAPE",
+  "type": "Government",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "speaker",
+  "person": "Marc Lobel",
+  "source": "https://uasforumsweden.se/talare/"
+ },
+ {
+  "org": "Västervik Drone Science Park",
+  "type": "Other",
+  "year": 2026,
+  "status": "Last edition",
+  "role": "organiser",
+  "person": "Richard Granberg",
+  "source": "https://uasforumsweden.se/talare/"
+ }
+]

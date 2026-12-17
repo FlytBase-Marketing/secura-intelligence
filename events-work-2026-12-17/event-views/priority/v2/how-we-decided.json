@@ -1,0 +1,10 @@
+[
+ "How these verdicts were made (16 Dec 2026)",
+ "No score and no formula. Every event was read row by row from the master data (all ~2,000 rows, every source and deep sweep) and given one verdict by reasoning, following Kanchi's logic.",
+ "What counts, in order: 1) verified dock users (DJI dock green is strongest; FlytBase customers count; grey docks are secondary). 2) ICP accounts without a dock: security companies over USD 500m, enterprise security leaders, police and public safety, and government agencies that could plausibly run docks (Government dock fit tab, \"yes\" only). About five ICP accounts feel like one dock user. 3) Signals that confirm a good event: security tech (counts more), drone tech, drone competitors present (a plus), champions Taryn Evans, Simon Bachelor and Christiaan De Ridder.",
+ "Evidence: 2027-confirmed rows count most when a real 2027 exhibitor or speaker list is out. One or two 2027 partner rows do not mean the list is out. Otherwise the last edition is used, then older editions. Inferred rows count as real but weaker. Thin data is treated as a data gap, not as \"no leads\".",
+ "Go: Secura attends itself. Attend with tech partner: join the Milestone, Genetec or Hikvision booth. Refer to local partner: small, regional or national event for the named partner. Skip: right kind of event, too few leads. No-go: agenda does not fit Secura (drone-only, cross-industry, defence) or Kanchi's hard no-gos.",
+ "Kanchi's own calls are kept as she made them (Kanchi call = Yes). Verdicts are a starting point for Kanchi, Nitin and Vaishali to discuss, not a ranking.",
+ "Why four events showed 0 leads in the old draft: ASTRID User Days (the Belgian police dock zones, incl. Politie Westkust and CARMA, are Inferred rows, which the old scoring dropped); Athens Defence Summit (only defence and EU government rows, all rated no or maybe); BALTEXPO (one row for a 286-exhibitor show, a data gap); ACA Winter Conference (one 2027 Genetec row made the old logic treat the 2027 list as out, which dropped Allied Universal).",
+ "Files: event-views/priority/v2/ (BRIEF.md, all-events.json, verdicts.json)."
+]

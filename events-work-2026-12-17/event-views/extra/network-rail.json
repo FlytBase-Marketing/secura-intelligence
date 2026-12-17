@@ -1,0 +1,50 @@
+[
+ {
+  "event": 109,
+  "org": "Network Rail",
+  "name": "",
+  "status": "Last edition",
+  "year": "2026",
+  "role": "Supporter",
+  "person": "",
+  "type": "Enterprise security",
+  "source": "https://dronexpo.co.uk/supported-by/network-rail",
+  "note": "Listed as a supporting organisation on the DroneX site (2026 edition)."
+ },
+ {
+  "event": 142,
+  "org": "Network Rail",
+  "name": "",
+  "status": "Older edition",
+  "year": "2025",
+  "role": "Speaker",
+  "person": "Dr Aaron Gracey, Head of Emergency Management, Operational Security & Police Liaison",
+  "type": "Enterprise security",
+  "source": "https://www.internationalsecurityexpo.com/speakers-ise?azletter=G",
+  "note": "Listed under 'Speakers 2025'. Not on the 2026 list."
+ },
+ {
+  "event": 142,
+  "org": "Network Rail",
+  "name": "",
+  "status": "Older edition",
+  "year": "2024",
+  "role": "Speaker",
+  "person": "Dr Aaron Gracey, Head of Emergency Management, Operational Security & Police Liaison",
+  "type": "Enterprise security",
+  "source": "https://www.internationalsecurityexpo.com/speakers-ise?azletter=G",
+  "note": "Listed under 'Speakers 2024'."
+ },
+ {
+  "event": 120,
+  "org": "Network Rail",
+  "name": "",
+  "status": "Noted, not counted",
+  "year": "2027",
+  "role": "Customer of an exhibitor (Excelerate Technology, stand H80)",
+  "person": "",
+  "type": "Enterprise security",
+  "source": "https://www.emergencytechshow.com/exhibitor-press-releases/live-streaming-body-worn-cameras-delivering-safety-and-reassurance-in-the-moment",
+  "note": "Excelerate's ETS 2027 exhibitor press release says Network Rail has adopted its UAV Streamer for drone live-streaming. Network Rail itself is not listed as an exhibitor or speaker, so this shouldn't be counted as attendance."
+ }
+]

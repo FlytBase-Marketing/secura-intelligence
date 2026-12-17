@@ -1,0 +1,32 @@
+---
+name: One name per organisation (dedup)
+description: How duplicate org names are merged in the master data and checked on every build
+---
+- Kanchi, 16 Dec: she found AACE listed twice at ETS, as "AACE (Association of Ambulance Chief Executives)" and "Association of Ambulance Chief Executives". Keep only the first, and make sure dedup happens everywhere.
+- How dedup works now (master/build_master.py):
+  - Explicit merges are stored as data: org-facts.json entries with same_as (the other spellings). The canonical name is that entry's org.
+  - Accents are folded in nk(), so Oesía = Oesia. verify.py folds them too.
+  - Every other org gets the name its sources use most, preferring the exact-key spelling. Other spellings show in "Name at the event".
+  - Dock rows (e.dk) are also looked up under the merged name, so merges don't drop dock links.
+  - Every build checks for possible duplicates still left: a name inside brackets, initials, the same name plus a generic word, or near-identical spelling. They go to stats.dupes and the master Sheet's Data issues tab.
+  - Pairs checked and found to be different orgs go in org-facts.json not_same, so they stop being flagged. Examples: Nedap vs NSM, Securitas Technology vs Securitas AB, and lumped delegation rows.
+- Merged on 16 Dec:
+  - AACE variants
+  - UVT into Unmanned Vehicle Technologies
+  - the BBK variants
+  - Försvarsmakten into Swedish Armed Forces
+  - Kustbevakningen into Swedish Coast Guard
+  - MCF/MSB into Myndigheten för civilt försvar
+  - all NPCC units into "NPCC (National Police Chiefs’ Council)"
+  - NSM
+  - Statens vegvesen
+  - the Dutch Politie units into Netherlands Police
+  - the Swedish Police variants
+  - Metropolitan Police into Metropolitan Police Service
+  - all Home Office units, including Homeland Security Group and ESMCP, into UK Home Office
+  - DroneSense into Versaterm (DroneSense)
+  - DeTect Global into DeTect
+  - Result: rows went from 1,940 to 1,934 and orgs from 1,140 to 1,072.
+- Not merged and unsure: "DroneSense AI" (at Intersec and DroneX 2027) may be a different company from Versaterm's DroneSense.
+- AACE is typed Police & public safety, like every other ambulance service.
+- clean.py, which feeds the new dashboard, reads the same same_as entries but does not fold accents yet. Fix that in the one-time dashboard rebuild.

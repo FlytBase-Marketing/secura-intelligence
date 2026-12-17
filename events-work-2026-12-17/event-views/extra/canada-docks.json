@@ -1,0 +1,50 @@
+[
+ {
+  "event": 71,
+  "org": "Royal Canadian Mounted Police (RCMP)",
+  "name": "Hsbo forum (HSBO 2027)",
+  "status": "Confirmed 2027",
+  "year": "2027",
+  "role": "Speaker",
+  "person": "Jim McLeod; David Charbonneau",
+  "type": "Police & public safety",
+  "source": "https://hsbo.org/hsbo-2027/",
+  "note": "Named in the preliminary 2027 programme (maritime / high-speed boat operations). Already in gaps/71.json, so dedupe against it."
+ },
+ {
+  "event": 122,
+  "org": "Toronto Police Service (TPS)",
+  "name": "IACP Annual Conference",
+  "status": "Older edition",
+  "year": "2025",
+  "role": "Award winner and presenters",
+  "person": "Three TPS forensic genealogists (IACP forensic science award); five TPS members asked to present (antisemitism, victim services, disinformation, social media)",
+  "type": "Police & public safety",
+  "source": "https://www.tps.ca/media-centre/stories/?tag=iacp",
+  "note": "TPS story dated 23 Oct 2025 about IACP 2025 in Denver. Replaces the existing Inferred TPS row at IACP. The 2026 edition was not checked for TPS."
+ },
+ {
+  "event": 36,
+  "org": "Toronto Fire Services (TFS)",
+  "name": "FDIC International",
+  "status": "Last edition",
+  "year": "2026",
+  "role": "Award recipient (ISFSI Instructor of the Year) at the opening ceremony, 22 Apr 2026",
+  "person": "Brent Brooks, Acting District Chief",
+  "type": "Police & public safety",
+  "source": "https://www.fireengineering.com/fdic-coverage/brent-brooks-isfsi-instructor-of-the-year-2026/",
+  "note": "The article (13 Jan 2026) says the award is scheduled for the FDIC 2026 opening ceremony."
+ },
+ {
+  "event": 36,
+  "org": "Toronto Fire Services (TFS)",
+  "name": "FDIC International",
+  "status": "Older edition",
+  "year": "2025",
+  "role": "FDIC Advisory Board member; long-time FDIC instructor",
+  "person": "Brent Brooks, Acting District Chief",
+  "type": "Police & public safety",
+  "source": "https://www.fdic.com/news/fdic-international-appoints-toronto-fd-member-brent-brooks-advisory-board",
+  "note": "Appointed to the advisory board on 12 May 2025."
+ }
+]

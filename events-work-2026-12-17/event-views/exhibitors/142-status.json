@@ -1,0 +1,19 @@
+{
+ "lists": [
+  {
+   "year": 2026,
+   "kind": "exhibitors",
+   "size": 221,
+   "read": "full"
+  },
+  {
+   "year": 2027,
+   "kind": "exhibitors",
+   "read": "none",
+   "note": "not published yet"
+  }
+ ],
+ "no_list": false,
+ "note": "Strong C-UAS presence (DroneShield, D-Fend, Robin Radar, Sentrycs, Revector, R&S). No DJI or drone-dock vendors besides Axon.",
+ "rows": 25
+}

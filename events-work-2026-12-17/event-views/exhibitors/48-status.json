@@ -1,0 +1,18 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "exhibitors",
+   "size": 337,
+   "read": "about 330 of 337"
+  },
+  {
+   "year": 2026,
+   "kind": "exhibitors",
+   "read": "none"
+  }
+ ],
+ "no_list": false,
+ "note": "No DJI, dealer, C-UAS or drone-dock exhibitor seen in the 2027 list; Axon is the only drone-adjacent name.",
+ "rows": 44
+}

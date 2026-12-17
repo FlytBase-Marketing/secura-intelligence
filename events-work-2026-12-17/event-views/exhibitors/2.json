@@ -1,0 +1,429 @@
+[
+{
+"org": "Advancis Middle East GmbH",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: PSIM; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Aero Nex FZCO",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: Aeronex, drone/C-UAS integrator; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Genetec",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: VMS; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Axis Communications",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: cameras; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Bosch Building Technologies",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: video/security; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Hanwha Vision MEA FZE",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: cameras; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Hikvision FZE",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: cameras; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "HIKMICRO",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: thermal; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "FLIR",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: Teledyne FLIR thermal; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Eagle Eye Networks",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: cloud VMS; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Digifort Technologies LLC",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: VMS; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "AxxonSoft",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: VMS; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Deepnoid Inc.",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: AI video; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Contego AI Inc.",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: AI video; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Ipsotek",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: video analytics (Eviden); 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Fiber SenSys Inc.",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: perimeter intrusion; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Galaxy Control Systems",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: access control; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Gallagher Security Middle East DMCC",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: access control/perimeter; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "AMAG Technology",
+"kind": "sectech",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: access control; 2026 ExpoFP floor-plan data, read A to J only",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Avigilon",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: Motorola video; from events.json last-edition match, not in A-J ExpoFP read (or under another name)",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "Milestone Systems",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: VMS; from events.json last-edition match, not in A-J ExpoFP read (or under another name)",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "DJI Enterprise",
+"kind": "partner",
+"status": "l",
+"role": "Exhibitor at Intersec Global 2026: DJI; from events.json last-edition match, not in A-J ExpoFP read (or under another name)",
+"src": "https://libmeintersec2026.expofp.com/data/data.js"
+},
+{
+"org": "DJI Enterprise",
+"kind": "dji",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: on the Aero Nex stand",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "XDRON (R C Corner Trading)",
+"kind": "dji",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: DJI dealer, UAE",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Aero Nex",
+"kind": "partner",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: drone and C-UAS integrator, UAE",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "DroneSense.ai",
+"kind": "drone",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: AI drone software, Singapore",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Advancis",
+"kind": "partner",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: PSIM",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Genetec",
+"kind": "partner",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: VMS / PSIM",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Milestone Systems",
+"kind": "partner",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: VMS",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Securiton",
+"kind": "partner",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: perimeter and security tech",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Motorola Solutions",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: public safety comms and video",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Honeywell",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: building security",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Johnson Controls",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: building security",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Carrier",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: fire and security",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Hikvision",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: cameras",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Dahua",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: cameras",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Uniview",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: cameras",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Axis Communications",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: cameras",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Teledyne FLIR",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: thermal cameras",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Verkada",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: cloud video and access",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Digifort",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: VMS",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Ipsotek",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: video analytics",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Vaxtor",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: ANPR / video analytics",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Maxvision",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: security tech",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Everbridge",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: critical event management",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "IDEMIA Public Security",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: biometrics for police",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Senstar",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: perimeter intrusion",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Fiber SenSys",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: perimeter intrusion",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Thermal Imaging Radar",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: 360 thermal radar",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Pitagone",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: Belgian security tech",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Calibre Defence Systems",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: perimeter / defence",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Gallagher",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access and perimeter",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "AMAG Technology",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "HID",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "ASSA ABLOY",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "dormakaba",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Salto",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Suprema",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "ZKTeco",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Nedap",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: access control",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+},
+{
+"org": "Ajax Systems",
+"kind": "sectech",
+"status": "c",
+"role": "Exhibitor at Intersec 2027: alarms",
+"src": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/exhibitor-search.html"
+}
+]

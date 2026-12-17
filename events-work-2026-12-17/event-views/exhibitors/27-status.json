@@ -1,0 +1,20 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "exhibitors",
+   "size": 10,
+   "read": "full (early list)",
+   "source": "https://www.bapco-show.co.uk/exhibitors"
+  },
+  {
+   "year": 2026,
+   "kind": "exhibitors",
+   "read": "none",
+   "note": "the 2026 list is no longer on the site and no copy was found"
+  }
+ ],
+ "no_list": false,
+ "note": "2027 list is early (10 names). Besides the 4 tech firms it has public-safety stands: Fire England, NPCC, JESIP, Joint Emergency Service Group (Wales), HM Coastguard, World Police Fire Games. Re-check in February.",
+ "rows": 4
+}

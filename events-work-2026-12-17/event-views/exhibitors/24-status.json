@@ -1,0 +1,20 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "exhibitors",
+   "size": 269,
+   "read": "full",
+   "source": "https://www.xponential-europe.com/vis/v1/en/directory/a"
+  },
+  {
+   "year": 2026,
+   "kind": "exhibitors",
+   "read": "partial",
+   "note": "from press and the earlier read"
+  }
+ ],
+ "no_list": false,
+ "note": "Full 2027 directory read (269 companies, mostly components). 38 relevant 2027 rows tagged.",
+ "rows": 80
+}

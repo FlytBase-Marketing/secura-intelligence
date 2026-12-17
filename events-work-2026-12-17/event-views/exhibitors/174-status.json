@@ -1,0 +1,23 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "partners",
+   "size": 6,
+   "read": "full",
+   "source": "https://events.uasnorway.no/events/security-summit-2027",
+   "note": "Logos: SAS, Swedish Coast Guard, L3Harris, Centinus, Kelluu, Aaronia; no tiers. ~40 speaker organisations read in full."
+  },
+  {
+   "year": 2026,
+   "kind": "partners",
+   "size": null,
+   "read": "none",
+   "source": "https://www.uasnorway.no/cuas2026/",
+   "note": "2026 (Oslo) page shows only the programme; ~45 presenting organisations read in full; no sponsor/exhibitor section."
+  }
+ ],
+ "no_list": true,
+ "note": "Invitation-only summit with no exhibition. Rows are partners and speaker companies for 2026 and 2027.",
+ "rows": 28
+}

@@ -1,0 +1,794 @@
+{
+ "about": "Edition-year fixes in the master data, 16 Dec 2026, after Kanchi found Taryn Evans shown as Confirmed 2027 at The Emergency Tech Show from a 2026 speaker page.",
+ "causes": {
+  "key_people": "events.json 'ks' rows use 'c' for a confirmed speaker at the edition in their year field (2026). build_master read 'c' as Confirmed 2027. Fixed in build_master.py.",
+  "default_year": "A 'Last edition' row whose source gave no year was set to 2026. Now it takes the event's last edition only when every source agrees, else 'Not stated'. Deck 'past speaker' rows say Not stated.",
+  "several_years": "Evidence like 'spoke in 2025 and 2026' took the first year. Now the latest up to 2026.",
+  "intersec_saudi": "Wider net batch 1 had 8 advisory-committee rows as 2026, but the Nov 2026 show was postponed to Oct 2027 (Messe Frankfurt, 11 May 2026). Now Inferred, in sweep/b1rows.json.",
+  "bundeswehr": "Wider net Jan-Mar had the Bundeswehr as Confirmed 2027 strategic partner of XPONENTIAL Europe. The cited article names it as partner of the German Defence and Innovation Forum. Now Noted, not counted, in wn.tsv."
+ },
+ "changes": [
+  {
+   "event_id": 21,
+   "event": "Milipol India",
+   "org": "India Ministry of Home Affairs",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 91,
+   "event": "SADEX",
+   "org": "GACA (General Authority of Civil Aviation)",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 91,
+   "event": "SADEX",
+   "org": "Saudi General Directorate of Civil Defense",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 91,
+   "event": "SADEX",
+   "org": "Special Forces for Environmental Security",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 106,
+   "event": "Counter UAS Homeland Security Europe",
+   "org": "European Commission Joint Research Centre (Ispra)",
+   "before": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 106,
+   "event": "Counter UAS Homeland Security Europe",
+   "org": "Gatwick Airport",
+   "before": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 106,
+   "event": "Counter UAS Homeland Security Europe",
+   "org": "NPCC BVLOS / drones lead (Met Police)",
+   "before": [
+    [
+     "2027",
+     "Confirmed 2027"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 106,
+   "event": "Counter UAS Homeland Security Europe",
+   "org": "National Police Chiefs' Council: Less Lethal Weapons & Counter Drones",
+   "before": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 106,
+   "event": "Counter UAS Homeland Security Europe",
+   "org": "ZITiS (German Central Office for IT in the Security Sector)",
+   "before": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 109,
+   "event": "DroneX",
+   "org": "UK police drone lead (NPCC)",
+   "before": [
+    [
+     "2027",
+     "Confirmed 2027"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 120,
+   "event": "The Emergency Tech Show",
+   "org": "Head of Drones Programme, British Transport Police",
+   "before": [
+    [
+     "2027",
+     "Confirmed 2027"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 120,
+   "event": "The Emergency Tech Show",
+   "org": "NPCC Drones Programme lead (Met Police)",
+   "before": [
+    [
+     "2027",
+     "Confirmed 2027"
+    ]
+   ],
+   "after": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 140,
+   "event": "Milipol Paris",
+   "org": "163 official foreign delegations",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 140,
+   "event": "Milipol Paris",
+   "org": "French Ministry of the Interior",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 140,
+   "event": "Milipol Paris",
+   "org": "GIGN and French elite police units",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2025",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 167,
+   "event": "Intersec Saudi Arabia",
+   "org": "ICAO",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Inferred",
+     "Inferred"
+    ]
+   ]
+  },
+  {
+   "event_id": 167,
+   "event": "Intersec Saudi Arabia",
+   "org": "King Salman International Airport / King Fahd International Airport / Dubai Airports",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Inferred",
+     "Inferred"
+    ]
+   ]
+  },
+  {
+   "event_id": 167,
+   "event": "Intersec Saudi Arabia",
+   "org": "Ministry of Municipalities and Housing",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Inferred",
+     "Inferred"
+    ]
+   ]
+  },
+  {
+   "event_id": 167,
+   "event": "Intersec Saudi Arabia",
+   "org": "Qiddiya City",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Inferred",
+     "Inferred"
+    ]
+   ]
+  },
+  {
+   "event_id": 167,
+   "event": "Intersec Saudi Arabia",
+   "org": "Red Sea Global",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Inferred",
+     "Inferred"
+    ]
+   ]
+  },
+  {
+   "event_id": 167,
+   "event": "Intersec Saudi Arabia",
+   "org": "Saudi Aramco",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Inferred",
+     "Inferred"
+    ]
+   ]
+  },
+  {
+   "event_id": 167,
+   "event": "Intersec Saudi Arabia",
+   "org": "Saudi Ministry of Interior",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Inferred",
+     "Inferred"
+    ]
+   ]
+  },
+  {
+   "event_id": 175,
+   "event": "ISJ Leaders in Security, Dubai",
+   "org": "Amazon",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 175,
+   "event": "ISJ Leaders in Security, Dubai",
+   "org": "Careem",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 175,
+   "event": "ISJ Leaders in Security, Dubai",
+   "org": "DHL Express",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 175,
+   "event": "ISJ Leaders in Security, Dubai",
+   "org": "Shell",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 175,
+   "event": "ISJ Leaders in Security, Dubai",
+   "org": "The Boeing Company",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Fortnum & Mason",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Global Switch",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "HSBC",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Homeland Security Group",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "NBA",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "National Crime Agency",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Royal Albert Hall",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "St Paul's Cathedral",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Suntory Beverage & Food GB&I",
+   "before": [
+    [
+     "2024",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2024",
+     "Older edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Tesco",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "The British Library",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Vodafone",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 176,
+   "event": "SJUK Leaders in Security, Manchester",
+   "org": "Warner Bros. Studio Tour London",
+   "before": [
+    [
+     "2024",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "2024",
+     "Older edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 177,
+   "event": "SJA Leaders in Security, Chicago",
+   "org": "Canada Goose",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 177,
+   "event": "SJA Leaders in Security, Chicago",
+   "org": "Colgate-Palmolive",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 177,
+   "event": "SJA Leaders in Security, Chicago",
+   "org": "FedEx",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 177,
+   "event": "SJA Leaders in Security, Chicago",
+   "org": "NXP Semiconductors",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 177,
+   "event": "SJA Leaders in Security, Chicago",
+   "org": "Netflix",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  },
+  {
+   "event_id": 177,
+   "event": "SJA Leaders in Security, Chicago",
+   "org": "Twilio",
+   "before": [
+    [
+     "2026",
+     "Last edition"
+    ]
+   ],
+   "after": [
+    [
+     "Not stated",
+     "Last edition"
+    ]
+   ]
+  }
+ ]
+}

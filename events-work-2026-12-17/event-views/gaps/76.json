@@ -1,0 +1,29 @@
+[
+ {
+  "org": "Swedish Sea Rescue Society (SSRS)",
+  "type": "Police & public safety",
+  "year": 2027,
+  "status": "Confirmed 2027",
+  "role": "host",
+  "person": "",
+  "source": "https://wmrc2027.ssrs.se/"
+ },
+ {
+  "org": "International Maritime Rescue Federation (IMRF)",
+  "type": "Other",
+  "year": 2027,
+  "status": "Confirmed 2027",
+  "role": "partner",
+  "person": "",
+  "source": "https://wmrc2027.ssrs.se/"
+ },
+ {
+  "org": "Ö-Borgen",
+  "type": "Other",
+  "year": 2027,
+  "status": "Confirmed 2027",
+  "role": "main sponsor",
+  "person": "",
+  "source": "https://wmrc2027.ssrs.se/"
+ }
+]

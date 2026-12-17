@@ -1,0 +1,25 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "partners",
+   "size": 8,
+   "read": "full"
+  },
+  {
+   "year": 2027,
+   "kind": "exhibitors",
+   "read": "none",
+   "note": "not published yet"
+  },
+  {
+   "year": 2026,
+   "kind": "exhibitors",
+   "read": "none",
+   "note": "no exhibitor list was ever published; only speakers and partners"
+  }
+ ],
+ "no_list": true,
+ "note": "No exhibitor list exists for 2026 or 2027. Rows are partners and speaker companies only.",
+ "rows": 27
+}

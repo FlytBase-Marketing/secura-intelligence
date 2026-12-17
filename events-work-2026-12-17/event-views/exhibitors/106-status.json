@@ -1,0 +1,20 @@
+{
+ "lists": [
+  {
+   "year": 2027,
+   "kind": "sponsors",
+   "size": 10,
+   "read": "full",
+   "source": "https://smgconferences.com/defence/uk/counter-uas-homeland-security-eu"
+  },
+  {
+   "year": 2026,
+   "kind": "sponsors",
+   "read": "none",
+   "note": "the page now shows 2027 only; 2026 sponsors already in events.json"
+  }
+ ],
+ "no_list": false,
+ "note": "Conference with a small sponsor table, all C-UAS. No buyer exhibitors.",
+ "rows": 10
+}

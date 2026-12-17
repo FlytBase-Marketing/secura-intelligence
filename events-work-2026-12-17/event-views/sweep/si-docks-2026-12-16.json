@@ -1,0 +1,915 @@
+{
+ "about": "Secura Intelligence, Accounts view 'With a dock' (101 accounts), read from the live app on 16 Dec 2026. Name, agency type, country, docks, dock model, dock stage, tier.",
+ "read": "2026-12-16",
+ "rows": [
+  {
+   "name": "Tatra Volunteer Mountain Rescue",
+   "type": "Search and rescue",
+   "country": "PL",
+   "docks": "6",
+   "dock_model": "DJI Dock 3, DJI Dock 4",
+   "stage": "Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Bodzanowice Volunteer Fire Brigade",
+   "type": "Fire",
+   "country": "PL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Procurement",
+   "tier": "1"
+  },
+  {
+   "name": "Croatian Mountain Rescue Service",
+   "type": "Search and rescue",
+   "country": "HR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 4",
+   "stage": "Pilot",
+   "tier": "1"
+  },
+  {
+   "name": "State Fire Service Headquarters",
+   "type": "Fire",
+   "country": "PL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Hamburg Police",
+   "type": "National police",
+   "country": "DE",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Police General Headquarters",
+   "type": "National police",
+   "country": "PL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Midt-Norge 110 Emergency Centre",
+   "type": "Fire",
+   "country": "NO",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Intent",
+   "tier": "1"
+  },
+  {
+   "name": "Sant Josep de sa Talaia Town Council",
+   "type": "Municipality",
+   "country": "ES",
+   "docks": "6",
+   "dock_model": "DJI Dock 3",
+   "stage": "Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Bohemian Switzerland National Park Administration",
+   "type": "Environment agency",
+   "country": "CZ",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Intent",
+   "tier": "1"
+  },
+  {
+   "name": "Dublin Fire Brigade",
+   "type": "Fire",
+   "country": "IE",
+   "docks": "2+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Pilot",
+   "tier": "1"
+  },
+  {
+   "name": "Police Department under the Ministry of the Interior",
+   "type": "National police",
+   "country": "LT",
+   "docks": "1+",
+   "dock_model": "DBOX",
+   "stage": "Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Essen Fire Department (Berufsfeuerwehr)",
+   "type": "Fire",
+   "country": "DE",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Pilot",
+   "tier": "1"
+  },
+  {
+   "name": "Police Commissioner for Northeast Iceland",
+   "type": "Local police",
+   "country": "IS",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Intent",
+   "tier": "1"
+  },
+  {
+   "name": "Rijkswaterstaat (Directorate-General for Public Works and Water Management)",
+   "type": "Environment agency",
+   "country": "NL",
+   "docks": "2+",
+   "dock_model": "DJI Dock 2, DJI Dock 3",
+   "stage": "Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Calabria Region",
+   "type": "Regional government",
+   "country": "IT",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Deployed",
+   "tier": "1"
+  },
+  {
+   "name": "Central Netherlands Emergency Control Room",
+   "type": "Emergency management",
+   "country": "NL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Pilot",
+   "tier": "1"
+  },
+  {
+   "name": "Durham Regional Police Service",
+   "type": "Local police",
+   "country": "CA",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Pilot",
+   "tier": "1"
+  },
+  {
+   "name": "Lipowa Municipality",
+   "type": "Municipality",
+   "country": "PL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Procurement",
+   "tier": "1"
+  },
+  {
+   "name": "Krichim Municipality",
+   "type": "Municipality",
+   "country": "BG",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Procurement",
+   "tier": "1"
+  },
+  {
+   "name": "Perushtitsa Municipality",
+   "type": "Municipality",
+   "country": "BG",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Procurement",
+   "tier": "1"
+  },
+  {
+   "name": "Plovdiv Municipality",
+   "type": "Municipality",
+   "country": "BG",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Procurement",
+   "tier": "1"
+  },
+  {
+   "name": "National Police",
+   "type": "National police",
+   "country": "ES",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Białystok Regional State Fire Service HQ",
+   "type": "Fire",
+   "country": "PL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "2"
+  },
+  {
+   "name": "Hulpverleningszone Zuid-West Limburg",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "2+",
+   "dock_model": "Unknown",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Zone de secours Dinaphi",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "2",
+   "dock_model": "Unknown",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Hampshire Constabulary",
+   "type": "Local police",
+   "country": "GB",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Wiesbaden Fire Department (Berufsfeuerwehr)",
+   "type": "Fire",
+   "country": "DE",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Hellenic Fire Service",
+   "type": "Fire",
+   "country": "GR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Expanded",
+   "tier": "2"
+  },
+  {
+   "name": "Oslo Police District",
+   "type": "Local police",
+   "country": "NO",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Brandweerzone Vlaams-Brabant West",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "8",
+   "dock_model": "Unknown, run by Citymesh",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Hulpverleningszone Brandweer zone Kempen",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Zone de Secours Hainaut Centre",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Gdańsk Regional State Fire Service HQ",
+   "type": "Fire",
+   "country": "PL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "2"
+  },
+  {
+   "name": "Police zone Dendermonde (5443)",
+   "type": "Local police",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Fire and Rescue Corps",
+   "type": "Fire",
+   "country": "SK",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "drone stage Expanded",
+   "tier": "2"
+  },
+  {
+   "name": "Kristiansandsregionen brann og redning IKS",
+   "type": "Fire",
+   "country": "NO",
+   "docks": "3",
+   "dock_model": "DJI Dock 2, DJI Dock 3",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "NSW Police Force",
+   "type": "National police",
+   "country": "AU",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Burgas Regional Directorate of Fire Safety and Civil Protection",
+   "type": "Fire",
+   "country": "BG",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "2"
+  },
+  {
+   "name": "İstanbul Provincial Police Directorate",
+   "type": "National police",
+   "country": "TR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "2"
+  },
+  {
+   "name": "Rhône and Lyon Metropolis Fire and Rescue Service",
+   "type": "Fire",
+   "country": "FR",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Intent",
+   "tier": "2"
+  },
+  {
+   "name": "Brandweer Fluvia",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "4",
+   "dock_model": "Unknown, run by Citymesh",
+   "stage": "Expanded",
+   "tier": "2"
+  },
+  {
+   "name": "Police zone Brussel HOOFDSTAD Elsene (5339)",
+   "type": "Local police",
+   "country": "BE",
+   "docks": "3",
+   "dock_model": "Unknown, run by Citymesh",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Department of Civil Protection and Emergency Management",
+   "type": "Emergency management",
+   "country": "IS",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Dubai Police",
+   "type": "National police",
+   "country": "AE",
+   "docks": "1+",
+   "dock_model": "DJI Dock 4",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Southeast Finland Police Department",
+   "type": "Local police",
+   "country": "FI",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Intent",
+   "tier": "2"
+  },
+  {
+   "name": "Brandweer Vlaamse Ardennen",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "4",
+   "dock_model": "Unknown, run by Citymesh",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Police University College",
+   "type": "National police",
+   "country": "FI",
+   "docks": "3+",
+   "dock_model": "Unknown",
+   "stage": "Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Region of Central Macedonia",
+   "type": "Regional government",
+   "country": "GR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Intent",
+   "tier": "2"
+  },
+  {
+   "name": "Municipality of Breda",
+   "type": "Municipality",
+   "country": "NL",
+   "docks": "1",
+   "dock_model": "DJI Dock 2",
+   "stage": "drone stage Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Brandweerzone Midwest",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "Unknown, run by Citymesh",
+   "stage": "drone stage Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Komenda Miejska Państwowej Straży Pożarnej w Krakowie",
+   "type": "Fire",
+   "country": "PL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Brandweerzone Oost-Limburg",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "Unknown, run by Citymesh",
+   "stage": "Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Hilfeleistungszone der DG",
+   "type": "Fire",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Rio Grande do Sul Military Police",
+   "type": "Local police",
+   "country": "BR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "2"
+  },
+  {
+   "name": "Tenerife Island Fire and Rescue Consortium",
+   "type": "Fire",
+   "country": "ES",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Procurement",
+   "tier": "2"
+  },
+  {
+   "name": "Paris Fire Brigade",
+   "type": "Fire",
+   "country": "FR",
+   "docks": "1+",
+   "dock_model": "Skeyetech",
+   "stage": "Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Province of Noord-Holland",
+   "type": "Regional government",
+   "country": "NL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "drone stage Pilot",
+   "tier": "2"
+  },
+  {
+   "name": "Burgas Municipality",
+   "type": "Municipality",
+   "country": "BG",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "2"
+  },
+  {
+   "name": "Santa Eulària des Riu Town Council",
+   "type": "Municipality",
+   "country": "ES",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Police zone Wavre (5271)",
+   "type": "Local police",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Sant Antoni de Portmany Town Council",
+   "type": "Municipality",
+   "country": "ES",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "drone stage Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Police zone Brasschaat (5352)",
+   "type": "Local police",
+   "country": "BE",
+   "docks": "1+",
+   "dock_model": "Unknown",
+   "stage": "Intent",
+   "tier": "2"
+  },
+  {
+   "name": "Cascadia Global Security",
+   "type": "Drone security operator",
+   "country": "US",
+   "docks": "—",
+   "dock_model": "Unknown",
+   "stage": "Not known yet",
+   "tier": "2"
+  },
+  {
+   "name": "Port of Dunkirk",
+   "type": "Port authority",
+   "country": "FR",
+   "docks": "1+",
+   "dock_model": "Skeyetech",
+   "stage": "Deployed",
+   "tier": "2"
+  },
+  {
+   "name": "Municipality of San Miguel",
+   "type": "Municipality",
+   "country": "AR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "drone stage Deployed",
+   "tier": "3"
+  },
+  {
+   "name": "Royal Netherlands Sea Rescue Institution (KNRM)",
+   "type": "Search and rescue",
+   "country": "NL",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "3"
+  },
+  {
+   "name": "General Directorate of Security (Turkish National Police)",
+   "type": "National police",
+   "country": "TR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "3"
+  },
+  {
+   "name": "Autonomous Community of the Canary Islands",
+   "type": "Regional government",
+   "country": "ES",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "3"
+  },
+  {
+   "name": "Canton of Valais",
+   "type": "Regional government",
+   "country": "CH",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "3"
+  },
+  {
+   "name": "Americana Municipal Guard (GAMA)",
+   "type": "Local police",
+   "country": "BR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Atsuma Town",
+   "type": "Municipality",
+   "country": "JP",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Balneário Camboriú Municipal Guard",
+   "type": "Local police",
+   "country": "BR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Brazilian Air Force",
+   "type": "Ministry of defence",
+   "country": "BR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Busan Metropolitan City",
+   "type": "Municipality",
+   "country": "KR",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Celaya Public Security Department",
+   "type": "Local police",
+   "country": "MX",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Chapecó Municipal Guard",
+   "type": "Local police",
+   "country": "BR",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Delta Police Department",
+   "type": "Local police",
+   "country": "CA",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Gustavo A. Madero Borough",
+   "type": "Municipality",
+   "country": "MX",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Hamilton Police Service",
+   "type": "Local police",
+   "country": "CA",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Ichinomiya Town",
+   "type": "Municipality",
+   "country": "JP",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Kameoka City",
+   "type": "Municipality",
+   "country": "JP",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Komatsu Fire HQ",
+   "type": "Fire",
+   "country": "JP",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Mandela Bay Development Agency",
+   "type": "Municipality",
+   "country": "ZA",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Mirabel Police Department",
+   "type": "Local police",
+   "country": "CA",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Municipality of Colina",
+   "type": "Municipality",
+   "country": "CL",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Municipality of Tulancingo de Bravo",
+   "type": "Municipality",
+   "country": "MX",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Neuquén Provincial Police",
+   "type": "Local police",
+   "country": "AR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "NSW National Parks and Wildlife Service (NPWS)",
+   "type": "Environment agency",
+   "country": "AU",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "RAK Police",
+   "type": "National police",
+   "country": "AE",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "San Miguel de Allende Municipal Police",
+   "type": "Local police",
+   "country": "MX",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Sandton Central Management District",
+   "type": "Municipality",
+   "country": "ZA",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "São Bernardo do Campo Municipal Civil Guard",
+   "type": "Local police",
+   "country": "BR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Sapiranga City Hall",
+   "type": "Municipality",
+   "country": "BR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Shima City",
+   "type": "Municipality",
+   "country": "JP",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Tonosho Town",
+   "type": "Municipality",
+   "country": "JP",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Uljin County",
+   "type": "Municipality",
+   "country": "KR",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Uwajima City",
+   "type": "Municipality",
+   "country": "JP",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2, DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "WA Police Force",
+   "type": "Local police",
+   "country": "AU",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Wiikwemkoong Unceded Territory",
+   "type": "Municipality",
+   "country": "CA",
+   "docks": "1+",
+   "dock_model": "DJI Dock",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Yangju City Hall",
+   "type": "Municipality",
+   "country": "KR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 2",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  },
+  {
+   "name": "Yeongdeok County Government",
+   "type": "Municipality",
+   "country": "KR",
+   "docks": "1+",
+   "dock_model": "DJI Dock 3",
+   "stage": "Not known yet",
+   "tier": "Not scored"
+  }
+ ]
+}

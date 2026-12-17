@@ -1,0 +1,85 @@
+{
+ "about": "Kanchi's rules for the 2027 priority order (16 Dec 2026). Rules, not data: priority.py reads the master data (att.json) and applies these. A draft for Kanchi to vet.",
+ "goal": "Access to the most leads. For Secura a lead = a verified dock user.",
+ "which_rows_count": {
+  "rule": "Per event and per list (exhibitors, speakers): if a 2027 exhibitor list or speaker list is out (2027-confirmed rows that say exhibitor/booth/stand, or speaker), only 2027 rows of that list count. Otherwise the last edition's rows of that list count, plus any 2027-confirmed rows (e.g. a 2027 sponsor). Sponsor rows count with exhibitors but a sponsor, partner or organiser row alone does not mean the list is out. Other roles (partners, organisers, attendees, delegations, unstated) count from 2027 and the last edition. Older editions, Inferred and Noted-not-counted rows never count.",
+  "example": "GSX: 2027 exhibitors + last year's speakers (Kanchi)",
+  "exhibitor_role_words": [
+   "exhib",
+   "sponsor",
+   "booth",
+   "stand"
+  ],
+  "speaker_role_words": [
+   "speak",
+   "chair",
+   "panel",
+   "keynote",
+   "moderat",
+   "present"
+  ],
+  "exhibitor_list_words": [
+   "exhib",
+   "booth",
+   "stand"
+  ]
+ },
+ "dock_users": "DJI dock users (green) count. Grey dock users (non-DJI or brand unknown) count only when the event has no DJI dock user.",
+ "icp_per_dock_user": 5,
+ "icp": {
+  "security_company_min_revenue_usd_m": 500,
+  "security_company_note": "Revenue from org-revenue.json. A subsidiary counts through its parent (e.g. Securitas UK via Securitas AB). Not published = not counted as big.",
+  "fx_usd_per_unit_approx": {
+   "USD": 1,
+   "GBP": 1.27,
+   "EUR": 1.08,
+   "SEK": 0.095,
+   "NOK": 0.093,
+   "CAD": 0.73,
+   "JPY": 0.0067,
+   "AED": 0.272
+  },
+  "types_always_icp": [
+   "Enterprise security",
+   "Police & public safety",
+   "Lead"
+  ],
+  "government": "Only orgs tagged yes in gov-dock-fit.json (cautious: NATO would not be a good dock user)."
+ },
+ "signals": {
+  "security_tech_types": [
+   "Security tech",
+   "Security industry tech partner"
+  ],
+  "drone_tech_types": [
+   "Drone industry tech",
+   "Drone industry tech partner",
+   "DJI and dealers",
+   "Counter-drone"
+  ],
+  "not_scored": [
+   "Drone competitor",
+   "Regional partner",
+   "Integrator",
+   "Security company under the revenue bar",
+   "Government not tagged yes"
+  ],
+  "tiebreak_order": [
+   "security tech + drone tech together",
+   "security tech",
+   "partner present"
+  ]
+ },
+ "partners_for_l2": [
+  "Milestone Systems",
+  "Genetec",
+  "Hikvision"
+ ],
+ "verdicts_draft": [
+  "Go as Secura: score of 1 or more (at least one dock user, or 5 big ICP accounts). Ranked.",
+  "Go via tech partner: score under 1, and Milestone, Genetec or Hikvision exhibit (L2 on their booth).",
+  "Not for Secura (drone agenda): score under 1 and more than half of the orgs found are from the drone side.",
+  "Refer to local partner: score under 1 with at least one ICP account or dock user, or the research verdict was Send local partner.",
+  "Not for Secura: nothing that counts."
+ ]
+}

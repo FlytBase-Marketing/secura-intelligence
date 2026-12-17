@@ -1,0 +1,30 @@
+[
+{
+"org": "Canadian UAVs",
+"kind": "drone",
+"status": "c",
+"role": "On the 2027 exhibitor list",
+"src": "https://www.kokoquest.com/tradeshows/xponential-2027"
+},
+{
+"org": "Dronetag",
+"kind": "cuas",
+"status": "c",
+"role": "On the 2027 exhibitor list (Remote ID / drone detection)",
+"src": "https://www.kokoquest.com/tradeshows/xponential-2027"
+},
+{
+"org": "Skyfish",
+"kind": "drone",
+"status": "l",
+"role": "Booth 34019 at XPONENTIAL 2026",
+"src": "https://dronelife.com/2026/05/08/headed-to-xponential-2026-dont-miss-these-partners-panels-and-dual-use-innovations-in-detroit/"
+},
+{
+"org": "Censys Technologies",
+"kind": "drone",
+"status": "l",
+"role": "Booth 38010 at XPONENTIAL 2026",
+"src": "https://dronelife.com/2026/05/08/headed-to-xponential-2026-dont-miss-these-partners-panels-and-dual-use-innovations-in-detroit/"
+}
+]

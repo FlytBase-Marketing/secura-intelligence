@@ -1,0 +1,474 @@
+{
+"about": "Evidence and Source columns of the wider-net Sheet (https://claude.ai/artifact/8uzsWmmc3od1vyKstnyNzJ), tab New orgs, rows 2-69, read 16 Dec 2026. wn.tsv has the other columns. Columns: event, organisation, status, evidence, source.",
+"rows": [
+[
+"Nordic Security Summit",
+"Dutch National Police",
+"Confirmed 2027",
+"Speaker: 'Inside police drone forensics'",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Swedish Police Authority",
+"Confirmed 2027",
+"Speaker: 'Drone policing in practice'",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Spanish Ministry of Interior",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Counter Terrorism Policing HQ (UK)",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"National Crime Agency (UK)",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"NWROCU (UK)",
+"Confirmed 2027",
+"Speaker: 'Drones over the wall'",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"INTERPOL",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Royal Malaysia Police",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Moldovan Border Police",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Swedish Coast Guard",
+"Confirmed 2027",
+"In the 'Partners and speakers' block",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"FIFA",
+"Confirmed 2027",
+"Speaker: 'FIFA's drone security playbook'",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"UEFA",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"CISA (US)",
+"Confirmed 2027",
+"Speaker: 'The CISA playbook'",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"US DHS, FAA and ICE",
+"Confirmed 2027",
+"Listed speaker organisations",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Scandinavian Airlines (SAS)",
+"Confirmed 2027",
+"In the 'Partners and speakers' block",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Nordic Security Summit",
+"Nigeria Customs Service",
+"Confirmed 2027",
+"Listed speaker organisation",
+"https://events.uasnorway.no/events/security-summit-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Statnett",
+"Confirmed 2027",
+"Speaker and official partner",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Vattenfall",
+"Confirmed 2027",
+"Speaker",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Aker Solutions",
+"Confirmed 2027",
+"Speaker",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Avinor",
+"Confirmed 2027",
+"Speaker",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Tensio",
+"Confirmed 2027",
+"Speaker",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Lede",
+"Confirmed 2027",
+"Speaker",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Norwegian National Security Authority (NSM)",
+"Confirmed 2027",
+"Speaker",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Unmanned Nordic Conference",
+"Nordic Unmanned",
+"Confirmed 2027",
+"Speaker",
+"https://events.uasnorway.no/events/unc-2027"
+],
+[
+"Intersec Global",
+"Dubai Civil Defence",
+"Confirmed 2027",
+"Listed as strategic government partner",
+"https://intersecglobal.ae.messefrankfurt.com/"
+],
+[
+"Intersec Global",
+"SIRA (Dubai)",
+"Confirmed 2027",
+"Listed as strategic government partner",
+"https://intersecglobal.ae.messefrankfurt.com/"
+],
+[
+"Intersec Global",
+"Dubai Police",
+"Inferred",
+"Dubai Police ran the Intersec police conference in 2025; 2027 programme not out",
+"https://intersec.ae.messefrankfurt.com/dubai/en/programme-events/intersec-police-conference.html"
+],
+[
+"Intersec Global",
+"Royal Commission for AlUla",
+"Last edition",
+"2026 Security Leaders Summit panel",
+"https://internationalfireandsafetyjournal.com/intersec-security-summit/"
+],
+[
+"Intersec Global",
+"IHS Towers",
+"Last edition",
+"2026 Security Leaders Summit panel",
+"https://internationalfireandsafetyjournal.com/intersec-security-summit/"
+],
+[
+"Intersec Global",
+"The Walt Disney Company",
+"Last edition",
+"2026 Security Leaders Summit panel",
+"https://internationalfireandsafetyjournal.com/intersec-security-summit/"
+],
+[
+"Intersec Global",
+"UK Home Office, JSaRC",
+"Last edition",
+"2026 Security Leaders Summit panel",
+"https://internationalfireandsafetyjournal.com/intersec-security-summit/"
+],
+[
+"Intersec Global",
+"Dubai Airports",
+"Last edition",
+"Shared crisis insights at the 2026 summit (press release headline only)",
+"https://www.albawaba.com/business/pr/aviation-crisis-leadership-focus-dubai-1616893"
+],
+[
+"Population Protection",
+"ČEZ",
+"Confirmed 2027",
+"General partner on the organiser's page",
+"https://www.spbi.cz/konference/ochrana-obyvatelstva/"
+],
+[
+"Population Protection",
+"Fire Rescue Service of the Czech Republic",
+"Confirmed 2027",
+"Co-organiser",
+"https://www.spbi.cz/konference/ochrana-obyvatelstva/"
+],
+[
+"Population Protection",
+"Moravian-Silesian Region",
+"Confirmed 2027",
+"Partner",
+"https://www.spbi.cz/konference/ochrana-obyvatelstva/"
+],
+[
+"Web Summit Qatar",
+"Qatar Ministry of Interior",
+"Confirmed 2027",
+"Named in government press release",
+"https://qna.org.qa/en/News-Area/News/2026-9/2/over-70-global-partners-to-join-web-summit-qatar-2027"
+],
+[
+"Web Summit Qatar",
+"Qatar Airways",
+"Confirmed 2027",
+"Named as partner",
+"https://qna.org.qa/en/News-Area/News/2026-9/2/over-70-global-partners-to-join-web-summit-qatar-2027"
+],
+[
+"Civil Protection Research Congress",
+"BBK (Federal Office of Civil Protection)",
+"Confirmed 2027",
+"Host",
+"https://www.bbk.bund.de/SharedDocs/Termine/DE/2027/01/27-29-fachkongress-wccb_termin.html"
+],
+[
+"Enforce Tac",
+"German Police University (DHPol)",
+"Confirmed 2027",
+"Organiser of the 2 Mar conference",
+"https://enforcetac.com/en/programme/expert-symposia"
+],
+[
+"ASIS Europe",
+"ArcelorMittal",
+"Confirmed 2027",
+"Co-chair",
+"https://www.snewsonline.com/en/asis-europe-2027-sam-roper-conference-co-chair/"
+],
+[
+"ASIS Europe",
+"Solventum",
+"Confirmed 2027",
+"Co-chair",
+"https://www.snewsonline.com/en/asis-europe-2027-sam-roper-conference-co-chair/"
+],
+[
+"ASIS Europe",
+"ENGIE",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"Elia Group",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"Telenor Group",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"Umicore",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"Cargill",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"LyondellBasell",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"Naturgy",
+"Last edition",
+"2026 speaker",
+"https://git-sicherheit.de/en/news/asis-europe-2026-unveils-fourth-set-of-leadership-track-speakers"
+],
+[
+"ASIS Europe",
+"Mastercard",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"Radisson Hotel Group",
+"Last edition",
+"2026 co-chair",
+"https://www.snewsonline.com/en/asis-europe-2026-innovation-resilience-leadership/"
+],
+[
+"ASIS Europe",
+"Nokas",
+"Last edition",
+"2026 speaker",
+"https://git-sicherheit.de/en/news/asis-europe-2026-unveils-fourth-set-of-leadership-track-speakers"
+],
+[
+"ASIS Europe",
+"European External Action Service",
+"Last edition",
+"2026 speaker",
+"https://securityonscreen.com/?p=29575"
+],
+[
+"ASIS Europe",
+"Large companies attending",
+"Last edition",
+"Organiser's list of organisations booked for 2026",
+"https://securityonscreen.com/?p=29580"
+],
+[
+"iSSUE Conference",
+"Palexpo, Paléo Festival, LDLC Arena",
+"Confirmed 2027",
+"2027 programme",
+"https://issue.ch/conference/"
+],
+[
+"Civil Defence Congress",
+"Polish Border Guard",
+"Last edition",
+"Named as a participating service in 2026",
+"https://www.gov.pl/web/sluzby-specjalne/ii-kongres-obrony-cywilnej-koc-2026-z-udzialem-ministra-tomasza-siemoniaka"
+],
+[
+"Civil Defence Congress",
+"Minister Coordinator of Special Services",
+"Last edition",
+"Opening speech 2026",
+"https://www.gov.pl/web/sluzby-specjalne/ii-kongres-obrony-cywilnej-koc-2026-z-udzialem-ministra-tomasza-siemoniaka"
+],
+[
+"SPIK (Swiss Police IT Congress)",
+"PTI Schweiz",
+"Last edition",
+"2026 speaker",
+"https://www.netzwoche.ch/news/2026-03-19/der-funk-von-morgen-die-ki-plaene-von-heute-und-der-cyberangriff-von-gestern"
+],
+[
+"SPIK (Swiss Police IT Congress)",
+"Swiss Armed Forces Cyber Command",
+"Last edition",
+"2026 speaker",
+"https://www.netzwoche.ch/news/2026-03-19/der-funk-von-morgen-die-ki-plaene-von-heute-und-der-cyberangriff-von-gestern"
+],
+[
+"BAPCO",
+"National Police Chiefs' Council drones team",
+"Inferred",
+"Leads UK DFR trials; BAPCO 2026 had DFR sessions with NPCC",
+"https://policeprofessional.com/?p=142384"
+],
+[
+"BAPCO",
+"Thames Valley Police",
+"Inferred",
+"Thames Valley spoke at BAPCO 2026; Hall named in DFR trial",
+"https://policeprofessional.com/?p=142384"
+],
+[
+"BAPCO",
+"Washington DC Office of Unified Communications",
+"Last edition",
+"2026 speaker",
+"https://policinginsight.com/feature/advertisement/bapco-annual-event-2026-built-by-the-emergency-services-for-the-emergency-services/"
+],
+[
+"BAPCO",
+"ESMCP (Home Office)",
+"Last edition",
+"2026 speaker",
+"https://policinginsight.com/feature/advertisement/bapco-annual-event-2026-built-by-the-emergency-services-for-the-emergency-services/"
+],
+[
+"Security & Policing",
+"Foreign government delegations",
+"Last edition",
+"UK government invitee list for 2026",
+"https://www.gov.uk/government/publications/security-policing-2026-countries-territories-and-organisations-invited-to-attend-by-the-department-for-business-and-trade/security-policing-2026-invitees"
+],
+[
+"XPONENTIAL Europe",
+"Bundeswehr",
+"Noted, not counted",
+"Checked 16 Dec: the article names the Bundeswehr as strategic partner of the German Defence and Innovation Forum, not of XPONENTIAL Europe 2027 (16–18 Mar 2027)",
+"https://euro-sd.com/2026/08/news/industry-news/52662/xponential-europe-enters-its-next-phase/"
+],
+[
+"XPONENTIAL Europe",
+"EASA",
+"Last edition",
+"2026 speaker",
+"https://www.drones-magazin.de/en/press/high-calibre-summit-for-autonomous-systems-draws-key-players-from-industry-politics-and-science-to-duesseldorf/"
+],
+[
+"DRONERESPONDERS National Conference",
+"FAA Advanced Aviation Technologies",
+"Last edition",
+"2026 speaker",
+"https://dronelife.com/2026/03/10/faa-highlights-public-safety-drone-progress-at-droneresponders-national-conference/"
+],
+[
+"Milipol India",
+"India Ministry of Home Affairs",
+"Last edition",
+"2025 keynote",
+"https://www.thestatesman.com/india/milipol-india-2025-on-homeland-security-begins-in-delhi-1503424057.html/amp"
+]
+]
+}

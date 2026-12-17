@@ -1,0 +1,5458 @@
+[
+ {
+  "id": 2,
+  "event": "Intersec Global",
+  "dates_2027": "12–14 Jan",
+  "place": "Dubai, UAE",
+  "country": "UAE",
+  "region": "Middle East",
+  "what": "The Middle East's biggest security, safety and fire show.",
+  "drone_agenda": "None found in 2026. 1 in 2025: a police panel on drones and safe communities. 2027 agenda not out.",
+  "size_known": null,
+  "coverage": "All 760 exhibitors on the 2027 list read.",
+  "notes": "Nitin's notes: FlytBase is already going with Milestone ($6k plus a server).",
+  "todo": "2027 speakers. Whether the Chubb company there is APi Group's.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "The Middle East's biggest security room, and your buyers are there: Abu Dhabi and Ajman Police (both run drone programmes), Dubai Ambulance, Saudi Aramco, NEOM, Transguard and UXE Security, plus Johnson Controls, Allied/G4S and Securitas. (Verdict from the top-20 thread's finds.)",
+   "who_attends": "The Middle East's biggest security, safety and fire show.",
+   "local_partner": "Wisemate (UAE); Fusion Integrated Solutions (Qatar)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "AMAG Technology",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "ASSA ABLOY",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: PSIM",
+    "person": "",
+    "note": "PSIM; From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "Aeronex",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: drone and C-UAS integrator, UAE",
+    "person": "Hall 3, B12",
+    "note": "Describes itself as DJI Enterprise's sales platform in the Middle East."
+   },
+   {
+    "org": "Ajax Systems",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: alarms",
+    "person": ""
+   },
+   {
+    "org": "Axis Communications",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: cameras",
+    "person": ""
+   },
+   {
+    "org": "Calibre Defence Systems",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: perimeter / defence",
+    "person": ""
+   },
+   {
+    "org": "Carrier",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: fire and security",
+    "person": ""
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: on the Aero Nex stand",
+    "person": "",
+    "note": "Its own entry on the list."
+   },
+   {
+    "org": "Dahua",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: cameras",
+    "person": ""
+   },
+   {
+    "org": "Digifort",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: VMS",
+    "person": ""
+   },
+   {
+    "org": "DroneSense AI",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: AI drone software, Singapore",
+    "person": ""
+   },
+   {
+    "org": "Dubai Civil Defence",
+    "type": "Police & public safety",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "",
+    "note": "Listed as strategic government partner"
+   },
+   {
+    "org": "Everbridge",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: critical event management",
+    "person": "",
+    "note": "critical event management; From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "Fiber SenSys",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: perimeter intrusion",
+    "person": ""
+   },
+   {
+    "org": "Gallagher",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access and perimeter",
+    "person": ""
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: VMS / PSIM",
+    "person": "Two booths",
+    "note": "VMS/PSIM; From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "HID",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "Hikvision",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: cameras",
+    "person": "",
+    "note": "From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: building security",
+    "person": "",
+    "note": "From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "IDEMIA Public Security",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: biometrics for police",
+    "person": ""
+   },
+   {
+    "org": "Ipsotek",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: video analytics",
+    "person": ""
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: building security",
+    "person": "Hall S2, C24",
+    "note": "From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "Maxvision",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: security tech",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: VMS",
+    "person": "Hall 2, C24",
+    "note": "VMS; FlytBase exhibits with Milestone; From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: public safety comms and video",
+    "person": "",
+    "note": "From the earlier full read of the 2027 directory recorded in events.json; directory not re-readable this pass"
+   },
+   {
+    "org": "Nedap",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "Pitagone",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: Belgian security tech",
+    "person": ""
+   },
+   {
+    "org": "SIRA (Dubai)",
+    "type": "Government",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "no",
+    "note": "Listed as strategic government partner"
+   },
+   {
+    "org": "Salto",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: perimeter and security tech",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Senstar",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: perimeter intrusion",
+    "person": ""
+   },
+   {
+    "org": "Suprema",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "Teledyne FLIR",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: thermal cameras",
+    "person": ""
+   },
+   {
+    "org": "Thermal Imaging Radar",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: 360 thermal radar",
+    "person": ""
+   },
+   {
+    "org": "Uniview",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: cameras",
+    "person": ""
+   },
+   {
+    "org": "Vaxtor",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: ANPR / video analytics",
+    "person": ""
+   },
+   {
+    "org": "Verkada",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: cloud video and access",
+    "person": ""
+   },
+   {
+    "org": "XDRON",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at Intersec 2027: DJI dealer, UAE",
+    "person": "",
+    "note": "Authorised DJI distributor in the UAE."
+   },
+   {
+    "org": "ZKTeco",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "dormakaba",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at Intersec 2027: access control",
+    "person": ""
+   },
+   {
+    "org": "AMAG Technology",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: access control; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "access control; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: PSIM; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "PSIM; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Aeronex",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: Aeronex, drone/C-UAS integrator; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "Aeronex, drone/C-UAS integrator; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Avigilon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: Motorola video; from events.json last-edition match, not in A-J ExpoFP read (or under another name)",
+    "person": "",
+    "note": "Motorola video; from events.json last-edition match, not in A-J ExpoFP read (or under another name)"
+   },
+   {
+    "org": "Axis Communications",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: cameras; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "cameras; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "AxxonSoft",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: VMS; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "VMS; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Bosch Building Technologies",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: video/security; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "video/security; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Contego AI Inc.",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: AI video; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "AI video; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attending / Exhibitor / Exhibitor at Intersec Global 2026: DJI; from events.json last-edition match, not in A-J ExpoFP read (or under another name) / On DJI's own events page",
+    "person": "",
+    "note": "12 to 14 January 2026, under public safety."
+   },
+   {
+    "org": "Deepnoid Inc.",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: AI video; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "AI video; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Digifort",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: VMS; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "VMS; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Dubai Airports",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "",
+    "note": "Shared crisis insights at the 2026 summit (press release headline only)"
+   },
+   {
+    "org": "Dubai Corporation for Ambulance Services",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Delegation",
+    "person": "Mishal Julfar, CEO",
+    "dock_detail": "No drone programme found",
+    "note": "Accompanied Sheikh Mansoor on Intersec 2026 opening tour"
+   },
+   {
+    "org": "Dubai Customs",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Delegation",
+    "person": "Dr. Abdulla Busenad, Director General",
+    "dock_detail": "Not checked",
+    "gov_dock_fit": "yes",
+    "note": "Accompanied Sheikh Mansoor on the Intersec 2026 opening tour"
+   },
+   {
+    "org": "Dubai Municipality",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attendee",
+    "person": "Khalid Mubarak (Emirati Rising Star Award 2026); Eng. Abdullah Hassan Al Hammadi, Head of Command & Control Center (2025 speaker)",
+    "dock_detail": "'",
+    "gov_dock_fit": "yes",
+    "note": "Award winner 2026; C&C centre head spoke at 2025 Security Leaders Summit"
+   },
+   {
+    "org": "Dubai Ports and Borders Security Council",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Organiser/partner",
+    "person": "Sheikh Mansoor bin Mohammed bin Rashid Al Maktoum, Chairman",
+    "dock_detail": "'",
+    "gov_dock_fit": "yes",
+    "note": "Council chairman is Intersec patron and opened the 2026 show"
+   },
+   {
+    "org": "Dubai State Security Department",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Delegation",
+    "person": "Lt. Gen. Awad Hader Al Muhairi, Vice President",
+    "dock_detail": "Not checked",
+    "gov_dock_fit": "no",
+    "note": "Accompanied Sheikh Mansoor on Intersec 2026 opening tour"
+   },
+   {
+    "org": "Eagle Eye Networks",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: cloud VMS; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "cloud VMS; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "FLIR",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: Teledyne FLIR thermal; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "Teledyne FLIR thermal; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Fiber SenSys",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: perimeter intrusion; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "perimeter intrusion; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Galaxy Control Systems",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: access control; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "access control; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Gallagher Security Middle East DMCC",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: access control/perimeter; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "access control/perimeter; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: VMS; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "S1-D18; Firas Jadalla, Regional Director, Middle East, Turkey and Africa",
+    "note": "VMS; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "HIKMICRO",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: thermal; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "thermal; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Hanwha Vision MEA FZE",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: cameras; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "cameras; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Hikvision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: cameras; 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "Booth SA C12",
+    "note": "cameras; 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Humain",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attendee",
+    "person": "Moataz Allami, CISO",
+    "dock_detail": "'",
+    "note": "CISO of the Year at Intersec Awards 2026"
+   },
+   {
+    "org": "IHS Towers",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Jake Phillips, Group Security Director",
+    "note": "2026 Security Leaders Summit panel"
+   },
+   {
+    "org": "Ipsotek",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: video analytics (Eviden); 2026 ExpoFP floor-plan data, read A to J only",
+    "person": "",
+    "note": "video analytics (Eviden); 2026 ExpoFP floor-plan data, read A to J only"
+   },
+   {
+    "org": "Johnson Controls",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall S1, C19"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at Intersec Global 2026: VMS; from events.json last-edition match, not in A-J ExpoFP read (or under another name)",
+    "person": "Booth H1-S24; Louise Bou Rached, Director, Middle East, Turkey and Africa",
+    "note": "VMS; from events.json last-edition match, not in A-J ExpoFP read (or under another name)"
+   },
+   {
+    "org": "NAFFCO",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Stand toured by Sheikh Mansoor 2026; Fire & Rescue conference sponsor"
+   },
+   {
+    "org": "Saudi Aramco",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attendee",
+    "person": "Albadr Jannah (Industry Leader of the Year 2026); Jazyah Aldossary; 2025 speakers Yazeed Alsenani (Acting Director, Southern Area Industrial Security Ops), Khalil Almusaeed (Security Ops Manager), Sumaiyah Alotaibi (Manager, Dammam Security Ops)",
+    "dock_detail": "'",
+    "note": "Won three Intersec Awards 2026; four industrial-security leaders spoke at the 2025 Security Leaders Summit"
+   },
+   {
+    "org": "The Walt Disney Company",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Scott Paterson, Director of Security Ops EMEA",
+    "note": "2026 Security Leaders Summit panel"
+   },
+   {
+    "org": "Transguard Group",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "AED 3,860.8 million",
+    "usd_500m_plus": true,
+    "note": "Stand toured by Sheikh Mansoor bin Mohammed at Intersec 2026 opening"
+   },
+   {
+    "org": "UK Home Office",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Abu Ahmed, Deputy Director",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Dock (pilot / trial, not a verified DJI dock)",
+    "gov_dock_fit": "maybe",
+    "note": "2026 Security Leaders Summit panel"
+   },
+   {
+    "org": "UXE Security Solutions",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Organiser/partner",
+    "person": "Abdulla Al Suwaidi, Group CEO",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Signed MoU as Intersec 2026 Future Cities Partner; SIRA strategic partner, works with Dubai Police public security office"
+   },
+   {
+    "org": "WE ONE Security",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attendee",
+    "person": "'",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Won 'Best Security Team' at Intersec Awards 2026"
+   },
+   {
+    "org": "Abu Dhabi Airports",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Carlo Loveri, Head of Risk & Business Continuity",
+    "dock_detail": "'",
+    "note": "Spoke at Intersec 2025 Security Leaders Summit"
+   },
+   {
+    "org": "Abu Dhabi Police",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Maj. Gen. Mohamed Suhail Al Rashdi (Director, Criminal Investigation Sector); Lt. Col. Dr. Ahmed Sulaiman Al Dhaheri (Head of AI Dept); Dr. Lt. Col. Hamad Al Nuaimi (Head of Telecom)",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Spoke at Intersec 2025 Police Conference and Security Leaders Summit"
+   },
+   {
+    "org": "Ajman Police",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Shaikha Al Ali, Head of AI and Advanced Technology Unit",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Spoke at Intersec 2025 Police Conference"
+   },
+   {
+    "org": "Bahrain Ministry of Interior",
+    "type": "Government",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Dr. Mohamed Al Abdulla (Head of Financial Crimes); Fawaz AlSumaim (Head of Cyber Crime)",
+    "dock_detail": "Not checked",
+    "gov_dock_fit": "yes",
+    "note": "Spoke at Intersec 2025 Police Conference and Security Leaders Summit"
+   },
+   {
+    "org": "Diriyah Company",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Brett Taylor, Security Strategy & Design Director",
+    "dock_detail": "'",
+    "note": "Spoke at Intersec 2025 Security Leaders Summit"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hampshire & Isle of Wight Constabulary",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Scott Chilton, Chief Constable",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified DJI dock user (Kanchi, 16 Dec); on the COPTRZ page as a force COPTRZ works with",
+    "note": "Spoke at the Intersec Policing Conference."
+   },
+   {
+    "org": "King Salman Park Foundation",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Rasheed Abdullah Alzahrani, Safety & Security Director",
+    "dock_detail": "'",
+    "note": "Spoke at Intersec 2025 Security Leaders Summit"
+   },
+   {
+    "org": "Madison Police Department",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Scott Kleinfeldt, Unmanned Aircraft Systems Commander",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Spoke at Intersec 2025 Police Conference (page does not say which Madison)"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Attending",
+    "person": "Louise Bou Rached, Regional Director of META"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "NEOM",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Dr. Randal Collins, Senior Director - Emergency Management",
+    "dock_detail": "'",
+    "note": "Spoke at Intersec 2025 Security Leaders Summit"
+   },
+   {
+    "org": "Royal Malaysia Police",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "ACP Rasha Azaldin Shafii, Head of Drone Unit",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Spoke at Intersec 2025 Police Conference"
+   },
+   {
+    "org": "San Francisco Police Department",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Will Sanson-Mosier, Chief Information Officer",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Spoke at Intersec 2025 Police Conference"
+   },
+   {
+    "org": "Thames Valley Police",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Mike Lattanzio, Chief Digital and Information Officer",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Spoke at Intersec 2025 Police Conference"
+   },
+   {
+    "org": "UAE Ministry of Interior",
+    "type": "Government",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Lt. Col. Saeed Al Shebli (Deputy Director, Digital Security); Lt. Col. Dr. Reem Qambar; Nasser Al Neyadi (Head of Information Security)",
+    "dock_detail": "Not checked",
+    "gov_dock_fit": "yes",
+    "note": "Several MOI officers spoke at Intersec 2025 Police Conference and Security Leaders Summit"
+   },
+   {
+    "org": "Abu Dhabi Civil Defence Authority",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Attendee",
+    "person": "'",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Intersec 2026 fire-programme coverage cites Abu Dhabi civil defence work on AI in emergency response; participation not explicitly stated"
+   },
+   {
+    "org": "Dubai Police",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 4 · Deployed (Secura Intelligence, 16 Dec)",
+    "note": "Dubai Police ran the Intersec police conference in 2025; 2027 programme not out"
+   },
+   {
+    "org": "Unitree",
+    "type": "Security tech",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Robot shown by others",
+    "person": "",
+    "note": "Intersec 2026: a firefighting 'B2W' robot dog was shown. B2W is a Unitree model, but the article does not name the maker or the stand. Brand not confirmed."
+   },
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall S1, C25",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true,
+    "note": "AMAG used to be part of G4S. Check who owns it now before counting it."
+   },
+   {
+    "org": "Chubb Fire & Security (APi Group)",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall S1, A24",
+    "revenue": "Not reported separately (APi Group: USD 7,911 million)",
+    "usd_500m_plus": true,
+    "note": "Same brand, but I could not confirm this Gulf company belongs to APi Group's Chubb."
+   },
+   {
+    "org": "Securitas AB",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall 3, E24",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Sells a drone-in-a-box service (own research)",
+    "revenue": "SEK 155,113 million",
+    "usd_500m_plus": true,
+    "note": "Belongs to the Swiss Securitas Group, a different company from Securitas AB."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "event": "Perimeter Protection",
+  "dates_2027": "19–21 Jan",
+  "place": "Nürnberg, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Trade show for fences, sensors and site security. Runs every two years.",
+  "drone_agenda": "19 in 2025, including drone patrols and a drone hangar. 2027 programme not out.",
+  "size_known": null,
+  "coverage": "2027 list read in full (199 exhibitors). 2025 list partly checked.",
+  "notes": "The strongest drone programme of the security shows here, but Nitin's notes judge it not worth it after a partner got no business.",
+  "todo": "2027 programme.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "The topic fits best of any January show: the 2025 forum covered drone patrols, drone hangars and drones against the guard shortage, and Germany's new KRITIS law pushes critical-infrastructure sites to protect perimeters. But it is a fence and sensor installer show with falling visitor numbers (about 2,800 in 2023), so walk it rather than exhibit.",
+   "who_attends": "German and European perimeter installers, security planners and critical-infrastructure site managers. About 135 exhibitors and 2,800 visitors in 2023; half the exhibitors are international.",
+   "local_partner": "Droniq; Securiton (Germany)",
+   "kanchi_note": null
+  },
+  "kanchi_call": {
+   "id": 3,
+   "event": "Perimeter Protection",
+   "call": "Refer to local partner",
+   "said": "small or regional event, refer to local partner"
+  },
+  "rows": [
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall 2, 2-104",
+    "note": "Also exhibited in 2025."
+   },
+   {
+    "org": "Hikvision",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall 2, stand 302",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true,
+    "note": "Also exhibited in 2025."
+   },
+   {
+    "org": "Solectric",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall 2, 2-114",
+    "note": "Also exhibited in 2025."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Hall 1, 1-523"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "LUGN Security",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true,
+    "note": "Nimo is Alex Hermans' company. The last edition was 2025, because the show runs every two years. Nitin's notes say a partner went twice and got no business here; ask Alex if that was him."
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Patrick Sielski, Vertrieb Sicherheits Speziallösungen",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Solectric",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Siemens",
+    "type": "Lead",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Your lead is Siemens Belgium. This is a different Siemens unit."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "event": "Civil Protection Research Congress",
+  "dates_2027": "27–29 Jan",
+  "place": "Bonn, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "German federal research congress on civil protection. About 1,000 people expected.",
+  "drone_agenda": "4 in 2027: wildfire scouting, drone logistics, drones as a threat, radiation response.",
+  "size_known": null,
+  "coverage": "2027 provisional programme read.",
+  "notes": "Speakers are mainly universities and research institutes, not buyers.",
+  "todo": "Nothing major.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "A research congress: the drone talks (wildfire scouting, drone logistics, drone threats) are by universities and research projects. Few people there buy or run drone programmes, and none of your accounts are on it.",
+   "who_attends": "About 1,000 people from German federal civil protection (BBK), research institutes, universities and some fire services.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+    "type": "Police & public safety",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "",
+    "note": "Host"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "event": "Web Summit Qatar",
+  "dates_2027": "31 Jan–3 Feb",
+  "place": "Doha, Qatar",
+  "country": "Qatar",
+  "region": "Middle East",
+  "what": "Large technology and start-up event. Over 30,000 people in 2026.",
+  "drone_agenda": "Not checked",
+  "size_known": null,
+  "coverage": "Only partners named in the press. Over 70 are confirmed for 2027 and most are not named.",
+  "notes": "Nitin's notes: FlytBase is going with FIS, free of cost. Qatar's interior ministry sits on the organising committee.",
+  "todo": "Full partner list, when published.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "A start-up and investor event. No security, police or critical-infrastructure buyers come for security, and no drone or public-safety track.",
+   "who_attends": "Over 30,000 founders, investors and tech companies.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Qatar Airways",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "",
+    "note": "Named as partner"
+   },
+   {
+    "org": "Qatar Ministry of Interior",
+    "type": "Government",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Live customer; 2 won deals via Fusion Integrated Solutions",
+    "flytbase_customer": true,
+    "gov_dock_fit": "yes",
+    "note": "Named in government press release"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "event": "GOVSATCOM",
+  "dates_2027": "25 Feb",
+  "place": "Luxembourg",
+  "country": "Luxembourg",
+  "region": "Europe",
+  "what": "Government satellite communications conference. 1,500 people in 2026.",
+  "drone_agenda": "None",
+  "size_known": null,
+  "coverage": "2027 sponsors read from their logos.",
+  "notes": "Satellite and defence audience.",
+  "todo": "2027 speakers.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Government satellite communications. Nothing on drones, security operations or public safety buyers.",
+   "who_attends": "About 1,500 people from space agencies, satellite operators and defence ministries.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Diamond sponsor / Sponsor",
+    "person": "Diamond sponsor",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true,
+    "note": "Probably the satellite business, not your contact's team."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "event": "Enforce Tac",
+  "dates_2027": "1–3 Mar",
+  "place": "Nürnberg, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Restricted show for police special units and the military. 26,500 visitors in 2026.",
+  "drone_agenda": "4 so far for 2027. 11 in 2026, mostly military or counter-drone.",
+  "size_known": null,
+  "coverage": "2027 list checked against security companies and partners. Not yet against customers and leads.",
+  "notes": "Mostly defence, which Nitin said is not the main persona.",
+  "todo": "Your customers and leads against the 2027 list.",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "Not for you: police special units and the military, with drone content that is military or counter-drone. A German partner could still walk it to meet police technical units and procurement staff.",
+   "who_attends": "About 26,500 trade visitors in 2026 from police tactical units, the military and authorities.",
+   "local_partner": "Droniq; Securiton (Germany)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Aaronia",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Echodyne",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "German Police University (DHPol)",
+    "type": "Police & public safety",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "",
+    "note": "Organiser of the 2 Mar conference"
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall 7, 7-109",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor and speaker",
+    "person": "Hall 9, 9-563; Henry Weinert",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "The 2026 list was not published."
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "The 2026 list was not published."
+   },
+   {
+    "org": "Boston Dynamics",
+    "type": "Security tech",
+    "status": "Noted, not counted",
+    "year": "Not stated",
+    "role": "Product shown by a reseller",
+    "person": "",
+    "note": "Spot was listed as a product of exhibitor ELP GmbH (European Logistic Partners), not by Boston Dynamics itself. Year not stated; the page now returns 404."
+   },
+   {
+    "org": "CK Technology and DroneControl",
+    "type": "Regional partner",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Their profiles mention DJI. Not confirmed as dealers."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "event": "iSSUE Conference",
+  "dates_2027": "3–4 Mar",
+  "place": "Geneva, Switzerland",
+  "country": "Switzerland",
+  "region": "Europe",
+  "what": "French-language conference on event and crowd safety.",
+  "drone_agenda": "None in 2027",
+  "size_known": null,
+  "coverage": "2027 programme and sponsors read in full.",
+  "notes": "The Securitas here is the separate Swiss company.",
+  "todo": "Nothing major.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Small French-language conference on event and stadium crowd safety, with no drone content in the 2027 programme. Only Securitas of your accounts. (An earlier note said Maybe.)",
+   "who_attends": "Swiss and French event organisers, stadium and venue safety staff.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Palexpo, Paléo Festival, LDLC Arena",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "Steve Mange, Pascal Viot, Baptiste Bodescot",
+    "note": "2027 programme"
+   },
+   {
+    "org": "Securitas AB",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Partner and speaker",
+    "person": "Mattia Lo Valvo",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Sells a drone-in-a-box service (own research)",
+    "revenue": "SEK 155,113 million",
+    "usd_500m_plus": true,
+    "note": "The Swiss Securitas is a separate, family-owned group, not Securitas AB."
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "event": "INFEUER",
+  "dates_2027": "5 Mar",
+  "place": "Lauf an der Pegnitz, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Local fire service evening symposium. The 2027 topic is searching for missing people.",
+  "drone_agenda": "1 in 2027, which includes a drone unit",
+  "size_known": null,
+  "coverage": "2027 programme read. No speakers named yet.",
+  "notes": "Small and local.",
+  "todo": "2027 speakers.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "One local evening symposium for a Bavarian fire service. The 2027 topic, searching for missing people, includes a drone unit, but the audience is a few hundred local volunteers.",
+   "who_attends": "Local fire brigades around Nuremberg.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Berufsfeuerwehr / ILS Nürnberg",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "speakers",
+    "person": "Marc Gistrichovsky; Thomas Schertel"
+   },
+   {
+    "org": "Berufsfeuerwehr München",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "speaker",
+    "person": "Sebastian Stahn"
+   },
+   {
+    "org": "Deutscher Wetterdienst",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "speaker",
+    "person": "Reik Schaab",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Freiwillige Feuerwehr Lauf a.d. Pegnitz",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "host",
+    "person": ""
+   },
+   {
+    "org": "Landesfeuerwehrverband Bayern",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "speaker",
+    "person": "Jürgen Weiß"
+   },
+   {
+    "org": "Malteser Hilfsdienst Nürnberg",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "speaker",
+    "person": "Tim Loose"
+   },
+   {
+    "org": "Polizeipräsidium Mittelfranken",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "speaker",
+    "person": "Arne Sommer"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "event": "SPIK (Swiss Police IT Congress)",
+  "dates_2027": "15–16 Mar",
+  "place": "Bern, Switzerland",
+  "country": "Switzerland",
+  "region": "Europe",
+  "what": "Swiss police technology congress. 1,350 people and 56 exhibitors in 2026.",
+  "drone_agenda": "2 in 2026, on drone threats. 1 in 2025: first-responder drones for Belgian police and fire.",
+  "size_known": null,
+  "coverage": "2026 exhibitors and programme read in full. 2027 not out.",
+  "notes": "A strong police audience in a small country.",
+  "todo": "2027 exhibitors and agenda.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Swiss cantonal and city police IT and operations leaders in one room, 1,350 people. A 2025 talk covered first-responder drones for Belgian police and fire, and the floor has the control-room vendors you integrate with (Hexagon, Motorola, Axon, Airbus, Eurofunk). Canton of Valais is one of your accounts.",
+   "who_attends": "Swiss police IT, control-room and operations leaders; about 56 exhibitors.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor and speaker",
+    "person": "Fabian Zwimpfer"
+   },
+   {
+    "org": "Nokia",
+    "type": "Drone industry tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Kanchi, 16 Dec 2026: add as SPIK exhibitor, drone industry. On the SPIK 'Exhibitors 2026' page."
+   },
+   {
+    "org": "PTI Schweiz",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Markus Röösli, Director",
+    "note": "2026 speaker"
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Ronald Andrist",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Swiss Armed Forces Cyber Command",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Simon Müller, Head",
+    "gov_dock_fit": "no",
+    "note": "2026 speaker"
+   },
+   {
+    "org": "Trenderia",
+    "type": "DJI and dealers",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Kanchi, 16 Dec 2026: add as SPIK exhibitor, DJI reseller, drone industry. On the SPIK 'Exhibitors 2026' page; it calls itself an authorized DJI Enterprise Switzerland Strategic Partner."
+   },
+   {
+    "org": "Citymesh",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Hans Similon"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Fabian Zwimpfer"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor and speaker",
+    "person": "Fabian Zwimpfer"
+   },
+   {
+    "org": "Canton of Valais",
+    "type": "Police & public safety",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Fredy-Michel Roten",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)",
+    "note": "Related body in the same canton, not the account itself."
+   },
+   {
+    "org": "Securitas AB",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Exhibitor and speaker",
+    "person": "Ronald Andrist",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Sells a drone-in-a-box service (own research)",
+    "revenue": "SEK 155,113 million",
+    "usd_500m_plus": true,
+    "note": "Swiss Securitas Group, not Securitas AB."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "event": "XPONENTIAL Europe",
+  "dates_2027": "16–18 Mar",
+  "place": "Düsseldorf, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "European drone and robotics show. 360 exhibitors in 2026.",
+  "drone_agenda": "The whole event is about unmanned systems. Session list not readable.",
+  "size_known": null,
+  "coverage": "2027 list read in full (290 exhibitors).",
+  "notes": "A civil protection and emergency response track is planned for 2027.",
+  "todo": "2027 programme.",
+  "earlier_research": {
+   "verdict": "Partner only",
+   "why": "A drone industry show: the top-20 research found no police, security company or enterprise buyers among 2026 speakers or exhibitors, only drone makers and agencies. Good for meeting German partners (Droniq, Securiton), not customers.",
+   "who_attends": "European drone and robotics show. 360 exhibitors in 2026.",
+   "local_partner": "Droniq; Securiton (Germany)",
+   "kanchi_note": null
+  },
+  "kanchi_call": {
+   "id": 24,
+   "event": "XPONENTIAL Europe",
+   "call": "Not for Secura (agenda)",
+   "said": "drone-only or cross-industry agenda; may be fine for FlytBase, not Secura"
+  },
+  "rows": [
+   {
+    "org": "ADLC - A Drone Logistics Company",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: Antwerp drone logistics",
+    "person": "",
+    "note": "Antwerp drone logistics"
+   },
+   {
+    "org": "AIR6 Systems",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone maker",
+    "person": "",
+    "note": "Austrian drone maker"
+   },
+   {
+    "org": "AIRVOLUTE",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+    "person": ""
+   },
+   {
+    "org": "Ainstein",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: radar",
+    "person": ""
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "Hall 1, C06",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Airbus Helicopters",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: Airbus group (Airbus is on your partner list)",
+    "person": ""
+   },
+   {
+    "org": "Airial UAS",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone-in-a-box / critical infrastructure ops",
+    "person": "Hall 1 / B05",
+    "note": "drone-in-a-box/critical-infrastructure drone ops; Hamburg"
+   },
+   {
+    "org": "Amazon Prime Air",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone delivery",
+    "person": ""
+   },
+   {
+    "org": "Autel",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone maker (DJI rival)",
+    "person": "Hall 1, B39"
+   },
+   {
+    "org": "Beyond Vision",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: Portuguese drone and docking-station maker",
+    "person": ""
+   },
+   {
+    "org": "C-ASTRAL",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+    "person": ""
+   },
+   {
+    "org": "Copting",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+    "person": ""
+   },
+   {
+    "org": "DeTect",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone detection radar",
+    "person": ""
+   },
+   {
+    "org": "Delair",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+    "person": ""
+   },
+   {
+    "org": "DeltaQuad",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: VTOL drone maker",
+    "person": ""
+   },
+   {
+    "org": "Doodle Labs",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone mesh radios",
+    "person": ""
+   },
+   {
+    "org": "Drone Rescue Systems",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone parachutes",
+    "person": ""
+   },
+   {
+    "org": "Dronetag",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: Remote ID and airspace awareness",
+    "person": "F47"
+   },
+   {
+    "org": "Dronivo",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone services",
+    "person": "",
+    "note": "drone services/consulting"
+   },
+   {
+    "org": "EagleNXT",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone maker (ex AgEagle)",
+    "person": ""
+   },
+   {
+    "org": "Embention",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: flight controllers",
+    "person": ""
+   },
+   {
+    "org": "Exabotix",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone-in-a-box maker",
+    "person": "",
+    "note": "drone-in-a-box maker"
+   },
+   {
+    "org": "Germandrones",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone-in-a-box",
+    "person": ""
+   },
+   {
+    "org": "HENSOLDT",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: radar and C-UAS",
+    "person": "",
+    "note": "radar/C-UAS"
+   },
+   {
+    "org": "HHLA Sky",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone fleet control-centre software (competitor)",
+    "person": "",
+    "note": "drone fleet control-centre platform"
+   },
+   {
+    "org": "High Lander Aviation",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: UTM / fleet management software",
+    "person": ""
+   },
+   {
+    "org": "Hirth Engines",
+    "type": "Drone industry tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "UAV engines"
+   },
+   {
+    "org": "Honeywell",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "JetDrones",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+    "person": ""
+   },
+   {
+    "org": "L3Harris",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: defence and public-safety comms",
+    "person": ""
+   },
+   {
+    "org": "MICROFLOWN AVISA",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: acoustic drone detection",
+    "person": ""
+   },
+   {
+    "org": "Nextvision",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone gimbal cameras",
+    "person": ""
+   },
+   {
+    "org": "Rheinmetall",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: Skyranger C-UAS",
+    "person": "",
+    "note": "defence; Skyranger C-UAS"
+   },
+   {
+    "org": "Seahawk Robotics",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone maker",
+    "person": ""
+   },
+   {
+    "org": "Skycharge",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone charging pads and docks",
+    "person": "",
+    "note": "drone charging pads/docks"
+   },
+   {
+    "org": "UAV DACH",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2027: drone association, co-organiser",
+    "person": "",
+    "note": "drone association (co-organiser)"
+   },
+   {
+    "org": "UAV Navigation-Grupo Oesía",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone GNC",
+    "person": ""
+   },
+   {
+    "org": "UTM Leitstand",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: UTM control centre",
+    "person": ""
+   },
+   {
+    "org": "Upteko",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: Danish drone-in-a-box maker",
+    "person": ""
+   },
+   {
+    "org": "Walaris",
+    "type": "Counter-drone",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: AI C-UAS software",
+    "person": ""
+   },
+   {
+    "org": "Wing Aviation",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor at XPONENTIAL Europe 2027: drone delivery (Alphabet)",
+    "person": ""
+   },
+   {
+    "org": "AEROBITS",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: ADS-B transponders",
+    "person": "Hall 1 D31",
+    "note": "ADS-B transponders"
+   },
+   {
+    "org": "Agilica",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: GNSS-denied positioning for UAVs",
+    "person": "Hall 1 F01",
+    "note": "GNSS-denied positioning for UAVs"
+   },
+   {
+    "org": "Ainstein",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: radar for drones",
+    "person": "",
+    "note": "radar for drones"
+   },
+   {
+    "org": "AirView",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: Czech joint stand",
+    "person": "",
+    "note": "Czech joint stand"
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: Airbus Flexrotor VTOL UAS; also Airbus Helicopters",
+    "person": "Hall 1 C04",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true,
+    "note": "Airbus Flexrotor VTOL UAS; also Airbus Helicopters"
+   },
+   {
+    "org": "Airial UAS",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone applications for critical infrastructure (drone-in-a-box)",
+    "person": "",
+    "note": "drone applications for critical infrastructure (drone-in-a-box)"
+   },
+   {
+    "org": "Airteam",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Partner / Partner at XPONENTIAL Europe 2026: BVLOS Rhine flights partner",
+    "person": "",
+    "note": "BVLOS Rhine flights partner"
+   },
+   {
+    "org": "Alpine Eagle",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: airborne C-UAS",
+    "person": "Hall 1 B45",
+    "note": "airborne C-UAS"
+   },
+   {
+    "org": "Amazon Prime Air",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone delivery",
+    "person": "",
+    "note": "drone delivery"
+   },
+   {
+    "org": "Arete",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: C-UAS sensing",
+    "person": "Hall 1 A42",
+    "note": "C-UAS sensing"
+   },
+   {
+    "org": "Auterion",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone OS/software; first time in Düsseldorf",
+    "person": "",
+    "note": "drone OS/software; first time in Düsseldorf"
+   },
+   {
+    "org": "BlueBird Aero Systems",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: tactical UAS",
+    "person": "Hall 1 C11",
+    "note": "tactical UAS"
+   },
+   {
+    "org": "Carmenta",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Carmenta event page 'Carmenta at XPONENTIAL Europe 2026'"
+   },
+   {
+    "org": "Cube Pilot",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: autopilots",
+    "person": "Hall 1 C34",
+    "note": "autopilots"
+   },
+   {
+    "org": "DeTect",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone detection radar",
+    "person": "Hall 1 E23 (DeTect site says E123)",
+    "note": "drone detection radar"
+   },
+   {
+    "org": "Doodle Labs",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: mesh radios for drones",
+    "person": "Hall 1 F50",
+    "note": "mesh radios for drones"
+   },
+   {
+    "org": "DroneMasters",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Partner / Partner at XPONENTIAL Europe 2026: BVLOS Rhine flights partner",
+    "person": "",
+    "note": "BVLOS Rhine flights partner"
+   },
+   {
+    "org": "Dronetag",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: Czech joint stand; Remote ID/detection",
+    "person": "",
+    "note": "Czech joint stand; Remote ID/detection"
+   },
+   {
+    "org": "Droniq",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Partner / Partner at XPONENTIAL Europe 2026: U-space service provider for live demo flights; also conference speaker / Speaker",
+    "person": "Ralph Schepp",
+    "note": "U-space service provider for live demo flights; also conference speaker"
+   },
+   {
+    "org": "EAGLE.ONE",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: Czech joint stand",
+    "person": "",
+    "note": "Czech joint stand"
+   },
+   {
+    "org": "EASA",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Florian Guillermet, Executive Director",
+    "gov_dock_fit": "no",
+    "note": "2026 speaker"
+   },
+   {
+    "org": "Embention",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: flight controllers",
+    "person": "Hall 1 D12",
+    "note": "flight controllers"
+   },
+   {
+    "org": "German Federal Ministry of Transport",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Attendee",
+    "person": "Federal Transport Minister (opened the show)",
+    "dock_detail": "'",
+    "gov_dock_fit": "no",
+    "note": "Local news: Federal transport minister opened XPONENTIAL Europe 2026"
+   },
+   {
+    "org": "Germandrones",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone-in-a-box",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Exhibitor profile 'Germandrones GmbH of Berlin at XPONENTIAL Europe 2026'"
+   },
+   {
+    "org": "Gremsy",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: gimbals",
+    "person": "Hall 1 E72",
+    "note": "gimbals"
+   },
+   {
+    "org": "HOBBYWING",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone propulsion",
+    "person": "Hall 1 B43",
+    "note": "drone propulsion"
+   },
+   {
+    "org": "Hirth Global Sales",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: UAV engines",
+    "person": "Hall 1 C16",
+    "note": "UAV engines"
+   },
+   {
+    "org": "Honeywell Aerospace",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: tagged sectech in events.json",
+    "person": "",
+    "note": "tagged sectech in events.json"
+   },
+   {
+    "org": "LZ Tech",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: low-altitude C-UAS",
+    "person": "Hall 1 F74",
+    "note": "low-altitude C-UAS"
+   },
+   {
+    "org": "Quantum Systems",
+    "type": "Drone industry tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone maker; BVLOS flights over Rhine",
+    "person": "",
+    "note": "drone maker; BVLOS flights over Rhine"
+   },
+   {
+    "org": "RIEGL",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone LiDAR",
+    "person": "Hall 1 B01",
+    "note": "drone LiDAR"
+   },
+   {
+    "org": "Rheinmetall",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: largest exhibitor; Skyranger C-UAS",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Rheinmetall press release on its presence at XPONENTIAL 2026"
+   },
+   {
+    "org": "Sabrobotix",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: helicopter UAV",
+    "person": "Hall 1 C83",
+    "note": "helicopter UAV"
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: perimeter/security tech (also in events.json)",
+    "person": "Hall 1, A39",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true,
+    "note": "perimeter/security tech (also in events.json)"
+   },
+   {
+    "org": "Sense Aeronautics",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: AI drone video analytics",
+    "person": "Hall 1 D90",
+    "note": "AI drone video analytics"
+   },
+   {
+    "org": "Shield AI",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: autonomy/UAS",
+    "person": "",
+    "note": "autonomy/UAS"
+   },
+   {
+    "org": "Sky Power",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: UAV engines",
+    "person": "Hall 1 B35",
+    "note": "UAV engines"
+   },
+   {
+    "org": "T-MOTOR",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone motors",
+    "person": "",
+    "note": "drone motors"
+   },
+   {
+    "org": "TUALCOM",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: anti-jam GNSS/EW",
+    "person": "Hall 1 B36",
+    "note": "anti-jam GNSS/EW"
+   },
+   {
+    "org": "Taisync Technology",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone datalinks",
+    "person": "Hall 1 E15",
+    "note": "drone datalinks"
+   },
+   {
+    "org": "UAV DACH",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Organiser/partner",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "UAV DACH runs live demonstrations at XPONENTIAL Europe"
+   },
+   {
+    "org": "UAV Navigation-Grupo Oesía",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: drone GNC",
+    "person": "Hall 1 B15",
+    "note": "drone GNC"
+   },
+   {
+    "org": "Vector Technics",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: UAV propulsion",
+    "person": "Hall 1 D65",
+    "note": "UAV propulsion"
+   },
+   {
+    "org": "Velox by Nanomotion",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: EO/IR payloads",
+    "person": "Hall 1 E24",
+    "note": "EO/IR payloads"
+   },
+   {
+    "org": "Volz Servos",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: UAV servos",
+    "person": "Hall 1 C01",
+    "note": "UAV servos"
+   },
+   {
+    "org": "b.r.m. IT & Aerospace",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor at XPONENTIAL Europe 2026: U-space/USSP",
+    "person": "",
+    "note": "U-space/USSP"
+   },
+   {
+    "org": "Skycharge",
+    "type": "Drone competitor",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Attendee",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Skycharge blog 'The Shift Beyond Drones: What XPONENTIAL Europe 2026 Made Clear' (charging/dock vendor; attendance inferred, exhibitor status not confirmed)"
+   },
+   {
+    "org": "Bundeswehr",
+    "type": "Government",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "no",
+    "note": "Checked 16 Dec: the article names the Bundeswehr as strategic partner of the German Defence and Innovation Forum, not of XPONENTIAL Europe 2027 (16–18 Mar 2027)"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "event": "BEDEX",
+  "dates_2027": "12–14 Apr",
+  "place": "Brussels, Belgium",
+  "country": "Belgium",
+  "region": "Europe",
+  "what": "European defence exhibition, first held in 2026.",
+  "drone_agenda": "1 in 2026, on drones in defence",
+  "size_known": null,
+  "coverage": "2026 list read. The 2027 list is still mostly the 2026 one, so only new names were counted.",
+  "notes": "Defence, which Nitin said is not the main persona.",
+  "todo": "A true 2027 list.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "A defence show, first held in 2026; its drone content is military. Citymesh (Belgium's drone-in-a-box operator for police and fire) exhibits, but you can meet them directly.",
+   "who_attends": "European defence exhibition, first held in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Droneland",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Fichet",
+    "type": "Security company",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "Not found",
+    "usd_500m_plus": false,
+    "note": "Your list has the French company of the same group."
+   },
+   {
+    "org": "Senhive",
+    "type": "Drone industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Named in press coverage",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true,
+    "note": "Named in press coverage."
+   },
+   {
+    "org": "Anduril",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Citymesh",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Droneland",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall 7, stand 359A"
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall 7, stand 529",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Senhive",
+    "type": "Drone industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "event": "GPEC digital",
+  "dates_2027": "14–15 Apr",
+  "place": "Leipzig, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Closed police technology show. Runs in odd years. 169 exhibitors in 2025.",
+  "drone_agenda": "1 in 2025, on flying and stopping drones",
+  "size_known": null,
+  "coverage": "2025 list and the first 2027 names read.",
+  "notes": "Open to authorities only. The bigger sister show, GPEC, is next in 2028.",
+  "todo": "The rest of the 2027 list.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Authority-only audience: German police, border police, customs, civil protection, rescue services and ministries, 2,539 people from 33 countries in 2025. 'Drones for reconnaissance, defence and use by emergency services' is a listed 2027 topic. Caveat: in 2025 the only drone item was DroneShield's counter-drone gun, and the talks were mostly forensics and digital policing. It's still the best room for German police technical buyers, but confirm a drone track before committing.",
+   "who_attends": "Government-only visitors (police, LKA, border police, customs, justice, civil protection, rescue, ministries). 2025: 169 exhibitors from 21 countries, 2,539 attendees from 33 countries, 15 conferences.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "BriefCam is Milestone's video analytics brand."
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true,
+    "note": "Also exhibited in 2025."
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "At the sister show, GPEC",
+    "person": "Stand C35",
+    "note": "GPEC 2026 is the bigger sister show, not GPEC digital."
+   },
+   {
+    "org": "DroneShield",
+    "type": "Counter-drone",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "At the sister show, GPEC",
+    "person": "",
+    "note": "GPEC 2026 is the bigger sister show, not GPEC digital."
+   },
+   {
+    "org": "Dronetag",
+    "type": "Counter-drone",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "At the sister show, GPEC",
+    "person": "",
+    "note": "GPEC 2026 is the bigger sister show, not GPEC digital."
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "At the sister show, GPEC",
+    "person": "",
+    "note": "GPEC 2026 is the bigger sister show, not GPEC digital."
+   },
+   {
+    "org": "MyDefence",
+    "type": "Counter-drone",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "At the sister show, GPEC",
+    "person": "",
+    "note": "GPEC 2026 is the bigger sister show, not GPEC digital."
+   },
+   {
+    "org": "Robin Radar",
+    "type": "Counter-drone",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "At the sister show, GPEC",
+    "person": "",
+    "note": "GPEC 2026 is the bigger sister show, not GPEC digital."
+   },
+   {
+    "org": "Skydio",
+    "type": "Drone competitor",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "At the sister show, GPEC",
+    "person": "Stand H03",
+    "note": "GPEC 2026 is the bigger sister show, not GPEC digital."
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "event": "European Police Congress",
+  "dates_2027": "20–21 Apr",
+  "place": "Berlin, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Europe's main congress for police leaders.",
+  "drone_agenda": "1 in 2026, on drone threats and legal risk",
+  "size_known": null,
+  "coverage": "2026 programme and floor plan read in full.",
+  "notes": "Moves to the Estrel hotel for 2027.",
+  "todo": "2027 programme and partners.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Upgraded from Partly: the top-20 research found 10 police forces in the room, among them Police NRW Innovation Lab and Hessen Police (confirmed 2027), Berlin, Cologne, Düsseldorf, Münster, Basel-Landschaft (drone programme) and Hamburg, plus the federal civil protection office (BBK).",
+   "who_attends": "Europe's main congress for police leaders.",
+   "local_partner": "Droniq (Germany)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Austrian Federal Ministry of the Interior (DSN, critical infrastructure protection)",
+    "type": "Government",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Speaker",
+    "person": "Gerald Lischka, Head of Unit for CI Protection",
+    "dock_detail": "'",
+    "gov_dock_fit": "maybe",
+    "note": "Speaker on 2027 programme"
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "2027 congress partner / Partner",
+    "person": "",
+    "note": "Shown on the homepage as a 2027 partner."
+   },
+   {
+    "org": "Berlin Senate Department for the Interior",
+    "type": "Government",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Speaker",
+    "person": "Iris Spranger, Senator for the Interior",
+    "dock_detail": "'",
+    "gov_dock_fit": "maybe",
+    "note": "Interior ministers' panel, 21 Apr 2027"
+   },
+   {
+    "org": "Brandenburg Ministry of the Interior",
+    "type": "Government",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Speaker",
+    "person": "Dr Jan Redmann, Minister",
+    "dock_detail": "'",
+    "gov_dock_fit": "maybe",
+    "note": "Interior ministers' panel, 21 Apr 2027"
+   },
+   {
+    "org": "Dronivo",
+    "type": "Drone competitor",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "2027 congress partner (police drones) / Sponsor",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Listed as 2027 partner on congress homepage"
+   },
+   {
+    "org": "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+    "type": "Police & public safety",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Speaker",
+    "person": "Martin Zeidler, Head of Situation Management and Warning",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2027 programme"
+   },
+   {
+    "org": "Hessen Police (Planning and Coordination Staff)",
+    "type": "Police & public safety",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Speaker",
+    "person": "Thomas Schmidl, Inspector of Police",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2027 programme (also 2026)"
+   },
+   {
+    "org": "Police NRW Innovation Lab",
+    "type": "Police & public safety",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Speaker",
+    "person": "Dominic Reese, Head of Innovation Lab",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2027 programme (20 Apr)"
+   },
+   {
+    "org": "Rhineland-Palatinate Ministry of the Interior",
+    "type": "Government",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Speaker",
+    "person": "Achim Schwickert, Minister",
+    "dock_detail": "'",
+    "gov_dock_fit": "maybe",
+    "note": "Interior ministers' panel, 21 Apr 2027"
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor and speaker",
+    "person": "Stand 59; Clemens von Skwarczinsky, Head of Portfolio and Business Support",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Arma dei Carabinieri",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Gen. Gianluca Vitagliano and 4 others, Carabinieri speakers"
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand 82"
+   },
+   {
+    "org": "BDBOS (German public safety radio agency)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Frank Buddrus and 3 others, BOS strategy forum",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "BER Airport",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Juliane Krömke, Corporate Security"
+   },
+   {
+    "org": "BKA (German Federal Criminal Police)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Kai Küllmer and 6 others, BKA panel speakers"
+   },
+   {
+    "org": "Baden-Württemberg Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Thomas Berger, Police technology lead / CTO"
+   },
+   {
+    "org": "Basel-Landschaft Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Mark Burkhard, Commander",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Bavarian Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Georg Ringmayr, Police CTO"
+   },
+   {
+    "org": "Berlin Police (Polizei Berlin)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Silke Meinert, Head of Staff; Nicolas Glesel, OSINT Coordination",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Speakers on 2026 programme (LKA Berlin already known, this is the main force)"
+   },
+   {
+    "org": "Bundeswehr",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Armin Schaus, Sandro Wiesner, Civil defence side event",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Cologne Police HQ",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Michael Esser, Head of Crime Prevention",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "DB Security",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Torsten Malt, Trains and stations panel"
+   },
+   {
+    "org": "Deutsche Bahn Group Security",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Patrick Hennies, Head of Group Security"
+   },
+   {
+    "org": "Düsseldorf Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Gundolf de Riese-Meyer, Head of Traffic Police",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Ericsson",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Dr Christoph Bach, CTO (Germany)",
+    "dock_detail": "'",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Europol",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Jürgen Ebner, Deputy Executive Director",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Frequentis",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Thomas Droms; Volker Hartwein",
+    "dock_detail": "'",
+    "note": "Speakers on 2026 programme"
+   },
+   {
+    "org": "Frontex",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Lars Gerdes, Deputy Executive Director",
+    "gov_dock_fit": "yes"
+   },
+   {
+    "org": "German Federal Ministry of the Interior",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Hans-Georg Engelke, State Secretary, opening keynote",
+    "gov_dock_fit": "maybe"
+   },
+   {
+    "org": "German Federal Police (Bundespolizei)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Alexander Schmelzer, Federal Police HQ"
+   },
+   {
+    "org": "German Red Cross (DRK)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Martin von Langenthal, Deputy Team Leader",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Guardia di Finanza",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Col. Bruno Ascione and 2 others, AML side event"
+   },
+   {
+    "org": "Göttingen District (public safety)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Patrick Moritz, Head of Public Safety",
+    "dock_detail": "Not verified (best guess: no drone programme found)",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Hamburg Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Falk Schnabel, police president; Ulrich Wagner",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)",
+    "note": "Schnabel is the named contact on your list."
+   },
+   {
+    "org": "Hamm Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Thomas Kubera, Chief of Police",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Hannover Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Gwendolin von der Osten, Police Chief"
+   },
+   {
+    "org": "INTERPOL",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Neal Jetton, Director of Cybercrime",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Institute of the Fire Service NRW (IdF NRW)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Jan Helm",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Interior Ministers of Bavaria, Baden-Württemberg, Lower Saxony, Hesse, Thuringia, Saarland, Bremen",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Herrmann, Strobl, Behrens, Poseck, Maier, Jost, Högl, Interior ministers round table",
+    "gov_dock_fit": "maybe"
+   },
+   {
+    "org": "Italian Ministry of the Interior",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Nicola Molteni, State Secretary (partner country)",
+    "gov_dock_fit": "maybe"
+   },
+   {
+    "org": "LKA NRW / Hesse / Lower Saxony / Rhineland-Palatinate / Berlin",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Huth, Muth, Laude, Germano, Füllgraf, State criminal police presidents and leads"
+   },
+   {
+    "org": "Lower Saxony Central Police Directorate (ZPD) / Innovation Hub",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Thomas Gmelin (ZPD); Oskar Neda (Innovation Hub)",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speakers on 2026 programme (Hannover Police and LKA NI already known)"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand 132b"
+   },
+   {
+    "org": "Münster Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Alexandra Dorndorf, Chief of Police",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Polizia di Stato (Italy)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Raffaele Grassi, Deputy Chief of Police, plus 5 other Polizia di Stato speakers"
+   },
+   {
+    "org": "Quantum Systems",
+    "type": "Drone industry tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Rene Klaus",
+    "note": "This is the German drone maker, not your lead in Zimbabwe."
+   },
+   {
+    "org": "Saxony-Anhalt State Riot Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Marco Weigelt, Head of Riot Police",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Standing Conference of Interior Ministers (IMK) / Hamburg",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Andy Grote, Chair IMK, Hamburg Interior Senator",
+    "gov_dock_fit": "maybe"
+   },
+   {
+    "org": "Swedish Police Authority",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Fredrick Boström, Johan Sjöstrand, Organised crime panel",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Swedish Police run rooftop remote drones (Malmö, Helsingborg) (own research)"
+   },
+   {
+    "org": "THW (Federal Agency for Technical Relief)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Dagmar Klus, Permanent Representative",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Speaker on 2026 programme"
+   },
+   {
+    "org": "Vodafone",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Robin Friedrich, Converged Network Development",
+    "dock_detail": "'",
+    "note": "Speaker on 2026 programme (BOS converged networks)"
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor and speaker",
+    "person": "Freda Peng, Global Solutions Engineering Director; Sergey Georgiev, Legal and Program Manager"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor / Exhibitor and speaker",
+    "person": "Henry Weinert, Sales of Specialised Security Solutions",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Spanish National Police",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Speaker",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "event": "IDEF",
+  "dates_2027": "3–9 May",
+  "place": "Istanbul, Türkiye",
+  "country": "Türkiye",
+  "region": "Middle East",
+  "what": "Türkiye's defence show. 1,491 exhibitors in 2025.",
+  "drone_agenda": "Not checked",
+  "size_known": null,
+  "coverage": "Press coverage only.",
+  "notes": "Defence, which Nitin said is not the main persona.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Turkish defence show; drones there are military. No police, security company or enterprise buyers for you.",
+   "who_attends": "Türkiye's defence show. 1,491 exhibitors in 2025.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Baykar",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor (deal with Korean Air)",
+    "person": ""
+   },
+   {
+    "org": "Bogazici Defense Technologies",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor (Ilter C-UAS)",
+    "person": ""
+   },
+   {
+    "org": "MKE",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor (TOLGA anti-drone)",
+    "person": ""
+   },
+   {
+    "org": "Turkish Defence Industries Secretariat (SSB)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "supporter",
+    "person": "",
+    "gov_dock_fit": "no"
+   }
+  ]
+ },
+ {
+  "id": 175,
+  "event": "ISJ Leaders in Security, Dubai",
+  "dates_2027": "5 May",
+  "place": "Dubai, UAE",
+  "country": "UAE",
+  "region": "Middle East",
+  "what": "Invitation-only day for senior security leaders in the Middle East and Africa, run by International Security Journal. 304 people in 2025.",
+  "drone_agenda": "None named. The 2027 themes are physical security, cyber, crisis leadership and resilience.",
+  "size_known": null,
+  "coverage": "2025 speakers and partners read, plus the 2027 advisory panel.",
+  "notes": "From your deck: a stand is £10,000, gold with a panel seat is £20,000. I could not confirm that the October 2026 edition took place, so 2025 is treated as the last one.",
+  "todo": "2027 speakers and partners.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Yes. Security chiefs, plus government and public safety officials.",
+   "who_attends": "Invitation-only day for senior security leaders in the Middle East and Africa, run by International Security Journal. 304 people in 2025.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Caterpillar",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "2027 advisory panel",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "EY",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "2027 advisory panel",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "GSK",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "Aaron Coppard, Global Director Risk Intelligence (2025 speaker); 2027 advisory panel",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Marsh",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "2027 advisory panel",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Mastercard",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "Mike Latza, Regional CSO EEMEA (2025 speaker); 2027 advisory panel",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "SAP",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "2027 advisory panel",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Unilever",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "2027 advisory panel",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Silver partner",
+    "person": ""
+   },
+   {
+    "org": "Amazon",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Past speaker",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Careem",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Past speaker",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "DHL Express",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Past speaker",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Emirates Group Security",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "",
+    "person": "Ian Todd, SVP Group Security (2025 speaker)",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Shell",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Past speaker",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "The Boeing Company",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "Not stated",
+    "role": "",
+    "person": "Past speaker",
+    "note": "From the organiser’s deck"
+   },
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2025",
+    "role": "Platinum partner",
+    "person": "",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true,
+    "note": "Access control company owned by Allied Universal, not the guarding business."
+   },
+   {
+    "org": "Securitas AB",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Advisory panel",
+    "person": "Egle Zemeckaite, Regional Account Director",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Sells a drone-in-a-box service (own research)",
+    "revenue": "SEK 155,113 million",
+    "usd_500m_plus": true,
+    "note": "On the 2026 panel, but I could not confirm that edition took place. She is not on the 2027 panel."
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "event": "Critical Communications World",
+  "dates_2027": "11–13 May",
+  "place": "Amsterdam, Netherlands",
+  "country": "Netherlands",
+  "region": "Europe",
+  "what": "World event for emergency radio and mobile networks. 229 exhibitors in 2026.",
+  "drone_agenda": "2 in 2025, on drones for public safety. 2026 programme not readable.",
+  "size_known": null,
+  "coverage": "2026 exhibitors read in full. 2025 programme read.",
+  "notes": "Run with the Dutch national control room organisation in 2027.",
+  "todo": "2027 exhibitors and programme.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "Emergency radio and network buyers: Polish Police HQ, the Central Netherlands control room and ASTRID come, with Nokia, Motorola and Airbus. Drones for public safety had 2 sessions in 2025. These are comms people, so it suits partner meetings more than drone buyers.",
+   "who_attends": "World event for emergency radio and mobile networks. 229 exhibitors in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "ASTRID",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand F10"
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand E1",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Platinum sponsor",
+    "person": "Stand D1"
+   },
+   {
+    "org": "Polish Police General HQ",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand F10, shared with other national agencies",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · drone stage Deployed (Secura Intelligence, 16 Dec)"
+   },
+   {
+    "org": "ASTRID",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Organiser",
+    "person": "Christophe Grégoire, Director of Technology & Operations; Marc Jadoul, Marketing Strategist; Jurgen Poels, NextGenCom Product-Service Manager & Team Lead; and 3 more"
+   },
+   {
+    "org": "ASTRID",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Speaker",
+    "person": "Christophe Grégoire, Director of Technology & Operations; Daniël Haché, Deputy Director-General and Director of External Relations"
+   },
+   {
+    "org": "Citymesh",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Citymesh",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Speaker",
+    "person": "Hans Similon, General Manager - Citymesh Safetydrone"
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Securitas Technology (Securitas AB)",
+    "type": "Security company",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Securitas sells a drone-in-a-box service (own research)",
+    "revenue": "about USD 3,460 million (SDM estimate)",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Belgian Police",
+    "type": "Police & public safety",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand F10",
+    "note": "The list does not say which country. Ask Christiaan De Ridder."
+   },
+   {
+    "org": "Central Netherlands Control Room",
+    "type": "Police & public safety",
+    "status": "Noted, not counted",
+    "year": "2027",
+    "role": "Co-host",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · drone stage Pilot (Secura Intelligence, 16 Dec)",
+    "note": "The national body above the control room on your list."
+   },
+   {
+    "org": "Qualcomm (India)",
+    "type": "Integrator",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand H1",
+    "note": "Your lead is Qualcomm India. This is a different Qualcomm unit."
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "event": "RETTmobil",
+  "dates_2027": "12–14 May",
+  "place": "Fulda, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Ambulance and rescue vehicle show. About 500 exhibitors in 2026.",
+  "drone_agenda": "None in 2026. 1 in 2025: a live demo of a drone hangar.",
+  "size_known": null,
+  "coverage": "2026 and 2024 exhibitors read. 2025 list never published.",
+  "notes": "Vehicles and medical equipment first.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "Not for you: an ambulance vehicle show. But a drone hangar was demoed live in 2025, so German rescue services are curious. A German partner could show docks to rescue buyers there.",
+   "who_attends": "Ambulance and rescue vehicle show. About 500 exhibitors in 2026.",
+   "local_partner": "Droniq (Germany)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Essen Fire Department",
+    "type": "Police & public safety",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Unknown · Pilot (Secura Intelligence, 16 Dec)",
+    "note": "A working group hosted by Essen's fire service, not the department's own stand."
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "event": "Crisis Management Congress",
+  "dates_2027": "19 May",
+  "place": "Netherlands, city not stated",
+  "country": "Netherlands",
+  "region": "Europe",
+  "what": "Dutch congress for safety regions and crisis teams. Over 500 people in 2026.",
+  "drone_agenda": "None",
+  "size_known": null,
+  "coverage": "2026 programme read.",
+  "notes": "",
+  "todo": "2027 programme.",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "No drone content and small, but every Dutch safety region (they run the fire services) sends crisis staff. A Dutch partner can open doors there.",
+   "who_attends": "Dutch congress for safety regions and crisis teams. Over 500 people in 2026.",
+   "local_partner": "DroneStars; DroneLand; LUGN; Drone Flight Academy (Netherlands)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Groningen Seaport",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "Ministerie van Defensie",
+    "type": "Government",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": "",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "NCTV",
+    "type": "Government",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": "",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "NIPV",
+    "type": "Government",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "organiser",
+    "person": "",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Netherlands Police (Politie)",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": "",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Dock (pilot / trial, not a verified DJI dock)"
+   },
+   {
+    "org": "ProRail",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "Rijkswaterstaat",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 2, DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)"
+   },
+   {
+    "org": "Schiphol",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "TenneT",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "VNOG (Veiligheidsregio Noord- en Oost-Gelderland)",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "Veiligheidsregio Amsterdam-Amstelland",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "Veiligheidsregio Flevoland / Gooi en Vechtstreek",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "Veiligheidsregio Groningen",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "Veiligheidsregio Noord-Holland Noord",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   },
+   {
+    "org": "Veiligheidsregio Zeeland",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "session speaker",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "event": "DroneVation & Defence",
+  "dates_2027": "20 May",
+  "place": "Vienna, Austria",
+  "country": "Austria",
+  "region": "Europe",
+  "what": "Austrian drone and air defence day. About 1,000 people and 80 exhibitors in 2026.",
+  "drone_agenda": "The whole event is about drones, mostly military",
+  "size_known": null,
+  "coverage": "Press coverage only.",
+  "notes": "Mostly defence.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Austrian drone and air defence day; mostly military drones and counter-drone. Only Securiton of your accounts.",
+   "who_attends": "Austrian drone and air defence day. About 1,000 people and 80 exhibitors in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Aaronia",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "From press coverage."
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Participant / Speaker",
+    "person": "Christoph Süß, Partner Manager Special Security Solutions",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Securiton",
+    "type": "Regional partner",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "event": "InCabin.Sensing Europe",
+  "dates_2027": "24–25 Jun",
+  "place": "Berlin, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Sensors inside cars.",
+  "drone_agenda": "None",
+  "size_known": null,
+  "coverage": "Ticket page only.",
+  "notes": "Car industry, not relevant to Secura.",
+  "todo": "Nothing major.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "No-go per Kanchi (16 Dec): it's about vehicle safety rules and Euro NCAP ratings, which is irrelevant to Secura.",
+   "who_attends": "Sensors inside cars.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": {
+   "id": 88,
+   "event": "InCabin.Sensing Europe",
+   "call": "No-go",
+   "said": "hard no-go (vehicle safety rules, Euro NCAP)"
+  },
+  "rows": [
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor / Exhibitor and speaker",
+    "person": "Silvio Guidino spoke",
+    "note": "brighter AI is a Milestone company."
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "event": "SADEX",
+  "dates_2027": "28–30 Jun",
+  "place": "Riyadh, Saudi Arabia",
+  "country": "Saudi Arabia",
+  "region": "Middle East",
+  "what": "Saudi drone exhibition, backed by the civil aviation authority. About 14,650 visitors and 110 exhibitors in 2025.",
+  "drone_agenda": "The whole event is about drones: 8 sessions in 2025. One covered drones in oil and gas, and none covered policing.",
+  "size_known": null,
+  "coverage": "All 110 exhibitors for 2025 read, plus the 2025 programme, the post-show report and the 2027 brochure.",
+  "notes": "The Saudi Ministry of Interior, Civil Defence and Special Forces for Environmental Security all exhibited in 2025. The November 2026 show was moved to June 2027. In the 2025 visitor survey, 8% came from government, security and defence, and 11% from health, safety and emergency.",
+  "todo": "Nothing: Kanchi said no more research is needed (16 Dec 2026).",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "Kanchi, 16 Dec 2026: last held in 2025. A good drone event, but only a drone event: it covers drone applications across industries, so it is not really meant for Secura. No more research needed. Her note: SADEX 2025 was primarily a cross-industry drone exhibition rather than a security and public safety-focused event. Of the eight published technical conference sessions, none were explicitly dedicated to security, policing, DFR or emergency response, with the agenda largely focused on the drone economy, R&D, AI, autonomy and industrial applications. However, the exhibition featured a dedicated Safety and Homeland Security Solutions category, and government agencies such as Saudi Arabia's General Directorate of Civil Defense and Special Forces for Environmental Security showcased drone applications for surveillance, firefighting, and search and rescue. While the event is relevant to FlytBase broadly, its relevance to Secura is moderate. The proportion of security and public safety attendees remains unverified, as I could not directly access the post-show report. Earlier research: Saudi drone show backed by the aviation authority; GACA, Saudi Civil Defense and (in older editions) Saudi Aramco and Zain. Mostly drone makers and distributors, with no security companies or security heads named. Good for Saudi partners.",
+   "who_attends": "Saudi drone exhibition, backed by the civil aviation authority. About 14,650 visitors and 110 exhibitors in 2025.",
+   "local_partner": "Nesma; AISC; ITSQ; NineTenths (Saudi Arabia)",
+   "kanchi_note": "SADEX 2025 was primarily a cross-industry drone exhibition rather than a security and public safety-focused event. Of the eight published technical conference sessions, none were explicitly dedicated to security, policing, DFR or emergency response, with the agenda largely focused on the drone economy, R&D, AI, autonomy and industrial applications. However, the exhibition featured a dedicated Safety and Homeland Security Solutions category, and government agencies such as Saudi Arabia's General Directorate of Civil Defense and Special Forces for Environmental Security showcased drone applications for surveillance, firefighting, and search and rescue. While the event is relevant to FlytBase broadly, its relevance to Secura is moderate. The proportion of security and public safety attendees remains unverified, as I could not directly access the post-show report."
+  },
+  "kanchi_call": {
+   "id": 91,
+   "event": "SADEX",
+   "call": "Not for Secura (agenda)",
+   "said": "only a drone event, not really meant for Secura; last held 2025"
+  },
+  "rows": [
+   {
+    "org": "AZ Aerials",
+    "type": "Drone industry tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Abdulhadi Asam Azouz, CEO",
+    "dock_detail": "'",
+    "note": "Panelist on 'The Saudi drone market' at SADEX 2025 · Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen; the next one is 28-30 Jun 2027). No more research needed."
+   },
+   {
+    "org": "Advanced Media",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Aeronex",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Shared stand with DJI Enterprise",
+    "note": "The 2026 show was moved to June 2027, so 2025 is the last edition."
+   },
+   {
+    "org": "Autel",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "On a shared stand with Aeronex."
+   },
+   {
+    "org": "FEDS",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor and speaker",
+    "person": "Rabih Bou Rached, founder and group chief executive"
+   },
+   {
+    "org": "FalconViz",
+    "type": "Drone industry tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Dr. Luca Passone, Co-Founder, CTO & GM",
+    "dock_detail": "'",
+    "note": "Panelist on AI for autonomy at SADEX 2025 (1 Sep 2025); also gives testimonial on SADEX homepage · Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen; the next one is 28"
+   },
+   {
+    "org": "Firnas Aero",
+    "type": "Drone industry tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Capt. Tariq Nasraldeen, CEO",
+    "dock_detail": "'",
+    "note": "Panelist on 'The Saudi drone market' at SADEX 2025 · Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen; the next one is 28-30 Jun 2027). No more research needed."
+   },
+   {
+    "org": "GACA (General Authority of Civil Aviation)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "no",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "KACST (King Abdulaziz City for Science and Technology)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Dr. Khaled Alhulwa, Senior Researcher",
+    "dock_detail": "'",
+    "gov_dock_fit": "no",
+    "note": "Presented a Saudi drone R&D case study at SADEX 2025 · Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen; the next one is 28-30 Jun 2027). No more research needed."
+   },
+   {
+    "org": "National Industrial Development Center (NIDC)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Eng. Sami Sarhan, Chief Advisor (opening keynote); Dr. Samer Aljabari, Chief Advisor Aerospace",
+    "dock_detail": "'",
+    "gov_dock_fit": "no",
+    "note": "Gave SADEX 2025 day-2 opening keynote and sat on low-altitude economy panel · Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen; the next one is 28-30 Jun 2027). No mor"
+   },
+   {
+    "org": "NineTenths",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor and speaker",
+    "person": "Stand B7; Saleh Almahmoud, chairman"
+   },
+   {
+    "org": "Saudi Aramco",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Eng. Soliman A. Al-Walaie, Senior Consultant",
+    "dock_detail": "'",
+    "note": "Spoke on 'Drone research and development in Saudi Arabia', SADEX 2025 day 1 (1 Sep 2025); 2026 edition held Nov 2026 · Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen"
+   },
+   {
+    "org": "Saudi General Directorate of Civil Defense",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Skyfend",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Special Forces for Environmental Security",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Zain KSA",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Digital Partner and exhibitor at SADEX 2025, showing its own drone/inspection services for government and industry · Kanchi, 16 Dec 2026: SADEX was last held in 2025 (the 2026 edition did not happen; "
+   },
+   {
+    "org": "New Rise Technologies",
+    "type": "Security company",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Sponsor",
+    "person": "Abdulrahman Alsubaie, CEO",
+    "dock_detail": "'",
+    "revenue": "Not published",
+    "usd_500m_plus": false,
+    "note": "Listed as Technology Sponsor on the SADEX site that now promotes the 28-30 Jun 2027 edition (sponsor year not stated); CEO spoke on Saudi drone market panel 2025"
+   },
+   {
+    "org": "Wakeb",
+    "type": "Enterprise security",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Sponsor",
+    "person": "'",
+    "dock_detail": "'",
+    "note": "Listed as Silver Sponsor on the SADEX homepage that promotes the 2027 edition (sponsor year not stated)"
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "event": "German Fire Service Congress",
+  "dates_2027": "8 Sep",
+  "place": "Berlin, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Yearly congress of the German fire service association.",
+  "drone_agenda": "None in 2024, 2025 or 2026",
+  "size_known": null,
+  "coverage": "2026 and 2025 exhibitors and programmes read.",
+  "notes": "Your CSV has no date. The organiser's 2026 programme gives 8 September 2027.",
+  "todo": "2027 programme.",
+  "earlier_research": {
+   "verdict": "Send local partner",
+   "why": "No drone sessions, so not for you. But the leadership of German fire brigades is in the room, and German brigades are big drone users. Worth it for a German partner.",
+   "who_attends": "Yearly congress of the German fire service association.",
+   "local_partner": "Droniq (Germany)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Berliner Feuerwehr",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "speaker",
+    "person": "Dr. Rolf-Dieter Erbe"
+   },
+   {
+    "org": "DOK-ING",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "cooperation partner (robotic firefighting vehicles)",
+    "person": ""
+   },
+   {
+    "org": "Deutscher Feuerwehrverband (DFV)",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "organiser, speakers",
+    "person": "Karl-Heinz Banse; Dr. Ulrich Cimolino; Jochen Schäfer"
+   },
+   {
+    "org": "Feuerwehr Hamburg",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "speaker",
+    "person": "Ben Bockemühl"
+   },
+   {
+    "org": "Fireboard",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "cooperation partner (fire command software)",
+    "person": ""
+   },
+   {
+    "org": "Niedersächsisches Landesamt für Brand- und Katastrophenschutz",
+    "type": "Government",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "speaker",
+    "person": "Matthias Bunzel",
+    "gov_dock_fit": "yes"
+   },
+   {
+    "org": "PROEinsatz (YconX)",
+    "type": "Security tech",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "cooperation partner",
+    "person": ""
+   },
+   {
+    "org": "Regierungspräsidium Freiburg",
+    "type": "Government",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "speaker",
+    "person": "Christian Emrich",
+    "gov_dock_fit": "no"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "event": "Intersec Europe",
+  "dates_2027": "14–16 Sep",
+  "place": "Frankfurt, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "New European security show from the Intersec organiser. First edition.",
+  "drone_agenda": "Not published",
+  "size_known": null,
+  "coverage": "All launch material read.",
+  "notes": "Watch this one: no history, but the same organiser as Dubai, where you go with Milestone.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "New Messe Frankfurt show aimed at your buyers: critical-infrastructure operators, industry, facility managers and municipalities, with perimeter protection as a product group. Siemens is a launch partner. But it is a first edition, drones aren't mentioned yet, and the launch partners are door and access brands. Wait for the 2027 exhibitor list.",
+   "who_attends": "New B2B show and conference for integrated security of buildings, businesses and critical infrastructure. Targets CI operators, industry, real estate, banks, hospitals, municipalities, integrators. Launch partners: Abus, Assa Abloy, Axis, Dormakaba, Salto, Siemens and others.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "ABUS",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "ASSA ABLOY",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "ECO Schulte",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "GEZE",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "Hodapp",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "NSC Sicherheitstechnik",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "Salto",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "Winkhaus",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   },
+   {
+    "org": "dormakaba",
+    "type": "Security tech",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "supporting company",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "event": "RETTER",
+  "dates_2027": "23–25 Sep",
+  "place": "Wels, Austria",
+  "country": "Austria",
+  "region": "Europe",
+  "what": "Austria's rescue and emergency fair. Runs every two years. About 15,000 people.",
+  "drone_agenda": "17 in 2025, two of them on drones as first responders",
+  "size_known": null,
+  "coverage": "2025 drone programme read. Exhibitors are not published.",
+  "notes": "One of the strongest emergency drone programmes in this list.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "Strong drone content: 17 drone sessions in 2025, two on drones as first responders, and about 15,000 visitors from Austrian rescue, fire and police. Austria is a small market, so go if a DACH partner exhibits.",
+   "who_attends": "Austria's rescue and emergency fair. Runs every two years. About 15,000 people.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Amt der Oö. Landesregierung",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "speaker (flood protection)",
+    "person": "",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Bergrettung / Wasserrettung",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Bundesheer (Austrian Armed Forces)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor",
+    "person": "",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Bundesministerium für Europa, Integration und Familie",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "opened the fair",
+    "person": "Claudia Plakolm",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Bundesministerium für Inneres (BMI)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor (Gemeinsam.Sicher)",
+    "person": "",
+    "gov_dock_fit": "maybe"
+   },
+   {
+    "org": "Feuerwehr Wels",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor, rescue demo",
+    "person": ""
+   },
+   {
+    "org": "Justizwache",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor",
+    "person": "",
+    "gov_dock_fit": "yes"
+   },
+   {
+    "org": "Landesfeuerwehrverband Oberösterreich",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor (joint stand)",
+    "person": ""
+   },
+   {
+    "org": "Landespolizeidirektion Oberösterreich",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Oberösterreichischer Zivilschutzverband",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Samariterbund",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Österreichischer Bundesfeuerwehrverband (ÖBFV)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor (joint stand)",
+    "person": ""
+   },
+   {
+    "org": "Österreichisches Rotes Kreuz",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "exhibitor",
+    "person": ""
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "event": "APS",
+  "dates_2027": "28–30 Sep",
+  "place": "Paris, France",
+  "country": "France",
+  "region": "Europe",
+  "what": "French security industry show. Runs every two years. 128 exhibitors in 2025.",
+  "drone_agenda": "None in 2025",
+  "size_known": null,
+  "coverage": "2025 exhibitors and programme read in full.",
+  "notes": "",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "France's security industry show, every two years, 128 exhibitors. Securitas, ICTS and Hexagon are there, and French guarding companies and their clients attend. No drone session in 2025.",
+   "who_attends": "French security industry show. Runs every two years. 128 exhibitors in 2025.",
+   "local_partner": "Groupe Protec; ABOT (France)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true,
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Flying Eye",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Sells DJI Enterprise."
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor / Exhibitor and speaker",
+    "person": "Stand E27"
+   },
+   {
+    "org": "Securitas AB",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Stand E35",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Sells a drone-in-a-box service (own research)",
+    "revenue": "SEK 155,113 million",
+    "usd_500m_plus": true,
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "ICTS International",
+    "type": "Security company",
+    "status": "Noted, not counted",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "revenue": "USD 534.4 million",
+    "usd_500m_plus": true,
+    "note": "Similar name. Check whether it belongs to the group on your list."
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "event": "FireSafety & Security Congress",
+  "dates_2027": "29 Sep",
+  "place": "s-Hertogenbosch, Netherlands",
+  "country": "Netherlands",
+  "region": "Europe",
+  "what": "Dutch fire and security congress. Runs every two years.",
+  "drone_agenda": "3 in 2025, including security drones and the drone box",
+  "size_known": null,
+  "coverage": "2025 sponsors and talks read.",
+  "notes": "LUGN, your partner, already sponsors and speaks here.",
+  "todo": "2027 sponsors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "Small Dutch congress, but 3 sessions in 2025 on security drones and the drone box. Dutch security and fire people already talk docks. A one-day visit.",
+   "who_attends": "Dutch fire and security congress. Runs every two years.",
+   "local_partner": "DroneStars; DroneLand; LUGN; Drone Flight Academy (Netherlands)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Drone Flight Academy",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": "",
+    "note": "I assumed this is the company behind Drone Flight Academy. Please confirm."
+   },
+   {
+    "org": "Drone Flight Academy and Trigion",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer via DroneStars",
+    "flytbase_customer": true,
+    "note": "Same company as Drone Flight Academy. The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": ""
+   },
+   {
+    "org": "Hikvision",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": ""
+   },
+   {
+    "org": "LUGN Security",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Sponsor / Sponsor and speaker",
+    "person": "Dirk Bekke, on security drones from idea to operation",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Verified dock SSP (Kanchi). FlytBase customer (won deals)",
+    "flytbase_customer": true,
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Sponsor",
+    "person": "",
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Attending / On DJI's own events page",
+    "person": "",
+    "note": "This was the related FireSafety & Security Event in April 2026, not certainly this congress."
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "event": "ISAF International",
+  "dates_2027": "29 Sep–2 Oct",
+  "place": "Istanbul, Türkiye",
+  "country": "Türkiye",
+  "region": "Middle East",
+  "what": "Türkiye's security and fire show. Over 25,000 people in 2025, 151 exhibitors in 2026.",
+  "drone_agenda": "1 in 2026, on drone and mission systems",
+  "size_known": null,
+  "coverage": "2026 exhibitors and programme read in full.",
+  "notes": "",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Big Turkish security and fire show with the Turkish National Police there. But Turkey buys domestic drone makers and the floor is local distributors.",
+   "who_attends": "Türkiye's security and fire show. Over 25,000 people in 2025, 151 exhibitors in 2026.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Allied Universal",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Panel moderator",
+    "person": "Kağan Gümüş, general manager",
+    "revenue": "about USD 23 billion",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Securitas AB",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Alper Seyhan, technology and product development manager",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Sells a drone-in-a-box service (own research)",
+    "revenue": "SEK 155,113 million",
+    "usd_500m_plus": true
+   },
+   {
+    "org": "Turkish National Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Sinan Pektaş, private security inspection department",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · Not known yet (Secura Intelligence, 16 Dec)"
+   },
+   {
+    "org": "Siemens",
+    "type": "Lead",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Speaker",
+    "person": "Adem Çakır",
+    "note": "Your lead is Siemens Belgium. This is a different Siemens unit."
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "event": "Airport Issues Conference",
+  "dates_2027": "10–14 Oct",
+  "place": "Vienna, Austria",
+  "country": "Austria",
+  "region": "Europe",
+  "what": "Airport managers from Europe and North America.",
+  "drone_agenda": "1 in 2026, on drone threats at airports",
+  "size_known": null,
+  "coverage": "2026 and 2025 agendas read.",
+  "notes": "Small, with several airports in one room.",
+  "todo": "2027 agenda.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Small meeting of European and North American airport managers; its drone talk is about drone threats near airports. Genetec is the only account.",
+   "who_attends": "Airport managers from Europe and North America.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Vienna Airport",
+    "type": "Enterprise security",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "",
+    "person": "Julian Jäger, Executive Board, host airport. Security session lists drone incursions; most speakers TBD"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Sponsor",
+    "person": "Aksam Aboasali, civil aviation expert"
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "event": "ASTRID User Days",
+  "dates_2027": "13–14 Oct",
+  "place": "Leuven, Belgium",
+  "country": "Belgium",
+  "region": "Europe",
+  "what": "Meeting of everyone who uses Belgium's emergency radio network. About 2,000 people.",
+  "drone_agenda": "None found",
+  "size_known": null,
+  "coverage": "Organiser's page read. No participant list is published.",
+  "notes": "Belgian police and fire zones are the audience, and many are on your list. None could be confirmed by name.",
+  "todo": "2027 exhibitors. Ask Christiaan De Ridder if he goes.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "About 2,000 users of Belgium's emergency radio network: Belgian police zones, fire zones and ambulance services in one room. Belgium is Europe's most advanced dock market (Citymesh's network, Politie Westkust), so this is where the next Belgian buyers are. The programme isn't published, so confirm a drone slot or partner stand first.",
+   "who_attends": "Nearly 2,000 users of Belgium's ASTRID emergency radio network: police, fire, ambulance and security services, plus suppliers. 2027: 13–14 Oct, Brabanthal, Leuven. ASTRID NextGen projects are the focus.",
+   "local_partner": "Droprise (Belgium)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "ASTRID",
+    "type": "Regional partner",
+    "status": "Confirmed 2027",
+    "year": "2027",
+    "role": "Organiser",
+    "person": "Daniel Haché, Director External Relations ASTRID",
+    "note": "Runs Belgium's emergency radio network."
+   },
+   {
+    "org": "ASTRID",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Organiser",
+    "person": "Daniël Haché, Directeur général adjoint"
+   },
+   {
+    "org": "Lokale Politie Dendermonde",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Drone-in-a-box on the station roof, Aug 2026",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Unknown · Pilot (Secura Intelligence, 16 Dec)",
+    "note": "Inferred: ASTRID is the Belgian police and fire radio network and its User Days audience is the zones. Not confirmed by name"
+   },
+   {
+    "org": "Politie CARMA (Genk)",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Drone-in-a-box at Port of Limburg since 2024",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Drone-in-a-box at Port of Limburg, flown from Genk, since 2024 (own research)",
+    "note": "Inferred: ASTRID is the Belgian police and fire radio network and its User Days audience is the zones. Not confirmed by name"
+   },
+   {
+    "org": "Politie Westkust (Christiaan De Ridder, deputy chief)",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "FlytBase customer; drone-in-a-box in the dunes, Jul 2026",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "FlytBase customer. Drone-in-a-box launching from the dunes, Jul 2026 (own research)",
+    "note": "Inferred: ASTRID is the Belgian police and fire radio network and its User Days audience is the zones. Not confirmed by name"
+   },
+   {
+    "org": "Politiezone Brussel-Hoofdstad/Elsene",
+    "type": "Police & public safety",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Remote BVLOS drones from the dispatch centre with Citymesh, 2025",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Unknown, run by Citymesh · Deployed (Secura Intelligence, 16 Dec)",
+    "note": "Inferred: ASTRID is the Belgian police and fire radio network and its User Days audience is the zones. Not confirmed by name"
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "event": "French Firefighters' Congress",
+  "dates_2027": "13–16 Oct",
+  "place": "Bordeaux, France",
+  "country": "France",
+  "region": "Europe",
+  "what": "France's national fire service congress. 356 exhibitors in 2026.",
+  "drone_agenda": "None in 2026. 1 in 2025, by DJI on fighting fires.",
+  "size_known": null,
+  "coverage": "2026 exhibitors and programme read in full.",
+  "notes": "",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "France's national fire congress, 356 exhibitors. French fire services (SDIS) run drone units, and DJI spoke on firefighting in 2025, but nothing on drones in 2026.",
+   "who_attends": "France's national fire service congress. 356 exhibitors in 2026.",
+   "local_partner": "Groupe Protec; ABOT (France)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall B2, stand J16",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Chubb Fire & Security (APi Group)",
+    "type": "Security company",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall A, stand C19",
+    "revenue": "Not reported separately (APi Group: USD 7,911 million)",
+    "usd_500m_plus": true,
+    "note": "Fire equipment."
+   },
+   {
+    "org": "Flying Eye",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Sells DJI Enterprise."
+   },
+   {
+    "org": "DJI",
+    "type": "DJI and dealers",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "",
+    "note": "Gave a talk on fighting fires."
+   },
+   {
+    "org": "Siemens",
+    "type": "Lead",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall B1, stand M48",
+    "note": "Your lead is Siemens Belgium. This is a different Siemens unit."
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "event": "Dutch Fire Service Event",
+  "dates_2027": "3–4 Nov",
+  "place": "Leeuwarden, Netherlands",
+  "country": "Netherlands",
+  "region": "Europe",
+  "what": "Yearly event of the Dutch fire service. About 1,500 people.",
+  "drone_agenda": "2 in 2024, on autonomous drones. 2025 and 2026 not confirmed.",
+  "size_known": null,
+  "coverage": "2026 and 2025 programmes read. Exhibitors are not published.",
+  "notes": "",
+  "todo": "2027 programme.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "About 1,500 people from the Dutch fire service, with 2 talks on autonomous drones in 2024; Rijkswaterstaat attends. Dutch fire regions are dock prospects. Check whether drones are on the 2027 bill.",
+   "who_attends": "Yearly event of the Dutch fire service. About 1,500 people.",
+   "local_partner": "DroneStars; DroneLand; LUGN (Netherlands)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Rijkswaterstaat",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 2, DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)"
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "event": "Milipol Paris",
+  "dates_2027": "16–19 Nov",
+  "place": "Paris, France",
+  "country": "France",
+  "region": "Europe",
+  "what": "Europe's biggest homeland security show. Runs every two years. Over 32,000 people and 1,171 exhibitors in 2025.",
+  "drone_agenda": "None in 2025",
+  "size_known": 32035,
+  "coverage": "2025 catalogue checked in full for your names.",
+  "notes": "No Skydio, BRINC or DJI found in 2025.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "Europe's biggest homeland security show (32,000), on in 2027. The whole French Gendarmerie leadership (including its drone and anti-drone units), the Paris Police Prefecture and Spanish National Police come. Atlas Aerospace (runs docks) exhibited.",
+   "who_attends": "Europe's biggest homeland security show. Runs every two years. Over 32,000 people and 1,171 exhibitors in 2025.",
+   "local_partner": "Groupe Protec; ABOT (France)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "163 official foreign delegations",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "no",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Aaronia",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor / Exhibitor at Milipol 2025",
+    "person": ""
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Stand 5 R 185",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true,
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Atlas Aerospace",
+    "type": "Integrator",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Stand 4 G 080",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock (inbound: Makes its own docking stations)",
+    "note": "One of your inbound leads. The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Avy",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Makes a drone dock."
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Stand 5 M 163"
+   },
+   {
+    "org": "Azur Drones",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "",
+    "note": "Makes a drone dock."
+   },
+   {
+    "org": "D-Fend Solutions",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Stand 4 B 043"
+   },
+   {
+    "org": "Drone Volt",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor at Milipol 2025",
+    "person": ""
+   },
+   {
+    "org": "Dronivo",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor at Milipol 2025 (Milan 17 VTOL)",
+    "person": ""
+   },
+   {
+    "org": "Elistair",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor at Milipol 2025 (tethered drones)",
+    "person": ""
+   },
+   {
+    "org": "French Ministry of the Interior",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "",
+    "person": "",
+    "gov_dock_fit": "maybe",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "GIGN and French elite police units",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "",
+    "person": "",
+    "note": "Researched 15 Dec"
+   },
+   {
+    "org": "Gendarmerie nationale (whole force: Major général, CNO, UNPJ, SPAD anti-drone)",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Gen. André Petillot, Major général de la gendarmerie nationale",
+    "dock_detail": "Drone programme, no dock found",
+    "note": "Gendarmerie stand and demos at Milipol 2025 went beyond GIGN: CNO crisis mapping, UNPJ, SPAD anti-drone; the Major général hosted foreign delegations"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Stand 5 E 168"
+   },
+   {
+    "org": "HGH",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor at Milipol 2025",
+    "person": ""
+   },
+   {
+    "org": "Jordanian security authorities (official delegation)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Delegation",
+    "person": "'",
+    "dock_detail": "Not checked",
+    "gov_dock_fit": "no",
+    "note": "Jordanian delegation met the Major général de la gendarmerie at Milipol 2025"
+   },
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Stand 4 H 059",
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "ParaZero",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor at Milipol 2025 (DefendAir)",
+    "person": ""
+   },
+   {
+    "org": "Préfecture de Police de Paris",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Organiser/partner",
+    "person": "Sébastien Aguilar, forensic scientist (designed the 2025 conference programme)",
+    "dock_detail": "Not verified (best guess: drone programme, no dock found)",
+    "note": "A Paris Police Prefecture officer designed the Milipol 2025 scientific/AI conference programme"
+   },
+   {
+    "org": "Qatar Ministry of Interior",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Delegation",
+    "person": "State Minister for Interior Affairs (attended the opening)",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Live customer; 2 won deals via Fusion Integrated Solutions",
+    "flytbase_customer": true,
+    "gov_dock_fit": "yes",
+    "note": "Qatari minister attended the Milipol Paris 2025 opening; Qatari authorities met the Gendarmerie Major général"
+   },
+   {
+    "org": "Rohde & Schwarz",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor at Milipol 2025",
+    "person": ""
+   },
+   {
+    "org": "Romanian security authorities (official delegation)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Delegation",
+    "person": "'",
+    "dock_detail": "Not checked",
+    "gov_dock_fit": "no",
+    "note": "Romanian delegation met the Major général de la gendarmerie at Milipol 2025"
+   },
+   {
+    "org": "Senhive",
+    "type": "Drone industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Spanish National Police",
+    "type": "Police & public safety",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Speaker",
+    "person": "Sergio Castro Martinez; Laura Dominguez Diaz",
+    "dock": "DJI dock (green)",
+    "dock_detail": "DJI Dock 3 · Deployed (Secura Intelligence, 16 Dec)",
+    "note": "The last edition was 2025, because the show runs every two years."
+   },
+   {
+    "org": "Thales",
+    "type": "Counter-drone",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor at Milipol 2025",
+    "person": ""
+   },
+   {
+    "org": "Belgian security and police authorities (French Security Days)",
+    "type": "Government",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "Delegation",
+    "person": "'",
+    "dock_detail": "Not checked",
+    "gov_dock_fit": "maybe",
+    "note": "Milipol's 'French Security Days 2025' article is titled on Franco-Belgian security cooperation; Belgian officials are inferred from the title only (article not opened)"
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "event": "PMRExpo",
+  "dates_2027": "23–25 Nov",
+  "place": "Cologne, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "German show for emergency radio and control rooms. 296 exhibitors in 2026.",
+  "drone_agenda": "2 in 2026, one by Skyflow on alarm-triggered drones for control rooms",
+  "size_known": null,
+  "coverage": "2026 list read in full.",
+  "notes": "Your CSV has no date. The organiser's site now gives 23–25 November. Skyflow is worth adding to your competitor list.",
+  "todo": "2027 exhibitors.",
+  "earlier_research": {
+   "verdict": "Go",
+   "why": "German control-room and emergency radio buyers (296 exhibitors). In 2026 Skyflow spoke on drones launched automatically by alarms in control rooms, which is your product story. Hexagon and Advancis, both integration partners, exhibit.",
+   "who_attends": "German BOS (police, fire, rescue) and critical-infrastructure operators buying radio, control-room and private 5G. 2026 exhibitors include Airbus, Motorola, Frequentis, eurofunk, Hytera, Tait, T-Systems. Patron: NRW Interior Minister Herbert Reul.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Advancis",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall 8.1"
+   },
+   {
+    "org": "Airbus",
+    "type": "Enterprise security",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall 8.1, F-010 and G-011",
+    "dock": "DJI dock (green)",
+    "dock_detail": "Enterprise security; verified dock user and FlytBase customer (Kanchi, 16 Dec)",
+    "flytbase_customer": true
+   },
+   {
+    "org": "Axon",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand E-034"
+   },
+   {
+    "org": "Everbridge",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Hexagon",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Hall 8.1, D-020"
+   },
+   {
+    "org": "Motorola Solutions",
+    "type": "Security tech",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "Skyflow Network",
+    "type": "Drone competitor",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Exhibitor",
+    "person": "Stand A-017",
+    "note": "German company for drones as first responders. Not on your competitor list yet."
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "event": "Swiss Civil Protection Conference",
+  "dates_2027": "Autumn 2027, date not set",
+  "place": "Switzerland, city not announced",
+  "country": "Switzerland",
+  "region": "Europe",
+  "what": "Swiss federal conference, held every two years.",
+  "drone_agenda": "1 in 2025, on robots and drones in security",
+  "size_known": null,
+  "coverage": "2025 programme read.",
+  "notes": "",
+  "todo": "2027 date and city.",
+  "earlier_research": {
+   "verdict": "No-go",
+   "why": "Swiss federal civil protection conference; one robots-and-drones talk in 2025. Swiss police are better met at SPIK.",
+   "who_attends": "Swiss federal conference, held every two years.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "BABS (Swiss Federal Office for Civil Protection)",
+    "type": "Government",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "organiser",
+    "person": "",
+    "gov_dock_fit": "yes"
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "event": "DroneHorizon",
+  "dates_2027": "2027, date not set",
+  "place": "Hamburg, Germany",
+  "country": "Germany",
+  "region": "Europe",
+  "what": "Conference on drones in ports. Over 300 people in 2025.",
+  "drone_agenda": "The whole event is about drones. Session list not readable.",
+  "size_known": null,
+  "coverage": "2026 speakers read.",
+  "notes": "Ports are a strong fit for docks.",
+  "todo": "2027 date and programme.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "Drones in ports, in Hamburg, about 300 people. Port operators are critical-infrastructure buyers, but the 2027 date and programme aren't out.",
+   "who_attends": "Conference on drones in ports. Over 300 people in 2025.",
+   "local_partner": null,
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Dedrone",
+    "type": "Drone industry tech partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "Listed / Speaker",
+    "person": "Jürgen Wirtgen, Regional Director"
+   },
+   {
+    "org": "Skeye",
+    "type": "Regional partner",
+    "status": "Last edition",
+    "year": "2026",
+    "role": "",
+    "person": "Innovation partner of DroneHorizon 2026 (Antwerp edition)",
+    "dock": "dock, DJI not confirmed (grey)",
+    "dock_detail": "Has a dock (inbound: Emails, Oct to Nov: runs docks from its own flight room and is buying Dock 4. Fo)",
+    "note": "Dock reverse search 16 Dec"
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "event": "Intersec Saudi Arabia",
+  "dates_2027": "October 2027, date not set",
+  "place": "Riyadh, Saudi Arabia",
+  "country": "Saudi Arabia",
+  "region": "Middle East",
+  "what": "Saudi edition of Intersec. 23,894 people and 434 exhibitors in 2025.",
+  "drone_agenda": "None found in 2025. 1 in 2024, on drones in security.",
+  "size_known": null,
+  "coverage": "Press releases only. The exhibitor list is not public.",
+  "notes": "The November 2026 show was moved to October 2027. AISC and NEOM, on your list, are local, but I did not find them by name.",
+  "todo": "2025 exhibitors. Ask AISC if it goes.",
+  "earlier_research": {
+   "verdict": "Maybe",
+   "why": "Big Saudi show (23,894 people, 434 exhibitors in 2025) and Saudi Arabia is a target. But its drone content is thin (one talk in 2024), and SADEX reaches Saudi drone buyers more directly.",
+   "who_attends": "Saudi edition of Intersec. 23,894 people and 434 exhibitors in 2025.",
+   "local_partner": "Nesma; AISC; ITSQ (Saudi Arabia)",
+   "kanchi_note": null
+  },
+  "kanchi_call": null,
+  "rows": [
+   {
+    "org": "Milestone Systems",
+    "type": "Security industry tech partner",
+    "status": "Last edition",
+    "year": "2025",
+    "role": "Exhibitor",
+    "person": "Louise Bou Rached, Director of Middle East, Turkey and Africa; Firas Al-Beiruti, KSA Country Manager",
+    "note": "The 2026 show was postponed, so 2025 is the last edition."
+   },
+   {
+    "org": "Abu Dhabi Police",
+    "type": "Police & public safety",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "",
+    "person": "Lt Col Dr Hamad Khalifa Al Nuaimi, Head of Telecoms, IT Centre, speaker"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Older edition",
+    "year": "2024",
+    "role": "Exhibitor",
+    "person": ""
+   },
+   {
+    "org": "King Salman Park Foundation",
+    "type": "Enterprise security",
+    "status": "Older edition",
+    "year": "2025",
+    "role": "",
+    "person": "Rasheed Alzahrani, Safety and Security Director, speaker"
+   },
+   {
+    "org": "ICAO",
+    "type": "Government",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Yusuf Hasan, Senior Aviation Security Advisor, advisory committee",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "King Salman International Airport / King Fahd International Airport / Dubai Airports",
+    "type": "Enterprise security",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Not named, Advisory committees"
+   },
+   {
+    "org": "Ministry of Municipalities and Housing",
+    "type": "Government",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Not named, Future Security Summit advisory committee",
+    "gov_dock_fit": "no"
+   },
+   {
+    "org": "Qiddiya City",
+    "type": "Enterprise security",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Not named, Fire summit advisory committee"
+   },
+   {
+    "org": "Red Sea Global",
+    "type": "Enterprise security",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Not named, Fire summit advisory committee"
+   },
+   {
+    "org": "Saudi Aramco",
+    "type": "Enterprise security",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Not named, Fire Protection Summit advisory committee"
+   },
+   {
+    "org": "Saudi Ministry of Interior",
+    "type": "Government",
+    "status": "Inferred",
+    "year": "Inferred",
+    "role": "",
+    "person": "Not named, Show held under patronage of the Minister of Interior",
+    "gov_dock_fit": "yes"
+   },
+   {
+    "org": "Genetec",
+    "type": "Security industry tech partner",
+    "status": "Noted, not counted",
+    "year": "2026",
+    "role": "Attending",
+    "person": "",
+    "note": "Listed for the November 2026 show, which was moved to October 2027."
+   }
+  ]
+ }
+]
