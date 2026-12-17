@@ -793,12 +793,6 @@ a.chip:hover {
 }
 
 /* ───── Security vs drone ───── */
-.vennIntro {
-  margin: 0;
-  max-width: 70ch;
-  font-size: var(--fs-small);
-  color: var(--ink-body);
-}
 .venn {
   margin: 0;
   display: flex;
