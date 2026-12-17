@@ -41,7 +41,9 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 - 17 Dec (user): the data moves to its own database built like Twenty CRM; everything editable by hand, new fields and views at any time; the last write wins and every change is logged.
 - 17 Dec (user): Kanchi's workflow must not be hindered: her claude.ai project stays her workspace (this replaces "the claude.ai project is frozen").
 - 17 Dec (user): a country unit's dock does **not** make its group a dock user at events (Cargill Security Chile, Siemens Belgium, Securitas Belgium stay unlinked from Cargill, Siemens, Securitas).
-- 17 Dec (user): one Decision field with the words Secura, Local partner, Tech partner, Skip (No-go kept); Not priority means Skip, saved together; the starting priority list is the 20 events the AI suggests as Secura.
+- 17 Dec (Kanchi, PR #18, merged by the user): **Level** replaces Decision words: L1, L2, L3, Skip (Secura → L1; Local partner and Tech partner → L2; No-go kept, shows as Skip). **Priority and Level are independent**: Not priority no longer saves Skip (replaces the earlier rule). Migration `db/migrations/008_levels.sql`, applied after the deploy.
+- 17 Dec (user): Event › Industry (Security / Both / Drone) set by hand wins on the Security vs drone view; empty = worked out from attendees. Drag and drop or the Move to menu.
+- 17 Dec (user, earlier, replaced by the line above it): one Decision field with the words Secura, Local partner, Tech partner, Skip; Not priority meant Skip.
 - 17 Dec (user): AI verdicts are suggestions a person accepts or dismisses; an event is on the priority list only when a person ticks Priority.
 - 17 Dec (user): this folder holds the docs, scripts and database code. Git replaces the `events.before-*` backups.
 - 16 Dec (Kanchi): no scoring; five verdicts. Priority v2 was written by reasoning over every event (`event-priority-logic.md`).
