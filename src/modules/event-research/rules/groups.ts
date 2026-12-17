@@ -33,7 +33,8 @@ const droneRank = (name: string): number => {
 
 /** green = verified DJI dock user (accounts) or known partner; dashed = counter-drone. */
 export type ChipMark = "green" | "dashed" | null;
-export type Chip = { org: string; label: string; mark: ChipMark };
+/** hint = the words shown above a chip on hover (what its colour means, else the organisation's type). */
+export type Chip = { org: string; label: string; mark: ChipMark; hint: string | null };
 export type ChipColumn = { chips: Chip[]; more: number; total: number };
 export type EventColumns = { accounts27: ChipColumn; tech: ChipColumn; partners: ChipColumn; drone: ChipColumn; past: ChipColumn };
 
@@ -48,28 +49,36 @@ function sorted(rows: SummaryRow[], ...orders: Array<(a: SummaryRow, b: SummaryR
     return byName(a, b);
   });
 }
-function column(rows: SummaryRow[], mark: (r: SummaryRow) => ChipMark, max: number): ChipColumn {
-  return { chips: rows.slice(0, max).map((r) => ({ org: r.org, label: r.name, mark: mark(r) })), more: Math.max(0, rows.length - max), total: rows.length };
+function column(rows: SummaryRow[], mark: (r: SummaryRow) => ChipMark, max: number, hint: (r: SummaryRow) => string | null = () => null): ChipColumn {
+  return {
+    chips: rows.slice(0, max).map((r) => ({ org: r.org, label: r.name, mark: mark(r), hint: hint(r) ?? r.type })),
+    more: Math.max(0, rows.length - max),
+    total: rows.length,
+  };
 }
 
 /**
  * The five chip columns of one event. Accounts in 2027 = accounts confirmed for 2027; Past editions = accounts seen
  * before and not already listed for 2027. The three industry columns hold everyone seen, 2027-confirmed names first.
  */
+const dockHint = (r: SummaryRow) => (r.dji ? "Verified dock user" : null);
+const partnerHint = (r: SummaryRow) => (r.kp ? "Known partner" : null);
+
 export function buildColumns(rows: readonly SummaryRow[], max = 5): EventColumns {
   const seen = rows.filter((r) => r.in27 || r.past);
   const of = (g: Group) => seen.filter((r) => groupOf(r.type) === g);
   const accounts = of("account");
   const dock = (r: SummaryRow): ChipMark => (r.dji ? "green" : null);
   return {
-    accounts27: column(sorted(accounts.filter((r) => r.in27), first((r) => r.dji)), dock, max),
-    past: column(sorted(accounts.filter((r) => !r.in27), first((r) => r.dji)), dock, max),
-    tech: column(sorted(of("tech"), first((r) => r.kp), first((r) => r.in27)), (r) => (r.kp ? "green" : null), max),
-    partners: column(sorted(of("partner"), first((r) => r.in27)), (r) => (r.kp ? "green" : null), max),
+    accounts27: column(sorted(accounts.filter((r) => r.in27), first((r) => r.dji)), dock, max, dockHint),
+    past: column(sorted(accounts.filter((r) => !r.in27), first((r) => r.dji)), dock, max, dockHint),
+    tech: column(sorted(of("tech"), first((r) => r.kp), first((r) => r.in27)), (r) => (r.kp ? "green" : null), max, partnerHint),
+    partners: column(sorted(of("partner"), first((r) => r.in27)), (r) => (r.kp ? "green" : null), max, partnerHint),
     drone: column(
       sorted(of("drone"), (a, b) => droneRank(a.name) - droneRank(b.name), first((r) => r.in27)),
       (r) => (r.type === "Counter-drone" ? "dashed" : null),
       max,
+      (r) => (r.type === "Drone competitor" ? "Competitor" : null),
     ),
   };
 }
