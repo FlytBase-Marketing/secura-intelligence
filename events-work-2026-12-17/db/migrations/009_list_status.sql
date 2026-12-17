@@ -4,10 +4,10 @@
 -- The event page shows these two instead of "Still to research" (the research sheet's note on what our research had
 -- not covered); the field itself stays for the Master sheet.
 select create_field('event', 'exhibitors_2027', '2027 exhibitor list', 'SELECT',
-  '[{"value":"Not published yet","color":"gray"},{"value":"Published, not read yet","color":"orange"},{"value":"Published and read","color":"green"}]',
+  '[{"value":"Not published yet","color":"gray"},{"value":"Published, not read yet","color":"orange"},{"value":"Published and read","color":"green"},{"value":"No exhibition","color":"gray"}]',
   null, 'Whether the 2027 exhibitor list is out, checked on the event''s own site. Empty = not checked yet.');
 select create_field('event', 'speakers_2027', '2027 speaker list', 'SELECT',
-  '[{"value":"Not published yet","color":"gray"},{"value":"Published, not read yet","color":"orange"},{"value":"Published and read","color":"green"}]',
+  '[{"value":"Not published yet","color":"gray"},{"value":"Published, not read yet","color":"orange"},{"value":"Published and read","color":"green"},{"value":"No speaker programme","color":"gray"}]',
   null, 'Whether the 2027 speaker list or programme is out, checked on the event''s own site. Empty = not checked yet.');
 
 -- The drafted key signals "Still to check: …" (db/load/draft_key_signals.py) repeated that research note as an open
