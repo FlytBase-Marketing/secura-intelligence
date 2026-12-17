@@ -1136,3 +1136,104 @@ a.chip:hover {
   padding-top: 6px;
   padding-bottom: 6px;
 }
+
+/* ───── breadcrumbs, List view toggle, pill hover words (owner, 17 Dec 2026) ───── */
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+.crumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  min-width: 0;
+}
+.crumbs li + li::before {
+  content: "/";
+  color: var(--faint);
+}
+.crumbs a {
+  color: var(--ink-body);
+  text-decoration: none;
+}
+.crumbs a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.crumbs [aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.searchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  flex-wrap: wrap;
+}
+.switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 6px 12px;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  background: var(--surface);
+  color: var(--ink-body);
+  text-decoration: none;
+}
+.switch a[aria-current="page"] {
+  background: var(--lime);
+  color: var(--on-lime);
+  font-weight: 700;
+}
+.switch a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.chip[data-hint] {
+  position: relative;
+}
+.chip[data-hint]::after {
+  content: attr(data-hint);
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  z-index: 3;
+  padding: 4px 8px;
+  white-space: nowrap;
+  background: var(--night);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  font-weight: 400;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity 0.12s, transform 0.12s;
+}
+.chip[data-hint]:hover::after,
+.chip[data-hint]:focus-visible::after {
+  opacity: 1;
+  transform: none;
+}
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

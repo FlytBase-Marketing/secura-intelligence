@@ -55,6 +55,21 @@ describe("buildColumns", () => {
   });
 });
 
+describe("chip hints (shown on hover)", () => {
+  const c = buildColumns([
+    row("Genetec", "Security tech", { kp: true }),
+    row("Axis", "Security tech"),
+    row("Skydio", "Drone competitor"),
+    row("Dedrone", "Counter-drone"),
+    row("Chula Vista PD", "Police & public safety", { dji: true, in27: true }),
+  ]);
+  it("says what the colour means, else the type", () => {
+    expect(c.tech.chips.map((x) => [x.label, x.hint])).toEqual([["Genetec", "Known partner"], ["Axis", "Security tech"]]);
+    expect(Object.fromEntries(c.drone.chips.map((x) => [x.label, x.hint]))).toEqual({ Skydio: "Competitor", Dedrone: "Counter-drone" });
+    expect(c.accounts27.chips[0]?.hint).toBe("Verified dock user");
+  });
+});
+
 describe("emptyIndustryText", () => {
   it.each([
     ["Not researched yet", "Exhibitors not researched yet", true],
