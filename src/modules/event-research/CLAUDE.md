@@ -35,3 +35,9 @@
 **Not built yet:** creating and editing saved views from the screen (they are rows in `meta.view*`; `create_view` / `update_view` exist), board and calendar views, filters in the URL beyond search and `rel`, editing a select field's options, restoring a deleted record from the screen.
 
 **Verify:** `npx vitest run src/modules/event-research`; database: `events-work-2026-12-17/db/psql.sh -q -f events-work-2026-12-17/db/tests/core.sql` and `db/load/parity.py`; pages: `SMOKE_ONLY=/event-research npm run smoke:render` (the paths are added only when the env keys are set).
+
+## 2027 exhibitor and speaker lists
+`exhibitors_2027` / `speakers_2027` (Select: Not published yet / Published, not read yet / Published and read; migration
+`events-work-2026-12-17/db/migrations/009_list_status.sql`) say whether each 2027 list is out, checked on the event's own
+site. Empty shows as "Not checked yet". The event page shows these, not `still_to_research` (the research sheet's note on
+what our research had not covered, still in the Master sheet). Never fill "Not published yet" without checking the site.

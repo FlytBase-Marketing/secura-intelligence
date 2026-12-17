@@ -435,9 +435,9 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
     const t = qs.toString();
     return `${BASE}/event/${id}${t ? `?${t}` : ""}`;
   };
-  const edit = (field: string, full = true) => {
+  const edit = (field: string, full = true, emptyText?: string) => {
     const def = fields.get(field);
-    return def ? <EditableCell object="event" id={e.id} field={def} value={val(e, field)} suggestion={e._suggestions[field]} full={full} /> : null;
+    return def ? <EditableCell object="event" id={e.id} field={def} value={val(e, field)} suggestion={e._suggestions[field]} full={full} emptyText={emptyText} /> : null;
   };
 
   // editions
@@ -745,10 +745,19 @@ export async function EventResearchEventPanel({ id, sp }: { id: string; sp: Even
               <span className={s.mono}>Read so far</span>
               {edit("coverage")}
             </div>
-            <div className={s.costRow}>
-              <span className={s.mono}>Still to check</span>
-              {edit("still_to_research")}
-            </div>
+            {/* Whether the 2027 lists are out (migration 009), not what our research has covered. Empty = nobody checked. */}
+            {fields.has("exhibitors_2027") ? (
+              <div className={s.costRow}>
+                <span className={s.mono}>2027 exhibitor list</span>
+                {edit("exhibitors_2027", true, "Not checked yet")}
+              </div>
+            ) : null}
+            {fields.has("speakers_2027") ? (
+              <div className={s.costRow}>
+                <span className={s.mono}>2027 speaker list</span>
+                {edit("speakers_2027", true, "Not checked yet")}
+              </div>
+            ) : null}
             <div className={s.costRow}>
               <span className={s.mono}>Official link</span>
               {edit("official_link")}
