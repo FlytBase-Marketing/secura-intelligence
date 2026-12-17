@@ -48,7 +48,7 @@
 .input {
   width: 100%;
   min-height: 36px;
-  padding: 6px 8px;
+  padding: 6px 10px;
   border: 1px solid var(--ink);
   border-radius: 0;
   background: var(--surface);
@@ -61,11 +61,33 @@
 }
 textarea.input {
   min-height: 96px;
+  padding: 8px 10px;
   resize: vertical;
+}
+/* The same dropdown as the kit's form controls: our own arrow, with room for it. */
+select.input {
+  appearance: none;
+  -webkit-appearance: none;
+  /* as wide as its longest option, so a value is never cut; it may overlap the next cell while open */
+  width: max-content;
+  min-width: 100%;
+  max-width: 340px;
+  position: relative;
+  z-index: 3;
+  padding: 6px 34px 6px 10px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:
+    calc(100% - 17px) 50%,
+    calc(100% - 12px) 50%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
 }
 .editRow {
   display: flex;
-  gap: var(--s2);
+  gap: var(--s3);
   align-items: center;
   flex-wrap: wrap;
 }
@@ -136,6 +158,8 @@ textarea.input {
 /* Relation picker */
 .picker {
   position: relative;
+  min-width: 240px;
+  z-index: 4;
 }
 .results {
   position: absolute;
@@ -156,7 +180,7 @@ textarea.input {
   display: block;
   width: 100%;
   min-height: 36px;
-  padding: 6px 8px;
+  padding: 8px 12px;
   border: 0;
   background: none;
   font: inherit;
