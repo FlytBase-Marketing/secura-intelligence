@@ -14,10 +14,18 @@
 - Results of the database's functions are parsed with Zod (`server/types.ts`); there are no generated types for this project yet.
 - Screen words: field type names are Twenty's (`FIELD_TYPE_WORDS`); field labels come from Kanchi's Sheets; "AI suggestion", Accept, Dismiss, Activity, Details, Related records are the app's existing words.
 
+**Three views of the same data (user's designs, 17 Dec 2026)**
+- `/event-research` = `EventResearchHome`: tabs **Priority events** (Priority is ticked, soonest first), **Calendar: all events** (by month) and **Table** (`?tab=table` or any `?object=`: the generic editable table).
+- `/event-research/event/<id>` = `EventResearchEventPanel`: the event page (Key signals, 2027 edition / Past editions, Accounts, Industry, figures, Costs, Floor plan and decks, Team notes, About the event). `?fields=1`, and every other object, shows the generic record page with all fields and the activity.
+- **Priority and decision rules** (`rules/groups.ts`, tested; the user's words): Not priority is a Skip, saved together in one change; back to Priority clears a Skip or No-go; picking Secura, Local partner or Tech partner makes the event a priority; picking Skip or No-go makes it not a priority. No-go reads as Skip on the main page.
+- **Chip columns** (`buildColumns`): Accounts in 2027, Security tech, Partners going, Drone industry, Past editions, worked out from Attendance and the organisation's Type, DJI dock and Known partner. The grouping of types lives in code, not in the data (Kanchi's rule).
+- "In N days" uses the event's Start date and India's day (`rules/dates.ts`).
+- Decks go to the events project's private bucket `event-decks` (≤ 15 MB; the app's server-action limit is 16 MB) and are opened with 1-hour signed links.
+
 **Layout**
-- `rules/fields.ts` (+ test): field types, source words, `displayValue`, `parseInput`, `fieldNameFromLabel`.
-- `server/client.ts`, `server/types.ts`, `server/queries.ts` (`describeEventsDb`, `listRecords`, `getRecordPage`), `server/actions.ts`, `server/panels.tsx` (`EventResearchListPanel`, `EventResearchRecordPanel`).
-- `ui/editable-cell.tsx` (click to edit; one editor per field type; open AI suggestion with Accept / Dismiss), `ui/controls.tsx` (Add field, New record, Delete), `ui/event-research.module.css`.
+- `rules/fields.ts` (+ test): field types, source words, `displayValue`, `parseInput`, `fieldNameFromLabel`. `rules/groups.ts`, `rules/dates.ts`, `rules/costs.ts` (+ tests): the main page and event page rules.
+- `server/client.ts`, `server/types.ts`, `server/queries.ts` (`describeEventsDb`, `listRecords`, `getRecordPage`), `server/actions.ts`, `server/panels.tsx` (`EventResearchListPanel`, `EventResearchRecordPanel`), `server/overview-queries.ts`, `server/event-panels.tsx` (`EventResearchHome`, `EventResearchEventPanel`).
+- `ui/editable-cell.tsx` (click to edit; one editor per field type; open AI suggestion with Accept / Dismiss), `ui/controls.tsx` (Add field, New record, Delete), `ui/event-research.module.css`, `ui/priority-controls.tsx` (Priority switch, How we go menu), `ui/event-page-forms.tsx` (notes, signals, sources, decks), `ui/event-views.module.css`.
 - Routes: `src/app/(app)/event-research/page.tsx` (`?object=&view=&q=&sort=&dir=&page=&rel=<field>:<id>`), `[object]/[id]/page.tsx`.
 
 **Not built yet:** creating and editing saved views from the screen (they are rows in `meta.view*`; `create_view` / `update_view` exist), board and calendar views, filters in the URL beyond search and `rel`, editing a select field's options, restoring a deleted record from the screen.

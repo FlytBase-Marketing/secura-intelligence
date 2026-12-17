@@ -24,3 +24,12 @@ Source: the user's brief of 17 Dec 2026 (events-work-2026-12-17/STATE.md) and th
 - Signed-in render of `/event-research` and three filtered lists: 200, no error markers.
 - Browser flow on a throwaway record: add record → edit text → pick option → tick Priority → add field → value in the new column → record in Priority list → five activity lines with the actor → delete. No console errors.
 - Database: `db/tests/core.sql` passes; parity with the master Sheet holds (147 / 1,078 / 1,997 / 242).
+
+## Main page and event page (the user's designs, 17 Dec 2026)
+
+8. **Priority events.** The events marked Priority, soonest first: date and "In N days", place with flag, the Priority / Not priority switch, "How we go" (Not decided, Secura, Local partner, Tech partner), any open AI suggestion with Accept / Dismiss, and five chip columns (Accounts in 2027, Security tech, Partners going, Drone industry, Past editions; five names, then "+N more").
+9. **Calendar: all events.** Every event by month ("N events · M accounts in 2027"); events with no date last. An event that is not a priority shows Skip and its menu is locked; Kanchi's own calls show her decision.
+10. **Not priority means Skip** (saved in one change). Priority again → Not decided.
+11. **Event page.** Decision (all words), Key signals (For / Against / Open question; add, remove, filter), 2027 edition / Past editions, Accounts with type chips and "Dock users only", Industry groups, figures, Costs (Booth price, Speaking slot type and price, Booth + slot), Floor plan link, Decks (upload, open, remove), Team notes, About the event with sources.
+
+Checked 17 Dec 2026 in a browser on a throwaway event: Not priority removes it from the Priority tab and shows Skip, locked, in the Calendar; Priority brings back Not decided; Tech partner saves; Booth price + Speaking slot price give the total; a note, a signal and a PDF deck are added and the deck opens (HTTP 200); Skip on the event page makes it not a priority. Activity shows one change for each click, with both fields where two were saved.

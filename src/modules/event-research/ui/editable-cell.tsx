@@ -276,7 +276,7 @@ function RelationEditor({ target, label, onSave, onCancel, canClear }: { target:
 }
 
 /** An open AI suggestion for this field: Accept writes it as your change, Dismiss keeps the value. Both are logged. */
-function SuggestionLine({ field, suggestion, full }: { field: CellField; suggestion: CellSuggestion; full?: boolean }) {
+export function SuggestionLine({ field, suggestion, full }: { field: CellField; suggestion: CellSuggestion; full?: boolean }) {
   const [pending, start] = useTransition();
   const toast = useToast();
   const router = useRouter();

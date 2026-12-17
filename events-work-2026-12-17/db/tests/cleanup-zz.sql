@@ -2,6 +2,12 @@
 -- Only for test leftovers; real records are never hard-deleted.
 begin;
 select set_config('app.bypass', 'on', true);
+do $$ declare t text; begin
+  foreach t in array array['key_signal', 'team_note', 'event_source', 'deck', 'attendance'] loop
+    execute format('delete from activity.activity where object = %L and record_id in (select id from data.%I where event in (select id from data.event where name like ''ZZ test%%''))', t, t);
+    execute format('delete from data.%I where event in (select id from data.event where name like ''ZZ test%%'')', t);
+  end loop;
+end $$;
 delete from activity.suggestion where record_id in (select id from data.event where name like 'ZZ test%');
 delete from activity.activity where record_id in (select id from data.event where name like 'ZZ test%');
 delete from data.event where name like 'ZZ test%';

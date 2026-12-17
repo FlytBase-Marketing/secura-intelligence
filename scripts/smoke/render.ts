@@ -44,7 +44,7 @@ async function main() {
   if (partner) paths.push(`/partners/${partner}`);
   paths.push("/social", "/social?view=calendar", "/social?view=calendar&month=2027-01"); // Social Calendar (S-local-124)
   // Event research: only where the events database keys are set (the section is hidden otherwise).
-  if (process.env.EVENTS_DB_URL && process.env.EVENTS_DB_KEY) paths.push("/event-research", "/event-research?object=org&sort=type&dir=asc", "/event-research?object=attendance&q=police", "/event-research?object=dock_user&page=2");
+  if (process.env.EVENTS_DB_URL && process.env.EVENTS_DB_KEY) paths.push("/event-research", "/event-research?tab=calendar", "/event-research?tab=table", "/event-research?object=org&sort=type&dir=asc", "/event-research?object=attendance&q=police", "/event-research?object=dock_user&page=2");
   // SMOKE_ONLY=/settings,/accounts?x=1 limits the run to those paths (debugging one page).
   const only = (process.env.SMOKE_ONLY ?? "").split(",").map((s) => s.trim()).filter(Boolean);
   // The Researcher with its panel open, and a stored conversation rendered (audit 1 Nov 2026).

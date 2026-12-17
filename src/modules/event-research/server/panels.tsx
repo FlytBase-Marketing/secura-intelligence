@@ -35,6 +35,7 @@ const PAGE_SIZE = 50;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
 type Params = { object?: string; view?: string; q?: string; sort?: string; dir?: string; page?: string; rel?: string };
+/** Table links always carry the object, which is what keeps the home page on its Table tab. */
 function href(p: Params): string {
   const qs = new URLSearchParams();
   for (const [k, v] of Object.entries(p)) if (v) qs.set(k, v);
@@ -56,7 +57,7 @@ const cellOf = (row: RecordRow, field: string): unknown => (row as Record<string
  * The list page: one table for any object of the events database (Twenty's table view). Objects are tabs, saved
  * views are quick views, every cell edits in place, and "+ Add field" adds a real column.
  */
-export async function EventResearchListPanel({ sp }: { sp: Params }) {
+export async function EventResearchListPanel({ sp, embedded }: { sp: Params; embedded?: boolean }) {
   await requireUser();
   if (!eventsDbConfigured()) return <NotSetUp />;
   const objects = await describeEventsDb();
@@ -131,11 +132,13 @@ export async function EventResearchListPanel({ sp }: { sp: Params }) {
 
   return (
     <Stack gap={4}>
-      <PageHeader
-        title="Event research"
-        description="The 2027 events data. Click any value to change it; every change is recorded in its record's activity."
-        actions={<AddRecordButton object={obj.name} singular={obj.label_singular} />}
-      />
+      {embedded ? null : (
+        <PageHeader
+          title="Event research"
+          description="The 2027 events data. Click any value to change it; every change is recorded in its record's activity."
+          actions={<AddRecordButton object={obj.name} singular={obj.label_singular} />}
+        />
+      )}
       <Tabs label="Lists" active={href({ object: obj.name })} items={objects.map((o) => ({ label: o.label_plural, href: href({ object: o.name }), count: o.records }))} />
       {obj.views.length > 1 ? (
         <QuickViews items={obj.views.map((v) => ({ label: v.name, href: href({ object: obj.name, view: v.id }), active: v.id === view?.id }))} />
@@ -146,6 +149,8 @@ export async function EventResearchListPanel({ sp }: { sp: Params }) {
         {filters.length && sp.rel ? <input type="hidden" name="rel" value={sp.rel} /> : null}
         <Input className={s.search} type="search" name="q" defaultValue={q} placeholder={`Search ${obj.label_plural.toLowerCase()}`} aria-label={`Search ${obj.label_plural.toLowerCase()}`} />
         <Button type="submit">Search</Button>
+        {embedded ? <span className={s.grow} /> : null}
+        {embedded ? <AddRecordButton object={obj.name} singular={obj.label_singular} /> : null}
         {q || filters.length ? <TextLink href={href({ object: obj.name, view: view?.id })}>Clear</TextLink> : null}
       </form>
       {relLabel && relField ? (

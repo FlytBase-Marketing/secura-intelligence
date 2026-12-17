@@ -40,6 +40,7 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 
 - 17 Dec (user): the data moves to its own database built like Twenty CRM; everything editable by hand, new fields and views at any time; the last write wins and every change is logged.
 - 17 Dec (user): Kanchi's workflow must not be hindered: her claude.ai project stays her workspace (this replaces "the claude.ai project is frozen").
+- 17 Dec (user): one Decision field with the words Secura, Local partner, Tech partner, Skip (No-go kept); Not priority means Skip, saved together; the starting priority list is the 20 events the AI suggests as Secura.
 - 17 Dec (user): AI verdicts are suggestions a person accepts or dismisses; an event is on the priority list only when a person ticks Priority.
 - 17 Dec (user): this folder holds the docs, scripts and database code. Git replaces the `events.before-*` backups.
 - 16 Dec (Kanchi): no scoring; five verdicts. Priority v2 was written by reasoning over every event (`event-priority-logic.md`).
@@ -55,17 +56,27 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 ## The events database (new, 17 Dec 2026)
 
 - Supabase project **`secura-events-work`** (`kwjdkoojtbgloipjcteu`, Mumbai, org "Flytbase Pro Plan"), separate from the app's database. Built on Twenty CRM's model: `meta` (objects, fields, saved views), `data` (one real table per object), `activity` (log, suggestions, batches). See `db/README.md`.
-- **Loaded and checked** against the master Sheet (`db/load/parity.py`, all OK): 147 events, 1,078 organisations, 1,997 attendance rows, 242 dock users.
-- **Decisions:** Kanchi's 11 own calls are set as her decisions. The other 136 v2 verdicts are **open AI suggestions** on Decision, to accept or dismiss. No event has Priority ticked yet.
+- **Lists today:** Events 147 · Organisations 1,080 · Attendance 2,000 · Dock users 251 (167 DJI) · Key signals 258 · Team notes 1 · Event sources 45 · Decks 0.
+- **Loaded and checked** against the master Sheet at load time (`db/load/parity.py`). **The database has moved on since** (see "Added after the load"), so parity with the 16 Dec Sheet no longer holds, on purpose.
+- **Decision words** (user, 17 Dec): Secura, Local partner, Tech partner, Skip, No-go (renamed from Go / Attend with tech partner / Refer to local partner). 
+- **Priority:** the 20 events the AI suggests as Secura are Priority with "How we go" not decided. The other 127 are Not priority: 116 Skip, and Kanchi's 11 calls keep her decision (5 Local partner, 6 No-go). The 136 AI verdicts stay open suggestions.
 - **The last write wins** (user, 17 Dec): no value is locked; every change is logged with who and how.
-- **In the app:** sidebar **Event research** (`/event-research`), built and tested, shown only when `EVENTS_DB_URL` / `EVENTS_DB_KEY` are set (they are in `.env.local` on this laptop). One table per list with inline editing, "+ Add field", saved views (All …, Priority list), the record page with Activity.
+- **In the app** (`/event-research`, shown only when `EVENTS_DB_URL` / `EVENTS_DB_KEY` are set): **Priority events**, **Calendar: all events**, **Table**, and the **event page** (Key signals, editions, Accounts, Industry, Costs, Floor plan and decks, Team notes, About the event).
 - Keys: database password in `db/.env.events-db` (not in git).
+
+### Added after the load (17 Dec 2026)
+- `db/load/fill_event_views.py`: Start date / End date (137 of 147), Country (146), Exhibitor list (43), Known partner (10 organisations), 45 event sources, the starting priority list.
+- `db/load/draft_key_signals.py`: 258 draft key signals written from the data (dock users seen, accounts confirmed for 2027, DJI and known partners confirmed, still to check). One AGENT batch, undoable.
+- `db/load/update_2026-12-17.sql`, Kanchi's update as summarised to us: Peel Regional Police and Calgary Police Service as DJI dock users (IACP 2024); Hamilton Police Service DJI confirmed by Kanchi; Versaterm (DroneSense) at Commercial UAV Expo (year not passed on, marked Needs check); a team note on IACP 2027 (no Canadian police service on the list; Canadian Police Knowledge Network noted only).
+- Same file, seven verified DJI dock accounts named by the user: Cargill Security Chile, Queensland Transport & Main Roads, Port of Martinique, Linear Tech Mexico, Securitas Belgium, Siemens Belgium, Sirisoft Thailand (in Dock users, recorded by the user, no public source yet, not linked to an organisation at events).
 
 ## Open for the events database
 
+0. **Missing from Kanchi's update:** the CBC article link (Peel, Calgary) and the three Floor plan links (IACP, Security Canada Central, Emergency Tech Show). Not passed on; needed from her Sheet.
+0. **To decide:** link the country accounts (Cargill Security Chile, Siemens Belgium, Securitas Belgium) to the group organisations seen at events (Cargill, Siemens, Securitas)? Linking would show the group as a dock user at its events.
 1. **Owner sign-off** for the second database and the sidebar item (proposed owner decision 36; not yet in the root CLAUDE.md). Not deployed: the server needs the two env keys.
 2. **Kanchi's side, 15-minute test:** connect her claude.ai project to the database (Supabase connector), run `describe()`, a 3-row `upsert_records`, then `undo_batch`.
-3. **The user gives the views to build** (board by decision, calendar, etc.). Creating and editing saved views from the screen is not built yet.
+3. Creating and editing saved views from the screen is not built yet.
 4. Sheet sync (her Sheets ↔ database) is not built. Until it is, a change made in a Sheet is not in the database, and the reverse.
 5. Not built yet: per-person database roles for agents (everything uses the project's main keys), nightly backup, merge of two records.
 6. The repo's production build stops at its type check on `scripts/research/load-flytforce-in-market.mts` (other work, uncommitted). The Event research code itself compiles and passes its checks.
@@ -74,4 +85,5 @@ Last updated: 17 Dec 2026 (folder set up, taken over from Kanchi's claude.ai pro
 
 1. Done 17 Dec: explainer of Kanchi's handoff, artifact "Kanchi's events handoff" https://claude.ai/artifact/34rJXKNFuaPz4rqgGcvYrj (source `explainers/kanchi-handoff.html`).
 2. Done 17 Dec: the events database and the first table view (Event research).
-3. Next: the user names the views to build; then Kanchi's connector test and the owner sign-off.
+3. Done 17 Dec: the main page (Priority events, Calendar) and the event page from the user's designs; Kanchi's update and seven dock accounts added.
+4. Next: the user reviews the views; then Kanchi's connector test and the owner sign-off.
