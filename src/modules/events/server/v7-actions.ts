@@ -3,7 +3,8 @@
 import { revalidatePath } from "next/cache";
 import { unstable_rethrow } from "next/navigation";
 import { z } from "zod";
-import { addEventFromSource, saveTextSource, saveWebSource } from "@/modules/evidence/server";
+import { savePastedPage } from "@/modules/collectors/server";
+import { addEventFromSource, saveTextSource } from "@/modules/evidence/server";
 import type { ActionResult } from "@/shared/kit";
 import { requireUser } from "@/shared/auth/session";
 import { createClient } from "@/shared/supabase/server";
@@ -272,7 +273,7 @@ export async function addEventAction(fd: FormData): Promise<ActionResult> {
     const src = d.source;
     const saved =
       src.kind === "page"
-        ? await saveWebSource({ url: src.url, ...publisherTier(src.publisher) })
+        ? await savePastedPage({ url: src.url, ...publisherTier(src.publisher) })
         : src.kind === "pasted_text"
           ? await saveTextSource({ kind: "pasted_text", text: src.text, capturedFrom: src.capturedFrom, title: `Pasted text: ${d.eventName}`, ...publisherTier(src.publisher) })
           : await saveTextSource({

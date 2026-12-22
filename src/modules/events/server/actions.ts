@@ -2,7 +2,8 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { addEventFromSource, saveFileSource, saveTextSource, saveWebSource, type SaveSourceResult } from "@/modules/evidence/server";
+import { savePastedPage } from "@/modules/collectors/server";
+import { addEventFromSource, saveFileSource, saveTextSource, type SaveSourceResult } from "@/modules/evidence/server";
 import { requireUser } from "@/shared/auth/session";
 import { createClient } from "@/shared/supabase/server";
 import { PEOPLE_DONE_WORDS, PUBLISHER_CHOICES } from "@/shared/ui/words";
@@ -198,7 +199,7 @@ export async function addAppearanceFromSourceAction(input: AddAppearanceFromSour
 
   const saved =
     src.kind === "page"
-      ? await saveWebSource({ url: src.url, ...publisherTier(src.publisher) })
+      ? await savePastedPage({ url: src.url, ...publisherTier(src.publisher) })
       : src.kind === "pasted_text"
         ? await saveTextSource({
             kind: "pasted_text",

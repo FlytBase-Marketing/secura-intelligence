@@ -11,6 +11,7 @@ export { RADAR_LANES, RADAR_JOB, loadRadarParams, applyRadarPace, radarDueLists,
 export { newsSearch, resolveGoogleNewsLink } from "./server/google-news";
 export { tenderSearchTed } from "./server/ted";
 export { openAndSave, saveRendered, backfillRegisterExtras, type SaveContext, type SaveOutcome } from "./server/save";
+export { savePastedPage } from "./server/save-pasted";
 export { getFeedsPage, getFeed, getAccountWatch, listWatches } from "./server/queries";
 export * from "./server/actions";
 export { ResearchPanel, FeedPanel, AccountWatchPanel, AccountResearchPanel, RegistersPanel } from "./server/panels";
